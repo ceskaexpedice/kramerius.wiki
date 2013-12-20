@@ -1,6 +1,8 @@
-#summary Přehled změn v jednotlivých verzích
+#Přehled změn v jednotlivých verzích
 
-=4.8.2 (r5056)=
+[[_TOC_]]
+
+#4.8.2 (r5056)
 
   * opravena chyba ve vyhledávání podle klíčových slov
   * opravena chyba v třídění součástí dokumentů s duplicitními identifikátory
@@ -9,7 +11,7 @@
   * indexace více dokumentů může při chybě pokračovat, konfigurovatelné property indexer.continueOnError=false
   * doplněno filtrování neplatných znaků v OCR a PDF při indexaci
 
-=4.8.1 (r5009)=
+#4.8.1 (r5009)
 
   * opravena chyba v stránkování seznamu autorů na záložce Autoři
   * opravena chyba ve fulltextovém indexování PDF dokumentů
@@ -17,7 +19,7 @@
   * Issue 627: změněno generování pořadí komponent v konvertoru METS-> K4. Stránky jsou řazeny před ostatní součásti. Původní chování možno obnovit nastavením property convert.pagesFirst = false  
   * Isuue 633: chyba při skrývání pásu náhledů
 
-=4.8.0 (r4957)=
+#4.8.0 (r4957)
 
   * Issue 567: korektní vypínání Tomcatu
   * Issue 577: opraveno chybné vyhledávání textu s diakritikou v MSIE
@@ -88,10 +90,11 @@
   * Issue 605: opravena chyba v aktualizaci SOLR indexu
   * Issue 511: Opravena výstupní šablona procesu replikace
 
-Podrobný popis významných změn je na stránce NovinkyVeVerzi48
+Podrobný popis významných změn je na stránce [[Novinky ve verzi 4.8|NovinkyVeVerzi48]]
 
-=4.7.1 (r4699)=
-  * Automatické třídění [http://code.google.com/p/kramerius/wiki/NovinkyVeVerzi47#Automatické_třídění_součástí_dokumentů popis]
+#4.7.1 (r4699)
+
+  * Automatické třídění [[NovinkyVeVerzi47#Automatické_třídění_součástí_dokumentů popis]]
   * Issue 552 - Přidáno tlačítko pro zobrazení přes celou obrazovku
   * Issue 548 - Upravena funkce tisku
   * Issue 531 - podpora Imageserveru v METS konvertoru
@@ -99,24 +102,25 @@ Podrobný popis významných změn je na stránce NovinkyVeVerzi48
   * Issue 544 - opravy a dokumentace REST API pro spouštění procesů
 
 
-=4.7.0 (r4610)=
-Podrobný popis významných změn je na stránce NovinkyVeVerzi47
+#4.7.0 (r4610)
+
+Podrobný popis významných změn je na stránce [[Novinky ve verzi 4.7|NovinkyVeVerzi47]]
 
 
-=4.6.2 (r4517)=
+#4.6.2 (r4517)
 
   * Issue 510 - opraven problém s reindexací
 
-=4.6.1 (r4482)=
+#4.6.1 (r4482)
  
   * Obnovena možnost spouštění administrátorských procesů přes původní servlet lr 
   * Issue 498 - opravena chyba při zpracování výjimek v procesu Import FOXML
 
-=4.6.0 (r4445)=
+#4.6.0 (r4445)
 
-Podrobný popis významných změn je na stránce NovinkyVeVerzi46
+Podrobný popis významných změn je na stránce [[Novinky ve verzi 4.6|NovinkyVeVerzi46]]
 
-  * Replikace částí  - změny v procesu replikace  - [Replikace]
+  * Replikace částí  - změny v procesu replikace  - [[Replikace]]
   * Issue 486 - Podpora Fedory 3.6
   * Issue 478 - Externě referencované data streamy
   * Issue 471 - Problémy spouštění parametrizovaných procesů na os windows
@@ -136,11 +140,11 @@ Podrobný popis významných změn je na stránce NovinkyVeVerzi46
   * Issue 408 - Verze a revize v patičce
     
     
-=4.6-beta (trunk)=
+#4.6-beta (trunk)
 
-Podrobný popis významných změn je na stránce NovinkyVeVerzi46
+Podrobný popis významných změn je na stránce [[Novinky ve verzi 4.6|NovinkyVeVerzi46]]
 
-  * Issue 445 - Zapracované změny API (dokument z mailové konference)  - [RemoteAPI]
+  * Issue 445 - Zapracované změny API (dokument z mailové konference)  - [[RemoteAPI]]
   * Issue 425, Issue 424, Issue 423, Issue 421  - Opravy a návrhy v API 
   * Issue 436 - Přidána BASIC autentizace 
   * Issue 435 - K4 replikace - Předávání autentizace 
@@ -160,9 +164,9 @@ Podrobný popis významných změn je na stránce NovinkyVeVerzi46
   * Issue 409 - Změna anglického textu v labels.properties
   * Issue 453 - Nesprávné typy stránek z formátu METS NDK
 
-=4.6-alfa (trunk)=
+#4.6-alfa (trunk)
 
-Podrobný popis významných změn je na stránce NovinkyVeVerzi46
+Podrobný popis významných změn je na stránce [[Novinky ve verzi 4.6|NovinkyVeVerzi46]]
  
   * Issue 215 - API pro plánování procesů
   * Issue 364 - opraveny problémy s diakritikou v přístupových právech
@@ -192,18 +196,19 @@ Podrobný popis významných změn je na stránce NovinkyVeVerzi46
   * Issue 217 - správa dodatečných podmínek v editoru práv
   * Issue 305 - název verze K4 v nápovědě
   * Issue 308 - informace o expiraci session
-=Verze 4.5.4 (r3908)=
+
+#Verze 4.5.4 (r3908)
 
   * Issue 381 - Úprava vyhodnocování parametrů kritéria "Pohyblivá zeď" podle požadavků KNAV. 
 
-=Verze 4.5.3 (r3824)=
+#Verze 4.5.3 (r3824)
 
   * Issue 341 - Konfigurovatelné spouštění indexeru z importních procesů. Indexer je po importu automaticky spuštěn, pokud booleovská property `ingest.startIndexer` v souboru migration.properties má hodnotu true (což je výchozí nastavení)
   * Issue 342 - Oprava problému, kdy při indexaci některých rozsáhlých titulů docházelo k timeoutu spojení do databáze riTriples
   * Issue 343 - Opraveno chybné stránkování v dialogu Indexace dokumentů
   * Issue 352, Issue 368 - V některých konfiguracích K4 s předřazeným proxyserverem nebyly některé interní URL v K4 nastaveny správně, takže nebylo možné přepínat jazyk uživatelského rozhraní a v editoru pořadí částí nebyly vidět náhledy stran. 
 
-=Verze 4.5.2 (r3661)=
+#Verze 4.5.2 (r3661)
 
   * Issue 271 - dokumentace doplněna o přehled šablon XSLT
   * Issue 325 - doplněna podpora zobrazování metadat MODS podle nové specifikace NDK
@@ -240,7 +245,7 @@ Podrobný popis významných změn je na stránce NovinkyVeVerzi46
   * Issue 293 - kopírování z logu procesu
   * Issue 294 - opraven problém při importu celé struktury FOXML dokumentů s externími referencemi
 
-=Verze 4.5.1 (r3508)=
+#Verze 4.5.1 (r3508)
 
   * Issue 291 - opraven problém s indexací dokumentů, jejichž čas modifikace neobsahuje milisekundy
   * Issue 287 - po indexaci se místo optimize volá commit, pomocí boolean property indexer.isSoftCommit (default false) lze nastavit, jestli je použit hardCommit nebo softCommit
@@ -255,9 +260,9 @@ Podrobný popis významných změn je na stránce NovinkyVeVerzi46
   * Issue 234, Issue 235 - odstraněny problémy s autentizací single-sign-on
   * Issue 269 - odstraněna konfigurační property indexerHost 
 
-=Verze 4.5.0 (r3415)=
+#Verze 4.5.0 (r3415)
 
-Popis změn v GUI verze 4.5 najdete na stránce NovinkyVeVerzi45
+Popis změn v GUI verze 4.5 najdete na stránce [[Novinky ve verzi 4.5|NovinkyVeVerzi45]]
 
   * Issue 283 - spouštění pokročilého vyhledávání
   * Issue 154 - zlepšena správa procesů
@@ -294,13 +299,13 @@ Popis změn v GUI verze 4.5 najdete na stránce NovinkyVeVerzi45
   * Issue 188, Issue 179 - zlepšena kompatibilita s různými typy prohlížečů
   * Issue 196 - doplněny definice modelů z MZK
 
-=Verze 4.4.1 (r3127)=
+#Verze 4.4.1 (r3127)
 
   * Issue 194 - Opravena chyba, kdy u některých titulů (obsahujících InternalParts) docházelo k chybnému řazení stránek. Chybné tituly je třeba po instalaci této verze znovu přeindexovat. 
   * Issue 191, Issue 193 - opraveny nedostatky v datumových polích časové osy
   * Issue 189 - změna pořadí priorit pravidel přístupových práv stejné úrovně
 
-=Verze 4.4.0 (r3096)=
+#Verze 4.4.0 (r3096)
 
   * Issue 151 - Podpora Google Analytics - kód Web property ID stačí zadat do `search.properties`, klíč `googleanalytics.webpropertyid`
   * Issue 181 - Náhrada za text "Tento dokument není veřejně přístupný" může být kromě property rightMsg umístěna do samostatného souboru ~/.kramerius4/texts/rightMsg_CZ_cs (resp. rightMsg_EN_en)
@@ -326,17 +331,17 @@ Popis změn v GUI verze 4.5 najdete na stránce NovinkyVeVerzi45
   * Issue 88 - Opraveny chyba v chování posuvníku časové osy
   * Issue 18 - Změna zobrazování výsledků vyhledávání 
   * Issue 113 - Opraven problém s vytvářením prázdných tabulek správy procesů
-  * Konvertor K3->K4 umožňuje automatickou konverzi obrázků v plném rozlišení do JPG (property convert.originalToJPG=true)
+  * Konvertor K3->K4 umožňuje automatickou konverzi obrázků v plném rozlišení do JPG (property `convert.originalToJPG=true`)
 
-=Verze 4.3.5 (r2693)=
+#Verze 4.3.5 (r2693)
 
   * Issue 153 - přidána možnost záložky se zobrazením obsahu streamu TEXT_OCR (aktivace pomocí search.properties, klíč search.item.tabs=text_ocr)
   * Opraveno zobrazování rámečků pro data ALTO s českými řetězci
   * Indexace dokumentů (z hlavního menu) vždy nejdříve smaže existující položky v indexu 
 
-=Verze 4.3.3 (r2630)=
+#Verze 4.3.3 (r2630)
 
-Distribuční zip soubor je k dispozici v sekci  [http://code.google.com/p/kramerius/downloads/detail?name=Kramerius-4.3.3.zip Downloads] ,  při aktualizaci z předchozí verze nakopírujte soubory search.war, rightseditor.war a editor.war do adresáře tomcat/webapps. Soubor security-core.jar do adresáře tomcat/lib. Soubor schema.xml do adresáře fedora/solr/conf
+Distribuční zip soubor je k dispozici v sekci  [[Downloads|http://code.google.com/p/kramerius/downloads/detail?name=Kramerius-4.3.3.zip]] ,  při aktualizaci z předchozí verze nakopírujte soubory search.war, rightseditor.war a editor.war do adresáře tomcat/webapps. Soubor security-core.jar do adresáře tomcat/lib. Soubor schema.xml do adresáře fedora/solr/conf
 
   * Issue 146 - opravena chyba při zobrazení informace o private dokumentu
   * Issue 77 - podpora session timeout 
@@ -364,12 +369,12 @@ Distribuční zip soubor je k dispozici v sekci  [http://code.google.com/p/krame
   * Sjednoceny servlety pro práci s obrázky
   
 
-=Verze 4.3.1 (r2385)=
+#Verze 4.3.1 (r2385)
 
   * Opraveno chybné zobrazení stran uložených v  IIP image serveru.
   * Úpravy v podpoře OAI (tag OAI:itemId nastavován konvertorem pro všechny modely, nový exportní formát drkramerius4 pro registr digitalizace)
 
-=Verze 4.3.0 (r2376)=
+#Verze 4.3.0 (r2376)
 
   * Issue 57 - opraveno našeptávání u vyhledávání podle autora
   * Issue 56 - vylepšeno sestavení nadpisu na úvodní stránce generovaného PDF
@@ -399,7 +404,7 @@ Distribuční zip soubor je k dispozici v sekci  [http://code.google.com/p/krame
   * OAI - nový provider pro Registr digitalizace, optimalizace stávajícího provideru ESE. Při použití OAI je třeba nainstalovat příslušné disseminátory a aktuální verzi FOXML modelů z distribučního souboru installation.zip
 
 
-=Verze 4.2.3 (2168)=
+#Verze 4.2.3 (2168)
 
 _Poznámka:_ Při upgrade z verze 4.2.1 je třeba nahradit všechny 4 soubory z `Kramerius-4.2.3.zip` , ze souboru `installation-4.2.3.zip` stačí nahradit soubor `solr/conf/schema.xml`.
 
@@ -420,12 +425,12 @@ _Poznámka:_ Při upgrade z verze 4.2.1 je třeba nahradit všechny 4 soubory z 
   * Issue 43 - opravena chyba zobrazování velkého náhledu v prohlížečích s jádrem Webkit
 
 
-=Verze 4.2.1 (2068)=
+#Verze 4.2.1 (2068)
 
   * Opravena chyba v nastavování přístupových práv bez parametru
   * Upraven dialog pro generování PDF
 
-=Verze 4.2.0=
+#Verze 4.2.0
 
   * Issue 33 - v přehledu procesů je zaznamenáván uživatel spouštějící proces 
      (Struktura databázových tabulek je automaticky aktulizována při prvním spuštění K4)
@@ -456,7 +461,7 @@ _Poznámka:_ Při upgrade z verze 4.2.1 je třeba nahradit všechny 4 soubory z 
   * Sjednocen styl uživatelského rozhraní
 
   * Issue 29 - Nový systém správy uživatelů a přístupových práv
-     Popis a způsob použití je v dokumentu [Prava], instalace v [Instalace#Přístupová práva uživatelů] 
+     Popis a způsob použití je v dokumentu [[Prava]], instalace v [[Instalace#Přístupová práva uživatelů]] 
 
      Upozornění: Při přechodu ze starších verzí K4 do tomcat/lib nakopírujte jar s jdbc ovladačem pro postgresql, nejlépe z distribuce databáze PostgreSQL nebo z archivu search.war/WEB-INF/lib  - ovladač z distribuce fedora 3.3 patří k PostgreSQL 8.3 a s Krameriem 4.2 a novějším nefunguje.
 
@@ -472,7 +477,7 @@ _Poznámka:_ Při upgrade z verze 4.2.1 je třeba nahradit všechny 4 soubory z 
 
   * Konvertor K3 -> K4 umožňuje využití externích odkazů v binárních datastreamech (file URL)
      zavedeny nové properties do migration.properties:
-{{{
+```
 # target directory for conversion
 convert.target.directory=${sys:user.home}/.kramerius4/convert-converted
 
@@ -494,16 +499,17 @@ convert.thumbnails=encoded
 #ingest and indexing phases of migration processes will be skipped
 ingest.skip=false
 
-}}}
+```
 
   * Generování velkých náhledů a jejich parametrizovaná velikost v konvertoru
      zavedeny nové properties do migration.properties:
-{{{
+
+```
 # controls if convertor K3->K4 should generate IMG_PREVIEW
 convert.generatePreview=true
 
 # size of the generated preview in pixels (maximum height or width)
 convert.previewSize=700
-}}}
+```
 
   * Integrován editor pořadí podřízených částí dokumentu  (tedy RDF vazeb a jejich pořadí v RELS-EXT) 
