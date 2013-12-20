@@ -1,4 +1,4 @@
-* [[Úvod|Uvod]]
+* [[Úvod|Home]]
 
 * [[Uživatelské rozhraní|UI]]
 
