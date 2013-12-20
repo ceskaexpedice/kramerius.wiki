@@ -503,7 +503,6 @@ ingest.skip=false
 
   * Generování velkých náhledů a jejich parametrizovaná velikost v konvertoru
      zavedeny nové properties do migration.properties:
-
 ```
 # controls if convertor K3->K4 should generate IMG_PREVIEW
 convert.generatePreview=true
