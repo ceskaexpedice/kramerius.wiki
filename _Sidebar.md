@@ -1,49 +1,49 @@
-* [Uvod Úvod]
+* [[Úvod|Uvod]]
 
-* [UI Uživatelské rozhraní]
+* [[Uživatelské rozhraní|UI]]
 
-* [VirtualBoxImage Ukázková konfigurace]
+* [[Ukázková konfigurace|VirtualBoxImage]]
 
-* [Instalace Postup instalace a konfigurace, aktualizace]
+* [[Postup instalace a konfigurace, aktualizace|Instalace]]
 
-* [K4App K4 appliance]
+* [[K4 appliance|K4App]]
 
-* [MenuAdministrace Administrace]
+* [[Administrace|MenuAdministrace]]
 
-* [RemoteAPI Remote API]
+* [[Remote API|RemoteAPI]]
 
-* [Prava Práva]
+* [[Práva|Prava]]
 
-* [PravaStreams Práva nad datastreamy]
+* [[Práva nad datastreamy|PravaStreams]]
 
-* [Shibb Shibboleth]
+* [[Shibboleth|Shibb]]
 
-* [VuFind VuFind]
+* [[VuFind|VuFind]]
 
-* [Data Datový model]
+* [[Datový model|Data]]
 
-* [Servlety Přehled servletů]
+* [[Přehled servletů|Servlety]]
 
-* [Sablony Šablonovací systém]
+* [[Šablonovací systém|Sablony]]
 
-* [StrukturaAplikace Struktura aplikace (pro vývojáře)]
+* [[Struktura aplikace (pro vývojáře)|StrukturaAplikace]]
 
-* [fedora Zátěžové testy]
+* [[Zátěžové testy|fedora]]
 
-* [Changelog Přehled změn]
+* [[Přehled změn|Changelog]]
 
-* [PlanovanyRozvoj Plánovaný rozvoj]
+* [[Plánovaný rozvoj|PlanovanyRozvoj]]
 
-* [http://www.incad.cz/kramerius4/ Zápisy z porad] 
+* [[Zápisy z porad|http://www.incad.cz/kramerius4/]] 
 
-* [Podpora Podpora systému Kramerius 4] 
+* [[Podpora systému Kramerius 4|Podpora]] 
 
-* [Financovani Financování] 
+* [[Financování|Financovani]] 
 
-* [Tym Vývojový tým] 
+* [[Vývojový tým|Tym]] 
 
-* [Mail Mailová konference]
+* [[Mailová konference|Mail]]
 
-* [Knihovny Kramerius 4 v knihovnách]
+* [[Kramerius 4 v knihovnách|Knihovny]]
 
-* [Publicita]
+* [[Publicita|Publicita]]
