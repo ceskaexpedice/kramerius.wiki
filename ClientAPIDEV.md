@@ -1,14 +1,17 @@
-#summary ClientAPI
+#Client API
 <wiki:toc max_depth="1" />
 
 
-= POZNAMKA =
+#POZNAMKA
+
 Pracovni dokument. Vse co je napsno nize se muze v prubehu praci menit! 
 
-= O clanku =
+#O clanku
+
 Strucny pracovni popis klientskeho API. 
 
-= Cil =
+#Cil
+
 Cilem je vytvorit ucelene API, pomoci ktereho je mozno vytvaret nove alternativni klienty pro system K4. API by melo pokryvat veskerou funkcionalitu klientske casti. 
 
 Implementacne se vychazi z [RemoteAPI] a to je obohacovano o nove zdroje nesouci informace o zobrazovanych titulech. Standardnim formatem je JSON, pri ziskavani xml metadat (mods, dc) pak xml. 

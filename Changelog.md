@@ -94,7 +94,7 @@ Podrobný popis významných změn je na stránce [[Novinky ve verzi 4.8|Novinky
 
 #4.7.1 (r4699)
 
-  * Automatické třídění [[NovinkyVeVerzi47#Automatické_třídění_součástí_dokumentů popis]]
+  * Automatické třídění [[popis|NovinkyVeVerzi47#Automatické-třídění-součástí-dokumentů]]
   * Issue 552 - Přidáno tlačítko pro zobrazení přes celou obrazovku
   * Issue 548 - Upravena funkce tisku
   * Issue 531 - podpora Imageserveru v METS konvertoru
@@ -461,7 +461,7 @@ _Poznámka:_ Při upgrade z verze 4.2.1 je třeba nahradit všechny 4 soubory z 
   * Sjednocen styl uživatelského rozhraní
 
   * Issue 29 - Nový systém správy uživatelů a přístupových práv
-     Popis a způsob použití je v dokumentu [[Prava]], instalace v [[Instalace#Přístupová práva uživatelů]] 
+     Popis a způsob použití je v dokumentu [[Prava]], instalace v [[Instalace#Přístupová-práva-uživatelů]] 
 
      Upozornění: Při přechodu ze starších verzí K4 do tomcat/lib nakopírujte jar s jdbc ovladačem pro postgresql, nejlépe z distribuce databáze PostgreSQL nebo z archivu search.war/WEB-INF/lib  - ovladač z distribuce fedora 3.3 patří k PostgreSQL 8.3 a s Krameriem 4.2 a novějším nefunguje.
 
