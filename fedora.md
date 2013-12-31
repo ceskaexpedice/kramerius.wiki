@@ -1,5 +1,6 @@
-#summary uložiště fedora
-=== Problematika uložení velkého počtu záznamů ===
+#Úložiště fedora
+
+##Problematika uložení velkého počtu záznamů
 
 Úložiště Fedora (http://fedora-commons.org/), které bylo zadavatelem vývoje zvoleno pro systém Kramerius4, je dostačující pro současná nasazení systému. 
 Na internetu jsou dostupné informace o testech výkonu při uložení 14 milionů digitálních objektů a 750 milionů vazeb. Rychlost plnění dat se pohybovala kolem 10doc/s a výkon úložiště se při testech nesnižoval. (http://fedora.fiz-karlsruhe.de/docs/Wiki.jsp?page=Main).
@@ -8,12 +9,12 @@ Souborové systémy jsou schopny uložit dostatečný počet souborů a neměly 
 
 V současné době není implementována podpora uložení dat do databáze. Připravuje se obecné rozhraní Akubra, které je schopné ukládat do různých typů úložišť včetně DB, existuje zatím jen implementace pro souborový systém. Podporu databáze by bylo nutné naprogramovat.
 
-==Probíhající zátěžové testy==
+##Probíhající zátěžové testy
 
 V rámci požadavku a dohody s NKČR proběhly od 6 do 9/2012 zátěžové testy s cílem ověřit schopnost systému pojmout 30 a 60 milionů objektů.
 
 
-===Postup===
+###Postup
 
 Pro ověření byly zvolené reálné tituly
   * Monografie: Kniha zlatá (441 objektů)
@@ -28,9 +29,9 @@ V případě zpomalení odezvy bude příčina analyzována a navrženo řešen�
 Po skončení testu budou všechny použité databáze, indexy a úložiště smazány.
 
 
-Výsledky měření jsou k dispozici [ZatezoveTesty ZDE].
+Výsledky měření jsou k dispozici [[ZDE|ZatezoveTesty]].
 
-==Ponaučení==
+##Ponaučení
 
 Z výše uvedených výsledků testů vyplývá, že výkonnost úložiště Fedora i indexu SOLR je pro uložení 60 milionů objektů dostatečná při zohlednění následujích skutečností:
 
