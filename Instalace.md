@@ -1,4 +1,4 @@
-#summary Popis instalace a nastavení K4
+#Popis instalace a nastavení K4
 <wiki:toc max_depth="1" />
 
 Před instalací aplikace Kramerius 4 je třeba nainstalovat následující systémové komponenty:
@@ -69,7 +69,7 @@ Ve stejné sekci fedora.fcfg, jako pro nastavení aliasů (resource index) je t�
 
 _(Poznámka: Kramerius 4 podporuje implementaci Resource index Mulgara i MPTtripleStore. To, která implementace bude použita, je určeno konfigurační property `resource.index.service.class` v souboru `configuration.properties` - viz níže. Výchozí hodnota této property je nastavena na MPTtripleStore, protože implementace Mulgara není v současné podobě použitelná se službou OAI provider. )_
 
-==Nastavení přístupových práv==
+##Nastavení přístupových práv
 
 Aplikace Kramerius 4 má vlastní systém řízení přístupových práv a nevyužívá systém XACML pravidel Fedora Commons. Pokud nepotřebujete k úložišti přistupovat odjinud, než z aplikace Kramerius 4, je tedy nejjednodušší úložiště vůbec nezveřejňovat a systém pravidel XACML nevyužívat. Deaktivace autorizačního systému je popsána v dokumentaci Fedora Commons, jednou z možností je v souboru fedora.fcfg v sekci `<module role="org.fcrepo.server.security.Authorization"` nastavit parametr `<param name="ENFORCE-MODE" value="permit-all-requests"/>`.
 
