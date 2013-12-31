@@ -461,7 +461,7 @@ _Poznámka:_ Při upgrade z verze 4.2.1 je třeba nahradit všechny 4 soubory z 
   * Sjednocen styl uživatelského rozhraní
 
   * Issue 29 - Nový systém správy uživatelů a přístupových práv
-     Popis a způsob použití je v dokumentu [[Prava]], instalace v [[Instalace##Nastavení-přístupových-práv]] 
+     Popis a způsob použití je v dokumentu [[Prava]], instalace v [[Instalace - Nastavení přístupových práv|Instalace#Nastavení-přístupových-práv]] 
 
      Upozornění: Při přechodu ze starších verzí K4 do tomcat/lib nakopírujte jar s jdbc ovladačem pro postgresql, nejlépe z distribuce databáze PostgreSQL nebo z archivu search.war/WEB-INF/lib  - ovladač z distribuce fedora 3.3 patří k PostgreSQL 8.3 a s Krameriem 4.2 a novějším nefunguje.
 
