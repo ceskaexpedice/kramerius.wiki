@@ -72,21 +72,20 @@ Modely monograph a periodical jsou přiřazeny digitálním objektům, které tv
 
 ##RDF vazby
 
- *název vazbyxx* | *namespace* | *RDF:resource* | *poznámka* 
+ *název vazby* | *namespace* | *RDF:resource* | *poznámka* 
  --------------|-------------|----------------|-----------
 hasModel | xmlns:fedora-model="info:fedora/fedora-system:def/model#" | content model | standardní vazba Fedory přiřazující content model
-
-||hasUnit ||xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#"|| monographunit|| vazba K4 přiřazující část monografie||
-||hasPage ||xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#"|| page|| vazba K4 přiřazující stránku||
-||hasVolume ||xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#"|| periodicalvolume|| vazba K4 přiřazující ročník||
-||hasItem ||xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#"||periodicalitem|| vazba K4 přiřazující číslo||
-||hasIntCompPart|| xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#"|| internalpart|| vazba K4 přiřazující samostatnou část||
-||isOnPage ||xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#"||page|| vazba K4 přiřazující stránky k samostatné části||
-||hasDonator || xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#"|| donator|| vazba K4 na speciální FOXML objekt s logem případného donátora||
-||contract ||xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#"||literal|| identifikátor čísla zakázky||
-||handle ||xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#"||literal|| persistentní URL (identifikátor typu handle) ||
-||policy ||xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#"||literal|| hodnota "public" nebo "private"||
-||itemId ||xmlns:oai="http://www.openarchives.org/OAI/2.0/"||literal|| identifikátor, pod kterým bude objekt zveřejněn v protokolu OAI-PMH, obvykle identický s PID objektu||
+hasUnit | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" |  monographunit | vazba K4 přiřazující část monografie
+hasPage | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | page | vazba K4 přiřazující stránku
+hasVolume | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | periodicalvolume | vazba K4 přiřazující ročník
+hasItem | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | periodicalitem | vazba K4 přiřazující číslo
+hasIntCompPart | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | internalpart | vazba K4 přiřazující samostatnou část
+isOnPage | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | page | vazba K4 přiřazující stránky k samostatné části
+hasDonator | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | donator | vazba K4 na speciální FOXML objekt s logem případného donátora
+contract | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | literal | identifikátor čísla zakázky
+handle | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | literal | persistentní URL (identifikátor typu handle)
+policy | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | literal | hodnota "public" nebo "private"
+itemId | xmlns:oai="http://www.openarchives.org/OAI/2.0/" | literal | identifikátor, pod kterým bude objekt zveřejněn v protokolu OAI-PMH, obvykle identický s PID objektu
 
 
 ##Rozšiřování modelu o nové typy dokumentů
