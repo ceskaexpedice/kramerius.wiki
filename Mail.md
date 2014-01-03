@@ -1,4 +1,4 @@
-=Mailová konference= 
+#Mailová konference
 pro administrátory systému Kramerius: kramerius@lib.cas.cz 
 
 První příhlášení do konference: https://mail.lib.cas.cz/mailman/listinfo/kramerius
