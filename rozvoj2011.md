@@ -1,7 +1,5 @@
 # rozvoj za rok 2011 - archiv
 
-= ROZVOJ V ROCE 2011 =
-
 * možnost zviditelnění technických a administrativních metadat pro autorizovaného uživatele - volání a zobrazování údajů z úložiště
 
 * možnost různých voleb pro zobrazení, např. podle novinek, podle místa vydání, podle MDT apod. - setřídění zánamů podle hodnot pole
