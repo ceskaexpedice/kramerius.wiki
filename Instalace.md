@@ -4,11 +4,11 @@
 
 Před instalací aplikace Kramerius 4 je třeba nainstalovat následující systémové komponenty:
 
-Java | Oracle JDK 1.6
-Aplikační server | podporující specifikace Servlet 2.5 a JSP 2.1 nebo novější (popsaná ukázková instalace předpokládá použití Apache Tomcat 6)
-Databáze | Postgres 8.4 nebo novější
-Úložiště | Fedora Commons 3.4, 3.5 nebo 3.6
-SMTP server | libovolný
+* Java:  Oracle JDK 1.6
+* Aplikační server: podporující specifikace Servlet 2.5 a JSP 2.1 nebo novější (popsaná ukázková instalace předpokládá použití Apache Tomcat 6)
+* Databáze: Postgres 8.4 nebo novější
+* Úložiště: Fedora Commons 3.4, 3.5 nebo 3.6
+* SMTP server: libovolný
 
 Kramerius 4 nevyžaduje žádné specifické revize uvedených komponent, obecně je rozumné používat jejich pokud možno nejnovější aktualizace. Popis instalace a administrace těchto systémových komponent není součástí této dokumentace, předpokládáme, že administrátor aplikace Kramerius 4 ovládá instalaci a administraci výše uvedených komponent.
 
@@ -20,11 +20,12 @@ V produkčním prostředí je před J2EE server (Tomcat) vhodné předřadit web
 
 Každou komponentu systému Kramerius (tedy repository Fedora, vlastní aplikaci K4, indexer SOLR, databázi PostgreSQL)  je možné nainstalovat na samostatný server.  
 
-* Distribuční soubory *
+###Distribuční soubory
 
 Distribuční soubory aplikace Kramerius 4 najdete v sekci Downloads. Aplikace je rozdělena do dvou archivních souborů (znaky x.x.x jsou samozřejmě nahrazeny konkrétním číslem verze):
-  * `installation-x.x.x.zip` obsahuje podpůrné soubory potřebné při prvotní instalaci K4, jejich obsah se mezi jednotlivými aktualizacemi K4 nemění
-  * `Kramerius-x.x.x.zip` obsahuje vlastní aplikaci K4, soubory z tohoto archivu je třeba instalovat jak při prvotní instalaci, tak při následných aktualizacích.
+
+* `installation-x.x.x.zip` obsahuje podpůrné soubory potřebné při prvotní instalaci K4, jejich obsah se mezi jednotlivými aktualizacemi K4 nemění
+* `Kramerius-x.x.x.zip` obsahuje vlastní aplikaci K4, soubory z tohoto archivu je třeba instalovat jak při prvotní instalaci, tak při následných aktualizacích.
 
 _Poznámka: Distribuční soubory aktuální verze K4 jsou označeny jako `Featured`. K této verzi se vztahuje  i obsah dokumentace na wiki. Volbou `Search All Downloads` se dostanete k seznamu starších verzí K4, které jsou zároveň doplněny o archiv dokumentace v odpovídajícím souboru `Kramerius-doc-x.x.x.zip`._ 
 
@@ -32,8 +33,8 @@ V následujících odstavcích jsou uvedeny požadavky aplikace Kramerius 4 na s
 
 #Operační systém
 
-  * Nastavit systémovou proměnnou pro instalaci Fedora Commons( `FEDORA_HOME`).
-  * Nastavit dodatečné spouštěcí parametry pro aplikační server : `-Djava.awt.headless=true  -Dsolr.solr.home=$FEDORA_HOME/solr -XX:MaxPermSize=128m -Xms512m -Xmx1024m` 
+* Nastavit systémovou proměnnou pro instalaci Fedora Commons( `FEDORA_HOME`).
+* Nastavit dodatečné spouštěcí parametry pro aplikační server : `-Djava.awt.headless=true  -Dsolr.solr.home=$FEDORA_HOME/solr -XX:MaxPermSize=128m -Xms512m -Xmx1024m` 
 
 
 [[Příklad konfigurace systémových proměnných|PrikladKonfigurace#System-Variables]]
@@ -42,7 +43,7 @@ V následujících odstavcích jsou uvedeny požadavky aplikace Kramerius 4 na s
 
 #PostgreSQL
 
-  * Vytvořit uživatele `fedoraAdmin` a pro něj databáze `fedora3`, `kramerius4` a (při použití implementace Fedora Resource Indexu MPTTripleStore) `riTriples`.
+*Vytvořit uživatele `fedoraAdmin` a pro něj databáze `fedora3`, `kramerius4` a (při použití implementace Fedora Resource Indexu MPTTripleStore) `riTriples`.
 
 
 #Fedora Commons
@@ -62,7 +63,7 @@ Po instalaci fedory je třeba do souboru `$FEDORA_HOME/server/config/fedora.fcfg
  <param name="alias:oai" value="http://www.openarchives.org/OAI/2.0/">
       <comment>Alias for OAI</comment>
  </param>
- ```
+```
 
 ##Nastavení implementace resource indexu
 
@@ -76,9 +77,9 @@ Aplikace Kramerius 4 má vlastní systém řízení přístupových práv a nevy
 
 Jestliže z nějakého důvodu autorizační systém Fedora Commons potřebujete používat, je pravděpodobné, že narazíte na následující situace:
 
-  * Pokud k administrátorskému rozhraní Fedory chcete přistupovat z jiného počítače, než na kterém je nainstalovaná, musíte deaktivovat nebo upravit omezení přístupu ` deny-apim-if-not-localhost.xml`
+* Pokud k administrátorskému rozhraní Fedory chcete přistupovat z jiného počítače, než na kterém je nainstalovaná, musíte deaktivovat nebo upravit omezení přístupu ` deny-apim-if-not-localhost.xml`
 
-  * Při použití FOXML objektů s externě referencovaným obsahem datastreamů je třeba  deaktivovat nebo upravit pravidlo `deny-unallowed-file-resolution.xml`
+* Při použití FOXML objektů s externě referencovaným obsahem datastreamů je třeba  deaktivovat nebo upravit pravidlo `deny-unallowed-file-resolution.xml`
 
 XACML pravidla jsou uložena ve složce `$FEDORA_HOME/data/fedora-xacml-policies/repository-policies`. Deaktivaci lze provést buď editací xacml pravidel v souboru nebo jeho prostým odstraněním. Editace xacml pravidel je popsána v dokumentaci úložiště Fedora Commons.
 
@@ -112,9 +113,9 @@ Do adresáře sdílených knihoven  (v případě Tomcatu `$CATALINA_HOME/lib`) 
 
 
 Pokud instalujete aplikaci K4 na stejnou instanci aplikačního serveru, na kterém je nainstalováno úložiště Fedora Commons, je třeba do adresáře sdílených knihoven aplikačního serveru překopírovat také následující knihovní soubory jar z aplikace fedora (v případě Tomcatu adresář `$CATALINA_HOME/webapps/fedora/WEB-INF/lib`):
-  * `carol`
-  * `commons-logging`  (pro Fedora Commons 3.4 a novější již není třeba)
-  * `log4j` (pro Fedora Commons 3.4 a novější již není třeba)
+* `carol`
+* `commons-logging`  (pro Fedora Commons 3.4 a novější již není třeba)
+* `log4j` (pro Fedora Commons 3.4 a novější již není třeba)
 
 ##Nastavení kódování URI
 
@@ -145,11 +146,11 @@ Defaultní hodnoty properties (viz níže) jsou definovány uvnitř aplikačníh
 
 Obsah defaultních hodnot jednotlivých konfiguračních souborů najdete zde:
 
-  * [[configuration.properties|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/res/configuration.properties]]
-  * [[search.properties|https://github.com/ceskaexpedice/kramerius/blob/master/search/src/java/res/configuration.properties]]
-  * [[indexer.properties|https://github.com/ceskaexpedice/kramerius/blob/master/indexer/src/res/configuration.properties]]
-  * [[migration.properties|https://github.com/ceskaexpedice/kramerius/blob/master/import-cmdtool/src/main/java/res/configuration.properties]]
-  * [[static_export.properties|https://github.com/ceskaexpedice/kramerius/blob/master/static-export/src/main/java/res/configuration.properties]]
+*[[configuration.properties|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/res/configuration.properties]]
+*[[search.properties|https://github.com/ceskaexpedice/kramerius/blob/master/search/src/java/res/configuration.properties]]
+*[[indexer.properties|https://github.com/ceskaexpedice/kramerius/blob/master/indexer/src/res/configuration.properties]]
+*[[migration.properties|https://github.com/ceskaexpedice/kramerius/blob/master/import-cmdtool/src/main/java/res/configuration.properties]]
+*[[static_export.properties|https://github.com/ceskaexpedice/kramerius/blob/master/static-export/src/main/java/res/configuration.properties]]
 
 Texty jednotlivých součástí GUI K4 jsou lokalizovány pomocí standardního mechanismu resource bundle jazyka Java (viz např. [[http://docs.oracle.com/javase/6/docs/api/java/util/ResourceBundle.html]]), výchozí obsah lokalizačního souboru `labels.properties` je k dispozici zde: [[labels_cs.properties pro K4|https://github.com/ceskaexpedice/kramerius/blob/master/search/src/java/labels_cs.properties]] 
 [[labels_cs.properties pro editor uživatelů|https://github.com/ceskaexpedice/kramerius/blob/master/rightseditor/src/labels_cs.properties]]
@@ -158,10 +159,10 @@ Požadované změny je možno provádět přepsáním hodnoty příslušného kl
 
 V případě rozsáhlejších, víceřádkových textů, systém K4 disponuje mechanismem zápisu textu do samostatného souboru. Soubory mohou být předefinovány v adresáři `~/.kramerius4/texts`.
 
-  * `texts/first_page_nolines_xml`  - obsahuje text o nedostupnosti, který se objeví v dialogu při generování PDF i v samotném dokumentu. Implicitně zobrazovaný text je [[first_page_nolines_xml|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/texts/first_page_no_lines_xml]]
-  * `texts/help`  - Obsahuje text nápovědy.  Pokud není definovaný, zobrazí interní nápovědu K4.
-  * `texts/rightMsg`  - Obsahuje text o nedostupnosti dokumentu.  Pokud není definovaný, zobrazí krátký text z `labels.properties` určený klíčem `rightMsg`
-  * `texts/intro`  - Obsahuje popisný text o digitální knihovně.  Implicitně zobrazovaný text [[intro|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/service/impl/res/default_intro]].
+* `texts/first_page_nolines_xml`  - obsahuje text o nedostupnosti, který se objeví v dialogu při generování PDF i v samotném dokumentu. Implicitně zobrazovaný text je [[first_page_nolines_xml|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/texts/first_page_no_lines_xml]]
+* `texts/help`  - Obsahuje text nápovědy.  Pokud není definovaný, zobrazí interní nápovědu K4.
+* `texts/rightMsg`  - Obsahuje text o nedostupnosti dokumentu.  Pokud není definovaný, zobrazí krátký text z `labels.properties` určený klíčem `rightMsg`
+* `texts/intro`  - Obsahuje popisný text o digitální knihovně.  Implicitně zobrazovaný text [[intro|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/service/impl/res/default_intro]].
 
 
 Poznámka: V adresáři `~/.kramerius4/texts/` mohou existovat soubory `first_page_xml`, `first_page_html`, `first_page`. Ty od verze 4.6 nejsou potřeba je možno je smazat. 
@@ -384,7 +385,7 @@ Soubor kramerius-javadoc.jar obsahuje javadoc pro aktuální verzi K4, je určen
 
 Postup instalace je závislý na konkrétním aplikačním serveru. Pro server Tomcat je vhodné postupovat takto:
    
-  * vypněte Tomcat
-  * *Důležité:* smažte rozbalené adresáře `search`, `editor` a `rightseditor` z adresáře `tomcat/webapps` a `tomcat/work/Catalina/localhost`
-  * do adresáře `tomcat/webapps` nakopírujte nové verze souborů `search.war`, `editor.war` a `rightseditor.war`, do adresáře `tomcat/lib` soubor `security-core.jar`   
-  * restartujte Tomcat
+* vypněte Tomcat
+* **Důležité:** smažte rozbalené adresáře `search`, `editor` a `rightseditor` z adresáře `tomcat/webapps` a `tomcat/work/Catalina/localhost`
+* do adresáře `tomcat/webapps` nakopírujte nové verze souborů `search.war`, `editor.war` a `rightseditor.war`, do adresáře `tomcat/lib` soubor `security-core.jar`   
+* restartujte Tomcat
