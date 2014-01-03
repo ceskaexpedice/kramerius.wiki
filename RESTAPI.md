@@ -1,6 +1,6 @@
-#summary ...
-<wiki:toc max_depth="1" />
+# Rest API
 
-[RemoteAPI]
+
+[[RemoteAPI]]
 
 
