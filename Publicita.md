@@ -1,6 +1,4 @@
-#summary One-sentence summary of this page.
-
-= Publikováno o projektu = 
+#Publikováno o projektu 
 
 *31.12.2012  [http://JoinUp.eu]  
 
