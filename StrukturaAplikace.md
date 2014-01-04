@@ -10,7 +10,7 @@ Kramerius 4 je standardní webová aplikace v jazyce Java odpovídající specif
   * Popis hlavních tříd, které mají dokumentované public API 
   * Popis, jak postupovat, když bude někdo chtít přispívat do kódu
 
-= Přehled modulů =
+#Přehled modulů
 
 ![Moduly](illustrations/Modules.png)
 
@@ -57,7 +57,7 @@ Podpůrné moduly procesů import a import-mets:
 
 #Build
 
-Kramerius4 využívá standardní buildovací systém [http://maven.apache.org Maven]. Základní deskriptor [[POM|https://github.com/ceskaexpedice/kramerius/blob/master/pom.xml]] aplikace je v kořenovém adresáři projektu, slouží zároveň jako multi-module POM i parent POM pro jednotlivé moduly systému.
+Kramerius4 využívá standardní buildovací systém [[Maven|http://maven.apache.org]]. Základní deskriptor [[POM|https://github.com/ceskaexpedice/kramerius/blob/master/pom.xml]] aplikace je v kořenovém adresáři projektu, slouží zároveň jako multi-module POM i parent POM pro jednotlivé moduly systému.
 
 Distribuční archiv search.war lze vytvořit příkazem `mvn install` v kořenovém adresáři projektu. Potřebné knihovny závislostí jsou automaticky staženy z centrálního úložiště systému Maven.
 
