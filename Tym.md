@@ -1,4 +1,4 @@
-=Vývojový tým:=
+#Vývojový tým
 
 Vývojový tým tvoří zaměstnanci Knihovny AV ČR, Národní knihovny ČR a Moravské zemské knihovny v Brně. Technologickým partnerem je na základě výběrového řízení firma INCAD, s.r.o.
 
