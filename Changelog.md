@@ -1,8 +1,5 @@
 #Přehled změn v jednotlivých verzích
 
-[[_TOC_]]
-
-
 #4.8.3 (r5073)
 
   * robustnější algoritmus třídění vazeb
