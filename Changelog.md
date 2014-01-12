@@ -2,6 +2,14 @@
 
 [[_TOC_]]
 
+
+#4.8.3 (r5073)
+
+  * robustnější algoritmus třídění vazeb
+  * doplněna podpora loadNonSeq parseru při konverzi a indexaci PDF (property `convert.pdf.loadNonSeq`)
+  * opravena chyba ve skrolování seznamu titulů
+  * v konvertoru K3->K4 změněna defaultní viditelnost objektů z private na inherit
+
 #4.8.2 (r5056)
 
   * opravena chyba ve vyhledávání podle klíčových slov
