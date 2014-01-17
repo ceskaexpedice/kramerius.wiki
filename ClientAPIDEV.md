@@ -468,8 +468,140 @@ Výstup:
 ```
 
 #Administrační část
-Tato část obsahuje zdroje, které vyžadují autorizaci.
+Tato část obsahuje zdroje, které vyžadují autorizaci a jsou chráněny právy.
 
-##VirtualCollectionResource / Informace o virtualní sbírce
+##UsersResource / Administrace uživatelů
+
+Umožňuje administraci uživatelů
+
+###Seznam všech uživatelů 
+
+`GET http://localhost:8080/search/api/v5.0/admin/users`
+
+Výstup: 
+```
+[
+    {
+        "lname": "krameriusAdmin",
+        "firstname": "kramerius",
+        "surname": "admin",
+        "id": 1,
+        "roles": [
+            {
+                "name": "k4_admins",
+                "id": 2
+            }
+        ]
+    },
+
+```
+
+### Informace o konkrétním uživateli 
+
+`GET http://localhost:8080/search/api/v5.0/admin/users/<id>`
+
+
+Výstup: 
+```
+    {
+        "lname": "krameriusAdmin",
+        "firstname": "kramerius",
+        "surname": "admin",
+        "id": 1,
+        "roles": [
+            {
+                "name": "k4_admins",
+                "id": 2
+            }
+        ]
+    }
+```
+
+### Vytvoření nového uživatele
+
+`POST http://localhost:8080/search/api/v5.0/admin/users/`
+
+Dotaz musí obsahovat data o uživateli obohacené o klíč `password`.
+
+### Změna uživatele
+
+`PUT http://localhost:8080/search/api/v5.0/admin/users/`
+
+Dotaz musí obsahovat data o uživateli. Tímto způsobem je možno měnit klíče : `firstname`, `surname` a `roles`. Ostatní klíče měnit nejdou. 
+
+### Smazání uživatele
+
+`DELETE http://localhost:8080/search/api/v5.0/admin/users/<id>`
+
+Výstupem je JSON reprezentující uživatele obohacený klíčem `deleted` nastaveným na příznak `true`.
+
+
+##RolesResource / Administrace rolí
+
+Podobný přístup jako u UsersResource
+
+
+###Seznam všech rolí
+
+`GET http://localhost:8080/search/api/v5.0/admin/roles`
+
+Výstup :
+```
+[
+    {
+        "name": "k4_admins",
+        "id": 2
+    },
+...
+```
+
+###Informace o konkrétní roli
+
+`GET http://localhost:8080/search/api/v5.0/admin/roles/<id>`
+
+Výstup :
+```
+{
+    "name": "k4_admins",
+    "id": 2
+}
+```
+
+###Smazání konkrétní role
+
+`DELETE http://localhost:8080/search/api/v5.0/admin/roles/<id>`
+
+Výstupem je JSON reprezentující roli obohacený klíčem `deleted` nastaveným na příznak `true`.
+
+
+##RightsResource / Administrace práv
+
+##VirtualCollectionsResource / Administrace virtuálních sbírek
+
+Zdroj umožňuje správu virtuálních sbírek. 
+
+###Seznam všech virt. sbírek. 
+
+`GET http://localhost:8080/search/api/v5.0/admin/vc`
+
+Výstup je stejný jako u klientské části.
+
+###Informace o konkrétní sbírce.
+
+`GET http://localhost:8080/search/api/v5.0/admin/vc/<pid>`
+
+Výstup je stejný jako u klientské části. 
+
+Poznámka:  Virtuální sbírka je objekt v repositáři, lze na něj uplatnit dotazy stejné jako na položku item: 
+
+`GET http://localhost:8080/search/api/v5.0/item/<pid>`
+`GET http://localhost:8080/search/api/v5.0/item/<pid>/streams`
+atd..
+
+###Smazání virtuální sbírky
+
+`DELETE http://localhost:8080/search/api/v5.0/admin/vc/<pid>`
+
+Výstup je stejný jako u klientské části obohacený o klíč  `deleted` nastaveným na příznak `true`.
 
 
