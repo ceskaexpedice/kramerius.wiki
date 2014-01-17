@@ -376,7 +376,7 @@ Výstup:
 ...
 ```
 
-#Informace o uživateli
+#ClientUserResource / Informace o uživateli
 Pokud klientská aplikace využívá autentizovanou http session, případně dotaz obsahuje autentizační hlavičku, je možno získat informace o uživateli.
 
 Příklad dotazu
