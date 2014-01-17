@@ -1,14 +1,12 @@
 #Client API
-<wiki:toc max_depth="1" />
 
-
-#POZNÁMKA
+###POZNÁMKA
 Pracovní dokument. Vše co je napsáno níže se může v průběhu prací měnit! 
 
-#O článku
+###O článku
 Stručný pracovní popis klientského API. 
 
-#Cíl
+##Cíl
 Cílem je vytvořit ucelené API, pomocí kterého je možno vytvářet nové alternativní klienty pro systém K4. API by mělo pokrývat veškerou funkcionalitu klientské části, případně část část administrace. 
 
 Implementačně se vychází z [RemoteAPI] a to je obohacováno o nové zdroje nesoucí informace o zobrazovaných titulech. Standardním formátem je JSON, při získávání xml metadat (mods, dc) pak xml. 
