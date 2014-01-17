@@ -39,9 +39,7 @@ Příklad výstupu:
         "href": "http://localhost:8080/search/handle/uuid:ef065970-8137-11e0-85ae-000d606f5dc6"
     },
     // titulek zobrazovanych dat 	
-    "title": [
-        1
-    ],
+    "title": [ "1" ],
     // korenovy titul
     "root_title": "Dějiny a současnost",
     // pid korenoveho titulu
@@ -76,7 +74,7 @@ Příklad výstupu:
     "datanode": true
 }
 ```
-##Získání dětí
+###Získání dětí
 
 Získat všechny děti lze následujícím příkazem:
 
@@ -124,7 +122,7 @@ Výstup:
 ....
 ```
 
-##Získání sourozenců
+###Získání sourozenců
 Získání sourozenců vypadá následovně:
 
 `GET http://localhost:8080/search/api/v5.0/item/<pid>/siblings`
@@ -241,17 +239,181 @@ Výstup:
                         }
                     ]
                 ],
-                "datanode": true,
-		// deffinuje vybrany uzel
+                "datanode": false,
+		// definuje vybrany uzel
                 "selected": true
             }
         ]
     }
 ]
 ```
-Poznámka: Výstupem je pole objektů. Každý z nich obsahuje klíč `path`, tam je definovaná cesta k uzlu, a klíč `siblings`. Zde jsou samotní sourozenci požadovaného objektu.  Zprávu nejlépe popíšu příkladem: Mějme objekt typu stránka, která je součástí periodika a zároveň součástí článku. V tomto případě by výsledný json obsahoval pole o dvou objektech. První by reprezentoval sourozence pro článek, druhý pro výtisk periodika.  
+Poznámka: Výstupem je pole objektů. Každý z nich obsahuje klíč `path`, tam je definovaná cesta k uzlu, a klíč `siblings` obsahující samotné sourozence požadovaného objektu.  Zprávu nejlépe popíšu příkladem: Mějme objekt typu stránka, která je součástí periodika a zároveň součástí článku. V tomto případě by výsledný json obsahoval pole o dvou objektech. První by reprezentoval sourozence pro článek, druhý pro výtisk periodika.  
+
+
+###Získání dat
+Data jsou uložena v datových streamech. Viz datový [model](https://github.com/ceskaexpedice/kramerius/wiki/Data). Seznam datových streamů lze získat následujícím:
+
+`GET http://localhost:8080/search/api/v5.0/item/<pid>/streams`
   
+Výstup: 
+```
+{
+    "DC": {
+        "label": "Dublin Core Record for this object",
+        "mimeType": "text/xml"
+    },
+    "BIBLIO_MODS": {
+        "label": "BIBLIO_MODS description of current object",
+        "mimeType": "text/xml"
+    }
+}	
+```
+
+###Získání dat ze streamu
+
+`GET http://localhost:8080/search/api/v5.0/item/<pid>/streams/<stream_id>`
+
+Výstup bude odpovídat datům ze streamu (stejně tak i MIME-TYPE odpovědi). Nutno podotknout, že v tomto případě jsou aplikována práva a pokud klient chce získat 
+
+
+###Získání obrazových streamů
+Obrazové streamy lze krom výše uvedené postupu ještě získat následujícím: 
+
+`GET http://localhost:8080/search/api/v5.0/item/full`
+`GET http://localhost:8080/search/api/v5.0/item/preview`
+`GET http://localhost:8080/search/api/v5.0/item/thumb`
+
+Výsledkem jsou data ze streamů IMG_FULL, IMG_PREVIEW a IMG_THUMB. Na rozdíl od výše popsaného způsobu, tyto metody přesměrují na servlet, který umí projít strom a podat obrázek i pro objekt, který nenese data (nemá IMG_FULL, IMG_PREVIEW nebo IMG_THUMB).
 
 
 
+##SearchResource
+Zdroj pro vyhledávání. 
+
+Ukázka dotazu: 
+
+`GET http://localhost:8080/search/api/v5.0/search?q=*:*`
+
+Výsledkem jsou data ze SOLRu formátované jako JSON. Zdroj akcetupe syntaxi SOLRU. Tedy prikaz 
+
+Výstup je stejný jako u samotného SOLRU. Rozdíl může být v právech, pokud například je inexovaný datastream TEXT_OCR a jako takový je přítomný v indexu, pak , pokud tazatel nemá dostatečná práva, vrátí se mu JSON bez tohoto klíče.
+
+
+##FeederResource
+Slouží pro získávání informací  o nejoblíbenějších a nejnovějších titulech.
+
+###Nejoblíbenější
+
+Ukázka dotazu: 
+
+`GET http://localhost:8080/search/api/v5.0/feed/mostdesirable`
+
+Výstup:
+```
+{
+    // odkaz na rss feed	
+    "rss": "http://localhost:8080/search/inc/home/mostDesirables-rss.jsp",
+    // samotna json data	
+    "data": [
+        {
+            "pid": "uuid:045b1250-7e47-11e0-add1-000d606f5dc6",
+            "model": "periodical",
+            "handle": {
+                "href": "http://localhost:8080/search/handle/uuid:045b1250-7e47-11e0-add1-000d606f5dc6"
+            },
+            "title": "Dějiny a současnost",
+            "root_title": "Dějiny a současnost",
+            "root_pid": "uuid:045b1250-7e47-11e0-add1-000d606f5dc6",
+            "details": [],
+            "context": [
+                [
+                    {
+                        "pid": "uuid:045b1250-7e47-11e0-add1-000d606f5dc6",
+                        "model": "periodical"
+                    }
+                ]
+            ],
+            "datumstr": "",
+            "issn": "0862-6111",
+            "datanode": false
+        },
+...
+```
+
+###Nejnovější
+
+Ukázka dotazu: 
+
+`GET http://localhost:8080/search/api/v5.0/feed/newest`
+
+Výstup:
+```
+{
+    "rss": "http://localhost:8080/search/inc/home/newest-rss.jsp",
+    "data": [
+        {
+            "pid": "uuid:84f0c6c0-3c39-11e1-b83b-0013d398622b",
+            "model": "monograph",
+            "handle": {
+                "href": "http://localhost:8080/search/handle/uuid:84f0c6c0-3c39-11e1-b83b-0013d398622b"
+            },
+            "title": "30 let hercem",
+            "root_title": "30 let hercem",
+            "root_pid": "uuid:84f0c6c0-3c39-11e1-b83b-0013d398622b",
+            "details": [],
+            "context": [
+                [
+                    {
+                        "pid": "uuid:84f0c6c0-3c39-11e1-b83b-0013d398622b",
+                        "model": "monograph"
+                    }
+                ]
+            ],
+            "datumstr": "1946",
+            "issn": "",
+            "datanode": false
+        },
+...
+```
+
+#Informace o uživateli
+Pokud klientská aplikace využívá autentizovanou http session, případně dotaz obsahuje autentizační hlavičku, je možno získat informace o uživateli.
+
+Příklad dotazu
+
+`GET http://localhost:8080/search/api/v5.0/user`
+
+Výstup: 
+
+```
+{
+    "firstname": "kramerius",
+    "surname": "admin",
+    "loginname": "krameriusAdmin",
+    "roles": [
+        {
+            "name": "k4_admins"
+        },
+        {
+            "name": "common_users"
+        }
+    ]
+}
+```
+
+Poznámka, tohoto dotazu lze i v klientských aplikacích využít pro ověření autentizačních údajů. Pokud jsou chybě zadané, výstup bude stejný jako kdyby autentizační hlavička úplně chyběla: 
+
+```
+{
+    "firstname": "not_logged",
+    "surname": "not_logged",
+    "loginname": "not_logged",
+    "roles": [
+        {
+            "name": "common_users"
+        }
+    ]
+}
+```
+ 
 
