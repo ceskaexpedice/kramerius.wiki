@@ -417,3 +417,59 @@ Poznámka, tohoto dotazu lze i v klientských aplikacích využít pro ověřen�
 ```
  
 
+###Profil uživatele
+
+Pro získání profilu uživatele slouží následující dotaz
+
+`GET http://localhost:8080/search/api/v5.0/user/profile`
+
+Výstup:
+
+```
+{
+    "searchHistory": [
+        {
+            "url": "http://localhost:8080/search/r.jsp?offset=0&forProfile=facet&fq=document_type:%22monograph%22",
+            "rss": "http://localhost:8080/search/r-rss.jsp?offset=0&forProfile=facet&fq=document_type:%22monograph%22",
+            "fq": [
+                "document_type:\"monograph\""
+            ]
+        },
+	...
+    ]
+}
+```
+
+Pro uložení slouží stejná URL, používaná metoda je POST a obsah requestu je profil uživatele
+
+Příklad:
+`POST http://localhost:8080/search/api/v5.0/user/profile`
+
+
+##VirtualCollectionResource / Informace o virtualní sbírce
+Slouží k získání informací o virtuálních sbírkách
+
+`GET http://localhost:8080/search/api/v5.0/vc`
+
+Výstup:
+
+```
+[
+    {
+        "pid": "vc:f73dee31-ae76-4dbc-b7b9-d986df497596",
+        "label": "vc:f73dee31-ae76-4dbc-b7b9-d986df497596",
+        "canLeave": true,
+        "descs": {
+            "en": "ACADEMIA",
+            "cs": "AKADEMIA"
+        }
+    }
+]
+```
+
+#Administrační část
+Tato část obsahuje zdroje, které vyžadují autorizaci.
+
+##VirtualCollectionResource / Informace o virtualní sbírce
+
+
