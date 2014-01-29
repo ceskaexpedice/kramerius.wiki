@@ -1,10 +1,7 @@
 #Client API
 
-###POZNÁMKA
-Pracovní dokument. Vše co je napsáno níže se může v průběhu prací měnit! 
-
 ###O článku
-Stručný pracovní popis klientského API. 
+Popis klientského API. 
 
 ##Cíl
 Cílem je vytvořit ucelené API, pomocí kterého je možno vytvářet nové alternativní klienty pro systém K4. API by mělo pokrývat veškerou funkcionalitu klientské části, případně část část administrace. 
@@ -19,36 +16,31 @@ První implementace samostatneho klienta pracujici nad timto api se predpoklada 
 #Čistě klientská část
 
 ##ItemResource
-Nese informace o zobrazovaném titulu. 
+
+Základní bod - nese informace o zobrazovaném titulu.
+
 
 Příklad použítí:
 
 `GET http://localhost:8080/search/api/v5.0/item/<pid>`
 
+
 Příklad výstupu:
 ```
 {
-    // pid zobrazovaneho titulu		
+     // identifikator zobrazovaneho pidu 	
     "pid": "uuid:ef065970-8137-11e0-85ae-000d606f5dc6",
-    // zobrazovany model	
+    // model 
     "model": "page",
-    // handle URL - persistentni adresa	
-    "handle": {
-        "href": "http://localhost:8080/search/handle/uuid:ef065970-8137-11e0-85ae-000d606f5dc6"
-    },
-    // titulek zobrazovanych dat 	
-    "title": [ "1" ],
-    // korenovy titul
-    "root_title": "Dějiny a současnost",
-    // pid korenoveho titulu
-    "root_pid": "uuid:045b1250-7e47-11e0-add1-000d606f5dc6",
-
-    // Detaily pro zobrazeni - > viz detaily	
-    "details": [
-        "[1]"
+    // titulek 
+    "title": [
+        1
     ],
-
-    // cesta (pripadne cesty) pro 
+    // titulek korenoveho periodika (pripadne monografie)	
+    "root_title": "Dějiny a současnost",
+    // identifikator korenoveho periodika	
+    "root_pid": "uuid:045b1250-7e47-11e0-add1-000d606f5dc6",
+    // kontext 
     "context": [
         [
             {
@@ -69,54 +61,153 @@ Příklad výstupu:
             }
         ]
     ],
-    "datanode": true
+    // datový uzel - krom metadata nese i samotná data - obrázek	
+    "datanode": false,
+    // pro zobrazovaný titul je možno použít deep zoom prohlížečku	
+    "zoom": {
+        "url": "http://localhost:8080/search/deepZoom/uuid:ef065970-8137-11e0-85ae-000d606f5dc6",
+        "type": "deepzoom"
+    },
+
+    // pokud by stream IMG_FULL obsahoval pdf, byl by přítomen klíč pdf
+    //"pdf": {
+    //    "url": "http://localhost:8080/search/....",
+    //},
+ 
+    // titul je součástí sbírky	
+    "collections": [
+        "vc:f73dee31-ae76-4dbc-b7b9-d986df497596"
+    ],
+
+    // titul byl pořízen replikací 	
+    "replicatedFrom": [
+	// první zdroj - originál
+        "http://kramerius.mzk.cz/search/handle/uuid:ef065970-8137-11e0-85ae-000d606f5dc6",
+	// druhý zdroj - replikovaná kopie 
+        "http://cdk-test.lib.cas.cz/search/handle/uuid:ef065970-8137-11e0-85ae-000d606f5dc6"
+    ]
 }
 ```
+
+
 ###Získání dětí
 
-Získat všechny děti lze následujícím příkazem:
+Všechny děti titulu lze získat lze následujícím příkazem:
 
 `GET http://localhost:8080/search/api/v5.0/item/<pid>/children`
 
-Výstup:
+Výstup je pak něco chudší - významy jednotlivých polí jsou stejné jako v příkladu výše:
 ```
 [
     {
-        "pid": "uuid:ef065970-8137-11e0-85ae-000d606f5dc6",
+        "pid": "uuid:8a7275dc94169922a1f40df034a7e472",
         "model": "page",
-        "handle": {
-            "href": "http://localhost:8080/search/handle/uuid:ef065970-8137-11e0-85ae-000d606f5dc6"
-        },
+        "title": [
+            "1a"
+        ],
+        "root_title": "Sborník příspěvků k dějinám a výstavbě Brna",
+        "root_pid": "uuid:ec78e650-298d-11e2-9f39-005056827e51",
+        "datanode": false
+    },
+    {
+        "pid": "uuid:5fd94d78af7144f1fd358c9349646c4a",
+        "model": "page",
+        "title": [
+            "1b"
+        ],
+        "root_title": "Sborník příspěvků k dějinám a výstavbě Brna",
+        "root_pid": "uuid:ec78e650-298d-11e2-9f39-005056827e51",
+        "datanode": false
+    },
+    {
+        "pid": "uuid:8ad841cbe186b70f9f5b5eb93fe290e0",
+        "model": "page",
         "title": [
             1
         ],
-        "root_title": "Dějiny a současnost",
-        "root_pid": "uuid:045b1250-7e47-11e0-add1-000d606f5dc6",
-     	"details": [
-            "[1] \n                        ##TitlePage"
-        ],
-        "context": [
-            [
-                {
-                    "pid": "uuid:045b1250-7e47-11e0-add1-000d606f5dc6",
-                    "model": "periodical"
-                },
-                {
-                    "pid": "uuid:f7e50720-80b6-11e0-9ec7-000d606f5dc6",
-                    "model": "periodicalvolume"
-                },
-                {
-                    "pid": "uuid:91214030-80bb-11e0-b482-000d606f5dc6",
-                    "model": "periodicalitem"
-                },
-                {
-                    "pid": "uuid:ef065970-8137-11e0-85ae-000d606f5dc6",
-                    "model": "page"
-                }
-            ]
-        ],
+        "root_title": "Sborník příspěvků k dějinám a výstavbě Brna",
+        "root_pid": "uuid:ec78e650-298d-11e2-9f39-005056827e51",
         "datanode": false
     },
+    {
+        "pid": "uuid:7372518643701c20d68f84285837eb61",
+        "model": "page",
+        "title": [
+            2
+        ],
+        "root_title": "Sborník příspěvků k dějinám a výstavbě Brna",
+        "root_pid": "uuid:ec78e650-298d-11e2-9f39-005056827e51",
+        "datanode": false
+    },
+    {
+        "pid": "uuid:4307336f7ea25505183fabbc8e372452",
+        "model": "page",
+        "title": [
+            3
+        ],
+        "root_title": "Sborník příspěvků k dějinám a výstavbě Brna",
+        "root_pid": "uuid:ec78e650-298d-11e2-9f39-005056827e51",
+        "datanode": false
+    },
+    {
+        "pid": "uuid:c6fff382591cf68cbd1564c88c910771",
+        "model": "page",
+        "title": [
+            4
+        ],
+        "root_title": "Sborník příspěvků k dějinám a výstavbě Brna",
+        "root_pid": "uuid:ec78e650-298d-11e2-9f39-005056827e51",
+        "datanode": false
+    },
+    {
+        "pid": "uuid:18ad1fbded2a049a75a6c75b75a5ccf2",
+        "model": "page",
+        "title": "5",
+        "root_title": "Sborník příspěvků k dějinám a výstavbě Brna",
+        "root_pid": "uuid:ec78e650-298d-11e2-9f39-005056827e51",
+        "datanode": false
+    },
+    {
+        "pid": "uuid:34c887471b26108511fa149c113e555e",
+        "model": "page",
+        "title": "6",
+        "root_title": "Sborník příspěvků k dějinám a výstavbě Brna",
+        "root_pid": "uuid:ec78e650-298d-11e2-9f39-005056827e51",
+        "datanode": false
+    },
+    {
+        "pid": "uuid:79a94f58703a27af808264f0f355e72a",
+        "model": "page",
+        "title": "7",
+        "root_title": "Sborník příspěvků k dějinám a výstavbě Brna",
+        "root_pid": "uuid:ec78e650-298d-11e2-9f39-005056827e51",
+        "datanode": false
+    },
+    {
+        "pid": "uuid:eadf3e5f41512b22f9f677ae66143e12",
+        "model": "page",
+        "title": "8",
+        "root_title": "Sborník příspěvků k dějinám a výstavbě Brna",
+        "root_pid": "uuid:ec78e650-298d-11e2-9f39-005056827e51",
+        "datanode": false
+    },
+    {
+        "pid": "uuid:381a713aac0784e32cba1fe113fa701f",
+        "model": "page",
+        "title": "9",
+        "root_title": "Sborník příspěvků k dějinám a výstavbě Brna",
+        "root_pid": "uuid:ec78e650-298d-11e2-9f39-005056827e51",
+        "datanode": false
+    },
+    {
+        "pid": "uuid:828faee31b7d47a741eb486d60b977fe",
+        "model": "page",
+        "title": "10",
+        "root_title": "Sborník příspěvků k dějinám a výstavbě Brna",
+        "root_pid": "uuid:ec78e650-298d-11e2-9f39-005056827e51",
+        "datanode": false
+    },
+
 ....
 ```
 
@@ -132,118 +223,37 @@ Výstup:
     {
         "path": [
             {
-                "pid": "uuid:045b1250-7e47-11e0-add1-000d606f5dc6",
-                "model": "periodical",
-                "handle": {
-                    "href": "http://localhost:8080/search/handle/uuid:045b1250-7e47-11e0-add1-000d606f5dc6"
-                },
-                "title": "Dějiny a současnost",
-                "root_title": "Dějiny a současnost",
-                "root_pid": "uuid:045b1250-7e47-11e0-add1-000d606f5dc6",
-                "details": [],
-                "context": [
-                    [
-                        {
-                            "pid": "uuid:045b1250-7e47-11e0-add1-000d606f5dc6",
-                            "model": "periodical"
-                        }
-                    ]
-                ],
-                "datanode": false
+                "pid": "uuid:ec78e650-298d-11e2-9f39-005056827e51",
+                "model": "periodical"
             },
             {
-                "pid": "uuid:f7e50720-80b6-11e0-9ec7-000d606f5dc6",
-                "model": "periodicalvolume",
-                "handle": {
-                    "href": "http://localhost:8080/search/handle/uuid:f7e50720-80b6-11e0-9ec7-000d606f5dc6"
-                },
-                "title": "33",
-                "root_title": "Dějiny a současnost",
-                "root_pid": "uuid:045b1250-7e47-11e0-add1-000d606f5dc6",
-                "details": [
-                    "2011##33"
-                ],
-                "context": [
-                    [
-                        {
-                            "pid": "uuid:045b1250-7e47-11e0-add1-000d606f5dc6",
-                            "model": "periodical"
-                        },
-                        {
-                            "pid": "uuid:f7e50720-80b6-11e0-9ec7-000d606f5dc6",
-                            "model": "periodicalvolume"
-                        }
-                    ]
-                ],
-                "datanode": false
+                "pid": "uuid:bc045b40-2efa-11e2-9975-005056825209",
+                "model": "periodicalvolume"
             },
             {
-                "pid": "uuid:91214030-80bb-11e0-b482-000d606f5dc6",
-                "model": "periodicalitem",
-                "handle": {
-                    "href": "http://localhost:8080/search/handle/uuid:91214030-80bb-11e0-b482-000d606f5dc6"
-                },
-                "title": "3",
-                "root_title": "Dějiny a současnost",
-                "root_pid": "uuid:045b1250-7e47-11e0-add1-000d606f5dc6",
-                "details": [
-                    "Dějiny a současnost####2011##3"
-                ],
-                "context": [
-                    [
-                        {
-                            "pid": "uuid:045b1250-7e47-11e0-add1-000d606f5dc6",
-                            "model": "periodical"
-                        },
-                        {
-                            "pid": "uuid:f7e50720-80b6-11e0-9ec7-000d606f5dc6",
-                            "model": "periodicalvolume"
-                        },
-                        {
-                            "pid": "uuid:91214030-80bb-11e0-b482-000d606f5dc6",
-                            "model": "periodicalitem"
-                        }
-                    ]
-                ],
-                "datanode": false
+                "pid": "uuid:c32e0540-3e38-11e2-8227-5ef3fc9bb22f",
+                "model": "periodicalitem"
             }
         ],
+
+	// sourozenci
         "siblings": [
             {
-                "pid": "uuid:91214030-80bb-11e0-b482-000d606f5dc6",
+                "pid": "uuid:c32e0540-3e38-11e2-8227-5ef3fc9bb22f",
                 "model": "periodicalitem",
-                "handle": {
-                    "href": "http://localhost:8080/search/handle/uuid:91214030-80bb-11e0-b482-000d606f5dc6"
-                },
-                "title": "3",
-                "root_title": "Dějiny a současnost",
-                "root_pid": "uuid:045b1250-7e47-11e0-add1-000d606f5dc6",
-                "details": [
-                    "Dějiny a současnost####2011##3"
-                ],
-                "context": [
-                    [
-                        {
-                            "pid": "uuid:045b1250-7e47-11e0-add1-000d606f5dc6",
-                            "model": "periodical"
-                        },
-                        {
-                            "pid": "uuid:f7e50720-80b6-11e0-9ec7-000d606f5dc6",
-                            "model": "periodicalvolume"
-                        },
-                        {
-                            "pid": "uuid:91214030-80bb-11e0-b482-000d606f5dc6",
-                            "model": "periodicalitem"
-                        }
-                    ]
-                ],
-                "datanode": false,
-		// definuje vybrany uzel
+		// dotazovaný uzel
                 "selected": true
+            },
+            {
+                "pid": "uuid:c32e0540-3e38-11e2-8227-5ef3fc9aa22f",
+                "model": "periodicalitem",
+                "selected": false
             }
+
         ]
     }
 ]
+
 ```
 Poznámka: Výstupem je pole objektů. Každý z nich obsahuje klíč `path`, tam je definovaná cesta k uzlu, a klíč `siblings` obsahující samotné sourozence požadovaného objektu.  Zprávu nejlépe popíšu příkladem: Mějme objekt typu stránka, která je součástí periodika a zároveň součástí článku. V tomto případě by výsledný json obsahoval pole o dvou objektech. První by reprezentoval sourozence pro článek, druhý pro výtisk periodika.  
 
@@ -271,7 +281,7 @@ Výstup:
 
 `GET http://localhost:8080/search/api/v5.0/item/<pid>/streams/<stream_id>`
 
-Výstup bude odpovídat datům ze streamu (stejně tak i MIME-TYPE odpovědi). Nutno podotknout, že v tomto případě jsou aplikována práva a pokud klient chce získat 
+Výstup bude odpovídat datům ze streamu (stejně tak i MIME-TYPE odpovědi). Nutno podotknout, že v tomto případě jsou na chráněné streamy aplikována práva.
 
 
 ###Získání obrazových streamů
@@ -281,20 +291,30 @@ Obrazové streamy lze krom výše uvedené postupu ještě získat následujíc�
 `GET http://localhost:8080/search/api/v5.0/item/preview`
 `GET http://localhost:8080/search/api/v5.0/item/thumb`
 
-Výsledkem jsou data ze streamů IMG_FULL, IMG_PREVIEW a IMG_THUMB. Na rozdíl od výše popsaného způsobu, tyto metody přesměrují na servlet, který umí projít strom a podat obrázek i pro objekt, který nenese data (nemá IMG_FULL, IMG_PREVIEW nebo IMG_THUMB).
+Výsledkem jsou data ze streamů IMG_FULL, IMG_PREVIEW a IMG_THUMB. Na rozdíl od výše popsaného způsobu, tyto metody přesměrují na servlet, který umí projít strom a podat obrázek i pro objekt, který nenese data (nemá IMG_FULL, IMG_PREVIEW nebo IMG_THUMB). 
+
+
+Pro lepší orientaci a experimenty je připravena testovací třída: 
+
+[https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/ItemResourceClient.java](ItemResourceClient.java)
 
 
 
 ##SearchResource
-Zdroj pro vyhledávání. 
+Zdroj pro vyhledávání. Dotazuje přímo SOLR a data modifikuje tak, aby neobsahovala chráněná data (pole text_ocr a text) a přeposílá ve formátu SOLRU.
 
 Ukázka dotazu: 
 
 `GET http://localhost:8080/search/api/v5.0/search?q=*:*`
 
-Výsledkem jsou data ze SOLRu formátované jako JSON. Zdroj akcetupe syntaxi SOLRU. Tedy prikaz 
+Výsledek může být ve formátu JSON nebo XML, popis standardně krameriem definovaných polí je zde ...
 
-Výstup je stejný jako u samotného SOLRU. Rozdíl může být v právech, pokud například je inexovaný datastream TEXT_OCR a jako takový je přítomný v indexu, pak , pokud tazatel nemá dostatečná práva, vrátí se mu JSON bez tohoto klíče.
+
+
+Třída pro testy:
+
+[https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/SearchResourceClient.java](SearchResourceClient.java)
+
 
 
 ##FeederResource
@@ -316,13 +336,9 @@ Výstup:
         {
             "pid": "uuid:045b1250-7e47-11e0-add1-000d606f5dc6",
             "model": "periodical",
-            "handle": {
-                "href": "http://localhost:8080/search/handle/uuid:045b1250-7e47-11e0-add1-000d606f5dc6"
-            },
             "title": "Dějiny a současnost",
             "root_title": "Dějiny a současnost",
             "root_pid": "uuid:045b1250-7e47-11e0-add1-000d606f5dc6",
-            "details": [],
             "context": [
                 [
                     {
@@ -333,10 +349,10 @@ Výstup:
             ],
             "datumstr": "",
             "issn": "0862-6111",
-            "datanode": false
         },
 ...
 ```
+
 
 ###Nejnovější
 
@@ -352,13 +368,9 @@ Výstup:
         {
             "pid": "uuid:84f0c6c0-3c39-11e1-b83b-0013d398622b",
             "model": "monograph",
-            "handle": {
-                "href": "http://localhost:8080/search/handle/uuid:84f0c6c0-3c39-11e1-b83b-0013d398622b"
-            },
             "title": "30 let hercem",
             "root_title": "30 let hercem",
             "root_pid": "uuid:84f0c6c0-3c39-11e1-b83b-0013d398622b",
-            "details": [],
             "context": [
                 [
                     {
@@ -369,13 +381,17 @@ Výstup:
             ],
             "datumstr": "1946",
             "issn": "",
-            "datanode": false
         },
 ...
 ```
 
+Třída pro testy:
+
+[https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/FeederResourceClient.java](FeederResourceClient.java)
+
+
 ##ClientUserResource / Informace o uživateli
-Pokud klientská aplikace využívá autentizovanou http session, případně dotaz obsahuje autentizační hlavičku, je možno získat informace o uživateli.
+Umožňuje získat informace o uživateli, získat jeho profil, měnit ho případně měnit jeho heslo.
 
 Příklad dotazu
 
@@ -387,7 +403,7 @@ Výstup:
 {
     "firstname": "kramerius",
     "surname": "admin",
-    "loginname": "krameriusAdmin",
+    "lname": "krameriusAdmin",
     "roles": [
         {
             "name": "k4_admins"
@@ -405,7 +421,7 @@ Poznámka, tohoto dotazu lze i v klientských aplikacích využít pro ověřen�
 {
     "firstname": "not_logged",
     "surname": "not_logged",
-    "loginname": "not_logged",
+    "lname": "not_logged",
     "roles": [
         {
             "name": "common_users"
@@ -413,13 +429,23 @@ Poznámka, tohoto dotazu lze i v klientských aplikacích využít pro ověřen�
     ]
 }
 ```
- 
 
-###Profil uživatele
+Pro změnu hesla je nutno využít metodu `post`, který bude mít obsah dotazu JSON objekt s klíčem `pswd` obsahující nové heslo.
 
-Pro získání profilu uživatele slouží následující dotaz
+`POST http://localhost:8080/search/api/v5.0/user`
+
+Tělo dotazu: 
+```
+{
+    "pswd": "xxx23abxx",
+}
+```
+
+
+Získání profilu: 
 
 `GET http://localhost:8080/search/api/v5.0/user/profile`
+
 
 Výstup:
 
@@ -438,10 +464,16 @@ Výstup:
 }
 ```
 
-Pro uložení slouží stejná URL, používaná metoda je POST a obsah requestu je profil uživatele
 
-Příklad:
+Změna profilu je realizována metodou `post`. Obsahem dotazu je JSON reprezentující nový profil.
+
+
 `POST http://localhost:8080/search/api/v5.0/user/profile`
+
+Testovací třída: 
+
+[https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/ClientUsersClient.java](ClientUsersClient.java)
+
 
 
 ##VirtualCollectionResource / Informace o virtualní sbírce
@@ -464,6 +496,91 @@ Výstup:
     }
 ]
 ```
+
+Info o jedné sbírce:
+
+`GET http://localhost:8080/search/api/v5.0/vc/<pid>`
+
+Výstup:
+
+```
+[
+    {
+        "pid": "vc:f73dee31-ae76-4dbc-b7b9-d986df497596",
+        "label": "vc:f73dee31-ae76-4dbc-b7b9-d986df497596",
+        "canLeave": true,
+        "descs": {
+            "en": "ACADEMIA",
+            "cs": "AKADEMIA"
+        }
+    }
+]
+```
+
+Testovací třída: 
+
+[https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/VirtualCollectionsResourceClient.java](VirtualCollectionsResourceClient.java)
+
+
+##RightsResource / Informace o právech uživatele
+
+Slouží k získávání informací o právech pro aktuálního uživatele. 
+
+Volání:
+
+`GET http://localhost:8080/search/api/v5.0/rights` 
+
+Zobrazí práva pro aktuálního uživatele, všechny akce a objekt REPOSITORY viz [Prava].
+
+Výstup: 
+```
+{
+    "read": true,
+    "import": false,
+    "convert": false,
+    "replicationrights": false,
+    "enumerator": false,
+    "reindex": false,
+    "replikator_periodicals": false,
+    "replikator_monographs": false,
+    "replikator_k3": false,
+    "delete": false,
+    "export": false,
+    "setprivate": false,
+    "setpublic": false,
+    "administrate": false,
+    "editor": false,
+    "manage_lr_process": false,
+    "export_k4_replications": false,
+    "import_k4_replications": false,
+    "export_cdk_replications": false,
+    "edit_info_text": false,
+    "rightsadmin": false,
+    "rightssubadmin": false,
+    "virtualcollection_manage": false,
+    "criteria_rights_manage": false,
+    "ndk_mets_import": false,
+    "display_admin_menu": false,
+    "aggregate": true,
+    "show_statictics": false,
+    "sort": true,
+    "show_print_menu": false
+}
+```
+
+Práva pro vybraný objekt a vybrané akce:
+
+`GET http://localhost:8080/search/api/v5.0/rights?actions=read,administrate&pid=uuid:ec78e650-298d-11e2-9f39-005056827e51` 
+
+Výstup: 
+```
+{
+    "read": true,
+    "administrate": false
+}
+```
+[https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/RightsClient.java](RightsClient.java)
+
 
 #Administrační část
 Tato část obsahuje zdroje, které vyžadují autorizaci a jsou chráněny právy.
@@ -601,5 +718,12 @@ atd..
 `DELETE http://localhost:8080/search/api/v5.0/admin/vc/<pid>`
 
 Výstup je stejný jako u klientské části obohacený o klíč  `deleted` nastaveným na příznak `true`.
+
+
+
+
+#Rozšíření výstupních JSON formátů
+Výstupní JSON data mohou být v případech ItemResource, FeederResource a SearchResource rozšířena o vlastní klíče a to pomocí třídy 
+
 
 
