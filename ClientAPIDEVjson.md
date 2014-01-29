@@ -25,8 +25,6 @@ Výsledný jar umístit na classpath tak, aby o něm aplikace K4 věděla.
 
 Příklad modulu:
 
-Příklad modulu:
-
 [decorators module](https://github.com/pavel-stastny/jsondec)
 
 
