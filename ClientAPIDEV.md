@@ -689,7 +689,136 @@ Výstup :
 Výstupem je JSON reprezentující roli obohacený klíčem `deleted` nastaveným na příznak `true`.
 
 
+Testovací třída:
+
+[UsersAndRolesClient.java](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/admin/UsersAndRolesClient.java)
+
 ##RightsResource / Administrace práv
+Slouží pro administraci práv
+
+Výpis všech práv:
+
+`GET http://localhost:8080/search/api/v5.0/admin/rights`
+
+Výstup:
+```
+[
+    {
+        "id": 3,
+        "action": "import",
+        "pid": "uuid:1",
+        "role": {
+            "id": 2,
+            "name": "k4_admins"
+        }
+    },
+    {
+        "id": 4,
+        "action": "convert",
+        "pid": "uuid:1",
+        "role": {
+            "id": 2,
+            "name": "k4_admins"
+        }
+    },
+    {
+        "id": 5,
+        "action": "replicationrights",
+        "pid": "uuid:1",
+        "role": {
+            "id": 2,
+            "name": "k4_admins"
+        }
+    },
+    // priklad s kriteriem
+    {
+        "id": 41,
+        "action": "read",
+        "pid": "uuid:0eaa6730-9068-11dd-97de-000d606f5dc6",
+        "role": {
+            "id": 1,
+            "name": "common_users"
+        },
+        "criterium": {
+            "qname": "cz.incad.kramerius.security.impl.criteria.Window",
+            "params": {
+                "id": 3,
+                "ldesc": "",
+                "sdesc": "rokyoddo",
+                "objects": [
+                    "1022",
+                    "1980"
+                ]
+            }
+        }
+    },
+......
+```
+
+Získání jednoho záznamu práva: 
+
+`GET http://localhost:8080/search/api/v5.0/admin/rights/<id>` 
+
+
+Výstup je stejný jako u příkladu výše.
+
+
+Vytvoření nového práva:
+
+`POST http://localhost:8080/search/api/v5.0/admin/rights`
+
+Jako hodnota dotazu je json objekt obsahující zakládané právo. Výsledkem je vytvořené právo. 
+
+
+Smazání práva:
+
+`DELETE http://localhost:8080/search/api/v5.0/admin/rights/<id>`
+
+
+Výpis všech parametrů:
+
+`GET http://localhost:8080/search/api/v5.0/admin/rights/params` 
+
+Výstup: 
+```
+[
+    {
+        "id": 1,
+        "ldesc": "",
+        "sdesc": "Localhosts",
+        "objects": [
+            "127.*",
+            "localhost",
+            "0.*"
+        ]
+    },
+    {
+        "id": 3,
+        "ldesc": "",
+        "sdesc": "rokyoddo",
+        "objects": [
+            "1022",
+            "1980"
+        ]
+    },
+```
+
+Jeden parametr:
+
+`GET http://localhost:8080/search/api/v5.0/admin/rights/params/<id>`  
+
+Vytvoření nového: 
+
+`POST http://localhost:8080/search/api/v5.0/admin/rights/params`  
+
+Smazání existujícího: 
+
+`DELETE http://localhost:8080/search/api/v5.0/admin/rights/params/<id>`  
+
+Testovací třída:
+
+[RightsClient.java](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/admin/RightsClient.java)
+
 
 ##VirtualCollectionsResource / Administrace virtuálních sbírek
 
@@ -719,11 +848,12 @@ atd..
 
 Výstup je stejný jako u klientské části obohacený o klíč  `deleted` nastaveným na příznak `true`.
 
+Testovací třída:
+
+[VirtualCollectionsResourceClient.java](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/admin/VirtualCollectionsResourceClient.java)
 
 
 
-#Rozšíření výstupních JSON formátů
-Výstupní JSON data mohou být v případech ItemResource, FeederResource a SearchResource rozšířena o vlastní klíče a to pomocí třídy 
 
 
 
