@@ -296,7 +296,7 @@ Výsledkem jsou data ze streamů IMG_FULL, IMG_PREVIEW a IMG_THUMB. Na rozdíl o
 
 Pro lepší orientaci a experimenty je připravena testovací třída: 
 
-[https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/ItemResourceClient.java](ItemResourceClient.java)
+[ItemResourceClient.java](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/ItemResourceClient.java)
 
 
 
@@ -313,7 +313,7 @@ Výsledek může být ve formátu JSON nebo XML, popis standardně krameriem def
 
 Třída pro testy:
 
-[https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/SearchResourceClient.java](SearchResourceClient.java)
+[SearchResourceClient.java](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/SearchResourceClient.java)
 
 
 
@@ -387,7 +387,7 @@ Výstup:
 
 Třída pro testy:
 
-[https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/FeederResourceClient.java](FeederResourceClient.java)
+[FeederResourceClient.java](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/FeederResourceClient.java)
 
 
 ##ClientUserResource / Informace o uživateli
@@ -472,7 +472,7 @@ Změna profilu je realizována metodou `post`. Obsahem dotazu je JSON reprezentu
 
 Testovací třída: 
 
-[https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/ClientUsersClient.java](ClientUsersClient.java)
+[ClientUsersClient.java](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/ClientUsersClient.java)
 
 
 
@@ -519,7 +519,7 @@ Výstup:
 
 Testovací třída: 
 
-[https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/VirtualCollectionsResourceClient.java](VirtualCollectionsResourceClient.java)
+[VirtualCollectionsResourceClient.java](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/VirtualCollectionsResourceClient.java)
 
 
 ##RightsResource / Informace o právech uživatele
@@ -579,7 +579,7 @@ Výstup:
     "administrate": false
 }
 ```
-[https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/RightsClient.java](RightsClient.java)
+[RightsClient.java](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/RightsClient.java)
 
 
 #Administrační část
