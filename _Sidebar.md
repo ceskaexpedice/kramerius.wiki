@@ -10,7 +10,9 @@
 
 * [[Administrace|MenuAdministrace]]
 
-* [[Remote API|RemoteAPI]]
+* [[Remote API - v4.6|RemoteAPI]]
+
+* [[Client Remote API - v5.0|ClientAPIDev]]
 
 * [[Práva|Prava]]
 

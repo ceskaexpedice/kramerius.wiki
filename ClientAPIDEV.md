@@ -853,7 +853,9 @@ Testovací třída:
 [VirtualCollectionsResourceClient.java](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/admin/VirtualCollectionsResourceClient.java)
 
 
+##Rozšíření výstupních JSON objektů
 
+[[JSON exts|https://github.com/ceskaexpedice/kramerius/wiki/ClientAPIDevjson]]
 
 
 
