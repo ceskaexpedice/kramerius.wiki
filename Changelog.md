@@ -1,5 +1,11 @@
 #Přehled změn v jednotlivých verzích
 
+#4.8.4 (r5082)
+
+  * opraven problém s rekurzivním voláním indexu SOLR pro neúplně indexované tituly
+  * nastavena defaultní hodnota property pro konverzi IMG_FULL pro imageserver z formátu NDK do K4 na `convert.imageServerSuffix.big=&WID=999999&CVT=jpeg`
+  * opraveno nesprávné zanořování adresářů v konvertoru K3->K4 při použití useContractSubfolders=true
+ 
 #4.8.3 (r5076)
 
   * robustnější algoritmus třídění vazeb
