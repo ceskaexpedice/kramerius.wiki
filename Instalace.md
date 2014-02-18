@@ -1,14 +1,13 @@
 #Popis instalace a nastavení K4
 
-[[_TOC_]]
 
 Před instalací aplikace Kramerius 4 je třeba nainstalovat následující systémové komponenty:
 
-* Java:  Oracle JDK 1.6
-* Aplikační server: podporující specifikace Servlet 2.5 a JSP 2.1 nebo novější (popsaná ukázková instalace předpokládá použití Apache Tomcat 6)
-* Databáze: Postgres 8.4 nebo novější
-* Úložiště: Fedora Commons 3.4, 3.5 nebo 3.6
-* SMTP server: libovolný
+  * Java:  Oracle JDK 1.6
+  * Aplikační server: podporující specifikace Servlet 2.5 a JSP 2.1 nebo novější (popsaná ukázková instalace předpokládá použití Apache Tomcat 6)
+  * Databáze: Postgres 8.4 nebo novější
+  * Úložiště: Fedora Commons 3.4, 3.5 nebo 3.6
+  * SMTP server: libovolný
 
 Kramerius 4 nevyžaduje žádné specifické revize uvedených komponent, obecně je rozumné používat jejich pokud možno nejnovější aktualizace. Popis instalace a administrace těchto systémových komponent není součástí této dokumentace, předpokládáme, že administrátor aplikace Kramerius 4 ovládá instalaci a administraci výše uvedených komponent.
 
@@ -146,11 +145,15 @@ Defaultní hodnoty properties (viz níže) jsou definovány uvnitř aplikačníh
 
 Obsah defaultních hodnot jednotlivých konfiguračních souborů najdete zde:
 
-*[[configuration.properties|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/res/configuration.properties]]
-*[[search.properties|https://github.com/ceskaexpedice/kramerius/blob/master/search/src/java/res/configuration.properties]]
-*[[indexer.properties|https://github.com/ceskaexpedice/kramerius/blob/master/indexer/src/res/configuration.properties]]
-*[[migration.properties|https://github.com/ceskaexpedice/kramerius/blob/master/import-cmdtool/src/main/java/res/configuration.properties]]
-*[[static_export.properties|https://github.com/ceskaexpedice/kramerius/blob/master/static-export/src/main/java/res/configuration.properties]]
+  [[configuration.properties|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/res/configuration.properties]]
+
+[[search.properties|https://github.com/ceskaexpedice/kramerius/blob/master/search/src/java/res/configuration.properties]]
+
+[[indexer.properties|https://github.com/ceskaexpedice/kramerius/blob/master/indexer/src/res/configuration.properties]]
+
+[[migration.properties|https://github.com/ceskaexpedice/kramerius/blob/master/import-cmdtool/src/main/java/res/configuration.properties]]
+
+[[static_export.properties|https://github.com/ceskaexpedice/kramerius/blob/master/static-export/src/main/java/res/configuration.properties]]
 
 Texty jednotlivých součástí GUI K4 jsou lokalizovány pomocí standardního mechanismu resource bundle jazyka Java (viz např. [[http://docs.oracle.com/javase/6/docs/api/java/util/ResourceBundle.html]]), výchozí obsah lokalizačního souboru `labels.properties` je k dispozici zde: [[labels_cs.properties pro K4|https://github.com/ceskaexpedice/kramerius/blob/master/search/src/java/labels_cs.properties]] 
 [[labels_cs.properties pro editor uživatelů|https://github.com/ceskaexpedice/kramerius/blob/master/rightseditor/src/labels_cs.properties]]
@@ -159,10 +162,10 @@ Požadované změny je možno provádět přepsáním hodnoty příslušného kl
 
 V případě rozsáhlejších, víceřádkových textů, systém K4 disponuje mechanismem zápisu textu do samostatného souboru. Soubory mohou být předefinovány v adresáři `~/.kramerius4/texts`.
 
-* `texts/first_page_nolines_xml`  - obsahuje text o nedostupnosti, který se objeví v dialogu při generování PDF i v samotném dokumentu. Implicitně zobrazovaný text je [[first_page_nolines_xml|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/texts/first_page_no_lines_xml]]
-* `texts/help`  - Obsahuje text nápovědy.  Pokud není definovaný, zobrazí interní nápovědu K4.
-* `texts/rightMsg`  - Obsahuje text o nedostupnosti dokumentu.  Pokud není definovaný, zobrazí krátký text z `labels.properties` určený klíčem `rightMsg`
-* `texts/intro`  - Obsahuje popisný text o digitální knihovně.  Implicitně zobrazovaný text [[intro|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/service/impl/res/default_intro]].
+  * `texts/first_page_nolines_xml`  - obsahuje text o nedostupnosti, který se objeví v dialogu při generování PDF i v samotném dokumentu. Implicitně zobrazovaný text je [[first_page_nolines_xml|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/texts/first_page_no_lines_xml]]
+  * `texts/help`  - Obsahuje text nápovědy.  Pokud není definovaný, zobrazí interní nápovědu K4.
+  * `texts/rightMsg`  - Obsahuje text o nedostupnosti dokumentu.  Pokud není definovaný, zobrazí krátký text z `labels.properties` určený klíčem `rightMsg`
+  * `texts/intro`  - Obsahuje popisný text o digitální knihovně.  Implicitně zobrazovaný text [[intro|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/service/impl/res/default_intro]].
 
 
 Poznámka: V adresáři `~/.kramerius4/texts/` mohou existovat soubory `first_page_xml`, `first_page_html`, `first_page`. Ty od verze 4.6 nejsou potřeba je možno je smazat. 
