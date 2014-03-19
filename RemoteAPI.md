@@ -24,7 +24,7 @@ Správa procesů umožňuje základní operace
 ###Výpisy procesů
 Prostý výpis procesů 
 ```
-    GET https://xxx.xxx.xxx.xxx/seach/api/v4.6/processes/
+    GET http://xxx.xxx.xxx.xxx/search/api/v4.6/processes/
 ```
 Výstupem je JSON pole 
 ```
@@ -103,7 +103,7 @@ Pokud je některý proces dávkový, obsahuje klíč `children` s podprocesy:
 ###Filtr
 Filtrování výsledků je možné pomocí standardních atritubutů dotazu. Tedy dotaz na procesy spuštěné ukončené stavem  `FAILED` by vypadal následovně:
 ```
-    GET https://xxx.xxx.xxx.xxx/seach/api/v4.6/processes?state=FAILED
+    GET http://xxx.xxx.xxx.xxx/search/api/v4.6/processes?state=FAILED
 ```
 Výpis procesů vypadá stejně jako v předchozím případě.
 
@@ -112,19 +112,19 @@ Pozn.:Filtrovat lze dle všech klíčů json objektu krom datumových.
 ###Velikost výsledného pole
 Velikost vraceného pole je implicitně nastavena na hodnotu 25. Je možno to změnit parametrem `resultSize`. Dotaz vypadá následovně:
 ```
-    GET https://xxx.xxx.xxx.xxx/seach/api/v4.6/processes?resultSize=2
+    GET http://xxx.xxx.xxx.xxx/search/api/v4.6/processes?resultSize=2
 ```
 
 ###Offset
 Offset lze měnit parametrem offset 
 ```
-    GET https://xxx.xxx.xxx.xxx/seach/api/v4.6/processes?offset=100
+    GET http://xxx.xxx.xxx.xxx/search/api/v4.6/processes?offset=100
 ```
 
 ###Plánování nového procesu
 Nejjednodušší je plánování nového procesu bez parametrů
 ```
-    POST https://xxx.xxx.xxx.xxx/seach/api/v4.6/processes?def=mock
+    POST http://xxx.xxx.xxx.xxx/search/api/v4.6/processes?def=mock
 ```
 Parametr def určuje identifikátor plánovaného procesu. Výsledkem je popis naplánovaného objektu
 ```
@@ -171,7 +171,7 @@ Pozn 2.: Pokud není v dotazu přítomen JSON objekt, nebo neobsahuje položku  
 
 ###Popis procesu
 ```
-    GET https://xxx.xxx.xxx.xxx/seach/api/v4.6/processes/<uuid>
+    GET http://xxx.xxx.xxx.xxx/search/api/v4.6/processes/<uuid>
 ```
 
 Vrací JSON objekt reprezentující daný proces
@@ -179,7 +179,7 @@ Vrací JSON objekt reprezentující daný proces
 
 ###Výpis logů
 ```
-    GET https://xxx.xxx.xxx.xxx/seach/api/v4.6/processes/<uuid>/logs
+    GET http://xxx.xxx.xxx.xxx/search/api/v4.6/processes/<uuid>/logs
 ```
 
 Výstupem je objekt obsahující dva klíče `sout` a `serr`. Hodnoty jsou logy zakódované pomocí Base64. 
@@ -193,7 +193,7 @@ Výstupem je objekt obsahující dva klíče `sout` a `serr`. Hodnoty jsou logy 
 
 ###Zastavení procesu
 ```
-    PUT https://xxx.xxx.xxx.xxx/seach/api/v4.6/processes/<uuid>?stop
+    PUT http://xxx.xxx.xxx.xxx/search/api/v4.6/processes/<uuid>?stop
 ```
 Výstupem je JSON objekt reprezentující proces:
 ```
@@ -219,7 +219,7 @@ Opětovný pokus o zastavení procesu způsobí chybu 409.
  
 ###Smazání procesu
 ```
-    DELETE https://xxx.xxx.xxx.xxx/seach/api/v4.6/processes/<uuid>
+    DELETE http://xxx.xxx.xxx.xxx/search/api/v4.6/processes/<uuid>
 ```
 
 Výstup vypadá následovně:
@@ -244,7 +244,7 @@ Rozhraní pro replikace umožňuje tři operace
 
 ###Získání popisu replikovaného objektu
 ```
-    GET https://xxx.xxx.xxx.xxx/search/api/v4.6/replication/uuid:1a43499e-c953-11df-84b1-001b63bd97ba
+    GET http://xxx.xxx.xxx.xxx/search/api/v4.6/replication/uuid:1a43499e-c953-11df-84b1-001b63bd97ba
 ```
 Výstupem je JSON popisný objekt, který vypadá následovně
 ```
@@ -260,7 +260,7 @@ Výstupem je JSON popisný objekt, který vypadá následovně
 
 ###Získání seznamu všech objektů zahrnutých do replikace
 ```
-    GET https://xxx.xxx.xxx.xxx/search/api/v4.6/replication/uuid:1a43499e-c953-11df-84b1-001b63bd97ba/tree
+    GET http://xxx.xxx.xxx.xxx/search/api/v4.6/replication/uuid:1a43499e-c953-11df-84b1-001b63bd97ba/tree
 ```
 
 Výstupem je pole všech objektů nutných replikovat do cílové instance K4. Vypadá nějak následovně.
@@ -280,7 +280,7 @@ Výstupem je pole všech objektů nutných replikovat do cílové instance K4. V
 
 ###Získání FOXML objektu
 ```
-    GET https://xxx.xxx.xxx.xxx/search/api/v4.6/replication/uuid:1a43499e-c953-11df-84b1-001b63bd97ba/foxml
+    GET http://xxx.xxx.xxx.xxx/search/api/v4.6/replication/uuid:1a43499e-c953-11df-84b1-001b63bd97ba/foxml
 ```
 Zde se mohou vracet dvě reprezentace JSON a XML, zaleží na tom, jaký typ reprezentace akceptuje klient.  
 
