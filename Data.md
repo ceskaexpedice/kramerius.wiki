@@ -433,6 +433,20 @@ IMG_FULL, IMG_THUMB, IMG_FULL_ADM, TEXT_OCR, TEXT_OCR_ADM
 
 Od roku 2012 budou v platnosti nové standardy datových formátů pro digitalizaci, vyvíjené v NK. K dispozici jsou na této adrese: http://ndk.cz/digitalizace/nove-standardy-digitalizace-od-roku-2011/anl-zadani-verze-1.0
 
+#Mapování struktury formátu NDK do K4 
+
+
+*název DIV v NDK* | *model v K4* | *rodičovská vazba v K4* 
+ --------------|-------------|--------------
+PERIODICAL_TITLE | periodical | -
+PERIODICAL_VOLUME | periodicalvolume | hasVolume
+ISSUE | periodicalitem | hasItem
+ARTICLE | article | hasIntCompPart
+SUPPLEMENT | supplement | hasIntCompPart
+PICTURE | picture | hasIntCompPart
+VOLUME | monograph | -
+CHAPTER | internalpart | hasIntCompPart 
+
 #Optimalizace relací
 
 V rámci dalšího vývoje K4 vznikl dokument [[Optimalizace relací v Kramerius 4|OptimalizaceRelaci]]  
