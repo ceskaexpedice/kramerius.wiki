@@ -352,6 +352,10 @@ Výstup:
         },
 ...
 ```
+Dotaz je možno filtrovat dle modelu a definovat počet výsledků a offset. Příklad:
+
+http://localhost:8080/search/api/v5.0/feed/mostdesirable?type=soundrecording&limit=3&offset=0
+
 
 
 ###Nejnovější
@@ -387,8 +391,7 @@ Výstup:
 
 Dotaz je možno filtrovat dle modelu a definovat počet výsledků a offset. Příklad:
 
-http://krameriustest.mzk.cz/search/api/v5.0/feed/newest?type=soundrecording&limit=3&offset=0
-
+http://localhost:8080/search/api/v5.0/feed/newest?type=soundrecording&limit=3&offset=0
 
 Třída pro testy:
 
@@ -861,5 +864,4 @@ Testovací třída:
 ##Rozšíření výstupních JSON objektů
 
 [[JSON exts|https://github.com/ceskaexpedice/kramerius/wiki/ClientAPIDevjson]]
-
 
