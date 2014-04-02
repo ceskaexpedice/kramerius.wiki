@@ -354,7 +354,7 @@ Výstup:
 ```
 Dotaz je možno filtrovat dle modelu a definovat počet výsledků a offset. Příklad:
 
-`GET http://localhost:8080/search/api/v5.0/feed/mostdesirable?type=soundrecording&limit=3&offset=0`
+`GET http://localhost:8080/search/api/v5.0/feed/mostdesirable?type=page&limit=3&offset=0`
 
 
 
@@ -391,7 +391,7 @@ Výstup:
 
 Dotaz je možno filtrovat dle modelu a definovat počet výsledků a offset. Příklad:
 
-`GET http://localhost:8080/search/api/v5.0/feed/newest?type=soundrecording&limit=3&offset=0`
+`GET http://localhost:8080/search/api/v5.0/feed/newest?type=page&limit=3&offset=0`
 
 Třída pro testy:
 
