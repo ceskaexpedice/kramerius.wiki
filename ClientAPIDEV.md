@@ -385,6 +385,11 @@ Výstup:
 ...
 ```
 
+Dotaz je možno filtrovat dle modelu a definovat počet výsledků a offset. Příklad:
+
+http://krameriustest.mzk.cz/search/api/v5.0/feed/newest?type=soundrecording&limit=3&offset=0
+
+
 Třída pro testy:
 
 [FeederResourceClient.java](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/FeederResourceClient.java)
@@ -856,6 +861,5 @@ Testovací třída:
 ##Rozšíření výstupních JSON objektů
 
 [[JSON exts|https://github.com/ceskaexpedice/kramerius/wiki/ClientAPIDevjson]]
-
 
 
