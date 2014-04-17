@@ -1,5 +1,16 @@
 #Přehled změn v jednotlivých verzích
 
+#4.8.5 (r5107)
+  * #67 - opraveno vyhledávání veřejných dokumentů v pokročilém vyhledávání
+  * #68 - opraveno vyhledávání v záložce Tituly
+  * #71 - oprava přístupových práv pro statický export
+  * doplněna podpora úložiště Fedora v.3.7
+  * počáteční stav opožděně spuštěného procesu změněn na NOT_RUNNING (místo původního FAILED)
+  * #79 - vyhledávání v rámci titulu i pro víceúrovňové dokumenty
+  * #80 - konvertor METS NDK->K4 - podpora vícesvazkových monografií
+  * #81 - doplněny tooltipy u tlačítek prohlížečky zoomify
+  * #82 - informace o chybě při generování PDF
+
 #4.8.4 (r5082)
 
   * opraven problém s rekurzivním voláním indexu SOLR pro neúplně indexované tituly
