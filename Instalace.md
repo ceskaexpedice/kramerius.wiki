@@ -151,7 +151,7 @@ Obsah defaultních hodnot jednotlivých konfiguračních souborů najdete zde:
 
 [[indexer.properties|https://github.com/ceskaexpedice/kramerius/blob/master/indexer/src/res/configuration.properties]]
 
-[[migration.properties|https://github.com/ceskaexpedice/kramerius/blob/master/import-cmdtool/src/main/java/res/configuration.properties]]
+[[migration.properties|https://github.com/ceskaexpedice/kramerius/blob/master/import-cmdtool/src/main/resources/res/configuration.properties]]
 
 [[static_export.properties|https://github.com/ceskaexpedice/kramerius/blob/master/static-export/src/main/java/res/configuration.properties]]
 
