@@ -1,5 +1,8 @@
 #Přehled změn v jednotlivých verzích
 
+#4.8.6 (r5110)
+  * #98, #99 - opraven problém s hromadným mazáním dávkových procesů
+
 #4.8.5 (r5107)
   * #67 - opraveno vyhledávání veřejných dokumentů v pokročilém vyhledávání
   * #68 - opraveno vyhledávání v záložce Tituly
