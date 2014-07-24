@@ -293,6 +293,11 @@ Obrazové streamy lze krom výše uvedené postupu ještě získat následujíc�
 
 Výsledkem jsou data ze streamů IMG_FULL, IMG_PREVIEW a IMG_THUMB. Na rozdíl od výše popsaného způsobu, tyto metody přesměrují na servlet, který umí projít strom a podat obrázek i pro objekt, který nenese data (nemá IMG_FULL, IMG_PREVIEW nebo IMG_THUMB). 
 
+###Získání dat plného foxml objektu
+`GET http://localhost:8080/search/api/v5.0/item/<pid>/foxml`
+
+Vrátí plný foxml objekt pokud má dotazovaný právo číst. V opačném případě vrátí status 403 access denied.
+
 
 Pro lepší orientaci a experimenty je připravena testovací třída: 
 
