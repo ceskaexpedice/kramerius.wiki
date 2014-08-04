@@ -101,12 +101,14 @@ Ikona donátora se u titulu v K4 zobrazuje, pokud je v FOXML daného titulu v da
  <kramerius:hasDonator rdf:resource="info:fedora/donator:norway"/>   
 ```
 
-Cílem této vazby je speciální FOXML objekt ( v tomto případě má PID `donator:norway`), ve kterém je v datastreamu `LOGO` uloženo logo příslušného donátora ve formátu JPG. SOučasně s logem je zobrazován informační text uvedený v datastreamu `TEXT-CS`, resp. `TEXT-EN`.
+Cílem této vazby je speciální FOXML objekt ( v tomto případě má PID `donator:norway`), ve kterém je v datastreamu `LOGO` uloženo logo příslušného donátora ve formátu JPG. Současně s logem je zobrazován informační text uvedený v datastreamu `TEXT-CS`, resp. `TEXT-EN`.
+
 Soubor s logem Norských fondů je součástí standardní distribuce K4, najdete jej v souboru `installation-x.x.x.zip` v adresáři fedora.
 
 Chcete-li tedy v K4 zobrazovat ikonu jiných sponzorů, musíte jen  vytvořit podle vzoru `donator:norway` vlastní FOXML soubor s logem sponzora, jeho PID nastavit  například na `donator:mujSponzor` , nainstalovat jej do úložiště Fedora a v titulech, u kterých se má toto logo zobrazovat, doplnit RDF vazbu `<kramerius:hasDonator rdf:resource="info:fedora/donator:mujSponzor"/>`
 
 _Poznámka - import z K3:_ 
+
 K3 takto obecně ikony donátora nepodporuje, obsahuje jen specifickou podporu pro případ Norských fondů, kde se jejich logo zobrazuje u titulů, které mají v poli CreatorSurname uveden text `***Donator NF***`. Konvertor K3->K4 pro takovéto tituly automaticky přidává do RELS-EXT zmiňovanou vazbu  `<kramerius:hasDonator rdf:resource="info:fedora/donator:norway"/>`. _
 
 
