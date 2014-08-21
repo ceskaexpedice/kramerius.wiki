@@ -287,9 +287,9 @@ Výstup bude odpovídat datům ze streamu (stejně tak i MIME-TYPE odpovědi). N
 ###Získání obrazových streamů
 Obrazové streamy lze krom výše uvedené postupu ještě získat následujícím: 
 
-`GET http://localhost:8080/search/api/v5.0/item/full`
-`GET http://localhost:8080/search/api/v5.0/item/preview`
-`GET http://localhost:8080/search/api/v5.0/item/thumb`
+`GET http://localhost:8080/search/api/v5.0/item/<pid>/full`
+`GET http://localhost:8080/search/api/v5.0/item/<pid>/preview`
+`GET http://localhost:8080/search/api/v5.0/item/<pid>/thumb`
 
 Výsledkem jsou data ze streamů IMG_FULL, IMG_PREVIEW a IMG_THUMB. Na rozdíl od výše popsaného způsobu, tyto metody přesměrují na servlet, který umí projít strom a podat obrázek i pro objekt, který nenese data (nemá IMG_FULL, IMG_PREVIEW nebo IMG_THUMB). 
 
