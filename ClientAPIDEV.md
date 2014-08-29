@@ -312,7 +312,11 @@ Ukázka dotazu:
 
 `GET http://localhost:8080/search/api/v5.0/search?q=*:*`
 
-Výsledek může být ve formátu JSON nebo XML, popis standardně krameriem definovaných polí je zde ...
+Výsledek může být ve formátu JSON nebo XML (standardně), popis standardně krameriem definovaných polí je zde ...
+
+Ukázka dotazu pro JSON:
+
+`curl  -H "Accept: application/json" http://krameriusdemo.mzk.cz/search/api/v5.0/search?q=*:*`
 
 
 
