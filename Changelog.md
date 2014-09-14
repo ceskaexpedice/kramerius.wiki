@@ -1,5 +1,24 @@
 #Přehled změn v jednotlivých verzích
 
+#5.0.0 ([039fbaa](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.0.0) )
+
+  * doplněno REST API pro klientskou část  
+  * #87 zobrazení textu s hledaným výrazem
+  * #89 přetékjaící text ve výsledcích vyhledávání
+  * #102 import METS NDK - názvy souborů info a mets
+  * #107 spouštění indexace pro velkou dávku 
+  * #112 procesy - BATCH_STARTED & KILLED
+  * #113 indexace dokumentů s cyklickými referencemi
+  * #103, #43, #115  zdvojování náhledů z imageserveru
+  * #105 problém ve funkci změna viditelnosti
+  * #104 chyba u datastreamů s referencemi file:// 
+  * #101 podpora Tomcat 8
+  * #100 chyba v procesu pro mazání procesů
+  * #95 zmenšování obrázku při přepnutí záložek
+  * #93 problémy se zobrazením dokumentu s chybným streamem ALTO
+  * #90 chyby v labels.properties
+
+
 #4.8.6 (r5110)
   * #98, #99 - opraven problém s hromadným mazáním dávkových procesů
 
