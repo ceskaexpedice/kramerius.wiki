@@ -1,4 +1,4 @@
-#Přehled změn ve verzi Kramerius 4
+#Přehled změn ve verzi Kramerius4
 
 #4.8.6 (r5110)
   * #98, #99 - opraven problém s hromadným mazáním dávkových procesů
