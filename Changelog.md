@@ -1,9 +1,17 @@
 #Přehled změn v jednotlivých verzích
 
-#5.0.0 ([039fbaa](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.0.0) )
+#5.0.1 ([c38d30d](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.0.1))
+
+  * #128 Nesprávná výška elementu prohlížeče OpenLayers
+  * #121 Nefunguje přecházení mezi stránkami vyhledanými uvnitř titulu
+  * #124 V pásu ikon zobrazovat čísla stránek jako tooltip
+  * #125 Duplikovat zaškrtávací políčka ve stromu dokumentu a pásu ikon
+  * #127 Konvertor METS->K5 - automatické promazávání adresáře "convert-converted/"
+
+#5.0.0 ([039fbaa](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.0.0))
 
   * doplněno REST API pro klientskou část  
-  * #87 zobrazení textu s hledaným výrazem
+  * #87 zobrazení textu s hledaným výrazem
   * #89 přetékjaící text ve výsledcích vyhledávání
   * #102 import METS NDK - názvy souborů info a mets
   * #107 spouštění indexace pro velkou dávku 
