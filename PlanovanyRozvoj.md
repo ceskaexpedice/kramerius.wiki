@@ -1,4 +1,4 @@
-#Plánovaný rozvoj pro rok 2013
+#Plánovaný rozvoj pro období 2013-14
 Rozvojové úkoly na letošní rok byly dohodnuty a odhlasovány v rámci realizační skupiny. 
 
 ##K4
