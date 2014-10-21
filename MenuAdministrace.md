@@ -109,6 +109,16 @@ Příkaz *Import FOXML* projde obsah serverového adresáře `.kramerius4/import
 
 Property `import.directory` specifikuje buď přímo adresář určený k importu nebo může odkazovat na textový soubor se seznamem adresářů k importu (na každém řádku jeden adresář). 
 
+Proces Import FOXML je od verze K5.0.0 doplněn o booleovský parametr updateExisting. Při hodnotě false se  importní proces chová dosavadním způsobem (existující soubory jsou zachovány a pouze doplněny RDF vazbami z nově imporotvaných objektů) , při hodnotě true budou FOXML objekty se stejným PID, které již existují v úložišti Fedora, smazány a nahrazeny nově importovanými, včetně všech RDF vazeb.
+
+Importní adresář může volitelně obsahovat textový soubor “update.list”, jehož jednotlivé řádky budou obsahovat PID importovaných objektů následovaný výčtem identifikátorů datastreamů oddělených mezerami - např. takto:
+
+uuid:5a5ccfd0-e6c3-11e3-8e46-5ef3fc9ae867 MODS DC
+uuid:abcdcfd0-e6c3-11e3-8e46-5ef3fc9ae867 POLICY
+
+Importní proces u objektů uvedených v souboru update.list nebude při importu nahrazovat celý obsah původního FOXML, ale z příslušného nově importovaného objektu vybere pouze datastreamy uvedené ve výčtu na příslušném řádku v souboru update.list a nahradí jimi odpovídající datastreamy v objektu existujícím v úložišti Fedora.
+
+
 ##Replikace dokumentů z jiné instalace Krameria 4
 
 Od verze 4.6 je možno importovat dokumenty automaticky z jiné instalace Krameria 4 přes replikační rozhraní. Replikace vyžaduje dva kroky:
@@ -140,6 +150,8 @@ _Pozn.: Autoři odstraněných dokumentů se mohou ještě určitý čas objevov
 ##Odstranění dokumentu z indexu i úložiště
 
 Příkaz *Odstranit dokument z fedory* v kontextové nabídce odstraní daný dokument z úložiště Fedora i z indexu SOLR.
+Od verze K5.0.0 je proces Delete doplněn o booleovský parametr deleteEmptyParents. Při hodnotě false se proces mazání chová dosavadním způsobem, při hodnotě true kontroluje, zda je odstraňovaný objekt posledním objektem referencovaným RDF vazbami z nadřazeného objektu a pokud ano, odstraní i tento nadřazený objekt. Tato kontrola proběhne rekurzivně na všech úrovních hierarchie objektů, takže např. při odstranění (deaktivaci) posledního čísla v posledním ročníku periodika dojde automaticky i k odstranění příslušného periodika.    
+
 
 
 ###Odstranění dokumentů pomocí REST API
@@ -148,7 +160,7 @@ K mazání dokumentů z fedory slouží proces "delete" s parametrem uuid, kter�
 
 K mazání dokumentu pouze z indexu slouží proces "reindex" s parametry deleteDocument a uuid. Z indexu je odstraněn požadovaný dokument a opět rekurzivně celý jeho podřízený hierarchický strom.
 
-Pokud byste potřebovali smazat z fedory pouze jediný foxml objekt a v zápětí jej nahrát zpět kvůli aktualizaci metadat, byl by uvedený postup s mazáním celé hierarchie objektů poněkud neefektivní. V takovém případě bude vhodnější použít přímo SOAP nebo REST API fedory, konkrétně metody purgeObject a ingest. Případně můžete přes stejná API aktualizovat přímo datastreamy DC a BIBLIO_MODS, bez nutnosti mazání celého objektu, k tomu slouží metoda modifyDatastreamByValue. Ve všech těchto případech je pak nutné změněný dokument přeindexovat pomocí REST API K4, spuštěním procesu reindex s parametry reindexDoc a uuid.  
+Pokud byste potřebovali smazat z fedory pouze jediný foxml objekt a v zápětí jej nahrát zpět kvůli aktualizaci metadat, byl by uvedený postup s mazáním celé hierarchie objektů poněkud neefektivní. V takovém případě bude vhodnější použít přímo SOAP nebo REST API fedory, konkrétně metody purgeObject a ingest. Případně můžete přes stejná API aktualizovat přímo datastreamy DC a BIBLIO_MODS, bez nutnosti mazání celého objektu, k tomu slouží metoda modifyDatastreamByValue. Ve všech těchto případech je pak nutné změněný dokument přeindexovat pomocí REST API K4, spuštěním procesu reindex s parametry reindexDoc a uuid.  Od verze K5.0.0 je k aktualizaci objektů možno použít proces importu s parametrem updateExisting = true.
 
 
 ##Změna viditelnosti (přístupových práv)
