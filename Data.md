@@ -45,12 +45,15 @@ Dokumenty v původním formátu DTD Kramerius 3 mají hierarchickou stromovou st
 
 ##Pořadí objektů v hierarchii
 
-Pořadí objektů zobrazovaných v hierarchické stromové struktuře K4 je určeno výhradně pořadím RDF vazeb uvedených v datastreamu RELS-EXT. Pořadí vazeb je možno editovat pomocí editoru, který je součástí instalace K4 ( [[popis zde|MenuAdministrace]])
+Pořadí objektů zobrazovaných v hierarchické stromové struktuře K4 je určeno výhradně pořadím RDF vazeb uvedených v datastreamu RELS-EXT. 
 
 Při konverzi dat do FOXML z formátů K3 nebo METS NDK je zachováno pořadí součástí uvedené v rámci původního konvertovaného dokumentu.
 
 Pokud je titul do K4 importován po jednotlivých částech (například samostatné ročníky periodika), importní proces K4 automaticky přidá RDF vazby na nově importované součásti na konec datastreamu RELS-EXT  v již existujícím nadřazeném FOXML objektu. K tomuto spojení vazeb dojde tehdy, pokud existující i nově přidávaný nadřazený FOXML objekt mají stejný PID.
 
+Pokud je při postupném importu samostatných částí titulu nastavena konfigurační property `ingest.sortRelations=true`, dojde po importu nové části k automatickému setřídění vazeb RELS-EXT. Kriterium třídění je závislé na content modelu tříděných objektů a je určeno pomocí XPath z datastreamu BIBLIO-MODS v tříděných objektech. Hodnota Xpath pro jednotlivé content modely je definována v konfigurační property `sort.xpaths`
+
+Pořadí vazeb je možno setřídit stejným algoritmem jako při importu příkazem Třídit z kontextového administrátorského menu. Správnost tohoto automatického třídění je závislá na správném obsahu dat v datstreamu BIBLIO-MODS ve tříděných objektech. Pokud objekty nejsou automaticky setříděny požadovaným způsobem (například kvůli nesprávnému číslování stran), je pořadí vazeb v datstreamu RELS-EXT možné editovat ručně pomocí editoru, který je součástí instalace K4 ( [[popis zde|MenuAdministrace]])
 
  
 ##Content modely
