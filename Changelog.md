@@ -1,5 +1,33 @@
 #Přehled změn v jednotlivých verzích
 
+#5.1.0 ([cbabe8a](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.1.0))
+
+Distribuční soubory jsou nyní rozděleny do 4 balíčků: 
+  * Installation - se základními konfiguračními soubory pro fedoru, solr a OAI provider
+  * Core - Hlavní aplikace K5 search.war s administrátorským GUI a sdílená knihovna autentizačního modulu, javadoc API
+  * Client - Nová samostatná aplikace client.war, využívající nové API K5 pro aplikace pro koncové uživatele
+  * Editors - Aktualizované verze editorů uživatelských účtů a pořadí částí dokumentů
+
+Vyřešené problémy v hlavní aplikaci:
+  * #49  Editor uživatelů - vytvoření uživatele bez vyplnění jména
+  * #50  Vytvořená role v Editoru rolí nelze přiřadit uživateli v Editoru uživatelů
+  * #48  Editor uživatelů - uživatelé se stejným loginem
+  * #51  Přiřazení role při vytvoření uživatele
+  * #83  Mapování modelů pro NDK
+  * #221 API - audio datastreams secured
+  * #47  Rights editor - mazani uzivatele
+  * #212 Možnost vypnout kolapsování / zobrazení úrovní
+  * #213 Změna formátu chybové hlášky
+  * #204 Apostrof v url
+  * #203 Doplnit podporu Fedora 3.8
+  * #202 Chybějící údaje ve výsledcích vyhledávání uvnitř titulu
+  * #58  Rozhozená stránka s výsledky vyhledávání u přihlášeného uživatele
+  * #187 Odesílatel v e-mailu
+  * #142 Rest api for android - policy filter a mimetype
+  * #135 Filtrování procesů dle loginů
+  * #134 API - obohacený feed
+  * #133 Import METS balíčku bez přípony jp2
+
 #5.0.1 ([c38d30d](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.0.1))
 
   * #128 Nesprávná výška elementu prohlížeče OpenLayers
