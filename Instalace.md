@@ -300,6 +300,9 @@ Upozornění: U verze 4.8 a protokolu deepZoom byla opravena chyba při dotazov�
 
 Jedná se o samstatnou aplikaci. Instaluje se kopírováním souboru client.war na aplikační server (viz instalace K4)
 
+Pro sputění je potřeba nastavit v souboru client.properties  proměnnou api.point na hodnotu ${k4.host}/api/v5.0
+
+
 #Editor pořadí částí dokumentu
 
 (volitelné nastavení)
