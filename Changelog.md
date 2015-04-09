@@ -18,8 +18,8 @@ Vyřešené problémy v hlavní aplikaci:
   * #47  Rights editor - mazani uzivatele
   * #212 Možnost vypnout kolapsování / zobrazení úrovní
   * #213 Změna formátu chybové hlášky
-  * #204 Apostrof v url
-  * #203 Doplnit podporu Fedora 3.8
+  * #204 Apostrof v URL
+  * #203 Doplnit podporu Fedora 3.8
   * #202 Chybějící údaje ve výsledcích vyhledávání uvnitř titulu
   * #58  Rozhozená stránka s výsledky vyhledávání u přihlášeného uživatele
   * #187 Odesílatel v e-mailu
