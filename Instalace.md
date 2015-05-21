@@ -203,7 +203,7 @@ mail.smtp.socketFactory.fallback=false
 
 
 Text emailu je možné konfigurovat pomocí property `mail.message`, předmět pomocí property `mail.subject` v lokalizačním souboru labels_en.properties, resp. labels_cs.properties.  
-Registrační email se konfiguruje obdobně pomocí properties `registeruser.mail.subject` a `registeruser.mail.message`. 
+Registrační email se konfiguruje obdobně pomocí properties `registeruser.mail.subject` a `registeruser.mail.message`.  
 Pokud se login smtp k serveru liší od adresy odesilatele registračního emailu, je možné adresu odesilatele nastavit pomocí property `mail.from`. Když není definovaná, použije se login k smtp serveru (z property `mail.smtp.user`).
 
 Výchozí hodnoty properties jsou
