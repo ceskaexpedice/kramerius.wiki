@@ -17,6 +17,7 @@ mwprocess.periodical.wall= 50
 #Formát datumu
 Využívá se logiky naspané v [Pohyblivá zeď](https://github.com/ceskaexpedice/kramerius/wiki/Prava#pohybliv%C3%A1-ze%C4%8F), která byla obohacena o možnost přidání vlastních formátů. Ty mohou být uloženy v souboru `~/.kramerius4/mw.patterns`. Jedná se o textový soubor, kde každá řádka odpovídá jednomu formátu datumu. Formáty musí být definovány dle následujících [pravidel] (http://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html).  
 
+> Poznámka: Kramerius tento soubor standardně nevytváří, pokud chce uživatel použít vlastní formáty dat, musí si jej vytvořit. 
 
 #Spouštění procesu
 
