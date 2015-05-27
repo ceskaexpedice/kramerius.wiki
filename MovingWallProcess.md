@@ -1,5 +1,5 @@
 #Process apply moving wall
-Proces byl iniciován na základě [Issue 579] a řeší propagování příznaku viditelnosti do dat (do FOXML i do indexu) na základě podané konfigurace.
+Proces byl iniciován na základě [Issue 579](https://github.com/ceskaexpedice/kramerius/issues/38) a řeší propagování příznaku viditelnosti do dat (do FOXML i do indexu) na základě podané konfigurace.
 
 #Možnosti nastavení
 Natavit proces je možno pomocí konfiguračních vlastností v souboru `~/.kramerius4/configuration.properties`: 
@@ -15,7 +15,7 @@ mwprocess.periodical.wall= 50
 
 
 #Formát datumu
-Využívá se logiky naspané v [Pohyblivá zeď https://github.com/ceskaexpedice/kramerius/wiki/Prava#pohybliv%C3%A1-ze%C4%8F], která byla obohacena o možnost přidání vlastních formátů. Ty mohou být uloženy v souboru `~/.kramerius4/mw.patterns`. Jedná se o textový soubor, kde každá řádka odpovídá jednomu formátu datumu. Formáty musí být definovány dle následujících [pravidel http://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html].  
+Využívá se logiky naspané v [Pohyblivá zeď](https://github.com/ceskaexpedice/kramerius/wiki/Prava#pohybliv%C3%A1-ze%C4%8F), která byla obohacena o možnost přidání vlastních formátů. Ty mohou být uloženy v souboru `~/.kramerius4/mw.patterns`. Jedná se o textový soubor, kde každá řádka odpovídá jednomu formátu datumu. Formáty musí být definovány dle následujících [pravidel] (http://docs.oracle.com/javase/7/docs/api/java/text/SimpleDateFormat.html).  
 
 
 #Spouštění procesu
