@@ -37,7 +37,7 @@ Iterace přes všechny tituly v repositáři je možné pomocí procesu `iterate
 ## Spouštění iterace ze skriptu
 
 ```
-curl -u krameriusAdmin:krameriusAdmin -H "Content-Type: application/json" -X POST  -d '{"parameters":["uuid:xxxx","uuid:yyy"]}' http://localhost:8080/search/api/v4.6/processes?def=applymw
+curl -u krameriusAdmin:krameriusAdmin -H "Content-Type: application/json" -X POST  -d '{}' http://localhost:8080/search/api/v4.6/processes?def=iterated_appliedmw
 ```
 
 
