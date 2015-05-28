@@ -31,6 +31,15 @@ Za pomocí  curl:
 curl -u krameriusAdmin:krameriusAdmin -H "Content-Type: application/json" -X POST  -d '{"parameters":["uuid:xxxx","uuid:yyy"]}' http://localhost:8080/search/api/v4.6/processes?def=applymw
 ```
 
+#Iterace pres repozitar
+Iterace přes všechny tituly v repositáři je možné pomocí procesu `iterated_appliedmw`. Ten čte konfigurační proměnnou `fedora.topLevelModels`, získává tituly z repositáře a na ně spouští proces `applymw`.
+
+## Spouštění iterace ze skriptu
+
+```
+curl -u krameriusAdmin:krameriusAdmin -H "Content-Type: application/json" -X POST  -d '{"parameters":["uuid:xxxx","uuid:yyy"]}' http://localhost:8080/search/api/v4.6/processes?def=applymw
+```
+
 
 Pro periodické spouštění procesů doporučujeme použít kombinaci skriptů a systémového plánovače cron.
 
