@@ -402,6 +402,30 @@ Dotaz je možno filtrovat dle modelu a definovat počet výsledků a offset. Př
 
 `GET http://localhost:8080/search/api/v5.0/feed/newest?type=page&limit=3&offset=0`
 
+###Vybrané
+
+Ukázka dotazu:
+
+`GET http://localhost:8080/search/api/v5.0/feed/custom`
+
+Výstup:
+```
+{
+	"data": [ 
+	{
+		"pid":"uuid:530719f5-ee95-4449-8ce7-12b0f4cadb22",
+		"model":"monograph","root_pid":"uuid:530719f5-ee95-4449-8ce7-12b0f4cadb22",
+		"title":"Když slunéčko svítí : verše","root_title":"Když slunéčko svítí : verše",
+		"author":["Rais, Karel Václav"],
+		"policy":"public"
+	},
+...
+```
+
+Dotaz lze omezit typem dokumentu a dostupností. Příklad:
+
+`GET http://localhost:8080/search/api/v5.0/feed/custom?type=monograph&policy=public`
+
 Třída pro testy:
 
 [FeederResourceClient.java](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/FeederResourceClient.java)
