@@ -152,10 +152,16 @@ Pozn.: Pro předání objetku je potřeba mít v dotazu nastavenou položku `Con
 
 Pozn 2.: Pokud není v dotazu přítomen JSON objekt, nebo neobsahuje položku  `parameters` případně  `mapping`, spustí proces proces bez parametrů.
 
-Příklad volání procesu delete pomocí příkazu `curl`:
+Příklad 1: Volání procesu delete pomocí příkazu `curl`:
 ```
 curl -u krameriusAdmin:krameriusAdmin -H "Content-Type: application/json" -d '{"parameters":["uuid:02459330-7669-11dc-9041-000d606f5dc6","uuid:02459330-7669-11dc-9041-000d606f5dc6"]}' -X POST http://localhost:8080/search/api/v4.6/processes?def=delete
 ```
+
+Příklad 2: Indexace stromu dokumentů s kořenem na konkrétním uuid:
+```
+curl -u krameriusAdmin:krameriusAdmin -H "Content-Type: application/json" -d '{"parameters":["fromKrameriusModel","uuid:02459330-7669-11dc-9041-000d606f5dc6"]}' -X POST http://localhost:8080/search/api/v4.6/processes?def=reindex
+```
+_Pokud nahradíte parametr fromKrameriusModel parametrem reindexDoc, nebude přeindexován celý strom dokumentu, ale jen ty větve, které mají novější datum ve fedoře než v indexu_
 
 ####Plánování nového procesu s pojmenovanými parametry
 Podobně jako v předchozím připadě, API očekává v těle dotazu JSON objekt, tenktokrát by měl objekt obsahovat klíč `mapping`. Očekává se, že položka klíč obsahuje objekt popisující jendotlivé parametry.
