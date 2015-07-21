@@ -324,6 +324,72 @@ Třída pro testy:
 
 [SearchResourceClient.java](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/SearchResourceClient.java)
 
+##Generování PDF 
+
+###AbstractPDFResource
+
+####Maximální počet stran při generování PDF:
+
+Vrací JSON s aktuální nakonfigurovanou hodnotou generatePdfMaxRange a hodnotou boolean, která indikuje, zda je limit uplatňován.
+
+Volání:
+
+`GET http://localhost:8080/search/api/v5.0/pdf/conf`
+
+Výstup:
+
+`{"maxpage":"1800","turnOffPdfCheck":false}`
+
+###PDFResource
+
+####Vybrané strany: 
+
+Vrací vybrané strany na základě seznamu PID. Seznam je ve tvaru řetězce identifikátorů oddělených čárkou.
+
+Příklad: 
+
+`GET http://localhost:8080/search/api/v5.0/pdf/selection?pids=uuid:ee78ecb0-2af3-11e5-8454-005056825209,uuid:ee898e80-2af3-11e5-8454-005056825209`
+
+Dále je možné specifikovat způsob vygenerování první strany parametrem firstPageType s hodnotou TEXT nebo IMAGES; implicitní varianta první strany je textová.
+
+Příklad: 
+
+`GET http://localhost:8080/search/api/v5.0/pdf/selection?pids=uuid:ee78ecb0-2af3-11e5-8454-005056825209,uuid:ee898e80-2af3-11e5-8454-005056825209&firstPageType=IMAGES`
+
+####Rozsah stran: 
+
+Vrací rozsah stran na základě identifikátoru rodičovského elementu, parametru number, který určuje počet stran, případně i nepovinného parametru offset. 
+
+Příklad: 
+
+`GET http://localhost:8080/search/api/v5.0/pdf/parent?pid=uuid:972d5ee0-bd94-11e4-9541-005056827e51&number=5`
+
+Je možné specifikovat způsob vygenerování první strany (viz oddíl Vybrané strany)
+
+###AsyncPDFResource
+
+####Asynchronní generování - rozsah stran: 
+
+Vrací identifikátor handle k vygenerovanému PDF.
+
+Příklad: 
+
+`GET http://localhost:8080/search/api/v5.0/asyncpdf/parent?pid=uuid:972d5ee0-bd94-11e4-9541-005056827e51&number=5`
+
+Výstup: 
+
+`{"handle":"18120687-8bd0-4903-b822-bd05a6786cbb"}`
+
+Je možné specifikovat způsob vygenerování první strany (viz oddíl Vybrané strany)
+
+####Asynchronní generování - získání výsledku: 
+
+Na základě handle identifikártoru vrací vygenerované PDF.
+
+Příklad:
+
+`GET http://localhost:8080/search/api/v5.0/asyncpdf/handle?handle=18120687-8bd0-4903-b822-bd05a6786cbb`
+
 
 
 ##FeederResource
