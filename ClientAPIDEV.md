@@ -380,7 +380,7 @@ Výstup:
 
 `{"handle":"18120687-8bd0-4903-b822-bd05a6786cbb"}`
 
-Je možné specifikovat způsob vygenerování první strany (viz oddíl Vybrané strany)
+Je možné specifikovat způsob vygenerování první strany (viz PDFResource - Vybrané strany)
 
 ####Asynchronní generování - získání výsledku: 
 
