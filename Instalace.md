@@ -328,6 +328,14 @@ http://localhost:8080/editor/?openIDs=uuid:0eaa6730-9068-11dd-97de-000d606f5dc6&
   
 Případný alternativní editor tedy musí být schopen zpracovat parametry z tohoto URL.
 
+V případě, že je použité jiné neź defaulní heslo je nutné aplikaci editor.war nakonfigurovat.
+
+``` 
+#editor.properties
+k4.editor.user=krameriusAdmin
+k4.editor.pswd=*
+```
+
 #Instalace OAI
 
 (volitelné nastavení)
