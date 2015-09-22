@@ -19,6 +19,9 @@
  * [#283](../issues/283) 
  * [#274](../issues/274) 
 
+## Změny na straně API
+
+Přidán nový resource umožňující generování PDF více informací zde: 
 
 
 
