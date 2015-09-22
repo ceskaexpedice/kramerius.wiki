@@ -629,34 +629,6 @@ Testovací třída:
 [VirtualCollectionsResourceClient.java](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/VirtualCollectionsResourceClient.java)
 
 
-##PDFResource / Generování PDF
-
-Slouží pro generování pdf dokumentů
-
-`GET http://localhost:8080/search/api/v5.0/pdf`
-
-Získá informace o možnostech generovat PDF dokument.  
-Výstup: 
-```
-{ 
-    "resourceBusy":false,
-    "pdfMaxRange":"20"
-}
-```
-
-Význam jednotlivých klíčů je následující: 
-
- * `resourceBusy` - `true` pokud počet současně generovaných pdf dosáhl maxima. Řídí se proměnnou `pdfQueue.activeProcess`
- * `pdfMaxRange` - maximální počet generovaných stránek. Může nabývat hodnoty unlimited pokud je konf. proměnná turnOffPdfCheck nastavena na hodnotu true.
-
-
-`GET http://localhost:8080/search/api/v5.0/pdf/parent` 
-`GET http://localhost:8080/search/api/v5.0/pdf/selection`
-`GET http://localhost:8080/search/api/v5.0/pdf/part` 
-
-
-
-
 
 ##RightsResource / Informace o právech uživatele
 
