@@ -13,6 +13,7 @@
 ### Procházení
  * [#161](../issues/161) - změny v procházení
  * [#291](../issues/291) - opravy v scrollování
+ * [#284](../issues/284) - vyhledávání dle začátku slov
 
 ### Výsledky hledání
  * [#162](../issues/162) - filtr dostupnosti
@@ -27,8 +28,13 @@
  * [#276](../issues/276) - rušení filtrů
  * [#275](../issues/275) - i18n
 
-## Změny na straně API
 
+## Změny na straně serveru
+ * [#297](../issues/297) - nové typy stran
+ * [#298](../issues/298) - oprava indexace
+
+
+## Změny na straně API
 Přidán nový resource umožňující generování PDF více informací zde: 
 
 
