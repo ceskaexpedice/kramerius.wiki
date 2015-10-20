@@ -109,7 +109,7 @@ Příkaz *Import FOXML* projde obsah serverového adresáře `.kramerius4/import
 
 Property `import.directory` specifikuje buď přímo adresář určený k importu nebo může odkazovat na textový soubor se seznamem adresářů k importu (na každém řádku jeden adresář). 
 
-Proces Import FOXML je od verze K5.0.0 doplněn o booleovský parametr updateExisting. Při hodnotě false se  importní proces chová dosavadním způsobem (existující soubory jsou zachovány a pouze doplněny RDF vazbami z nově imporotvaných objektů) , při hodnotě true budou FOXML objekty se stejným PID, které již existují v úložišti Fedora, smazány a nahrazeny nově importovanými, včetně všech RDF vazeb.
+Proces Import FOXML je od verze K5.0.0 doplněn o booleovský parametr ingest.updateExisting. Při hodnotě false se  importní proces chová dosavadním způsobem (existující soubory jsou zachovány a pouze doplněny RDF vazbami z nově imporotvaných objektů) , při hodnotě true budou FOXML objekty se stejným PID, které již existují v úložišti Fedora, smazány a nahrazeny nově importovanými, včetně všech RDF vazeb.
 
 Importní adresář může volitelně obsahovat textový soubor “update.list”, jehož jednotlivé řádky budou obsahovat PID importovaných objektů následovaný výčtem identifikátorů datastreamů oddělených mezerami - např. takto:
 
