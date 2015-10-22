@@ -46,6 +46,6 @@
 
 * [[Mailová konference|Mail]]
 
-* [[Kramerius 4 v knihovnách|Knihovny]]
+* [[Kramerius v knihovnách|Knihovny]]
 
 * [[Publicita|Publicita]]
