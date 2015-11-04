@@ -172,8 +172,13 @@ Podobně jako v předchozím připadě, API očekává v těle dotazu JSON objek
 
 Pozn 1.: Pro předání objetku je potřeba mít v dotazu nastavenou položku `Content-type` na hodnotu `application/json`.  
 
-Pozn 2.: Pokud není v dotazu přítomen JSON objekt, nebo neobsahuje položku  `parameters` případně  `mapping`, spustí proces proces bez parametrů.
+Pozn 2.: Pokud není v dotazu přítomen JSON objekt, nebo neobsahuje položku  `parameters` případně  `mapping`, spustí proces bez parametrů.
 
+Příklad: Spuštění importního procesu ndkmets
+
+```
+curl -u krameriusAdmin:krameriusAdmin -H "Content-Type: application/json“ -d '{"mapping":{"convertDirectory":"/data/import","convertTargetDirectory“:“/data/converted","ingestSkip“:"false","startIndexer“:"true","defaultRights":"true" }}‘ -X POST http://localhost:8080/search/api/v4.6/processes?def=ndkmets
+``` 
 
 ###Popis procesu
 ```
