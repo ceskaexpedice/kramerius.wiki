@@ -11,6 +11,7 @@
  * [#254](../issues/254) - Oprava třídění
  * [#207](../issues/207) - Oprava řazení ve stromu
  * [#336](../issues/336) - Klient, persistentní URL
-
+ * [#324](../issues/324) - API, JSON serializers and deserializers
+ * [#319](../issues/319) - Buildování balíčků
 
 
