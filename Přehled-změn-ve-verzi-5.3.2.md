@@ -13,5 +13,8 @@
  * [#336](../issues/336) - Klient, persistentní URL
  * [#324](../issues/324) - API, JSON serializers and deserializers
  * [#319](../issues/319) - Buildování balíčků
+ * [#109](../issues/109) - HTTP range u audio souborů
+ * [#250](../issues/250) - HTTP range u audio souborů
+
 
 
