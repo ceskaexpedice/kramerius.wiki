@@ -177,7 +177,7 @@ Pozn 2.: Pokud není v dotazu přítomen JSON objekt, nebo neobsahuje položku  
 Příklad: Spuštění importního procesu ndkmets
 
 ```
-curl -u krameriusAdmin:krameriusAdmin -H "Content-Type: application/json“ -d '{"mapping":{"convertDirectory":"/data/import","convertTargetDirectory“:“/data/converted","ingestSkip“:"false","startIndexer“:"true","defaultRights":"true" }}‘ -X POST http://localhost:8080/search/api/v4.6/processes?def=ndkmets
+curl -u krameriusAdmin:krameriusAdmin -H "Content-Type: application/json" -d '{"mapping":{"convertDirectory":"/data/import","convertTargetDirectory":"/data/converted","ingestSkip":"false","startIndexer":"true","defaultRights":"true" }}' -X POST http://localhost:8080/search/api/v4.6/processes?def=ndkmets
 ``` 
 
 ###Popis procesu
