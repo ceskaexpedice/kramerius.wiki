@@ -1,5 +1,19 @@
 #Přehled změn v jednotlivých verzích
 
+#5.3.3 - 1Q16 ([xxxxxxx](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.3.3))
+Řešené issues:
+  * #403 Změna hesla - Nyní je požadováno původní heslo.
+  * #406 Znemožnění tisku u chráněných dokumentů. 
+  * #405 Shibboleth autentizace pro API, klientskou aplikaci i administrátorskou aplikaci. Vzorová autentizace třetí strany.
+  * #400, #369 Oprava prohlížení PDF dokumentů. 
+  * #389 Přidání do oblíbených. 
+  * #388 Přihlašovací dialog a reakce na klávesu enter. 
+  * #363 Tooltip u tlačítek. 
+  * #338 Indexer - checkIntegrity a PDF dokumenty. 
+  * #316 Proces změna viditelnosti. 
+  * #316 Proces změna viditelnosti. 
+  * #293 Souhlas s cookie.
+
 #5.1.0 ([cbabe8a](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.1.0))
 
 Distribuční soubory jsou nyní rozděleny do 4 balíčků: 
