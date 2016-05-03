@@ -4,7 +4,7 @@
 Řešené issues:
   * [#403](../issues/403) Změna hesla - Nyní je požadováno původní heslo.
   * [#406](../issues/406) Znemožnění tisku u chráněných dokumentů. 
-  * [#405](../issues/405) Shibboleth autentizace pro API, klientskou aplikaci i administrátorskou aplikaci. Vzorová autentizace třetí strany.
+  * [#405](../issues/405) Shibboleth autentizace pro API, klientskou aplikaci i administrátorskou aplikaci. 
   * [#400](../issues/400)  [#369](../issues/369) Oprava prohlížení PDF dokumentů. 
   * [#389] (../issues/389) Přidání do oblíbených. 
   * [#388] (../issues/388) Přihlašovací dialog a reakce na klávesu enter. 
