@@ -1,6 +1,6 @@
 #Přehled změn v jednotlivých verzích
 
-#5.3.3 - 1Q16 ([xxxxxxx](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.3.3))
+#5.3.3 - 1Q16 ([9e9b779](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.3.3))
 Řešené issues:
   * [#403](../issues/403) Změna hesla - Nyní je požadováno původní heslo.
   * [#406](../issues/406) Znemožnění tisku u chráněných dokumentů. 
