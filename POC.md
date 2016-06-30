@@ -67,7 +67,8 @@ SOLR index je podporován. Možný způsob implementace je vidět zde:
 https://wiki.duraspace.org/display/FEDORA4x/Solr+Indexing+Quick+Guide
 
 #OAI provider
-Oai provider je jako externí modul: Odkaz na instalaci:
+Oai provider je jako externí modul. 
+Odkaz na instalaci:
 https://github.com/fcrepo4-labs/fcrepo4-oaiprovider
 
 
