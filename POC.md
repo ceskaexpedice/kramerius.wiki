@@ -1,5 +1,6 @@
 #Fedora 4 - Proof of concept
 [[_TOC_]]
+Pracovní verze dokumentu ...
 
 #Úvod
 Důvodem realizace PoC je potřeba přechodu na novější repositář pro ukládání digitálních objektů v rámci projektu Kramerius. možnost je využít zcela jiný repozitář nebo novou verzi repositáře Fedora 4.
