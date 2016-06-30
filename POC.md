@@ -1,5 +1,6 @@
 #Fedora 4 - Proof of concept
 [[_TOC_]]
+
 Pracovní verze dokumentu ...
 
 #Úvod
