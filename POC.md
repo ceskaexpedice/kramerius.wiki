@@ -1,10 +1,10 @@
-#Fedora 4 - Prooof of concept
+#Fedora 4 - Proof of concept
 [[_TOC_]]
 
 #Úvod
-Důvodem sepsání tohoto článku je nutnost přechodu na novější repositář pro ukládání bibliografických objektů. Buď zcela jiný nebo novější verzi repositáře Fedora 4.
+Důvodem realizace PoC je potřeba přechodu na novější repositář pro ukládání digitálních objektů v rámci projektu Kramerius. možnost je využít zcela jiný repozitář nebo novou verzi repositáře Fedora 4.
 
-Tento článek popisuje možný způsob migrace na repositář Fedora commons 4.
+Tento text popisuje ověřovanou variantu migrace na repositář Fedora commons 4.
 
 #Fedora 3
 Základním problémem migrace je reprezentace dat. Starší verze fedory byla postavena nad digitálním objektem, který je reprezentovaný pomocí FOXML. Popis modelu je vidět v následujícím popisu: 
@@ -67,7 +67,7 @@ SOLR index je podporován. Možný způsob implementace je vidět zde:
 https://wiki.duraspace.org/display/FEDORA4x/Solr+Indexing+Quick+Guide
 
 #OAI provider
-Oai provider je jako externí modul. 
+Oai provider je jako externí modul. (! možnost využít SOLR OAI provider ?)
 Odkaz na instalaci:
 https://github.com/fcrepo4-labs/fcrepo4-oaiprovider
 
