@@ -49,10 +49,10 @@ V POC jsme se drželi první možnosti a to hlavně z důvodu snadého adresová
 
 
 ##Implementace komunikace s fedorou 
-Komunikaci s repozitářem zajišťuje objekt FedoraAccess. Ten se stará o všechny typy volání (datové nebo získání metadat). Podpora nového repositáře tedy bude spočívat pouze v reimplementaci tohoto objektu.
+Komunikaci s repozitářem zajišťuje objekt [ FedoraAccess ](https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/FedoraAccess.java). Ten se stará o všechny typy volání (datové nebo získání metadat). Podpora nového repositáře tedy bude spočívat pouze v reimplementaci tohoto objektu.
 
 ##Realizace proof of concept
-V rámci POC byl vytvořen importní modul, který importuje ve formátu `FOXML` do nového repositáře. Pod větví POC byla vytvořena implementace, která umí číst data z nového repositáře přičemž předpokládá, že v indexu `SOLR` jsou již zaindexovaná. 
+V rámci POC byl vytvořen importní modul, který importuje ve formátu `FOXML` do nového repositáře. Pod větví [POC](https://github.com/ceskaexpedice/kramerius/tree/POC) byla vytvořena implementace, která umí číst data z nového repositáře přičemž předpokládá, že v indexu `SOLR` jsou již zaindexovaná. 
 
 
 
@@ -67,56 +67,17 @@ SOLR index je podporován. Možný způsob implementace je vidět zde:
 https://wiki.duraspace.org/display/FEDORA4x/Solr+Indexing+Quick+Guide
 
 #OAI provider
-Oai provider je podporován jako externí aplikace. Zatím nebylo vyzkoušeno.
-
-
+Oai provider je jako externí modul: Odkaz na instalaci:
+https://github.com/fcrepo4-labs/fcrepo4-oaiprovider
 
 
 #Odkazy
+ 1. https://wiki.duraspace.org/display/FEDORA4x/The+Fedora+4+object+model
+ 2. https://wiki.duraspace.org/display/FEDORA4x/Solr+Indexing+Quick+Guide
+ 3. https://wiki.duraspace.org/display/FEDORA4x/External+Triplestore
+ 4. https://wiki.duraspace.org/display/FEDORA451/Concept+Mapping+-+Fedora+3+to+4
+ 5. https://wiki.duraspace.org/display/FEDORA451/Linked+Data+Platform
+ 6. https://wiki.duraspace.org/display/FEDORA451/Glossary#Glossary-Datastream
 
-https://wiki.duraspace.org/display/FEDORA4x/The+Fedora+4+object+model
-
-https://wiki.duraspace.org/display/FEDORA4x/Solr+Indexing+Quick+Guide
-https://wiki.duraspace.org/display/FEDORA4x/External+Triplestore
-
-https://wiki.duraspace.org/display/FEDORA451/Concept+Mapping+-+Fedora+3+to+4
-
-https://wiki.duraspace.org/display/FEDORA451/Linked+Data+Platform
-
-https://wiki.duraspace.org/display/FEDORA451/Glossary#Glossary-Datastream
-
-
-
-#Rychlost repositáře
-Oai provider je podporován jako externí aplikace. Zatím nebylo vyzkoušeno.
-
-Pro komunikaci mezi systemem kramerius a fedorou je vytvoren objekt FedoraAccess, ktery obsahuje metody pro ziskani dat a metadat. 
-Integrace fc4 repo spociva v implementaci noveho rozhrani, ktere umi komunikovat s novou fedorou. 
-
-Pro komunikaci mezi systemem kramerius a fedorou je vytvoren objekt FedoraAccess, ktery obsahuje metody pro ziskani dat a metadat. 
-Integrace fc4 repo spociva v implementaci noveho rozhrani, ktere umi komunikovat s novou fedorou. 
-
- doporucuji organizovat jenom na zaklade identifikatoru objektu. Tak aby identifikator bylo to jedine, co je potreba k ziskani objektu.
-
-Na následujících stranách je možno 
-Tento zpusob reprezentace je mozno nejhladsim zpusobem premapovat na nasledujici : 
-Nehladsi prechod umozni mapovani vsech fedora objektu na objekt typu container a datastreamu na jeho deti, ktere jsou typu Non-RDF resource. Reprezentace pak bude vypadat nejak nasledovne
-
-
-Přenesení dat pak v tomto konceptu spočívá v reprezentaci objektu 
-který poskytoval inforamce, které by 
-Zobrazeni v systemu kramerius souvisi na dvou komponentach. V prvni rade se jedna o repozitar, kde kramerius ocekava objekt obsahujici patricne datastreamy a SOLR index, ktery doplnuje funkcionalitu u moznosti hledani, pripadne ziskavani typu vazeb, ktere nejsou podchyceny v FOXML objektu (jedna se o vazby typu child -> parent). 
-
-
-Každý objekt musí obsahovat nekolik datastreamů:
-<Objekt>
-	<datastream DC>
-	<datastream BIBLIO_MODS>
-	<datastream RELS-EXT>
-
-
-Práva systému Kramerius 4  jsou na rozdíl od bibliografických dat ukládána v servisní 
-databázi postgres, ve stejném tabulkovém prostoru jako například tabulky pro správu 
-procesů. Datový model zobrazený formou UML diagramu tříd vypadá následovně:
 
 
