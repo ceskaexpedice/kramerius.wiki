@@ -15,17 +15,19 @@ O zobrazení digitálního objektu se staraly dvě komponenty. První byl samotn
 
 
 #Fedora 4
-Nová verze fedory je postavena na principu [Linkded data platform](https://www.w3.org/TR/ldp/#ldpc). Základními prvkem je LDP Resource. V našem případě je  
- ketrý může být konkretizován jako RDF Contanier nebo ......
+Nová verze fedory implementuje [Linkded data platform](https://www.w3.org/TR/ldp/#ldpc). Základními prvkem je node -  LDP Resource. 
+Může obsahovat dětské nody pak se jedná Container.  
 
-Tohoto je využito k reprezentaci objektu, který v nové verzi fedory může vypadat následovně: 
-<Container>
- <Non-RDF resource DC>
- <Non-RDF resouce BIBLIO_MODS>
- <Non-RDF resource BIBLIO_MODS>
- <Non-RDF resource RELS-EXT>
+Samotná reprezentace objektu v nové fedoře může vypadat následovně: 
+```
+<Container> 
+ - <Non-RDF resource DC>
+ - <Non-RDF resouce BIBLIO_MODS>
+ - <Non-RDF resource BIBLIO_MODS>
+ - <Non-RDF resource RELS-EXT>
+```
 
-Důležitým aspektem zde je fakt, že samotný RELS-EXT, který drží vazby mezi objekty, je zde uložen jako standardní datastream. (Tak tomu ostatně bylo u i fedory 3). S Bude tedy zaručeno "stejné" nakládání s objektem jako bylo u dřívější verze fedory.
+Důležitým aspektem zde je fakt, že samotný RELS-EXT, který drží vazby mezi objekty, je zde uložen jako standardní datastream. (Tak tomu ostatně bylo u i fedory 3).Je tedy zaručeno _"stejné"_ nakládání s objektem jako bylo u dřívější fedory verze.
 
 
 
@@ -33,28 +35,25 @@ Důležitým aspektem zde je fakt, že samotný RELS-EXT, který drží vazby me
 
 Data v repositáři je možno organizovat různým způsobem. Na první pohled se nabízí dvě možnosti:
  1. Organizace na základě pidu a struktury - Každý rodič bude mít pod sebou své děti.
-..* <parent PID> / <child PID>
+```
+  - <parent PID> 
+	- <child PID> 
+```
  2. Organizace na základě pidu - Data budou organizována pouze podle svého PIDu
-..*   	
+```
+  - <PID_1>
+  - <PID_1> 
+```
 
 V POC jsme se drželi první možnosti a to hlavně z důvodu snadého adresování objektu. Pro získání objektu postačí pouze jeho PID. Stejně tomu bylo i u fedory ve verzi 3.
-
-##Podpora redirect streamů
-Dále je možno předpokládat, že v některých případech bude nutnost mít data uložena jinde a repositář bude obsahovat pouze odkaz na data. Takové případy by měl 
-V některých instancích Krameria se používá možnosti mít pouze url ukazující na 
-Oai provider je podporován jako externí aplikace. Zatím nebylo vyzkoušeno.
 
 
 ##Implementace komunikace s fedorou 
 Komunikaci s repozitářem zajišťuje objekt FedoraAccess. Ten se stará o všechny typy volání (datové nebo získání metadat). Podpora nového repositáře tedy bude spočívat pouze v reimplementaci tohoto objektu.
 
 ##Realizace proof of concept
-V rámci POC byl vytvořen importní modul, který importuje ve formátu FOXML do nového repositáře. Pod větví POC byla vytvořena implementace, která umí číst data z nového repositáře přičemž předpokládá, že v indexu SOLR jsou již zaindexovaná. 
+V rámci POC byl vytvořen importní modul, který importuje ve formátu `FOXML` do nového repositáře. Pod větví POC byla vytvořena implementace, která umí číst data z nového repositáře přičemž předpokládá, že v indexu `SOLR` jsou již zaindexovaná. 
 
-
-##Podpora redirect streamů
-V některých instancích Krameria se používá možnosti mít pouze url ukazující na 
-Oai provider je podporován jako externí aplikace. Zatím nebylo vyzkoušeno.
 
 
 # Fedora 4 - externí závislosti
