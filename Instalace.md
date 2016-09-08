@@ -1,34 +1,37 @@
-#Popis instalace a nastavení K4
+#Popis instalace a nastavení
 
 
-Před instalací aplikace Kramerius 4 je třeba nainstalovat následující systémové komponenty:
+Před instalací aplikace Kramerius je třeba nainstalovat následující systémové komponenty:
 
-  * Java:  Oracle JDK 1.6
+  * Java:  Oracle JDK 1.6 a vyšší
   * Aplikační server: podporující specifikace Servlet 2.5 a JSP 2.1 nebo novější (popsaná ukázková instalace předpokládá použití Apache Tomcat 6)
   * Databáze: Postgres 8.4 nebo novější
-  * Úložiště: Fedora Commons 3.4, 3.5 nebo 3.6
+  * Úložiště: Fedora Commons 3.4, 3.5, 3.6, 3.7 nebo 3.8
   * SMTP server: libovolný
 
-Kramerius 4 nevyžaduje žádné specifické revize uvedených komponent, obecně je rozumné používat jejich pokud možno nejnovější aktualizace. Popis instalace a administrace těchto systémových komponent není součástí této dokumentace, předpokládáme, že administrátor aplikace Kramerius 4 ovládá instalaci a administraci výše uvedených komponent.
+Kramerius 5 nevyžaduje žádné specifické revize uvedených komponent, obecně je rozumné používat jejich pokud možno nejnovější aktualizace. Popis instalace a administrace těchto systémových komponent není součástí této dokumentace, předpokládáme, že administrátor aplikace Kramerius 5 ovládá instalaci a administraci výše uvedených komponent.
 
-Operační systém může být libovolný, na kterém je možno tyto komponenty provozovat, vlastní aplikace Kramerius 4 žádné speciální požadavky na systém nemá. Systém je vyvíjen a testován na běžných distribucích Linuxu. Hardware serveru musí být dimenzován na uvažované množství dat, doporučujeme minimálně dvojnásobnou velikost pevného disku, než je plánovaná velikost obrazových dat. Vzhledem k velké paměťové náročnosti práce s grafickými daty (náhledy stránek, zoomování) je třeba i při minimálním provozu aplikace alespoň 8GB RAM. 
+Operační systém může být libovolný, na kterém je možno tyto komponenty provozovat, vlastní aplikace Kramerius 5 žádné speciální požadavky na systém nemá. Systém je vyvíjen a testován na běžných distribucích Linuxu. Hardware serveru musí být dimenzován na uvažované množství dat, doporučujeme minimálně dvojnásobnou velikost pevného disku, než je plánovaná velikost obrazových dat. Vzhledem k velké paměťové náročnosti práce s grafickými daty (náhledy stránek, zoomování) je třeba i při minimálním provozu aplikace alespoň 8GB RAM. 
 
-K4 je vhodné nainstalovat pod samostatným uživatelským účtem, například kramerius4.
+K5 je vhodné nainstalovat pod samostatným uživatelským účtem, například kramerius.
 
 V produkčním prostředí je před J2EE server (Tomcat) vhodné předřadit webserver přístupný na portu 80, například Apache s nakonfigurovanými moduly mod_proxy a mod_proxy_ajp.
 
-Každou komponentu systému Kramerius (tedy repository Fedora, vlastní aplikaci K4, indexer SOLR, databázi PostgreSQL)  je možné nainstalovat na samostatný server.  
+Každou komponentu systému Kramerius (tedy repository Fedora, vlastní aplikaci Kramerius (search.war), indexer SOLR, databázi PostgreSQL)  je možné nainstalovat na samostatný server.  
 
 ###Distribuční soubory
 
-Distribuční soubory aplikace Kramerius 4 najdete v sekci Downloads. Aplikace je rozdělena do dvou archivních souborů (znaky x.x.x jsou samozřejmě nahrazeny konkrétním číslem verze):
+Distribuční soubory aplikace Kramerius najdete v sekci [Releases](https://github.com/ceskaexpedice/kramerius/releases/latest). Aplikace je rozdělena do několika archivních souborů (znaky x.x.x jsou samozřejmě nahrazeny konkrétním číslem verze):
 
-* `installation-x.x.x.zip` obsahuje podpůrné soubory potřebné při prvotní instalaci K4, jejich obsah se mezi jednotlivými aktualizacemi K4 nemění
-* `Kramerius-x.x.x.zip` obsahuje vlastní aplikaci K4, soubory z tohoto archivu je třeba instalovat jak při prvotní instalaci, tak při následných aktualizacích.
+* `Installation-x.x.x.zip` obsahuje podpůrné soubory potřebné při prvotní instalaci K4, jejich obsah se mezi jednotlivými aktualizacemi K4 nemění
+* `Core-x.x.x.tar.gz` obsahuje vlastní aplikaci Kramerius (search.war), soubory z tohoto archivu je třeba instalovat jak při prvotní instalaci, tak při následných aktualizacích.
+* `security-core-x.x.x.tar.gz` obsahuje knihovnu security-core.jar pro podporu single-signon, kterou je třeba instalovat do adresáře tomcat/libs jak při prvotní instalaci, tak při následných aktualizacích.
+* `Client-x.x.x.tar.gz` obsahuje alternativní samostatnou klientskou aplikaci (client.war), soubory z tohoto archivu je třeba instalovat jak při prvotní instalaci, tak při následných aktualizacích.
+* `Editors-x.x.x.zip` obsahuje aplikace editoru uživatelů a editoru pořadí částí dokumentů.
 
-_Poznámka: Distribuční soubory aktuální verze K4 jsou označeny jako `Featured`. K této verzi se vztahuje  i obsah dokumentace na wiki. Volbou `Search All Downloads` se dostanete k seznamu starších verzí K4, které jsou zároveň doplněny o archiv dokumentace v odpovídajícím souboru `Kramerius-doc-x.x.x.zip`._ 
+Pokud v konkrétním release některý z uvedených souborů chybí, znamená to, ž ev něm oproti předchozí verzi nedošlo k žádné změně a je možno ponechat soubory z předchozího release (například v release 5.3.3 je třeba použít editory ze souboru Editors-5.1.0.zip).
 
-V následujících odstavcích jsou uvedeny požadavky aplikace Kramerius 4 na specifickou konfiguraci systémových komponent, pokud možno i s odkazy na příklady konkrétních úprav příslušných konfiguračních souborů. Tyto příklady jsou uvedeny pouze pro ilustraci jedné z možných konfigurací a nenahrazují dokumentaci k jednotlivým systémovým komponentám. V případě distribuované instalace je třeba uvedené příklady konfiguračních URL (localhost) nahradit adresami příslušných serverů. 
+V následujících odstavcích jsou uvedeny požadavky aplikace Kramerius na specifickou konfiguraci systémových komponent, pokud možno i s odkazy na příklady konkrétních úprav příslušných konfiguračních souborů. Tyto příklady jsou uvedeny pouze pro ilustraci jedné z možných konfigurací a nenahrazují dokumentaci k jednotlivým systémovým komponentám. V případě distribuované instalace je třeba uvedené příklady konfiguračních URL (localhost) nahradit adresami příslušných serverů. 
 
 #Operační systém
 
@@ -68,11 +71,11 @@ Po instalaci fedory je třeba do souboru `$FEDORA_HOME/server/config/fedora.fcfg
 
 Ve stejné sekci `fedora.fcfg`, jako pro nastavení aliasů (resource index), je třeba změnit u parametru `datastore` hodnotu na `localPostgresMPTTriplestore`. V odpovídající sekci `localPostgresMPTTriplestore`, kde je definován datasource pro MPTTriplesotre, je třeba nastavit databázové heslo na heslo, které jste přiřadili uživateli `fedoraAdmin`. 
 
-_(Poznámka: Kramerius 4 podporuje implementaci Resource index Mulgara i MPTtripleStore. To, která implementace bude použita, je určeno konfigurační property `resource.index.service.class` v souboru `configuration.properties` - viz níže. Výchozí hodnota této property je nastavena na MPTtripleStore, protože implementace Mulgara není v současné podobě použitelná se službou OAI provider. )_
+_(Poznámka: Kramerius podporuje implementaci Resource index Mulgara i MPTtripleStore. To, která implementace bude použita, je určeno konfigurační property `resource.index.service.class` v souboru `configuration.properties` - viz níže. Výchozí hodnota této property je nastavena na MPTtripleStore, protože implementace Mulgara není v současné podobě použitelná se službou OAI provider. )_
 
 ##Nastavení přístupových práv
 
-Aplikace Kramerius 4 má vlastní systém řízení přístupových práv a nevyužívá systém XACML pravidel Fedora Commons. Pokud nepotřebujete k úložišti přistupovat odjinud, než z aplikace Kramerius 4, je tedy nejjednodušší úložiště vůbec nezveřejňovat a systém pravidel XACML nevyužívat. Deaktivace autorizačního systému je popsána v dokumentaci Fedora Commons, jednou z možností je v souboru fedora.fcfg v sekci `<module role="org.fcrepo.server.security.Authorization"` nastavit parametr `<param name="ENFORCE-MODE" value="permit-all-requests"/>`.
+Aplikace Kramerius má vlastní systém řízení přístupových práv a nevyužívá systém XACML pravidel Fedora Commons. Pokud nepotřebujete k úložišti přistupovat odjinud, než z aplikace Kramerius, je tedy nejjednodušší úložiště vůbec nezveřejňovat a systém pravidel XACML nevyužívat. Deaktivace autorizačního systému je popsána v dokumentaci Fedora Commons, jednou z možností je v souboru fedora.fcfg v sekci `<module role="org.fcrepo.server.security.Authorization"` nastavit parametr `<param name="ENFORCE-MODE" value="permit-all-requests"/>`.
 
 Jestliže z nějakého důvodu autorizační systém Fedora Commons potřebujete používat, je pravděpodobné, že narazíte na následující situace:
 
@@ -96,9 +99,9 @@ V adresáři  $FEDORA_HOME/solr/conf editovat soubor solrconfig.xml - položka `
 
 Nastavit systémovou property JDK `solr.solr.home` na cestu k adresáři s instalací solr (tedy obvykle $FEDORA_HOME/solr, pro Tomcat se nastavuje jako součást systémové proměnné `JAVA_OPTS`)
 
-#Instalace K4
+#Instalace K5
 
-Na aplikační server nainstalovat aplikace search.war, editor.war a rightseditor.war z distribučního souboru Kramerius-x.x.zip.
+Na aplikační server nainstalovat aplikaci search.war z distribučního souboru Core-x.x.x.tar.gz., editor.war a rightseditor.war z distribučního souboru Editors-x.x.zip a případně client.war z distribučního souboru Client-x.x.x.tar.gz.
 
 ##Konfigurace datasource
 
@@ -108,10 +111,10 @@ Do adresáře sdílených knihoven aplikačního serveru (v případě Tomcatu `
 
 ##Instalace sdílených knihoven
 
-Do adresáře sdílených knihoven  (v případě Tomcatu `$CATALINA_HOME/lib`) je třeba nainstalovat knihovnu `security-core.jar` z distribučního souboru Kramerius-x.x.zip.
+Do adresáře sdílených knihoven  (v případě Tomcatu `$CATALINA_HOME/lib`) je třeba nainstalovat knihovnu `security-core.jar` z distribučního souboru secutity-core-x.x.x.tar.gz.
 
 
-Pokud instalujete aplikaci K4 na stejnou instanci aplikačního serveru, na kterém je nainstalováno úložiště Fedora Commons, je třeba do adresáře sdílených knihoven aplikačního serveru překopírovat také následující knihovní soubory jar z aplikace fedora (v případě Tomcatu adresář `$CATALINA_HOME/webapps/fedora/WEB-INF/lib`):
+Pokud instalujete aplikaci Kramerius na stejnou instanci aplikačního serveru, na kterém je nainstalováno úložiště Fedora Commons, je třeba do adresáře sdílených knihoven aplikačního serveru překopírovat také následující knihovní soubory jar z aplikace fedora (v případě Tomcatu adresář `$CATALINA_HOME/webapps/fedora/WEB-INF/lib`):
 * `carol`
 * `commons-logging`  (pro Fedora Commons 3.4 a novější již není třeba)
 * `log4j` (pro Fedora Commons 3.4 a novější již není třeba)
@@ -122,13 +125,13 @@ V aplikačním serveru nastavte kódování URI na UTF-8  ([[příklad pro Tomca
 
 ##Autentizace a single sign-on
 
-Pro autentizaci a jednotné přihlášení uživatele pro všechny 3 webové aplikace systému Kramerius4 (tedy hlavní `search` a administrátorské `editor` a `rightseditor`), aktivujte single sign-on v konfiguraci aplikačního serveru. 
+Pro autentizaci a jednotné přihlášení uživatele pro všechny 3 webové aplikace systému Kramerius (tedy hlavní `search` a administrátorské `editor` a `rightseditor`), aktivujte single sign-on v konfiguraci aplikačního serveru. 
 
-Aplikace K4 využívá standardní autentizační mechanismus JAAS, (třída autentizačního modulu je `cz.incad.kramerius.security.jaas.K4LoginModule`, třída uživatelské role je  `cz.incad.kramerius.security.jaas.K4RolePrincipal` ).
+Aplikace Kramerius využívá standardní autentizační mechanismus JAAS, (třída autentizačního modulu je `cz.incad.kramerius.security.jaas.K4LoginModule`, třída uživatelské role je  `cz.incad.kramerius.security.jaas.K4RolePrincipal` ).
 
-Pokud Kramerius 4 provozujete na stejném serevru, jako úložiště Fedora, povolte autentizaci těchto modulů v konfiguraci  JAAS úložiště Fedora Commons ([[příklad pro Tomcat|PrikladKonfigurace#SingleSignOn]])
+Pokud Kramerius provozujete na stejném serevru, jako úložiště Fedora, povolte autentizaci těchto modulů v konfiguraci  JAAS úložiště Fedora Commons ([[příklad pro Tomcat|PrikladKonfigurace#SingleSignOn]])
 
-Pokud Kramerius4 provozujete na jiném serveru, než úložiště Fedora, nastavte výšeuvedené autentizační údaje podle dokumentace JAAS vašeho serveru. 
+Pokud Kramerius provozujete na jiném serveru, než úložiště Fedora, nastavte výšeuvedené autentizační údaje podle dokumentace JAAS vašeho serveru. 
 
 Po prvním spuštění aplikace se v databázi vytvoří databázové tabulky s předdefinovanými autorizačními pravidly a implicitnim administrátorským uživatelem.  Předdefinované jméno a heslo admin uživatele je: 
 
@@ -139,7 +142,7 @@ Po prvním spuštění aplikace se v databázi vytvoří databázové tabulky s 
 
 #Konfigurace
 
-Po prvním spuštění aplikačního serveru s nainstalovanou aplikací Kramerius 4 (pod systémovým uživatelem kramerius4) je v domovském adresáři uživatele kramerius4 vytvořen adresář `.kramerius4` a v něm prázdné soubory `configuration.properties`, `search.properties`,`client.properties`, `indexer.properties` a `migration.properties`. Konfigurační soubory K4 využívají rozšířené syntaxe properties podporované použitou knihovnou Apache commons-configuration.  Soubory jsou uspořádány ve dvoustupňové hierarchii: Základní sdílené properties jsou v souboru configuration.properties, jednotlivé plugin moduly externích procesů je pak rozšiřují ve svých konfiguračních souborech (např. migration.properties, indexer.properties). Konfigurační properties specifické pro GUI K4 jsou v souboru search.properties.
+Po prvním spuštění aplikačního serveru s nainstalovanou aplikací Kramerius (pod systémovým uživatelem kramerius4) je v domovském adresáři uživatele kramerius4 vytvořen adresář `.kramerius4` a v něm prázdné soubory `configuration.properties`, `search.properties`,`client.properties`, `indexer.properties` a `migration.properties`. Konfigurační soubory K4 využívají rozšířené syntaxe properties podporované použitou knihovnou Apache commons-configuration.  Soubory jsou uspořádány ve dvoustupňové hierarchii: Základní sdílené properties jsou v souboru configuration.properties, jednotlivé plugin moduly externích procesů je pak rozšiřují ve svých konfiguračních souborech (např. migration.properties, indexer.properties). Konfigurační properties specifické pro GUI K4 jsou v souboru search.properties.
 
 Defaultní hodnoty properties (viz níže) jsou definovány uvnitř aplikačního archivu search.war. Hodnoty je možno předefinovat jejich uvedením ve stejně pojmenovaném souboru umístěném v adresáři $USER_HOME/.kramerius4. Tyto konfigurační soubory (prázdné) jsou vytvořeny automaticky při prvním spuštění K4, resp. příslušného externího procesu.
 
@@ -160,15 +163,15 @@ Obsah defaultních hodnot jednotlivých konfiguračních souborů najdete zde:
 
 [[client.properties|https://github.com/ceskaexpedice/kramerius/blob/master/client/src/main/resources/res/configuration.properties]]
 
-Texty jednotlivých součástí GUI K4 jsou lokalizovány pomocí standardního mechanismu resource bundle jazyka Java (viz např. [[http://docs.oracle.com/javase/6/docs/api/java/util/ResourceBundle.html]]), výchozí obsah lokalizačního souboru `labels.properties` je k dispozici zde: [[labels_cs.properties pro K4|https://github.com/ceskaexpedice/kramerius/blob/master/search/src/java/labels_cs.properties]] 
+Texty jednotlivých součástí GUI Krameria jsou lokalizovány pomocí standardního mechanismu resource bundle jazyka Java (viz např. [[http://docs.oracle.com/javase/6/docs/api/java/util/ResourceBundle.html]]), výchozí obsah lokalizačního souboru `labels.properties` je k dispozici zde: [[labels_cs.properties pro K4|https://github.com/ceskaexpedice/kramerius/blob/master/search/src/java/labels_cs.properties]] 
 [[labels_cs.properties pro editor uživatelů|https://github.com/ceskaexpedice/kramerius/blob/master/rightseditor/src/labels_cs.properties]]
 
 Požadované změny je možno provádět přepsáním hodnoty příslušného klíče v souboru `~/.kramerius4/bundles/labels.properties`, resp. `~/.kramerius4/bundles/labels_cs.properties` .
 
-V případě rozsáhlejších, víceřádkových textů, systém K4 disponuje mechanismem zápisu textu do samostatného souboru. Soubory mohou být předefinovány v adresáři `~/.kramerius4/texts`.
+V případě rozsáhlejších, víceřádkových textů, systém Kramerius disponuje mechanismem zápisu textu do samostatného souboru. Soubory mohou být předefinovány v adresáři `~/.kramerius4/texts`.
 
   * `texts/first_page_nolines_xml`  - obsahuje text o nedostupnosti, který se objeví v dialogu při generování PDF i v samotném dokumentu. Implicitně zobrazovaný text je [[first_page_nolines_xml|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/texts/first_page_no_lines_xml]]
-  * `texts/help`  - Obsahuje text nápovědy.  Pokud není definovaný, zobrazí interní nápovědu K4.
+  * `texts/help`  - Obsahuje text nápovědy.  Pokud není definovaný, zobrazí interní nápovědu Krameria.
   * `texts/rightMsg`  - Obsahuje text o nedostupnosti dokumentu.  Pokud není definovaný, zobrazí krátký text z `labels.properties` určený klíčem `rightMsg`
   * `texts/intro`  - Obsahuje popisný text o digitální knihovně.  Implicitně zobrazovaný text [[intro|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/service/impl/res/default_intro]].
   * `texts/k5info`  - Obsahuje popisný zobrazovaný v klientské aplikaci.  Implicitně zobrazovaný text [[intro|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/pdf/impl/res/k5info]].
@@ -299,9 +302,9 @@ Upozornění: U verze 4.8 a protokolu deepZoom byla opravena chyba při dotazov�
 #Instalace klientské části
 (volitelné nastavení)
 
-Jedná se o samstatnou aplikaci. Instaluje se kopírováním souboru client.war na aplikační server (viz instalace K4)
+Jedná se o samstatnou aplikaci. Instaluje se kopírováním souboru client.war na aplikační server (viz instalace Krameria)
 
-Pro sputění je potřeba upravit soubor `client.properties`  proměnnou `api.point` na hodnotu `${k4.host}/api/v5.0`
+Pro spuštění je potřeba upravit soubor `client.properties`  proměnnou `api.point` na hodnotu `${k4.host}/api/v5.0`
 
 
 `api.point=${k4.host}/api/v5.0`
@@ -310,11 +313,11 @@ Pro sputění je potřeba upravit soubor `client.properties`  proměnnou `api.po
 
 (volitelné nastavení)
 
-Editor se instaluje jako samostatná webová aplikace nainstalováním souboru editor.war na aplikační server (viz instalace K4).
+Editor se instaluje jako samostatná webová aplikace nainstalováním souboru editor.war na aplikační server (viz instalace Krameria).
 
 Před spuštěním je potřeba mít nakonfigurován single-sign-on (viz Přístupová práva).
 
-Kramerius 4 umožňuje nahradit tento výchozí editor jiným editorem. To, který editor se spustí z kontextového menu v GUI K4, je určeno položkou editorUrl v souboru `~/.kramerius4/configuration.properties`:
+Kramerius umožňuje nahradit tento výchozí editor jiným editorem. To, který editor se spustí z kontextového menu v GUI Krameria, je určeno položkou editorUrl v souboru `~/.kramerius4/configuration.properties`:
 
 ```
 editorUrl=${_fedoraTomcatHost}/editor
@@ -336,7 +339,7 @@ k4.editor.user=krameriusAdmin
 k4.editor.pswd=*
 ```
 
-#Instalace OAI
+#Instalace OAI  (defaultní implementace fedora proai)
 
 (volitelné nastavení)
 
@@ -404,11 +407,15 @@ driver.fedora.md.format.ese.uri = http://www.europeana.eu/schemas/ese/
 driver.fedora.md.format.ese.dissType = info:fedora/*/service:ESEDef/get
 ```
 
-#Aktualizace na novou verzi K4
 
-Při aktualizaci existující instalace K4 stačí na aplikační server nainstalovat nové verze souborů `*.war` (a případně sdílené knihovny `securtiy-core.jar` ) z distribučního balíčku `Kramerius-x.x.x.zip`. Konfiguraci systému a ostatních komponent z balíčku `installation-x.x.x.zip` není obvykle třeba měnit (pokud u konkrétní verze není uvedeno jinak). Pokud je v distribučním balíčku soubor `schema.xml`, nakopírujte jej do adresáře $FEDORA_HOME/solr/conf. 
+#Instalace OAI (alternativní implementace oai4solr)
 
-Soubor kramerius-javadoc.jar obsahuje javadoc pro aktuální verzi K4, je určen pro referenční účely. 
+Standardní implementace OAI (fedora proai) má bohužel výkonnostní problémy při použití s většími úložišti (desítky milionů dokumentů). Jako alternativní implementace OAI je od verze K5.3.3 k dispozici implementace oai4solr, která pracuje přímo nad daty indexu SOLR. Intsalční soubory a popis instalece a konfigurace je k dipozici v modulu installation/oai (https://github.com/ceskaexpedice/kramerius/tree/master/installation/oai).
+
+
+#Aktualizace na novou verzi Krameria
+
+Při aktualizaci existující instalace Krameria stačí na aplikační server nainstalovat nové verze souborů `*.war` (a případně sdílené knihovny `securtiy-core.jar` ) z distribučního balíčku `Core-x.x.x.tar.gz` a `security-core-x.x.x.tar.gz`. Konfiguraci systému a ostatních komponent z balíčku `installation-x.x.x.zip` a `Editors-x.x.x.zip` není obvykle třeba měnit (pokud u konkrétní verze není uvedeno jinak). Pokud je v distribučním balíčku soubor `schema.xml`, nakopírujte jej do adresáře $FEDORA_HOME/solr/conf. 
 
 Postup instalace je závislý na konkrétním aplikačním serveru. Pro server Tomcat je vhodné postupovat takto:
    
