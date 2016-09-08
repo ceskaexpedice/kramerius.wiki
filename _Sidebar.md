@@ -2,11 +2,7 @@
 
 * [[Uživatelské rozhraní|UI]]
 
-* [[Ukázková konfigurace|VirtualBoxImage]]
-
 * [[Postup instalace a konfigurace, aktualizace|Instalace]]
-
-* [[K4 appliance|K4App]]
 
 * [[Administrace|MenuAdministrace]]
 
@@ -38,7 +34,7 @@
 
 * [[Zápisy z porad|http://www.incad.cz/kramerius4/]] 
 
-* [[Podpora systému Kramerius 4|Podpora]] 
+* [[Podpora systému Kramerius 5|Podpora]] 
 
 * [[Financování|Financovani]] 
 
