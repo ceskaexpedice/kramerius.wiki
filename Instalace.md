@@ -7,7 +7,7 @@ Před instalací aplikace Kramerius je třeba nainstalovat následující systé
   * Aplikační server: podporující specifikace Servlet 2.5 a JSP 2.1 nebo novější (popsaná ukázková instalace předpokládá použití Apache Tomcat 6)
   * Databáze: Postgres 8.4 nebo novější
   * Úložiště: Fedora Commons 3.4, 3.5, 3.6, 3.7 nebo 3.8
-  * SMTP server: libovolný
+  * SMTP server: libovolný
 
 Kramerius 5 nevyžaduje žádné specifické revize uvedených komponent, obecně je rozumné používat jejich pokud možno nejnovější aktualizace. Popis instalace a administrace těchto systémových komponent není součástí této dokumentace, předpokládáme, že administrátor aplikace Kramerius 5 ovládá instalaci a administraci výše uvedených komponent.
 
