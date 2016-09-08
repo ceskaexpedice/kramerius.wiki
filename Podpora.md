@@ -1,10 +1,10 @@
-#PODPORA SYSTÉMU K4
+#PODPORA SYSTÉMU K5
 
 Systém Kramerius je opensource řešení. 
 SW podporu poskytuje vývojový tým.
 Pro garantované termíny musí mít instituce uzavřenu samostatnou smlouvu o podpoře.
 
-##INSTALACE K4
+##INSTALACE K5
 Instalační postup a konfigurace systému jsou popsány na Wiki.
 Realizované instalace s informací kdo je provedl : [[Knihovny]]
 
@@ -12,7 +12,7 @@ Službu instalace lze také objednat na [[http://www.unidata.cz/system-kramerius
 
 Distribuovanou instalaci u společnosti Incad, která zajišťuje vývoj K4 [[http://www.incad.cz]]
 
-#SPRÁVA SYSTÉMU K4
+#SPRÁVA SYSTÉMU K5
 Správa a dohled instalovaného systému může být zajištěna na základě individuální dohody.[[http://www.incad.cz]]
 
 ##HLÁŠENÍ A OPRAVY CHYB
@@ -20,36 +20,13 @@ Hlášení o chybách a požadavky na novou funkcionalitu zadávejte pomocí for
 
 Prosíme o stručnost, věcnost a správné zařazení.
 
-###Typ
-* 	Defect – chyba software
-* 	Enhancement – požadavek na rozšíření
-* 	Task – úkol bez zásahu do kódu nebo dokumentace
-* 	Review – požadavek na revizi kódu
-* 	Other – ostatní
+###Label
+* 	bug – chyba software
+* 	enhancement – požadavek na rozšíření
+* 	question – úkol bez zásahu do kódu nebo dokumentace
+* 	K5Client – požadavek týkající se samostatného klienta K5
 
-###Priorita
-* 	Critical - pro požadavky vyžadující okamžitou reakci a vytvoření záplaty pro aktuální verzi 
-* 	Medium - pro požadavky vyžadující řešení v nejbližší plánované verzi 
-* 	Low - pro požadavky, které snesou odklad do případné pozdější verze 
-
-###Status
-####otevřený
-
-* 	New – výchozí stav po nahlášení
-* 	Accepted – problém reprodukován
-* 	Started – započata práce
-
-####uzavřený
-
-* 	Fixed – opraveno, změna kódu
-* 	Verified
-* 	Invalid – není platným hlášením
-* 	Duplicate – již existuje
-* 	Wontfix – rozhodnuto, že se nebude opravovat
-* 	Onhold – odloženo 
-* 	Done - dokončeno
-
-Pole Status nastavte na New, pole Owner nevyplňujte.
+Položky Milestone a Assignees nevyplňujte
 
 ##VÝVOJOVÉ PRÁCE
 Úkoly pro dané období domlouvá realizační tým.
