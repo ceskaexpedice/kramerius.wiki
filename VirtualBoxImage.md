@@ -1,4 +1,5 @@
 #Ukázková instalace K4 (image pro VirtualBox)
+##Obsah této stránky již není aktuální
 
 
 Na adrese [https://www.dropbox.com/s/05gw6e2c4hybjn4/K4.8.4-ubuntu-12.04-server-i386.vdi.zip] je k dispozici soubor virtuálního stroje ve formátu Virtual Box s předkonfigurovanou ukázkovou instalací Kramerius 4 včetně IIP Image Serveru.
