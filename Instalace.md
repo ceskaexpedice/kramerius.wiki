@@ -21,7 +21,13 @@ Každou komponentu systému Kramerius (tedy repository Fedora, vlastní aplikaci
 
 ###Distribuční soubory
 
-Distribuční soubory aplikace Kramerius najdete v sekci [Releases](https://github.com/ceskaexpedice/kramerius/releases/latest). Aplikace je rozdělena do několika archivních souborů (znaky x.x.x jsou samozřejmě nahrazeny konkrétním číslem verze):
+Distribuční soubory aplikace Kramerius najdete v sekci [Releases](https://github.com/ceskaexpedice/kramerius/releases/latest)  
+
+#### Pro verzi 5.3.4 a novější
+Jsou všechny soubory zabaleny do jednoho archivního souboru kramerius-x.x.x.zip (znaky x.x.x jsou samozřejmě nahrazeny konkrétním číslem verze). 
+
+#### Pro verzi 5.3.3 a novější
+Všechny soubory rozděleny do několika archivních souborů:
 
 * `Installation-x.x.x.zip` obsahuje podpůrné soubory potřebné při prvotní instalaci K4, jejich obsah se mezi jednotlivými aktualizacemi K4 nemění
 * `Core-x.x.x.tar.gz` obsahuje vlastní aplikaci Kramerius (search.war), soubory z tohoto archivu je třeba instalovat jak při prvotní instalaci, tak při následných aktualizacích.
