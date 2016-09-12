@@ -101,7 +101,8 @@ Nastavit systémovou property JDK `solr.solr.home` na cestu k adresáři s insta
 
 #Instalace K5
 
-Na aplikační server nainstalovat aplikaci search.war z distribučního souboru Core-x.x.x.tar.gz., editor.war a rightseditor.war z distribučního souboru Editors-x.x.zip a případně client.war z distribučního souboru Client-x.x.x.tar.gz.
+Na aplikační server nainstalovat aplikaci search.war, client.war, editor.war a rightseditor.war z distribučních balíčků. U verze `5.3.4` jsou balíčky v souboru `kramerius-5.3.4`, u starších verzí jsou souby v balíčcích  Core-x.x.x.tar.gz,Client-x.x.x.tar.gz a souboru Editors-x.x.zip. 
+
 
 ##Konfigurace datasource
 
@@ -111,7 +112,7 @@ Do adresáře sdílených knihoven aplikačního serveru (v případě Tomcatu `
 
 ##Instalace sdílených knihoven
 
-Do adresáře sdílených knihoven  (v případě Tomcatu `$CATALINA_HOME/lib`) je třeba nainstalovat knihovnu `security-core.jar` z distribučního souboru secutity-core-x.x.x.tar.gz.
+Do adresáře sdílených knihoven  (v případě Tomcatu `$CATALINA_HOME/lib`) je třeba nainstalovat knihovnu `security-core.jar` z distribučního souboru kramerius-5.3.4.zip u verze 5.3.4 resp secutity-core-x.x.x.tar.gz u verzí předchozích.
 
 
 Pokud instalujete aplikaci Kramerius na stejnou instanci aplikačního serveru, na kterém je nainstalováno úložiště Fedora Commons, je třeba do adresáře sdílených knihoven aplikačního serveru překopírovat také následující knihovní soubory jar z aplikace fedora (v případě Tomcatu adresář `$CATALINA_HOME/webapps/fedora/WEB-INF/lib`):
