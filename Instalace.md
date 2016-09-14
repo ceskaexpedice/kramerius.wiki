@@ -29,7 +29,7 @@ Jsou všechny soubory zabaleny do jednoho archivního souboru kramerius-x.x.x.zi
 #### Pro verzi 5.3.3 a starší
 Všechny soubory rozděleny do několika archivních souborů:
 
-* `Installation-x.x.x.zip` obsahuje podpůrné soubory potřebné při prvotní instalaci K4, jejich obsah se mezi jednotlivými aktualizacemi K4 nemění
+* `Installation-x.x.x.zip` obsahuje podpůrné soubory potřebné při prvotní instalaci K5, jejich obsah se mezi jednotlivými aktualizacemi K5 nemění
 * `Core-x.x.x.tar.gz` obsahuje vlastní aplikaci Kramerius (search.war), soubory z tohoto archivu je třeba instalovat jak při prvotní instalaci, tak při následných aktualizacích.
 * `security-core-x.x.x.tar.gz` obsahuje knihovnu security-core.jar pro podporu single-signon, kterou je třeba instalovat do adresáře tomcat/libs jak při prvotní instalaci, tak při následných aktualizacích.
 * `Client-x.x.x.tar.gz` obsahuje alternativní samostatnou klientskou aplikaci (client.war), soubory z tohoto archivu je třeba instalovat jak při prvotní instalaci, tak při následných aktualizacích.
@@ -149,9 +149,9 @@ Po prvním spuštění aplikace se v databázi vytvoří databázové tabulky s 
 
 #Konfigurace
 
-Po prvním spuštění aplikačního serveru s nainstalovanou aplikací Kramerius (pod systémovým uživatelem kramerius4) je v domovském adresáři uživatele kramerius4 vytvořen adresář `.kramerius4` a v něm prázdné soubory `configuration.properties`, `search.properties`,`client.properties`, `indexer.properties` a `migration.properties`. Konfigurační soubory K4 využívají rozšířené syntaxe properties podporované použitou knihovnou Apache commons-configuration.  Soubory jsou uspořádány ve dvoustupňové hierarchii: Základní sdílené properties jsou v souboru configuration.properties, jednotlivé plugin moduly externích procesů je pak rozšiřují ve svých konfiguračních souborech (např. migration.properties, indexer.properties). Konfigurační properties specifické pro GUI K4 jsou v souboru search.properties.
+Po prvním spuštění aplikačního serveru s nainstalovanou aplikací Kramerius (pod systémovým uživatelem kramerius4) je v domovském adresáři uživatele kramerius4 vytvořen adresář `.kramerius4` a v něm prázdné soubory `configuration.properties`, `search.properties`,`client.properties`, `indexer.properties` a `migration.properties`. Konfigurační soubory K5 využívají rozšířené syntaxe properties podporované použitou knihovnou Apache commons-configuration.  Soubory jsou uspořádány ve dvoustupňové hierarchii: Základní sdílené properties jsou v souboru configuration.properties, jednotlivé plugin moduly externích procesů je pak rozšiřují ve svých konfiguračních souborech (např. migration.properties, indexer.properties). Konfigurační properties specifické pro GUI K5 jsou v souboru search.properties.
 
-Defaultní hodnoty properties (viz níže) jsou definovány uvnitř aplikačního archivu search.war. Hodnoty je možno předefinovat jejich uvedením ve stejně pojmenovaném souboru umístěném v adresáři $USER_HOME/.kramerius4. Tyto konfigurační soubory (prázdné) jsou vytvořeny automaticky při prvním spuštění K4, resp. příslušného externího procesu.
+Defaultní hodnoty properties (viz níže) jsou definovány uvnitř aplikačního archivu search.war. Hodnoty je možno předefinovat jejich uvedením ve stejně pojmenovaném souboru umístěném v adresáři $USER_HOME/.kramerius4. Tyto konfigurační soubory (prázdné) jsou vytvořeny automaticky při prvním spuštění K5, resp. příslušného externího procesu.
 
 Obsah defaultních hodnot jednotlivých konfiguračních souborů najdete zde:
 
@@ -170,7 +170,7 @@ Obsah defaultních hodnot jednotlivých konfiguračních souborů najdete zde:
 
 [[client.properties|https://github.com/ceskaexpedice/kramerius/blob/master/client/src/main/resources/res/configuration.properties]]
 
-Texty jednotlivých součástí GUI Krameria jsou lokalizovány pomocí standardního mechanismu resource bundle jazyka Java (viz např. [[http://docs.oracle.com/javase/6/docs/api/java/util/ResourceBundle.html]]), výchozí obsah lokalizačního souboru `labels.properties` je k dispozici zde: [[labels_cs.properties pro K4|https://github.com/ceskaexpedice/kramerius/blob/master/search/src/java/labels_cs.properties]] 
+Texty jednotlivých součástí GUI Krameria jsou lokalizovány pomocí standardního mechanismu resource bundle jazyka Java (viz např. [[http://docs.oracle.com/javase/6/docs/api/java/util/ResourceBundle.html]]), výchozí obsah lokalizačního souboru `labels.properties` je k dispozici zde: [[labels_cs.properties pro K5|https://github.com/ceskaexpedice/kramerius/blob/master/search/src/java/labels_cs.properties]] 
 [[labels_cs.properties pro editor uživatelů|https://github.com/ceskaexpedice/kramerius/blob/master/rightseditor/src/labels_cs.properties]]
 
 Požadované změny je možno provádět přepsáním hodnoty příslušného klíče v souboru `~/.kramerius4/bundles/labels.properties`, resp. `~/.kramerius4/bundles/labels_cs.properties` .
@@ -270,7 +270,7 @@ Pokud chcete svoje téma nastavit jako výchozí,  v souboru search/inc/html_hea
 
 (volitelné nastavení)
 
-Kromě standardního zobrazení obrázků v jejich nativním formátu má aplikace Kramerius4 možnost prezentovat je pomocí integrované prohlížečky Seadragon (http://www.zoom.it). Prohlížečka Seadragon je aktivována pro konkrétní zobrazovaný digitální objekt (například stránku monografie), pokud jeho FOXML definice obsahuje v datastreamu RELS-EXT RDF literál `<kramerius4:tiles-url>`.  Je možno využít dvě alternativy: 
+Kromě standardního zobrazení obrázků v jejich nativním formátu má aplikace Kramerius 5 možnost prezentovat je pomocí integrované prohlížečky Seadragon (http://www.zoom.it). Prohlížečka Seadragon je aktivována pro konkrétní zobrazovaný digitální objekt (například stránku monografie), pokud jeho FOXML definice obsahuje v datastreamu RELS-EXT RDF literál `<kramerius4:tiles-url>`.  Je možno využít dvě alternativy: 
 
 ##Využít produkt IIP server (http://help.oldmapsonline.org/jpeg2000)
 
@@ -299,7 +299,7 @@ Příklad:
 <kramerius4:tiles-url>kramerius4://deepZoomCache</kramerius4:tiles-url>
 ```
 
-Pozn.: Je samozřejmě nejdříve nutné cache naplnit a to akcí "Generování Deep Zoom Cache..." v administrátorském menu aplikace Kramerius4.  
+Pozn.: Je samozřejmě nejdříve nutné cache naplnit a to akcí "Generování Deep Zoom Cache..." v administrátorském menu aplikace Kramerius 5.  
 
 Od verze 4.7 je možno volitelně používat buď prohlížečku Seadragon (protokol deepZoom) nebo OpenLayers (protokol zoomify). Výchozí nastavení (OpenLayers) je možno změnit nastavením  property `zoom.viewer=deepzoom` v souboru `search.properties` 
 
