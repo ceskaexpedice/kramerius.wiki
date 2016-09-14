@@ -28,7 +28,7 @@ Kromě hlavního modulu aplikace [[search|http://code.google.com/p/kramerius/sou
     * [[processes|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/#kramerius%2Fprocesses]] - API pro správu administrátorských procesů  ([[RemoteAPI]] - Popis remote API k procesům, [[Processes]] - Popis implemtenace procesů)  
     * [[security|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/#kramerius%2Fsecurity]] - API pro správu přístupových práv ([[Prava]] - Popis práv, [[PravaStreams]] - Rozšíření práv o podporu streamů)
     * [[service|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/#kramerius%2Fservice]] - ostatní sdílené služby
-    * [[virtualcollections|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/#kramerius%2Fvirtualcollections]] - podpora virtuálních sbírek
+    * [[virtualcollections|https://github.com/ceskaexpedice/kramerius/tree/master/common/src/main/java/cz/incad/kramerius/virtualcollections]] - podpora virtuálních sbírek
 * fedora-api - mapování SOAP API-M fedora commons
 * security-core - společné služby správy uživatelů a rolí			
 
