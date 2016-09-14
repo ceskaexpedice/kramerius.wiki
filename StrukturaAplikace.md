@@ -21,13 +21,13 @@ Kromě hlavního modulu aplikace [[search|http://code.google.com/p/kramerius/sou
 * common - služby sdílené jednotlivými moduly
     * [[FedoraAccess|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/FedoraAccess.java]] - přístup ke službám REST API fedora commons
     * [[SolrAccess|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/SolrAccess.java]] - přístup ke službám indexu SOLR
-    * [[database|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/#kramerius%2Fdatabase]] - správa verzí databáze K4
-    * [[imaging|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/#kramerius%2Fimaging]] - podpora práce s obrazovými daty. Využívá standardní knihovnu Java ImageIO. Kodeky pro další psecifické formáty je možno najít např. zde: [https://github.com/geosolutions-it/imageio-ext]
-    * [[pdf|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/#kramerius%2Fpdf]] - online generování PDF
-    * [[printing|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/#kramerius%2Fprinting]] - tisková fronta na serveru
-    * [[processes|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/#kramerius%2Fprocesses]] - API pro správu administrátorských procesů  ([[RemoteAPI]] - Popis remote API k procesům, [[Processes]] - Popis implemtenace procesů)  
-    * [[security|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/#kramerius%2Fsecurity]] - API pro správu přístupových práv ([[Prava]] - Popis práv, [[PravaStreams]] - Rozšíření práv o podporu streamů)
-    * [[service|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/#kramerius%2Fservice]] - ostatní sdílené služby
+    * [[database|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/database]] - správa verzí databáze K4
+    * [[imaging|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/imaging]] - podpora práce s obrazovými daty. Využívá standardní knihovnu Java ImageIO. Kodeky pro další psecifické formáty je možno najít např. zde: [https://github.com/geosolutions-it/imageio-ext]
+    * [[pdf|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/pdf]] - online generování PDF
+    * [[printing|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/printing]] - tisková fronta na serveru
+    * [[processes|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/processes]] - API pro správu administrátorských procesů  ([[RemoteAPI]] - Popis remote API k procesům, [[Processes]] - Popis implemtenace procesů)  
+    * [[security|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/security]] - API pro správu přístupových práv ([[Prava]] - Popis práv, [[PravaStreams]] - Rozšíření práv o podporu streamů)
+    * [[service|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/service]] - ostatní sdílené služby
     * [[virtualcollections|https://github.com/ceskaexpedice/kramerius/tree/master/common/src/main/java/cz/incad/kramerius/virtualcollections]] - podpora virtuálních sbírek
 * fedora-api - mapování SOAP API-M fedora commons
 * security-core - společné služby správy uživatelů a rolí			
