@@ -1,6 +1,6 @@
 #Úvod
 
-Aplikaci kramerius je možné integrovat s autentizačním systémem Shibboleth. Integrace je postavena na standardních komponentách dodávaných konzorciem 
+Aplikaci Kramerius je možné integrovat s autentizačním systémem Shibboleth. Integrace je postavena na standardních komponentách dodávaných konzorciem 
 [[Internet2|http://internet2.edu/]]. 
 
 #Předpoklady
@@ -91,7 +91,7 @@ Opakované volání funkce přepíše původní hodnotu.
 
 ####Přiřazení role (příkaz role)
 
-Umožňuje přiřadit roli uživateli. Pokud se přiřazuje role, která není aplikací k5 definována, aplikace vypíše chybovou hláškou ale vykonávání pravidla pokračuje dál.  
+Umožňuje přiřadit roli uživateli. Pokud se přiřazuje role, která není aplikací K5 definována, aplikace vypíše chybovou hláškou ale vykonávání pravidla pokračuje dál.  
 
 ####Funkce principal
 
