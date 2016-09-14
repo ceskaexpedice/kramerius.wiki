@@ -2,15 +2,15 @@
 
 [[_TOC_]]
 
-Digitální objekty systému Kramerius 4 jsou uloženy v úložišti Fedora Commons ve formátu FOXML 1.1. Popis tohoto formátu je zde: [[https://wiki.duraspace.org/display/FCR30/Introduction+to+FOXML]].
+Digitální objekty systému Kramerius 5 jsou uloženy v úložišti Fedora Commons ve formátu FOXML 1.1. Popis tohoto formátu je zde: [[https://wiki.duraspace.org/display/FCR30/Introduction+to+FOXML]].
 
-Kramerius 4 používá zobecněný datový model vycházející z návrhu společnosti Qbizm vytvořeném v rámci proof of concept převodu dat ze struktury Kramerius 3 do úložiště Fedora (dále POC). Dokumentace tohoto původního návrhu je k dispozici zde: [[http://digit.lib.cas.cz/index.php?cat=fedora]].
+Kramerius 5 používá zobecněný datový model vycházející z návrhu společnosti Qbizm vytvořeném v rámci proof of concept převodu dat ze struktury Kramerius 3 do úložiště Fedora (dále POC). Dokumentace tohoto původního návrhu je k dispozici zde: [[http://digit.lib.cas.cz/index.php?cat=fedora]].
 
-Příklad jednoduché monografie ve formátu FOXML pro Kramerius 4 je v sekci Downloads, soubor PrikladFOXML.zip.
+Příklad jednoduché monografie ve formátu FOXML pro Kramerius 5 je v sekci Downloads, soubor PrikladFOXML.zip.
 
 
 #Identifikátor digitálních objektů
-Každý digitální objekt systému Kramerius 4 má jednoznačný identifikátor UUID, generovaný stejným algoritmem, který byl použit v systému Kramerius 3 (tedy UUID version 1, viz [[http://tools.ietf.org/html/rfc4122 RFC4122]]), doplněný prefixem uuid:, například uuid:0eaa6730-9068-11dd-97de-000d606f5dc6
+Každý digitální objekt systému Kramerius 5 má jednoznačný identifikátor UUID, generovaný stejným algoritmem, který byl použit v systému Kramerius 4 (tedy UUID version 1, viz [[http://tools.ietf.org/html/rfc4122 RFC4122]]), doplněný prefixem uuid:, například uuid:0eaa6730-9068-11dd-97de-000d606f5dc6
  
 
 #Datové streamy
@@ -70,7 +70,7 @@ Datová struktura, vycházející z formátu dat Kramerius 3, předpokládá ná
 
 Definiční soubory těchto modelů jsou součástí  [[POC|http://digit.lib.cas.cz/index.php?cat=fedora]], aktuální verze jsou součástí balíčku installation v sekci downloads, případně v SVN.
 
-Modely monograph a periodical jsou přiřazeny digitálním objektům, které tvoří kořen stromové struktury jednotlivých dokumentů. Při případném rozšiřování datové struktury Kramerius4 o nové typy objektů je třeba pro každý nový typ definovat odpovídající content model a nový kořenový model přidat do seznamu kořenových modelů, definovaných konfiguračním parametrem fedora.topLevelModels (viz [[Instalace]])
+Modely monograph a periodical jsou přiřazeny digitálním objektům, které tvoří kořen stromové struktury jednotlivých dokumentů. Při případném rozšiřování datové struktury Kramerius 5 o nové typy objektů je třeba pro každý nový typ definovat odpovídající content model a nový kořenový model přidat do seznamu kořenových modelů, definovaných konfiguračním parametrem fedora.topLevelModels (viz [[Instalace]])
 
 
 ##RDF vazby
@@ -92,7 +92,7 @@ itemId | xmlns:oai="http://www.openarchives.org/OAI/2.0/" | literal | identifik�
 
 
 ##Rozšiřování modelu o nové typy dokumentů
-Digitální objekty v systému Kramerius 4 tvoří obecnou stromovou strukturu s vazbami definovanými  pomocí RDF vazeb, které jsou potomky vazeb fedora:hasPart a fedora:isPartOf. 
+Digitální objekty v systému Kramerius 5 tvoří obecnou stromovou strukturu s vazbami definovanými  pomocí RDF vazeb, které jsou potomky vazeb fedora:hasPart a fedora:isPartOf. 
 
 Systém lze libovolně rozšiřovat o nové typy objektů přidáním příslušného objektu cmodel s povinnými datovými streamy DC, BIBLIO_MODS a RELS_EXT.  
 
