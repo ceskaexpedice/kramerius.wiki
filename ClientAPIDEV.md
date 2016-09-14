@@ -4,11 +4,11 @@
 Popis klientského API. 
 
 ##Cíl
-Cílem je vytvořit ucelené API, pomocí kterého je možno vytvářet nové alternativní klienty pro systém K4. API by mělo pokrývat veškerou funkcionalitu klientské části, případně část část administrace. 
+Cílem je vytvořit ucelené API, pomocí kterého je možno vytvářet nové alternativní klienty pro systém K5. API by mělo pokrývat veškerou funkcionalitu klientské části, případně část část administrace. 
 
 Implementačně se vychází z [RemoteAPI] a to je obohacováno o nové zdroje nesoucí informace o zobrazovaných titulech. Standardním formátem je JSON, při získávání xml metadat (mods, dc) pak xml. 
 
-První implementace samostatneho klienta pracujici nad timto api se predpoklada pro system CDK. (cdk-test.lib.cas.cz) 
+První implementace samostatneho klienta pracujici nad timto api se predpoklada pro system CDK. (http://cdk.lib.cas.cz/client/) 
 
 
 #Části
