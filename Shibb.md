@@ -16,7 +16,7 @@ Důležité odkazy:
 #Nastavení aplikace
 
 Správně nastavený service provider propaguje přihlášeného uživatele (identitu a atributy získáné z IdP) přímo do servlet kontaineru 
-tomcat, aplikace K4 umí tyto atributy svázat (pomocí mapovacího souboru) s rolí resp. rolemi.  
+tomcat, aplikace K5 umí tyto atributy svázat (pomocí mapovacího souboru) s rolí resp. rolemi.  
 
 
 
@@ -91,7 +91,7 @@ Opakované volání funkce přepíše původní hodnotu.
 
 ####Přiřazení role (příkaz role)
 
-Umožňuje přiřadit roli uživateli. Pokud se přiřazuje role, která není aplikací k4 definována, aplikace vypíše chybovou hláškou ale vykonávání pravidla pokračuje dál.  
+Umožňuje přiřadit roli uživateli. Pokud se přiřazuje role, která není aplikací k5 definována, aplikace vypíše chybovou hláškou ale vykonávání pravidla pokračuje dál.  
 
 ####Funkce principal
 
