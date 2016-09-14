@@ -10,10 +10,10 @@ Realizované instalace s informací kdo je provedl : [[Knihovny]]
 
 Službu instalace lze také objednat na [[http://www.unidata.cz/system-kramerius]] nebo domluvit s některou s institucí, které mají se systémem praktické zkušenosti.
 
-Distribuovanou instalaci u společnosti Incad, která zajišťuje vývoj K4 [[http://www.incad.cz]]
+Distribuovanou instalaci u společnosti Incad, která zajišťuje vývoj K5 [[http://www.incad.cz]].
 
 #SPRÁVA SYSTÉMU K5
-Správa a dohled instalovaného systému může být zajištěna na základě individuální dohody.[[http://www.incad.cz]]
+Správa a dohled instalovaného systému může být zajištěna na základě individuální dohody [[http://www.incad.cz]].
 
 ##HLÁŠENÍ A OPRAVY CHYB
 Hlášení o chybách a požadavky na novou funkcionalitu zadávejte pomocí formuláře New Issue v sekci Issues. 
@@ -32,5 +32,5 @@ Položky Milestone a Assignees nevyplňujte
 Úkoly pro dané období domlouvá realizační tým.
 V případě specifického požadavku, lze podmínky vývoje dohodnout individuálně. 
 
-Přejímání kódu třetí strany, podléhá schválení zařazení funkcinality realizační skupinou a revizi kódu programátory. 
-[[http://www.incad.cz]]
+Přejímání kódu třetí strany, podléhá schválení zařazení funkcinality realizační skupinou a revizi kódu programátory 
+[[http://www.incad.cz]].
