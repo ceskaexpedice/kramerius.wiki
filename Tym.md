@@ -1,6 +1,6 @@
 #Vývojový tým
 
-Vývojový tým tvoří zaměstnanci Knihovny AV ČR, Národní knihovny ČR a Moravské zemské knihovny v Brně. Technologickým partnerem je na základě výběrového řízení firma INCAD, s.r.o.
+Vývojový tým tvoří zaměstnanci Knihovny AV ČR, Národní knihovny ČR, Moravské zemské knihovny v Brně, Národní lékařské knihovny a Národní technické knihovny. Technologickým partnerem je na základě výběrového řízení firma INCAD, s.r.o.
 
 Garantem současného vývoje je Knihovna Akademie věd ČR zastoupená ředitelem Ing. Martinem Lhotákem.
 
