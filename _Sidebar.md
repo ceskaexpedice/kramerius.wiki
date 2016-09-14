@@ -14,7 +14,7 @@
 
 * [[Práva nad datastreamy|PravaStreams]]
 
-* [[Shibboleth|Shibb]]
+* [[Shibboleth|Shibboleth]]
 
 * [[VuFind|VuFind]]
 
