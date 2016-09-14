@@ -32,7 +32,7 @@
 
 * [[Plánovaný rozvoj|PlanovanyRozvoj]]
 
-* [[Zápisy z porad|http://www.incad.cz/kramerius4/]] 
+* [[Zápisy z porad|https://drive.google.com/open?id=0B3h-WdvT09AdRklmdDhpYkQxSnM]] 
 
 * [[Podpora systému Kramerius 5|Podpora]] 
 
