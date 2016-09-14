@@ -26,7 +26,7 @@ Další rozšíření oproti POC je standardní datový stream POLICY, který ob
 
 Pokud pro digitální objekt existuje donátor, jehož logo má být zobrazeno spolu s titulem,  je uveden jako vazba v RELS-EXT na speciální FO-XML objekt, který obsahuje logo donátora v binárním datovém streamu LOGO.  Tento způsob umožňuje informace automaticky indexovat v RI a navíc je možno snáze přidávat nové donátory. Příklad FOXML objektu donátora (Norské fondy) je v balíčku installation v sekci downloads, soubor donator_norway.xml.
 
-V budoucích verzích K4 bude podporováno vyznačování vyšších logických částí (např. článků) na jejich podřízených stránkách, založené na informacích v datastreamech ALTO příslušných  stránek. FOXML objekt nadřízené části (článku) v tom případě bude obsahovat datastream "STRUCT_MAP" (MIME type text/xml, kódování UTF-8) s následujícím obsahem:
+V budoucích verzích Krameria bude podporováno vyznačování vyšších logických částí (např. článků) na jejich podřízených stránkách, založené na informacích v datastreamech ALTO příslušných  stránek. FOXML objekt nadřízené části (článku) v tom případě bude obsahovat datastream "STRUCT_MAP" (MIME type text/xml, kódování UTF-8) s následujícím obsahem:
 
 ```
 <?xml version=\"1.0\" encoding=\"UTF-8\"?>
@@ -45,15 +45,15 @@ Dokumenty v původním formátu DTD Kramerius 3 mají hierarchickou stromovou st
 
 ##Pořadí objektů v hierarchii
 
-Pořadí objektů zobrazovaných v hierarchické stromové struktuře K4 je určeno výhradně pořadím RDF vazeb uvedených v datastreamu RELS-EXT. 
+Pořadí objektů zobrazovaných v hierarchické stromové struktuře Krameria je určeno výhradně pořadím RDF vazeb uvedených v datastreamu RELS-EXT. 
 
 Při konverzi dat do FOXML z formátů K3 nebo METS NDK je zachováno pořadí součástí uvedené v rámci původního konvertovaného dokumentu.
 
-Pokud je titul do K4 importován po jednotlivých částech (například samostatné ročníky periodika), importní proces K4 automaticky přidá RDF vazby na nově importované součásti na konec datastreamu RELS-EXT  v již existujícím nadřazeném FOXML objektu. K tomuto spojení vazeb dojde tehdy, pokud existující i nově přidávaný nadřazený FOXML objekt mají stejný PID.
+Pokud je titul do Krameria importován po jednotlivých částech (například samostatné ročníky periodika), importní proces Krameria automaticky přidá RDF vazby na nově importované součásti na konec datastreamu RELS-EXT  v již existujícím nadřazeném FOXML objektu. K tomuto spojení vazeb dojde tehdy, pokud existující i nově přidávaný nadřazený FOXML objekt mají stejný PID.
 
 Pokud je při postupném importu samostatných částí titulu nastavena konfigurační property `ingest.sortRelations=true`, dojde po importu nové části k automatickému setřídění vazeb RELS-EXT. Kriterium třídění je závislé na content modelu tříděných objektů a je určeno pomocí XPath z datastreamu BIBLIO-MODS v tříděných objektech. Hodnota Xpath pro jednotlivé content modely je definována v konfigurační property `sort.xpaths`
 
-Pořadí vazeb je možno setřídit stejným algoritmem jako při importu příkazem Třídit z kontextového administrátorského menu. Správnost tohoto automatického třídění je závislá na správném obsahu dat v datstreamu BIBLIO-MODS ve tříděných objektech. Pokud objekty nejsou automaticky setříděny požadovaným způsobem (například kvůli nesprávnému číslování stran), je pořadí vazeb v datstreamu RELS-EXT možné editovat ručně pomocí editoru, který je součástí instalace K4 ( [[popis zde|MenuAdministrace]])
+Pořadí vazeb je možno setřídit stejným algoritmem jako při importu příkazem Třídit z kontextového administrátorského menu. Správnost tohoto automatického třídění je závislá na správném obsahu dat v datstreamu BIBLIO-MODS ve tříděných objektech. Pokud objekty nejsou automaticky setříděny požadovaným způsobem (například kvůli nesprávnému číslování stran), je pořadí vazeb v datstreamu RELS-EXT možné editovat ručně pomocí editoru, který je součástí instalace Krameria ([[popis zde|MenuAdministrace]])
 
  
 ##Content modely
@@ -78,13 +78,13 @@ Modely monograph a periodical jsou přiřazeny digitálním objektům, které tv
  *název vazby* | *namespace* | *RDF:resource* | *poznámka* 
  --------------|-------------|----------------|-----------
 hasModel | xmlns:fedora-model="info:fedora/fedora-system:def/model#" | content model | standardní vazba Fedory přiřazující content model
-hasUnit | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" |  monographunit | vazba K4 přiřazující část monografie
-hasPage | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | page | vazba K4 přiřazující stránku
-hasVolume | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | periodicalvolume | vazba K4 přiřazující ročník
-hasItem | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | periodicalitem | vazba K4 přiřazující číslo
-hasIntCompPart | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | internalpart | vazba K4 přiřazující samostatnou část
-isOnPage | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | page | vazba K4 přiřazující stránky k samostatné části
-hasDonator | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | donator | vazba K4 na speciální FOXML objekt s logem případného donátora
+hasUnit | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" |  monographunit | vazba Krameria přiřazující část monografie
+hasPage | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | page | vazba Krameria přiřazující stránku
+hasVolume | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | periodicalvolume | vazba Krameria přiřazující ročník
+hasItem | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | periodicalitem | vazba Krameria přiřazující číslo
+hasIntCompPart | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | internalpart | vazba Krameria přiřazující samostatnou část
+isOnPage | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | page | vazba Krameria přiřazující stránky k samostatné části
+hasDonator | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | donator | vazba Krameria na speciální FOXML objekt s logem případného donátora
 contract | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | literal | identifikátor čísla zakázky
 handle | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | literal | persistentní URL (identifikátor typu handle)
 policy | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | literal | hodnota "public" nebo "private"
@@ -108,7 +108,7 @@ Cílem této vazby je speciální FOXML objekt ( v tomto případě má PID `don
 
 Soubor s logem Norských fondů je součástí standardní distribuce K4, najdete jej v souboru `installation-x.x.x.zip` v adresáři fedora.
 
-Chcete-li tedy v K4 zobrazovat ikonu jiných sponzorů, musíte jen  vytvořit podle vzoru `donator:norway` vlastní FOXML soubor s logem sponzora, jeho PID nastavit  například na `donator:mujSponzor` , nainstalovat jej do úložiště Fedora a v titulech, u kterých se má toto logo zobrazovat, doplnit RDF vazbu `<kramerius:hasDonator rdf:resource="info:fedora/donator:mujSponzor"/>`
+Chcete-li tedy v Krameriovi zobrazovat ikonu jiných sponzorů, musíte jen  vytvořit podle vzoru `donator:norway` vlastní FOXML soubor s logem sponzora, jeho PID nastavit  například na `donator:mujSponzor` , nainstalovat jej do úložiště Fedora a v titulech, u kterých se má toto logo zobrazovat, doplnit RDF vazbu `<kramerius:hasDonator rdf:resource="info:fedora/donator:mujSponzor"/>`
 
 _Poznámka - import z K3:_ 
 
@@ -438,10 +438,10 @@ IMG_FULL, IMG_THUMB, IMG_FULL_ADM, TEXT_OCR, TEXT_OCR_ADM
 
 Od roku 2012 budou v platnosti nové standardy datových formátů pro digitalizaci, vyvíjené v NK. K dispozici jsou na této adrese: http://ndk.cz/digitalizace/nove-standardy-digitalizace-od-roku-2011/anl-zadani-verze-1.0
 
-#Mapování struktury formátu NDK do K4 
+#Mapování struktury formátu NDK do K5 
 
 
-*název DIV v NDK* | *model v K4* | *rodičovská vazba v K4* 
+*název DIV v NDK* | *model v K5* | *rodičovská vazba v K5* 
  --------------|-------------|--------------
 PERIODICAL_TITLE | periodical | -
 PERIODICAL_VOLUME | periodicalvolume | hasVolume
@@ -454,4 +454,4 @@ CHAPTER | internalpart | hasIntCompPart
 
 #Optimalizace relací
 
-V rámci dalšího vývoje K4 vznikl dokument [[Optimalizace relací v Kramerius 4|OptimalizaceRelaci]]  
+V rámci dalšího vývoje K4 vznikl dokument [[Optimalizace relací v Kramerius 5|OptimalizaceRelaci]]  
