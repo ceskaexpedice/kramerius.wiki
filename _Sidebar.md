@@ -28,6 +28,8 @@
 
 * [[Zátěžové testy|fedora]]
 
+* [[Optimalizace relací|OptimalizaceRelaci]]
+
 * [[Přehled změn|Changelog]]
 
 * [[Plánovaný rozvoj|PlanovanyRozvoj]]
