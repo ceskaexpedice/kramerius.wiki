@@ -1,4 +1,4 @@
-#Přehled servletů v K4
+#Přehled servletů v K5
 [[_TOC_]]
 
 #Veřejné služby
@@ -46,7 +46,7 @@ Použití:
 
 `i18n?action=(text | bundle)&name=<name_of_bundle|name_of_text>&format=(xml|json) [&lang=<lang>&country=<country>]`
 
-Pozn.: Parametry `lang=<language>&country=<country>` mohou měnit locale, které se použije pro podání textu či resourcebundle. Musí být uvedené oba parametry. Pokud nejsou, použije se locale svázaný s requestem a session v K4 (viz dokument O lokalizaci v K4).  
+Pozn.: Parametry `lang=<language>&country=<country>` mohou měnit locale, které se použije pro podání textu či resourcebundle. Musí být uvedené oba parametry. Pokud nejsou, použije se locale svázaný s requestem a session v K5 (viz dokument O lokalizaci v K4).  
 
 Příklad: 
 
