@@ -1,5 +1,9 @@
 #Publikováno o projektu 
 
+*4/2014 A. Brožek - Systém Kramerius v českých a slovenských knihovnách na konci roku 2013
+
+http://ctenar.svkkl.cz/clanky/2014-roc-66/4-2014/system-kramerius-v-ceskych-a-slovenskych-knihovnach-na-konci-roku-2013-125-1681.htm
+
 *31.12.2012  [http://JoinUp.eu]  
 
 Gijs Hillenius - Open source helps Czech libraries protect and show historic documents*
@@ -22,3 +26,4 @@ Převzato 12/2012 pro : http://www.linuxexpres.cz/business/ceska-digitalni-kniho
 *31.12.2012  opensource.knihovna.cz*
 
 http://opensource.knihovna.cz/index.php/aplikace?pid=89&sid=102:Kramerius
+
