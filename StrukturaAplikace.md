@@ -2,6 +2,8 @@
 
 #Úvod
 
+Administrátorské rozhraní Krameria verze 5 je shodné s rozhraním Kramerius verze 4.
+
 Kramerius 4 je standardní webová aplikace v jazyce Java odpovídající specifikacím Servlet API 2.4 a Java Server Pages 1.1. Aplikace je definována v hlavním modulu [[search|http://code.google.com/p/kramerius/source/browse/#svn%2Ftrunk%2Fsearch]].
 
 *Způsob dokumentace projektu*
@@ -25,8 +27,8 @@ Kromě hlavního modulu aplikace [[search|http://code.google.com/p/kramerius/sou
     * [[imaging|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/imaging]] - podpora práce s obrazovými daty. Využívá standardní knihovnu Java ImageIO. Kodeky pro další psecifické formáty je možno najít např. zde: [https://github.com/geosolutions-it/imageio-ext]
     * [[pdf|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/pdf]] - online generování PDF
     * [[printing|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/printing]] - tisková fronta na serveru
-    * [[processes|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/processes]] - API pro správu administrátorských procesů  ([[RemoteAPI]] - Popis remote API k procesům, [[Processes]] - Popis implemtenace procesů)  
-    * [[security|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/security]] - API pro správu přístupových práv ([[Prava]] - Popis práv, [[PravaStreams]] - Rozšíření práv o podporu streamů)
+    * [[processes|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/processes]] - API pro správu administrátorských procesů ([[popis remote API k procesům|RemoteAPI]], [[popis implemtenace procesů|Processes]])  
+    * [[security|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/security]] - API pro správu přístupových práv ([[popis práv|Prava]], [[rozšíření práv o podporu streamů|PravaStreams]])
     * [[service|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/service]] - ostatní sdílené služby
     * [[virtualcollections|https://github.com/ceskaexpedice/kramerius/tree/master/common/src/main/java/cz/incad/kramerius/virtualcollections]] - podpora virtuálních sbírek
 * fedora-api - mapování SOAP API-M fedora commons
@@ -57,7 +59,7 @@ Podpůrné moduly procesů import a import-mets:
 
 #Build
 
-Kramerius4 využívá standardní buildovací systém [[Maven|http://maven.apache.org]]. Základní deskriptor [[POM|https://github.com/ceskaexpedice/kramerius/blob/master/pom.xml]] aplikace je v kořenovém adresáři projektu, slouží zároveň jako multi-module POM i parent POM pro jednotlivé moduly systému.
+Kramerius využívá standardní buildovací systém [[Maven|http://maven.apache.org]]. Základní deskriptor [[https://github.com/ceskaexpedice/kramerius-googlecode-backup/blob/master/import/pom.xml]] aplikace je v kořenovém adresáři projektu, slouží zároveň jako multi-module POM i parent POM pro jednotlivé moduly systému.
 
 Distribuční archiv search.war lze vytvořit příkazem `mvn install` v kořenovém adresáři projektu. Potřebné knihovny závislostí jsou automaticky staženy z centrálního úložiště systému Maven.
 
