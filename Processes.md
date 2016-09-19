@@ -1,14 +1,14 @@
 #Procesy
 [[_TOC_]]
 
-Článek popisuje možnosti definice procesů v systému K4.
+Článek popisuje možnosti definice procesů v systému Kramerius.
 
-Procesy v systému K4 jsou definovány dvojí, jednodušší bez uživatelského vstupu a složitější, s možností definice spouštěných parametrů přes 
+Procesy v systému Kramerius jsou definovány dvojí, jednodušší bez uživatelského vstupu a složitější, s možností definice spouštěných parametrů přes 
 webové rozhraní.
  
 
 ##Procesy bez uživatelského vstupu
-Základní procesy v K4 jsou jednoduché java programy se standardní metodou main. Vytvoření takového procesu spočívá ve vytvoření třídy a zavedení 
+Základní procesy v Krameriovi jsou jednoduché java programy se standardní metodou main. Vytvoření takového procesu spočívá ve vytvoření třídy a zavedení 
 příslušného elementu do souboru lp.xml. 
 ```
 package org.someorg;
@@ -32,7 +32,7 @@ public class TestSimpleProcess {
 </processes>
 ```
 
-Takto definovaný proces je možno rovnou spustit přes [[RemoteAPI]] nebo pomocí staršího přístupu, přes lr servlet [[MenuAdministrace#Manipulace-s-procesy]]. 
+Takto definovaný proces je možno rovnou spustit přes [[RemoteAPI]] nebo pomocí staršího přístupu, přes lr servlet [[MenuAdministrace#manipulace-s-procesy]]. 
 
 ##Procesy s uživatelským vstupem
 Tato možnost byla přidána až v souvislosti s Issue 114 a je přítomna od verze 4.6. Spouštěná metoda je zde určena anotací 
@@ -80,7 +80,7 @@ vypadá
 </processes>
 ```
 Server při dotazu na vstupní formulář instanciuje třídu `TestSimpleProcess2InputTemplate` a zavolá na ni metodu `renderInput`, která má na startosti 
-generování vstupního formuláře. Uživateli se formulář objeví v samostatném dialogu.  Příklad takového dialogu je vidět zde [[Replikace#Gui]].
+generování vstupního formuláře. Uživateli se formulář objeví v samostatném dialogu.  Příklad takového dialogu je vidět [[zde|Replikace#gui]].
 
 ##Implicitní šablona
 Pro procesy je definována třída `DefaultTemplate` z balíčku  `cz.incad.kramerius.processes.def`. Ta umí vygenerovat formulář pro všechny anotované paramtery
@@ -89,7 +89,7 @@ anotací  `@ParamName`.
 ##Výstup, šablona ProcessOutputTemplate
 Pokud je záhodno aby proces zobrazil výsledek jiným způsobem než standardně (tedy ve formě logu), je možno definovat výstupní šablonu. Ta je určena implementací
 rozhraní `ProcessOutputTemplate` z balíčku `cz.incad.kramerius.processes.def`. Výstupních šablon může být u procesu víc, zobrazení nabídky výstupních šablon a 
-a samotnou výstupní šablonu jsou vidět zde  [[Replikace#Gui]]
+a samotnou výstupní šablonu jsou vidět [[zde|Replikace#gui]]
 
 
 ##Komunikační protokol
@@ -110,7 +110,7 @@ procesu hodnotu null. Při posílání parametrů je nutno pro znaky  `';'|'\'|'
 
 ##Definování vlastní vstupní a výstupní šablony
 Vlastní implementace šablon, ať už vstupní nebo výstupní, spočívá hlavně na implementaci metod `renderInput` resp. `renderOutput`. Parameterem metod je výstupní proud 
-servletu java.io.Writer, který slouží pro standardní html výstup. Při generování je možno využít nějakého šablonovacího nástroje (freemarker, stringtemplate). V K4 je 
+servletu java.io.Writer, který slouží pro standardní html výstup. Při generování je možno využít nějakého šablonovacího nástroje (freemarker, stringtemplate). V Krameriovi je 
 standardně přítomen StringTemplate ve verzi 3.2.1.  
 
 Při definici vlastní vstupní šablony je nutno myslet na to, že je zodopovědná za předání parametrů od uživatele a tedy i vlastní naplánování procesu. 
