@@ -4,6 +4,10 @@
 
 http://ctenar.svkkl.cz/clanky/2014-roc-66/4-2014/system-kramerius-v-ceskych-a-slovenskych-knihovnach-na-konci-roku-2013-125-1681.htm
 
+*4/2013 Národní knihovna digitálně zpřístupní 5,7 milionů novinových stran
+
+http://www.itbiz.cz/zpravicky/narodni-knihovna-digitalne-zpristupni-5-7-milionu-novinovych-stran
+
 *31.12.2012  [http://JoinUp.eu]  
 
 Gijs Hillenius - Open source helps Czech libraries protect and show historic documents*
@@ -12,10 +16,9 @@ Gijs Hillenius - Open source helps Czech libraries protect and show historic doc
 
 *30.12.2012  [http://JoinUp.eu]  
 
-Robert Krátký - Czech Digital Library and the Kramerius Open Source System*
+Pavel Kocourek - Kramerius*
 
-
-[http://joinup.ec.europa.eu/software/studies/czech-digital-library-and-kramerius-open-source-system]
+[https://joinup.ec.europa.eu/software/k4/description]
 
 *3/2012  OPEN SOURCE & praxe [http://osspraxe.cz/]
 
