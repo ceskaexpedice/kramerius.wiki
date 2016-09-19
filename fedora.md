@@ -2,7 +2,7 @@
 
 ##Problematika uložení velkého počtu záznamů
 
-Úložiště Fedora (http://fedora-commons.org/), které bylo zadavatelem vývoje zvoleno pro systém Kramerius4, je dostačující pro současná nasazení systému. 
+Úložiště Fedora (http://fedora-commons.org/), které bylo zadavatelem vývoje zvoleno pro systém Kramerius 5, je dostačující pro současná nasazení systému. 
 Na internetu jsou dostupné informace o testech výkonu při uložení 14 milionů digitálních objektů a 750 milionů vazeb. Rychlost plnění dat se pohybovala kolem 10doc/s a výkon úložiště se při testech nesnižoval. (http://fedora.fiz-karlsruhe.de/docs/Wiki.jsp?page=Main).
 
 Souborové systémy jsou schopny uložit dostatečný počet souborů a neměly by být omezujícím faktorem pro úložiště. Např. EXT4 je schopen uložit 4 miliardy souborů (http://cs.wikipedia.org/wiki/Ext4)
@@ -38,7 +38,7 @@ Z výše uvedených výsledků testů vyplývá, že výkonnost úložiště Fed
   * Souborový systém pro úložiště Fedora (defaultní implementace Akubra) musí mít nastaven počet inodes větší, než je plánovaný počet objektů, které mají být v úložišti uchovány.
   * Adresářová struktura úložiště Akubra by měla být nastavena na více úrovní, než defaultní 1 (viz dokumentace Fedory)
   * Výchozí implementace resouce indexu Mulgara je pro uložení více než 100 000 objektů nepoužitelná.
-  * Alternativní implementace resource indexu MPTstore je funkční, ale podporuje pouze omezenou podmnožinu dotazovacího jazyka iTQL, neumožňuje například složené dotazy, které jsou použity v jedné ze záložek adminstrátorského rozhraní pro indexaci dokumentů K4.
+  * Alternativní implementace resource indexu MPTstore je funkční, ale podporuje pouze omezenou podmnožinu dotazovacího jazyka iTQL, neumožňuje například složené dotazy, které jsou použity v jedné ze záložek adminstrátorského rozhraní pro indexaci dokumentů K5.
   * Index MPT store je při daném objemu dat vysoce náročný na optimalizaci použité databáze PostreSQL (500M uložených RDF tripletů zabírá cca 1.3TB diskového prostoru), pro dosažení potřebné výkonnosti indexu je třeba průběžná údržba databáze kvalifikovaným administrátorem (aktualizace indexů, statistik, čištění nepoužívaných segmentů atd.).
   * Z testování možnosti implementace resource indexu pomocí Virtuoso Open-Source Edition vyplývá, že by to přineslo a i do budoucna mohlo přinášet větší komplikace a složitost, nicméně ukázalo se, že je to možné a dobré řešení v případech, kdyby bylo potřeba používat implementaci resource indexu, která by na tom byla ohledně dotazů lépe, než je tomu u standardních implementací resource indexu pomocí Mulgara nebo MPT store PostgreSQL.
   * Pro index SOLR by bylo vhodné vyhradit minimálně dvojnásobek použité diskové kapacity (pro test 60M záznamů zabírá index 411GB), aby bylo možné průběžně provádět optimalizaci indexu
