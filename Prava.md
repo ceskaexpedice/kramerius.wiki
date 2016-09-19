@@ -29,20 +29,20 @@ Dále popíšu jednotlivé aktéry vazby.
 Akce zde reprezentuje formálně zapsanou opraci, kterou uživatel provadí. Krameriem definované akce jsou následující: 
 
 - *read* - Akce čti definuje operaci číst data (obrázky). _Pokud má uživatel práva tuto akci provádět, objeví se mu  velký náhled, vygeneruje PDF nebo zobrazí deepZoom prohlížečka._
-- *import* - [[Import dat|MenuAdministrace#Import-dat]]  
-- *reindex* - [[Indexace|MenuAdministrace#Indexace-dokumentů]].
-- *convert* - [[Manuální import dokumentů ve formátu DTD Krameria 3|MenuAdministrace#Manuální-import-dokumentů-ve-formátu-DTD-Krameria-3]]
+- *import* - [[Import dat|MenuAdministrace#import-dat]]  
+- *reindex* - [[Indexace|MenuAdministrace#indexace-dokumentů]].
+- *convert* - [[Manuální import dokumentů ve formátu DTD Krameria 3|MenuAdministrace#manuální-import-dokumentů-ve-formátu-DTD-Krameria-3]]
 - *replicationrights* 
-- *enumerator* - [[Určení titulů pro replikaci|MenuAdministrace#Určení-titulů-pro-replikaci]]
-- *replikator_periodicals* - [[Import dat|MenuAdministrace#Import-dat]]
-- *replikator_monographs* - [[Import dat|MenuAdministrace#Import-dat]]
+- *enumerator* - [[Určení titulů pro replikaci|MenuAdministrace#určení-titulů-pro-replikaci]]
+- *replikator_periodicals* - [[Import dat|MenuAdministrace#import-dat]]
+- *replikator_monographs* - [[Import dat|MenuAdministrace#import-dat]]
 - *delete* - Akce definuje opraci mazání dat z repository nebo indexu. _Uživatel může  pomocí příslušné nabídky v kontextovém menu objekt smazat._
 - *export* - Akce definuje spuštění statického exportu. _Uživatel může provádět statický export do PDF._
 - *setprivate, setpublic* - Akce definuje opraci změna příznaku veřejnosti nebo neveřejnosti dokumentu.  _Uživatel může přes kontextové menu měnit příznak._ 
 - *administrate* - Akce definuje opraci administraci práv k danému objektu. _Uživatel může měnit práva k danému objektu. Pokud je chráněný objekt celé repository objeví se příslušná položka v administrátorském menu v opačném případě se objeví položka pouze v menu kontextovém._ 
 - *editor*  - Akce spouštět metadata editor. _Uživatel může spouštět metadata editor._
 - *usersadmin*  - Akce spouštět editor uživatelů  v superadmin módu (viz dále). _Uživatel může přes administrátorské menu spouštět editor uživatelů._ 
-- *userssubadmin* - Akce spouštět editor v subadmin modu (viz dale).  _Uživatel může přes administrátorské menu spouštět editor uživatelů._
+- *userssubadmin* - Akce spouštět editor v subadmin modu (viz dále).  _Uživatel může přes administrátorské menu spouštět editor uživatelů._
 - *manage_lr_process* - Akce spravovat dlouhotrvajíci procesy.  _Uživatel může přes administrátorské menu spravovat dlouhotrvající procesy._
 - *export_k4_replications* - Akce replikace objektů z K4
 - *import_k4_replications* - Akce import objektů objektů do  K4
