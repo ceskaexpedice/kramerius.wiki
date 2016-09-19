@@ -23,7 +23,7 @@ Ten obsahuje následující:
 
 #Správa uživatelů
 
-Uživatelé se nyní mohou autentizovat vůči databázi nebo pomocí shibbolethu. Pro nastavení shibbolethích uživatelů klikněte [Shibb zde] 
+Uživatelé se nyní mohou autentizovat vůči databázi nebo pomocí shibbolethu. Pro nastavení uživatelů shibbolethu klikněte [[zde|Shibboleth]].
 
 Pro interní účty je vyvinuta samostatná aplikace.
 
