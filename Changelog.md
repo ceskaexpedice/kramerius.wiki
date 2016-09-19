@@ -70,49 +70,49 @@ Distribuční soubory jsou nyní rozděleny do 4 balíčků:
 
 Vyřešené problémy v hlavní aplikaci:
   * [#49](../issues/49)  Editor uživatelů - vytvoření uživatele bez vyplnění jména
-  * #50  Vytvořená role v Editoru rolí nelze přiřadit uživateli v Editoru uživatelů
-  * #48  Editor uživatelů - uživatelé se stejným loginem
-  * #51  Přiřazení role při vytvoření uživatele
-  * #83  Mapování modelů pro NDK
-  * #221 API - audio datastreams secured
-  * #47  Rights editor - mazani uzivatele
-  * #212 Možnost vypnout kolapsování / zobrazení úrovní
-  * #213 Změna formátu chybové hlášky
-  * #204 Apostrof v URL
-  * #203 Doplnit podporu Fedora 3.8
-  * #202 Chybějící údaje ve výsledcích vyhledávání uvnitř titulu
-  * #58  Rozhozená stránka s výsledky vyhledávání u přihlášeného uživatele
-  * #187 Odesílatel v e-mailu
-  * #142 Rest api for android - policy filter a mimetype
-  * #135 Filtrování procesů dle loginů
-  * #134 API - obohacený feed
-  * #133 Import METS balíčku bez přípony jp2
+  * [#50](../issues/50)  Vytvořená role v Editoru rolí nelze přiřadit uživateli v Editoru uživatelů
+  * [#48](../issues/48)  Editor uživatelů - uživatelé se stejným loginem
+  * [#51](../issues/51)  Přiřazení role při vytvoření uživatele
+  * [#83](../issues/83)  Mapování modelů pro NDK
+  * [#221](../issues/221)  API - audio datastreams secured
+  * [#47](../issues/47)  Rights editor - mazani uzivatele
+  * [#212](../issues/212)  Možnost vypnout kolapsování / zobrazení úrovní
+  * [#213](../issues/213)  Změna formátu chybové hlášky
+  * [#204](../issues/204)  Apostrof v URL 
+  * [#203](../issues/203)  Doplnit podporu Fedora 3.8
+  * [#202](../issues/202)  Chybějící údaje ve výsledcích vyhledávání uvnitř titulu
+  * [#58](../issues/58)  Rozhozená stránka s výsledky vyhledávání u přihlášeného uživatele
+  * [#187](../issues/187)  Odesílatel v e-mailu
+  * [#142](../issues/142)  Rest api for android - policy filter a mimetype
+  * [#135](../issues/135)  Filtrování procesů dle loginů
+  * [#134](../issues/134)  API - obohacený feed
+  * [#133](../issues/133)  Import METS balíčku bez přípony jp2
 
 #5.0.1 ([c38d30d](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.0.1))
 
-  * #128 Nesprávná výška elementu prohlížeče OpenLayers
-  * #121 Nefunguje přecházení mezi stránkami vyhledanými uvnitř titulu
-  * #124 V pásu ikon zobrazovat čísla stránek jako tooltip
-  * #125 Duplikovat zaškrtávací políčka ve stromu dokumentu a pásu ikon
-  * #127 Konvertor METS->K5 - automatické promazávání adresáře "convert-converted/"
+  * [#128](../issues/128)  Nesprávná výška elementu prohlížeče OpenLayers
+  * [#121](../issues/121)  Nefunguje přecházení mezi stránkami vyhledanými uvnitř titulu
+  * [#124](../issues/124)  V pásu ikon zobrazovat čísla stránek jako tooltip
+  * [#125](../issues/125)  Duplikovat zaškrtávací políčka ve stromu dokumentu a pásu ikon
+  * [#127](../issues/127)  Konvertor METS->K5 - automatické promazávání adresáře "convert-converted/"
 
 #5.0.0 ([039fbaa](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.0.0))
 
   * doplněno REST API pro klientskou část  
-  * #87 zobrazení textu s hledaným výrazem
-  * #89 přetékjaící text ve výsledcích vyhledávání
-  * #102 import METS NDK - názvy souborů info a mets
-  * #107 spouštění indexace pro velkou dávku 
-  * #112 procesy - BATCH_STARTED & KILLED
-  * #113 indexace dokumentů s cyklickými referencemi
-  * #103, #43, #115  zdvojování náhledů z imageserveru
-  * #105 problém ve funkci změna viditelnosti
-  * #104 chyba u datastreamů s referencemi file:// 
-  * #101 podpora Tomcat 8
-  * #100 chyba v procesu pro mazání procesů
-  * #95 zmenšování obrázku při přepnutí záložek
-  * #93 problémy se zobrazením dokumentu s chybným streamem ALTO
-  * #90 chyby v labels.properties
+  * [#87](../issues/87)  zobrazení textu s hledaným výrazem
+  * [#89](../issues/89)  přetékjaící text ve výsledcích vyhledávání
+  * [#102](../issues/102)  import METS NDK - názvy souborů info a mets
+  * [#107](./issues/107)  spouštění indexace pro velkou dávku
+  * [#112](../issues/112)  procesy - BATCH_STARTED & KILLED
+  * [#113](../issues/113)  indexace dokumentů s cyklickými referencemi
+  * [#103](../issues/103), [#43](../issues/43), [#115](../issues/115)  zdvojování náhledů z imageserveru
+  * [#105](../issues/105)  problém ve funkci změna viditelnosti
+  * [#104](../issues/104)  chyba u datastreamů s referencemi file:// 
+  * [#101](../issues/101)  podpora Tomcat 8
+  * [#100](../issues/100)  chyba v procesu pro mazání procesů
+  * [#95](../issues/95)  zmenšování obrázku při přepnutí záložek
+  * [#93](../issues/93)  problémy se zobrazením dokumentu s chybným streamem ALTO
+  * [#90](../issues/90)  chyby v labels.properties
 
 
 [Přehled změn ve vezi Kramerius 4](ChangelogK4)
