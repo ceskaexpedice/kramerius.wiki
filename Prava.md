@@ -55,7 +55,7 @@ Akce zde reprezentuje formálně zapsanou opraci, kterou uživatel provadí. Kra
 
 #Uživatelské role
 
-Každý přihlášený uživatel figuruje v jedné nebo více rolích. Vazby uživatele a role jsou definovány buď v editoru uživatelů (TODO:odkaz) a nebo mapujícím [[souborem|Shibboleth#nastavení-aplikace]]. V případě uživatelů autentizujicích pomocí protokolu shibboleth.
+Každý přihlášený uživatel figuruje v jedné nebo více rolích. Vazby uživatele a role jsou definovány buď v [[editoru uživatelů|PravaUsers]] a nebo mapujícím [[souborem|Shibboleth#nastavení-aplikace]]. V případě uživatelů autentizujicích pomocí protokolu shibboleth.
 
 Standardně K4 definuje následující role:
 
