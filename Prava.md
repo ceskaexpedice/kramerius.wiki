@@ -3,7 +3,7 @@
 
 #Úvod
 
-Práva systému Kramerius 4  jsou na rozdíl od bibliografických dat ukládána v servisní 
+Práva systému Kramerius 5  jsou na rozdíl od bibliografických dat ukládána v servisní 
 databázi postgres, ve stejném tabulkovém prostoru jako například tabulky pro správu 
 procesů. Datový model zobrazený formou UML diagramu tříd vypadá následovně:
 
@@ -55,7 +55,7 @@ Akce zde reprezentuje formálně zapsanou opraci, kterou uživatel provadí. Kra
 
 #Uživatelské role
 
-Každý přihlášený uživatel figuruje v jedné nebo více rolích. Vazby uživatele a role jsou definovány buď v editoru uživatelů (TODO:odkaz) a nebo mapujícím [[souborem|Shibb#Nastavení-aplikace]]. V případě uživatelů autentizujicích pomocí protokolu shibboleth.
+Každý přihlášený uživatel figuruje v jedné nebo více rolích. Vazby uživatele a role jsou definovány buď v editoru uživatelů (TODO:odkaz) a nebo mapujícím [[souborem|Shibboleth#nastavení-aplikace]]. V případě uživatelů autentizujicích pomocí protokolu shibboleth.
 
 Standardně K4 definuje následující role:
 
@@ -183,7 +183,7 @@ Pravidlo zkoumá stream BIBLIO_MODS hledá datum v následujícíh elementech:
 </mods:part>
 ```
 
-Očekávaný formát datumu může dle specifikace( http://www.ndk.cz/digitalizace/nove-standardy-digitalizace-od-roku-2011) být:
+Očekávaný formát datumu může dle specifikace (http://www.ndk.cz/standardy-digitalizace) být:
 ```
  RRRR                  specifikuje konkretní rok
  RRRR - RRRR           specifikuje rozsah let
