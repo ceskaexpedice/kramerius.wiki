@@ -12,7 +12,7 @@
   * [#363](../issues/363) - Tooltip u tlačítek. 
   * [#338](../issues/338) - Indexer - checkIntegrity a PDF dokumenty. 
   * [#316](../issues/316) - Proces změna viditelnosti. 
-  * [#293](../issues/393) - Souhlas s cookie.
+  * [#393](../issues/393) - Souhlas s cookie.
 
 #5.3.2 ([9efe698](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.2))
 Řešené issues:
