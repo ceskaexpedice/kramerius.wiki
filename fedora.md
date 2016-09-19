@@ -1,4 +1,4 @@
-#Úložiště fedora
+#Zátěžové testy úložiště Fedora
 
 ##Problematika uložení velkého počtu záznamů
 
