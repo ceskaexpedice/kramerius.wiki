@@ -1,9 +1,9 @@
-#Replikace K4
+#Replikace v Krameriovi
 
 [[_TOC_]]
 
 Od verze 4.6 je možno replikovat data mezi jednotlivými instancemi 
-K4 pomocí funkce replikace.   
+Krameria pomocí funkce replikace.   
 
 #Popis procesu
 Proces umožňuje na základě znalosti persistentní adresy ( K4 handle ) a replikačního účtu replikovat data ze vzdáleného repositáře do repositáře cílového.
