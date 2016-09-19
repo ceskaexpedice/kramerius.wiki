@@ -57,4 +57,4 @@ Po spuštění položky kontextového menu se objeví dialog pro výběr streamu
 ![Výběr streamu](rights/prava-streamy-dialog.png)
 
 
-Po výběru streamu se dostaneme do [[dialogu|PravaGUI#Administrace-objektu-pomocí-kontextového-menu]]  přiřazování, odebírání a editace práv s tím, že všechny operace se vztahují k vybranému streamu.
+Po výběru streamu se dostaneme do [[dialogu|PravaGUI#administrace-objektu-pomocí-kontextového-menu]]  přiřazování, odebírání a editace práv s tím, že všechny operace se vztahují k vybranému streamu.
