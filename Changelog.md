@@ -3,16 +3,16 @@
 #5.3.3 - 1Q16 ([9e9b779](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.3))
 Řešené issues:
 
-  * [#403](../issues/403) Změna hesla - Nyní je požadováno původní heslo.
-  * [#406](../issues/406) Znemožnění tisku u chráněných dokumentů. 
-  * [#405](../issues/405) Shibboleth autentizace pro API, klientskou aplikaci i administrátorskou aplikaci. 
-  * [#400](../issues/400)  [#369](../issues/369) Oprava prohlížení PDF dokumentů. 
-  * [#389](../issues/389) Přidání do oblíbených. 
-  * [#388](../issues/388) Přihlašovací dialog a reakce na klávesu enter. 
-  * [#363](../issues/363) Tooltip u tlačítek. 
-  * [#338](../issues/338) Indexer - checkIntegrity a PDF dokumenty. 
-  * [#316](../issues/316) Proces změna viditelnosti. 
-  * [#293](../issues/393) Souhlas s cookie.
+  * [#403](../issues/403) - Změna hesla - Nyní je požadováno původní heslo.
+  * [#406](../issues/406) - Znemožnění tisku u chráněných dokumentů. 
+  * [#405](../issues/405) - Shibboleth autentizace pro API, klientskou aplikaci i administrátorskou aplikaci. 
+  * [#400](../issues/400) [#369](../issues/369) - Oprava prohlížení PDF dokumentů. 
+  * [#389](../issues/389) - Přidání do oblíbených. 
+  * [#388](../issues/388) - Přihlašovací dialog a reakce na klávesu enter. 
+  * [#363](../issues/363) - Tooltip u tlačítek. 
+  * [#338](../issues/338) - Indexer - checkIntegrity a PDF dokumenty. 
+  * [#316](../issues/316) - Proces změna viditelnosti. 
+  * [#293](../issues/393) - Souhlas s cookie.
 
 #5.3.2 ([9efe698](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.2))
 Řešené issues:
@@ -69,7 +69,7 @@ Distribuční soubory jsou nyní rozděleny do 4 balíčků:
   * Editors - Aktualizované verze editorů uživatelských účtů a pořadí částí dokumentů
 
 Vyřešené problémy v hlavní aplikaci:
-  * #49  Editor uživatelů - vytvoření uživatele bez vyplnění jména
+  * [#49](../issues/49)  Editor uživatelů - vytvoření uživatele bez vyplnění jména
   * #50  Vytvořená role v Editoru rolí nelze přiřadit uživateli v Editoru uživatelů
   * #48  Editor uživatelů - uživatelé se stejným loginem
   * #51  Přiřazení role při vytvoření uživatele
