@@ -135,4 +135,4 @@ if (condition) {
 
 #Issues a správa verzí
 
-  * Jakákoli změna, oprava nebo vylepšení v kódu musí mít přiřazen odpovídající záznam v databázi Issues  na googlecode. Při uzavření Issue musí být v jeho komentáři zapsaná čísla revizí kódu ve VCS, které daný issue řeší.
+  * Jakákoli změna, oprava nebo vylepšení v kódu musí mít přiřazen odpovídající záznam v databázi Issues  na GitHubu. Při uzavření Issue musí být v jeho komentáři zapsaná čísla revizí kódu ve VCS, které daný issue řeší.
