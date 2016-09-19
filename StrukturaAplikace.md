@@ -4,10 +4,10 @@
 
 Administrátorské rozhraní Krameria verze 5 je shodné s rozhraním Kramerius verze 4.
 
-Kramerius 4 je standardní webová aplikace v jazyce Java odpovídající specifikacím Servlet API 2.4 a Java Server Pages 1.1. Aplikace je definována v hlavním modulu [[search|http://code.google.com/p/kramerius/source/browse/#svn%2Ftrunk%2Fsearch]].
+Kramerius je standardní webová aplikace v jazyce Java odpovídající specifikacím Servlet API 2.4 a Java Server Pages 1.1. Aplikace je definována v hlavním modulu [[search|http://code.google.com/p/kramerius/source/browse/#svn%2Ftrunk%2Fsearch]].
 
 *Způsob dokumentace projektu*
-  * Popis obecné struktury aplikace K4
+  * Popis obecné struktury aplikace Kramerius
   * Popis jednotlivých modulů a informace o jejich účelu 
   * Popis hlavních tříd, které mají dokumentované public API 
   * Popis, jak postupovat, když bude někdo chtít přispívat do kódu
@@ -16,14 +16,14 @@ Kramerius 4 je standardní webová aplikace v jazyce Java odpovídající specif
 
 ![Moduly](illustrations/Modules.png)
 
-Kromě hlavního modulu aplikace [[search|http://code.google.com/p/kramerius/source/browse/#svn%2Ftrunk%2Fsearch]] je systém Kramerius 4 tvořen následujícími moduly:
+Kromě hlavního modulu aplikace [[search|http://code.google.com/p/kramerius/source/browse/#svn%2Ftrunk%2Fsearch]] je systém Kramerius tvořen následujícími moduly:
 
 ###Společné moduly
   
 * common - služby sdílené jednotlivými moduly
     * [[FedoraAccess|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/FedoraAccess.java]] - přístup ke službám REST API fedora commons
     * [[SolrAccess|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/SolrAccess.java]] - přístup ke službám indexu SOLR
-    * [[database|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/database]] - správa verzí databáze K4
+    * [[database|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/database]] - správa verzí databáze Krameria
     * [[imaging|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/imaging]] - podpora práce s obrazovými daty. Využívá standardní knihovnu Java ImageIO. Kodeky pro další psecifické formáty je možno najít např. zde: [https://github.com/geosolutions-it/imageio-ext]
     * [[pdf|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/pdf]] - online generování PDF
     * [[printing|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/printing]] - tisková fronta na serveru
@@ -66,4 +66,4 @@ Distribuční archiv search.war lze vytvořit příkazem `mvn install` v kořeno
 
 #Programátorské konvence
 
-Přehled programátorských konvencí, používaných při vývoji sytsému Kramerius 4, je na stránce wiki [[StyleGuidelines]].
+Přehled programátorských konvencí, používaných při vývoji systému Kramerius, je na stránce wiki [[StyleGuidelines]].
