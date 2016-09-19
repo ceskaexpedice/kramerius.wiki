@@ -26,7 +26,7 @@
 
 * [[Struktura aplikace (pro vývojáře)|StrukturaAplikace]]
 
-* [[Zátěžové testy|fedora]]
+* [[Zátěžové testy úložiště Fedora|fedora]]
 
 * [[Optimalizace relací|OptimalizaceRelaci]]
 
