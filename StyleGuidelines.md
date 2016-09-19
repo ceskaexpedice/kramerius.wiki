@@ -2,12 +2,12 @@
 
 #Úvod
 
-Tento dokument popisuje pravidla a konvence používané při vývoji systému Kramerius4 a jeho modulů. 
+Tento dokument popisuje pravidla a konvence používané při vývoji systému Kramerius a jeho modulů. 
 
 Pravidla vycházejí z obecně uznávaných pravidel stylu programování v jazyce Java, která jsou k popsána například zde :
 [[Java Code Conventions|http://java.sun.com/docs/codeconv/html/CodeConvTOC.doc.html]]
 
-Nový kód pro Kramerius musí navazovat na existující stávající kód Krameria 4 a být napsán v obdobném duchu.
+Nový kód pro software Kramerius musí navazovat na již existující kód Krameria a měl by být napsán dle následujících pravidel:
 
 #Obecná pravidla
 
