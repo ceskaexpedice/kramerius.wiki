@@ -7,12 +7,12 @@
   * [#406](../issues/406) Znemožnění tisku u chráněných dokumentů. 
   * [#405](../issues/405) Shibboleth autentizace pro API, klientskou aplikaci i administrátorskou aplikaci. 
   * [#400](../issues/400)  [#369](../issues/369) Oprava prohlížení PDF dokumentů. 
-  * [#389] (../issues/389) Přidání do oblíbených. 
-  * [#388] (../issues/388) Přihlašovací dialog a reakce na klávesu enter. 
-  * [#363] (../issues/363) Tooltip u tlačítek. 
-  * [#338] (../issues/338) Indexer - checkIntegrity a PDF dokumenty. 
-  * [#316] (../issues/316) Proces změna viditelnosti. 
-  * [#293] (../issues/393) Souhlas s cookie.
+  * [#389](../issues/389) Přidání do oblíbených. 
+  * [#388](../issues/388) Přihlašovací dialog a reakce na klávesu enter. 
+  * [#363](../issues/363) Tooltip u tlačítek. 
+  * [#338](../issues/338) Indexer - checkIntegrity a PDF dokumenty. 
+  * [#316](../issues/316) Proces změna viditelnosti. 
+  * [#293](../issues/393) Souhlas s cookie.
 
 #5.3.2 ([9efe698](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.2))
 Řešené issues:
@@ -49,14 +49,14 @@
 * [#144](../issues/144) - oprava scrollování
 * [#283](../issues/283) - procházení
 * [#274](../issues/274) - změny ve virtuálních sbírkách
-* [#271](../issues/271) změny ve virtuálních sbírkách
+* [#271](../issues/271) - změny ve virtuálních sbírkách
 * [#145](../issues/145) - tlačítko pro filtry
 * [#276](../issues/276) - rušení filtrů
 * [#275](../issues/275) - i18n
 * [#297](../issues/297) - nové typy stran
 * [#298](../issues/298) - oprava indexace
 
-Změny na straně API
+Změny na straně API.
 
 Přidán nový resource umožňující generování PDF.
 
