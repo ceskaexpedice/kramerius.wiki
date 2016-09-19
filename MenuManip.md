@@ -19,7 +19,7 @@ Jednotlivé akce kontextového menu s aktuálním výběrem nějak operují.
 ![Context menu](features_46/context-menu.png)
  
 Hlavní a kontextové menu jsou rozděleny na dvě části, administrátorskou a veřejnou. To, jestli se zobrazí administrační část daného menu je řízeno 
-akcí  `display_admin_menu` viz [Prava#Akce].
+akcí  `display_admin_menu` viz [[Prava#akce]].
  
 #Programová realizace menu
 Každá položka menu je realizovaná vlastní třídou, která se stará o její vyrendrování v podobě html snippetu. 
