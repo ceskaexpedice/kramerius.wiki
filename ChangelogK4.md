@@ -4,15 +4,15 @@
   * [#98](https://github.com/ceskaexpedice/kramerius/issues/98), [#99](https://github.com/ceskaexpedice/kramerius/issues/99) - opraven problém s hromadným mazáním dávkových procesů
 
 #4.8.5 (r5107)
-  * #67 - opraveno vyhledávání veřejných dokumentů v pokročilém vyhledávání
-  * #68 - opraveno vyhledávání v záložce Tituly
-  * #71 - oprava přístupových práv pro statický export
+  * [#67](https://github.com/ceskaexpedice/kramerius/issues/67) - opraveno vyhledávání veřejných dokumentů v pokročilém vyhledávání
+  * [#68](https://github.com/ceskaexpedice/kramerius/issues/68) - opraveno vyhledávání v záložce Tituly
+  * [#71](https://github.com/ceskaexpedice/kramerius/issues/71) - oprava přístupových práv pro statický export
   * doplněna podpora úložiště Fedora v.3.7
   * počáteční stav opožděně spuštěného procesu změněn na NOT_RUNNING (místo původního FAILED)
-  * #79 - vyhledávání v rámci titulu i pro víceúrovňové dokumenty
-  * #80 - konvertor METS NDK->K4 - podpora vícesvazkových monografií
-  * #81 - doplněny tooltipy u tlačítek prohlížečky zoomify
-  * #82 - informace o chybě při generování PDF
+  * [#79](https://github.com/ceskaexpedice/kramerius/issues/79) - vyhledávání v rámci titulu i pro víceúrovňové dokumenty
+  * [#80](https://github.com/ceskaexpedice/kramerius/issues/80) - konvertor METS NDK->K4 - podpora vícesvazkových monografií
+  * [#81](https://github.com/ceskaexpedice/kramerius/issues/81) - doplněny tooltipy u tlačítek prohlížečky zoomify
+  * [#82](https://github.com/ceskaexpedice/kramerius/issues/82) - informace o chybě při generování PDF
 
 #4.8.4 (r5082)
 
