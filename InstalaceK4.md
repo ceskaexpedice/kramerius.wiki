@@ -1,6 +1,6 @@
 #Instalace systému K4 z předpřipraveného distribučního souboru
 
-Instalace z předpřipraveného distribučního souboru je určena pro testovací účely, případně pro malé jednoduché instalace systému Kramerius 4 (s maximálně desítkami titulů a minimálním provozem). Výhodou této instalace je minimální nutnost konfigurace jednotlivých komponent (většina nastvaení je předkonfigurována v rámci distribučního archivu). Pro provoz reálné aplikace s vyšší zátěží je ale vhodné nainstalovat systém K4 a jeho jednotlivé komponenty samostatně na více serverů, popis instalace a konfigurace jednotlivých komponent je uveden zde: [Instalace Instalace] 
+Instalace z předpřipraveného distribučního souboru je určena pro testovací účely, případně pro malé jednoduché instalace systému Kramerius 4 (s maximálně desítkami titulů a minimálním provozem). Výhodou této instalace je minimální nutnost konfigurace jednotlivých komponent (většina nastvaení je předkonfigurována v rámci distribučního archivu). Pro provoz reálné aplikace s vyšší zátěží je ale vhodné nainstalovat systém K4 a jeho jednotlivé komponenty samostatně na více serverů, popis instalace a konfigurace jednotlivých komponent je uveden zde: [[Instalace]] 
 
 #Před instalací
 
@@ -75,7 +75,7 @@ Pomocí administračního nástroje fedory ($FEDORA_HOME/client/bin/fedora-admin
 Posledním krokem je nastavení přístupu k SMTP serveru. Je potřeba vytvořit soubor mail.properties v adresáři ~/.kramerius4/ a definovat nastavení dle: 
 
 
-[[Instalace#Konfigurace]] 
+[[Instalace#konfigurace]] 
 
 
 
