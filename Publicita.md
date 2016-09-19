@@ -27,6 +27,10 @@ Převzato 12/2012 pro : http://www.linuxexpres.cz/business/ceska-digitalni-kniho
 
 http://opensource.knihovna.cz/index.php/aplikace?pid=89&sid=102:Kramerius
 
+*5/2012 Kramerius 4 a Kramerius 5
+
+http://www.inflow.cz/kramerius-4-kramerius-5
+
 *4/2012 Systém Kramerius v českých a slovenských knihovnách na konci roku 2011*
 
 http://ctenar.svkkl.cz/clanky/2012-roc-64/4-2012/system-kramerius-v-ceskych-a-slovenskych-knihovnach-na-konci-roku-2011-96-1182.htm
