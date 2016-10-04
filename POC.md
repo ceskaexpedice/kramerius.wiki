@@ -80,11 +80,19 @@ Od verze 5.3.4 je využíván OAI provider postaven na indexu SOLRu.
  6. https://wiki.duraspace.org/display/FEDORA451/Glossary#Glossary-Datastream
 
 #Java content repository (Jackrabbit)
-Další zkoumanou možností je přechod na některý repositář splňující specifikaci Java content repository ([JSR 170](https://jcp.org/en/jsr/detail?id=170)  a [JSR 283](ttps://jcp.org/en/jsr/detail?id=283)). Pro tento účel byl vybrán produkt [Jackrabbit](http://jackrabbit.apache.org/jcr/index.html).
+Další zkoumanou možností je přechod na některý repositář splňující specifikaci Java content repository ([JSR 170](https://jcp.org/en/jsr/detail?id=170)  a [JSR 283](https://jcp.org/en/jsr/detail?id=283)). Pro tento účel byl vybrán produkt [Jackrabbit](http://jackrabbit.apache.org/jcr/index.html).
 
 ##Uložení dat v repositáři
 Opět se nabízí více možností. Volili jsme stejnou cestu jaká byla popsána výše. 
 
 ##Implementace komunikace s fedorou 
-Nová implementace [ FedoraAccess ](https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/FedoraAccess.java). Volba mezi různými implementacemi (Fedora 3, Fedora 4 a Jackrabbit) je možná pomocí systémové proměnné. 
+Nová implementace [FedoraAccess](https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/FedoraAccess.java). Volba mezi různými implementacemi (Fedora 3, Fedora 4 a Jackrabbit) je možná pomocí systémové proměnné. 
 
+
+##Podpora SOLR indexu 
+Pomocí funkce [Observation](https://docs.adobe.com/content/docs/en/spec/jcr/2.0/12_Observation.html)
+
+#Odkazy
+ 1. https://jcp.org/en/jsr/detail?id=170
+ 2. https://jcp.org/en/jsr/detail?id=283
+ 3. http://modeshape.jboss.org/
