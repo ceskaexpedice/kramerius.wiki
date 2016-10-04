@@ -4,9 +4,9 @@
 Pracovní verze dokumentu ...
 
 #Úvod
-Důvodem realizace PoC je potřeba přechodu na novější repositář pro ukládání digitálních objektů v rámci projektu Kramerius. možnost je využít zcela jiný repozitář nebo novou verzi repositáře Fedora 4.
+Důvodem realizace PoC je potřeba přechodu na novější repositář pro ukládání digitálních objektů v rámci projektu Kramerius. 
 
-Tento text popisuje ověřovanou variantu migrace na repositář Fedora commons 4 a Repositář typu Java content repository
+Tento text popisuje ověřovanou variantu migrace na repositář Fedora commons 4 a Repositář typu Java content repository.
 
 #Fedora 3
 Základním problémem migrace je reprezentace dat. Starší verze fedory byla postavena nad digitálním objektem, který je reprezentovaný pomocí FOXML. Popis modelu je vidět v následujícím popisu: 
