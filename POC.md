@@ -83,4 +83,9 @@ https://github.com/fcrepo4-labs/fcrepo4-oaiprovider
  6. https://wiki.duraspace.org/display/FEDORA451/Glossary#Glossary-Datastream
 
 #Java content repository (Jackrabbit)
+Další zkoumanou možností je přechod na některý repositář splňující specifikaci Java content repository ([JSR 170](https://jcp.org/en/jsr/detail?id=170)  a [JSR 283](ttps://jcp.org/en/jsr/detail?id=283)). Pro tento účel byl vybrán produkt [Jackrabbit](http://jackrabbit.apache.org/jcr/index.html).
+
+##Uložení dat v repositáři
+Opět se nabízí více možností. Volili jsme stejnou cestu jaká byla popsána výše. 
+
 
