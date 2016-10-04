@@ -57,7 +57,6 @@ Komunikaci s repozitářem zajišťuje objekt [ FedoraAccess ](https://github.co
 V rámci POC byl vytvořen importní modul, který importuje ve formátu `FOXML` do nového repositáře. Pod větví [POC](https://github.com/ceskaexpedice/kramerius/tree/POC) byla vytvořena implementace, která umí číst data z nového repositáře přičemž předpokládá, že v indexu `SOLR` jsou již zaindexovaná. 
 
 
-
 # Fedora 4 - externí závislosti
 
 #Podpora triple store
@@ -69,9 +68,7 @@ SOLR index je podporován. Možný způsob implementace je vidět zde:
 https://wiki.duraspace.org/display/FEDORA4x/Solr+Indexing+Quick+Guide
 
 #OAI provider
-Oai provider je jako externí modul. (! možnost využít SOLR OAI provider ?)
-Odkaz na instalaci:
-https://github.com/fcrepo4-labs/fcrepo4-oaiprovider
+Od verze 5.3.4 je využíván OAI provider postaven na indexu SOLRu. 
 
 
 #Odkazy
@@ -88,4 +85,6 @@ Další zkoumanou možností je přechod na některý repositář splňující s
 ##Uložení dat v repositáři
 Opět se nabízí více možností. Volili jsme stejnou cestu jaká byla popsána výše. 
 
+##Implementace komunikace s fedorou 
+Nová implementace [ FedoraAccess ](https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/FedoraAccess.java). Volba mezi různými implementacemi (Fedora 3, Fedora 4 a Jackrabbit) je možná pomocí systémové proměnné. 
 
