@@ -1,0 +1,2 @@
+# Uživatelská dokumentace Kramerius
+dokumentace
