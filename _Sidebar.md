@@ -2,6 +2,8 @@
 
 * [[Uživatelské rozhraní|UI]]
 
+* [Uživatelská dokumentace](Manual)
+
 * [[Postup instalace a konfigurace, aktualizace|Instalace]]
 
 * [[Administrace|MenuAdministrace]]
