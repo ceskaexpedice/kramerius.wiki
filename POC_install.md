@@ -7,7 +7,7 @@
 #Instalace repositářů
 
 ## Fedora 4
-1. Je třeba si stáhnout standalone verzi repositáře fedora 4. Ta je dostupná [zde](https://github.com/fcrepo4/fcrepo4/releases/download/fcrepo-4.7.0/fcrepo-webapp-4.7.0-jetty-console.jar). 
+1. Je třeba si stáhnout standalone verzi repositáře [fedora 4] (https://github.com/fcrepo4/fcrepo4/releases/download/fcrepo-4.7.0/fcrepo-webapp-4.7.0-jetty-console.jar). 
 2. Spustit repozitář příkazem `java -jar  fcrepo-webapp-4.7.0-jetty-console.jar` a nastavit port na `18080`. 
   * Pokud chcete provozovat repositář na jiném portu, je třeba změnit standardní [nastavení](https://github.com/ceskaexpedice/kramerius/blob/POC/common/src/main/java/res/configuration.properties#L3-L23).
 
