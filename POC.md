@@ -3,7 +3,7 @@
 
 
 #Úvod
-Účelem realizace PoC je potřeba přechodu na novější repositář pro ukládání digitálních objektů pro systém Kramerius. Tento text popisuje následující ověřované varianty migrace:
+Účelem realizace PoC je potřeba přechodu na novější repositář pro ukládání digitálních objektů pro systém Kramerius. Tento text popisuje ověřované varianty migrace:
 
 1. Fedora Commons 4
 2. Java content repository
@@ -34,10 +34,20 @@ Samotná reprezentace objektu v nové fedoře může vypadat následovně:
 
 Důležitým aspektem zde je fakt, že samotný RELS-EXT, který drží vazby mezi objekty, je zde uložen jako standardní datastream. (Tak tomu ostatně bylo u i fedory 3).Je tedy zaručeno _"stejné"_ nakládání s objektem jako bylo u dřívější fedory verze.
 
-#Jackrabbit
-Podobným způsobem lze nakládat s daty v repozitáři 
+#Java content repository
+Podobným způsobem lze nakládat s daty v repozitáři JCR. Nutno je jen oddělit typy uzlů, které reprezentují digitální objekt od uzlů reprezentujících datastream. Výsledná reprezentace bude podobné té předchozí. 
+ 
 
-##Uložení dat v repositáři
+##Uložení digitálních objektů v repozitáři
+Objekty mohou být uloženy v repozitáři vícero způsoby. V implementaci PoC bylo využito nejjednodužší varianty a to 
+uložení všech objektů v jedné úrovni. Viz následující struktura: 
+
+```
+  - <PID_1>
+  - <PID_1> 
+```
+
+Poznámka: Ve výsledné implementaci se uložení objektů může lišit. 
 
 Data jsou v repozitáři ukládána stejně, resp. podobně jako v předchozí verzi Data v repositáři je možno vícero způsoby. V rámci POC je implementováno organizace uložení na základě pidu, tedy 
 
@@ -57,16 +67,31 @@ Na první pohled se nabízí dvě možnosti:
 V POC jsme se drželi první možnosti a to hlavně z důvodu snadého adresování objektu. Pro získání objektu postačí pouze jeho PID. Stejně tomu bylo i u fedory ve verzi 3.
 
 
-##Implementace komunikace s fedorou 
-Komunikaci s repozitářem zajišťuje objekt [ FedoraAccess ](https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/FedoraAccess.java). Ten se stará o všechny typy volání (datové nebo získání metadat). Podpora nového repositáře tedy bude spočívat pouze v reimplementaci tohoto objektu.
+# Komunikace s repozitářem
+Komunikaci s repozitářem zajišťuje objekt [ FedoraAccess ](https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/FedoraAccess.java). Stará o všechny typy volání (datové nebo získání metadat). Podpora nových repozitářů je realizována dvěma implementacemi této třídy. Nastavení dané implementace je realizováno konfigurační proměnnou. Proměnná pro [jackrabbit](https://github.com/ceskaexpedice/kramerius/blob/POC/common/src/main/java/res/configuration.properties#L6), proměnná pro [fedoru 4] (https://github.com/ceskaexpedice/kramerius/blob/POC/common/src/main/java/res/configuration.properties#L12).
 
-##Realizace proof of concept
+# Realizace a testování
+V rámci Poc byla vytvořena distribuce, která umožňuje naimportovat, zaindexovat a prohlížet jednoduchou monografii. Instalace distribuce s popisem jak importovat data je popsána [[zde:|POC_install]].    
+
+## Co v konceptu není řešeno. 
+1. Realizace referencovaných streamů
+2. Virtuální sbírky
+3. Import dat z jiných formátů než z FOXML.
+4. Replikace dat. 
+6. Rozhraní pro ČDK. 
+ 
+
+
+
+
 V rámci POC byl vytvořen importní modul, který importuje ve formátu `FOXML` do nového repositáře. Pod větví [POC](https://github.com/ceskaexpedice/kramerius/tree/POC) byla vytvořena implementace, která umí číst data z nového repositáře přičemž předpokládá, že v indexu `SOLR` jsou již zaindexovaná. 
 
 
-# Fedora 4 - externí závislosti
 
-#Podpora triple store
+# Externí závislosti
+
+#Resource index
+
 Proof of concept počítá s možností vyhnout se triple store indexu úplně, nicméně možnost využít externí triple store index a způsob instalace je popsán zde:
 https://wiki.duraspace.org/display/FEDORA4x/External+Triplestore 
 
