@@ -1,12 +1,14 @@
-#Fedora 4 - Proof of concept
+#Přechod na nový repozitář - Proof of concept
 [[_TOC_]]
 
-Pracovní verze dokumentu ...
 
 #Úvod
-Účele realizace PoC je potřeba přechodu na novější repositář pro ukládání digitálních objektů pro systém Kramerius. 
+Účelem realizace PoC je potřeba přechodu na novější repositář pro ukládání digitálních objektů pro systém Kramerius.  
+Tento text popisuje ověřované varianty migrace:
 
-Tento text popisuje ověřovanou variantu migrace na repositář Fedora commons 4 a Repositář typu JCR - Java content repository.
+1. Fedora Commons 4
+2. Java content repository (V implementaci Jackrabbit)
+
 
 #Fedora 3
 Základním problémem migrace je reprezentace dat. Starší verze fedory byla postavena nad digitálním objektem, který je reprezentovaný pomocí FOXML. Popis modelu je vidět v následujícím popisu: 
@@ -35,7 +37,10 @@ Důležitým aspektem zde je fakt, že samotný RELS-EXT, který drží vazby me
 
 ##Uložení dat v repositáři
 
-Data v repositáři je možno organizovat různým způsobem. Na první pohled se nabízí dvě možnosti:
+Data jsou v repozitáři ukládána stejně, resp. podobně jako v předchozí verzi Data v repositáři je možno vícero způsoby. V rámci POC je implementováno organizace uložení na základě pidu, tedy 
+
+
+Na první pohled se nabízí dvě možnosti:
  1. Organizace na základě pidu a struktury - Každý rodič bude mít pod sebou své děti.
 ```
   - <parent PID> 
