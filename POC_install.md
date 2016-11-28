@@ -31,6 +31,7 @@ pouze o Proof of Concept viz ...
 
 #Instalace indexu (SOLR)
 1) Stáhněte si poslední verzi vyhledávacího enginu [solr] (http://mirror.hosting90.cz/apache/lucene/solr/6.3.0). 
+
 2) Spustěte příkazem  `<solr_home>/bin/solr start`
 
 ## Kramerius - core
