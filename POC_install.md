@@ -18,7 +18,7 @@ pouze o Proof of Concept viz ...
 2. Vyvtořte prázdný repositář například spuštěním a zastavením repositáře. 
 3. Zkopírujte soubory [ng_reg.properties] (https://github.com/ceskaexpedice/kramerius/blob/POC/installation/repositories/jackrabbit/ns_reg.properties)
   do adresáře  `<jackrabbit_repo>/repository/napespaces`. 
-4. Zkopírujte soubory [custom_nodetypes.xml (https://github.com/ceskaexpedice/kramerius/blob/POC/installation/repositories/jackrabbit/custom_nodetypes.xml)
+4. Zkopírujte soubory [custom_nodetypes.xml](https://github.com/ceskaexpedice/kramerius/blob/POC/installation/repositories/jackrabbit/custom_nodetypes.xml)
   do adresáře  `<jackrabbit_repo>/repository/nodetypes`
 5. Spustěte repositář příkazem  `java -jar jackrabbit-standalone-2.12.5.jar -p 18080 -r <repo_folder>`
 
