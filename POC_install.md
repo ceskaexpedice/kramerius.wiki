@@ -39,7 +39,7 @@ Vyhledávací jádro nahrazuje funkcionalitu resource indexu. Každý nově impo
 
 1. V [administračním rozhraní](http://localhost:8983/) spuštěné instance vytvořte jádro `processing`.  Konfigurace je opět možná pomocí souboru [konfiguraci] (https://github.com/ceskaexpedice/kramerius/blob/POC/common/src/main/java/res/configuration.properties#L19).
 2. Dále je třeba změnit konfigurační souboru vyhledávacího jádra zkopírováním [koniguračních souborů] (https://github.com/ceskaexpedice/kramerius/tree/POC/installation/solr-6.x/processing/)
-do adresáře <solr_home>/server/solr/processing. 
+do adresáře `<solr_home>/server/solr/processing`. 
 
 #Instalace tomcatu 
 
