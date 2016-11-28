@@ -3,11 +3,10 @@
 
 
 #Úvod
-Účelem realizace PoC je potřeba přechodu na novější repositář pro ukládání digitálních objektů pro systém Kramerius.  
-Tento text popisuje ověřované varianty migrace:
+Účelem realizace PoC je potřeba přechodu na novější repositář pro ukládání digitálních objektů pro systém Kramerius. Tento text popisuje následující ověřované varianty migrace:
 
 1. Fedora Commons 4
-2. Java content repository (V implementaci Jackrabbit)
+2. Java content repository
 
 
 #Fedora 3
@@ -15,12 +14,14 @@ Základním problémem migrace je reprezentace dat. Starší verze fedory byla p
 
 [[Datový model|Data]]
 
+Pro zobrazení jsou potřeba dvě komponenty. První 
+O zobrazení se starají dvě komponenty. V pr
+RDF vazby mezi jednotlivými objekty jsou drženy pomocí RELS-EXT streamů.  Z
 O zobrazení digitálního objektu se staraly dvě komponenty. První byl samotný repositář, druhý pak SOLR index (který poskytoval funkcionalitu vyhledávání případně umožňoval získat data, které je časově obtížné z repositáře získat). 
 
 
 #Fedora 4
-Nová verze fedory implementuje [Linkded data platform](https://www.w3.org/TR/ldp/#ldpc). Základními prvkem je node -  LDP Resource. 
-Může obsahovat dětské nody pak se jedná Container.  
+Nová verze fedory implementuje [Linkded data platform](https://www.w3.org/TR/ldp/#ldpc). Základními prvkem je node -  LDP Resource. Může obsahovat dětské nody pak se jedná Container.  
 
 Samotná reprezentace objektu v nové fedoře může vypadat následovně: 
 ```
@@ -33,7 +34,8 @@ Samotná reprezentace objektu v nové fedoře může vypadat následovně:
 
 Důležitým aspektem zde je fakt, že samotný RELS-EXT, který drží vazby mezi objekty, je zde uložen jako standardní datastream. (Tak tomu ostatně bylo u i fedory 3).Je tedy zaručeno _"stejné"_ nakládání s objektem jako bylo u dřívější fedory verze.
 
-
+#Jackrabbit
+Podobným způsobem lze nakládat s daty v repozitáři 
 
 ##Uložení dat v repositáři
 
@@ -101,3 +103,7 @@ Pomocí funkce [Observation](https://docs.adobe.com/content/docs/en/spec/jcr/2.0
  1. https://jcp.org/en/jsr/detail?id=170
  2. https://jcp.org/en/jsr/detail?id=283
  3. http://modeshape.jboss.org/
+
+
+
+Instalace implementovaných variant [[zde:|POC_install]]
