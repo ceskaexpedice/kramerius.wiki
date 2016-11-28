@@ -52,7 +52,7 @@ Kramerius aplikace. Postup instalace je stejný jako u předchozí. Zkoupírujte
 #Instalace sdílených knihoven 
 
 #Instalace autentizace. 
-Autentizace aplikace je realizována pomocí JAAS (http://docs.oracle.com/javase/7/docs/technotes/guides/security/jaas/JAASRefGuide.html). Pro spu  
+Autentizace aplikace je realizována pomocí [JAAS] (http://docs.oracle.com/javase/7/docs/technotes/guides/security/jaas/JAASRefGuide.html). 
 
 #Instalace databáze postgres
 Instalace databáze je stejná jako u standardní verze. Z vytvářených databází je nutné vytvouřit pouze databázi `kramerius4`. Zde je popis instalace [databáze](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#postgresql) a [konfigurace databáze](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#konfigurace-datasource). 
