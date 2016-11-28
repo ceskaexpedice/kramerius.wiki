@@ -59,7 +59,7 @@ Od verze 5.3.4 je využíván [OAI provider](https://github.com/ceskaexpedice/kr
 V POC jsme se resource indexu vyhnuli a to hlavně z důvodu výkonostních problémů na větších instancích (NKP, ČDK, MZK). Potřebné vazby jsou během importu ukládány v pomocném indexu. 
 
 # Realizace a testování
-V rámci Poc byla vytvořena distribuce, která umožňuje naimportovat, zaindexovat a prohlížet jednoduchou monografii. Instalace distribuce s popisem jak importovat data je popsána [[zde:|POC_install]]    
+V rámci Poc byla vytvořena distribuce, která umožňuje naimportovat, zaindexovat a prohlížet jednoduchou monografii. Instalace distribuce s popisem jak importovat data je popsána [[zde.|POC_install]]    
 
 ## Co v konceptu není řešeno. 
 1. Realizace referencovaných streamů
