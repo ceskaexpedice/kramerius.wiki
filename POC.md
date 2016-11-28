@@ -30,7 +30,7 @@ Samotná reprezentace objektu může vypadat následovně:
 Důležitým aspektem zde je fakt, že samotný RELS-EXT, který drží vazby mezi objekty, je zde uložen jako standardní datastream. (Tak tomu ostatně bylo u i fedory 3). Tím je  zaručeno _"stejné"_ nakládání s objektem jako bylo u dřívější  verze.
 
 #Java content repository
-Podobným způsobem lze modelovat data i v repozitáři JCR. Nutno je jen oddělit typy uzlů, které reprezentují digitální objekt od uzlů reprezentujících datastream. Výsledná reprezentace bude podobné té předchozí. 
+Podobným způsobem lze modelovat data i v repozitáři JCR. Nutno je jen oddělit typy uzlů, které reprezentují digitální objekt od uzlů reprezentujících datastream.  
  
 ##Uložení digitálních objektů v repozitáři
 Objekty mohou být uloženy v repozitáři vícero způsoby. V implementaci PoC bylo využito nejjednodužší varianty a to 
@@ -41,10 +41,10 @@ uložení všech objektů v jedné úrovni. Viz následující struktura:
   - <PID_1> 
 ```
 
-Poznámka: **Ve výsledné implementaci se uložení objektů může lišit.** 
+Poznámka: **Ve výsledné implementaci se uložení objektů může (a nejspíše bude) lišit.** 
 
 # Komunikace s repozitářem
-Komunikaci s repozitářem zajišťuje objekt [ FedoraAccess ](https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/FedoraAccess.java). Stará o všechny typy volání (datové nebo získání metadat). Podpora nových repozitářů je realizována dvěma implementacemi této třídy. Nastavení dané implementace je realizováno konfigurační proměnnou. Proměnná pro [jackrabbit](https://github.com/ceskaexpedice/kramerius/blob/POC/common/src/main/java/res/configuration.properties#L6), proměnná pro [fedoru 4] (https://github.com/ceskaexpedice/kramerius/blob/POC/common/src/main/java/res/configuration.properties#L12).
+Komunikaci s repozitářem zajišťuje objekt [ FedoraAccess ](https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/FedoraAccess.java). Stará o všechny typy volání (datové nebo získání metadat). Podpora nových repozitářů je realizována dvěma implementacemi této třídy. Nastavení dané implementace řídí konfigurační proměnná `fedora.implementation`. Nastavení proměnné pro [jackrabbit](https://github.com/ceskaexpedice/kramerius/blob/POC/common/src/main/java/res/configuration.properties#L6),  nastavení pro [fedoru 4] (https://github.com/ceskaexpedice/kramerius/blob/POC/common/src/main/java/res/configuration.properties#L12).
 
 
 #Externí závislosti
@@ -70,5 +70,4 @@ V rámci Poc byla vytvořena distribuce, která umožňuje naimportovat, zaindex
  
 # Porovnání
 
-
-
+Oba dva repozitáře jsou z pohledu reprezentace dat zcela srovnatelné. Pokud však vezmeme v úvahu možnost snadného přechodu na jiný repozitář, resp. jinou implementaci repozitáře (například z důvodu výkonnostních), jeví se výhodnější využití standardu JCR. 
