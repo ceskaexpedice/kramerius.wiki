@@ -58,5 +58,8 @@ Autentizace aplikace je realizována pomocí JAAS (http://docs.oracle.com/javase
 Instalace databáze je stejná jako u standardní verze. Z vytvářených databází je nutné vytvouřit pouze databázi `kramerius4`. Zde je popis instalace [databáze](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#postgresql) a [konfigurace databáze](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#konfigurace-datasource). 
 
 
+#Testovací monografie 
+1. Stáhněte si testovací monografii. 
+
 
 Testovací monografie pro vyzkoušení:
