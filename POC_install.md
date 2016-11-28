@@ -36,7 +36,7 @@ adresáře `<solr_home>/server/solr/kramerius`
 ## Processing - core
 Vyhledávací jádro nahrazuje funkcionalitu resource indexu. Každý nově importovaný objekt je nyní popsán v tomto indexu spolu se svými vazbami.  Postup instalace je následující: 
 
-1. V [administračním rozhraní](http://localhost:8983/) spuštěné instance vytvořte jádro `processing`.  Konfigurace je opět možná pomocí souboru [konfiguraci] (https://github.com/ceskaexpedice/kramerius/blob/POC/common/src/main/java/res/configuration.properties#L19).
+1. V [administračním rozhraní](http://localhost:8983/) spuštěné instance vytvořte jádro `processing`.  Změna portu nebo názvu jádra je opět možná pomocí  možná pomocí [konf. souboru] (https://github.com/ceskaexpedice/kramerius/blob/POC/common/src/main/java/res/configuration.properties#L19).
 2. Dále je třeba změnit konfigurační souboru vyhledávacího jádra zkopírováním [koniguračních souborů] (https://github.com/ceskaexpedice/kramerius/tree/POC/installation/solr-6.x/processing/)
 do adresáře `<solr_home>/server/solr/processing`. 
 
