@@ -44,9 +44,19 @@ do adresáře `<solr_home>/server/solr/processing`.
 #Instalace tomcatu 
 
 ## Fedora 4 - messaging application 
-Aplikace umožňuje plnit processing index během importu 
+Aplikace umožňuje plnit processing index během importu (platné pouze pro repozitář fedora 4). Stačí pouze stáhnout aplikaci `fcrepo-message-consumer-webapp-4.3.1-SNAPSHOT` a zkopírovat do adresáře `<catalina_home>/webapps`. 
 
 ## Search application 
+Kramerius aplikace. Postup instalace je stejný jako u předchozí. Zkoupírujte soubor `search.war` do adresáře `<catalina_home>/webapps`.
+
+#Instalace sdílených knihoven 
+
+#Instalace autentizace. 
+Autentizace aplikace je realizována pomocí JAAS (http://docs.oracle.com/javase/7/docs/technotes/guides/security/jaas/JAASRefGuide.html). Pro spu  
+
+#Instalace databáze postgres
+Instalace databáze je stejná jako u standardní verze. Z vytvářených databází je nutné vytvouřit pouze databázi `kramerius4`. Zde je popis instalace [databáze](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#postgresql) a [konfigurace databáze](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#konfigurace-datasource). 
+
 
 
 Testovací monografie pro vyzkoušení:
