@@ -47,11 +47,12 @@ do adresáře `<solr_home>/server/solr/processing`.
 Aplikace umožňuje plnit processing index během importu (platné pouze pro repozitář fedora 4). Stačí pouze stáhnout aplikaci `fcrepo-message-consumer-webapp-4.3.1-SNAPSHOT` a zkopírovat do adresáře `<catalina_home>/webapps`. 
 
 ## Search application 
-Kramerius aplikace. Postup instalace je stejný jako u předchozí. Zkoupírujte soubor `search.war` do adresáře `<catalina_home>/webapps`.
+Kramerius aplikace. Postup instalace je stejný jako u předchozí. Zkopírujte soubor `search.war` do adresáře `<catalina_home>/webapps`.
 
-#Instalace sdílených knihoven 
+## Instalace sdílených knihoven 
+Do adresáře `<catalina_home>/libs` zkopírujte soubor [security-core.jar](https://github.com/ceskaexpedice/kramerius/tree/POC/installation) a [postgres jdbc driver](https://github.com/ceskaexpedice/kramerius/tree/POC/installation)
 
-#Instalace autentizace. 
+## Instalace autentizace. 
 Autentizace aplikace je realizována pomocí [JAAS] (http://docs.oracle.com/javase/7/docs/technotes/guides/security/jaas/JAASRefGuide.html).  Vytvořte soubor s tímto obsahem
 ```
 search {
@@ -71,11 +72,15 @@ set JAVA_OPTS="-Djava.security.auth.login.config=<path_to_jaas>\jaas.conf"
 ```
 
 #Instalace databáze postgres
-Instalace databáze je stejná jako u standardní verze. Z vytvářených databází je nutné vytvouřit pouze databázi `kramerius4`. Zde je popis instalace [databáze](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#postgresql) a [konfigurace databáze](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#konfigurace-datasource). 
+Instalace databáze je stejná jako u standardní verze. Z vytvářených databází je nutné vytvouřit pouze databázi `kramerius4`. Pro ni je nutno vytvořit uživatele (standardně `fedoraAdmin`) a [nastavit datasource](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#konfigurace-datasource). 
 
 
-#Testovací monografie 
-1. Stáhněte si testovací monografii. 
+#Testování a testovací monografie 
+1. V [adresáři](https://github.com/ceskaexpedice/kramerius/tree/POC/installation) je připravena testovací monografie. Tu je třeba rozbalit do adresáře  `<user_home>/.kramerius4/import`.
+2. Spustit tomcat, přihlásit se do aplikace search administrátorským účtem.
+3. Importovat vzorovou monografii. Během importu by měly být vidět 
+ Importovací proces by měl po skonční činnosti spustit indexační proces. 
+4. Při importu se  
 
 
 Testovací monografie pro vyzkoušení:
