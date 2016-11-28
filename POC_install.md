@@ -78,9 +78,4 @@ Instalace databáze je stejná jako u standardní verze. Z vytvářených datab�
 #Testování a testovací monografie 
 1. V [adresáři](https://github.com/ceskaexpedice/kramerius/tree/POC/installation) je připravena testovací monografie. Tu je třeba rozbalit do adresáře  `<user_home>/.kramerius4/import`.
 2. Spustit tomcat, přihlásit se do aplikace search administrátorským účtem.
-3. Importovat vzorovou monografii. Během importu by měly být vidět 
- Importovací proces by měl po skonční činnosti spustit indexační proces. 
-4. Při importu se  
-
-
-Testovací monografie pro vyzkoušení:
+3. Importovat vzorovou monografii. Po importu by měl by se měla zobrazit v rozhraní search. 
