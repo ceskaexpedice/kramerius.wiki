@@ -52,7 +52,23 @@ Kramerius aplikace. Postup instalace je stejný jako u předchozí. Zkoupírujte
 #Instalace sdílených knihoven 
 
 #Instalace autentizace. 
-Autentizace aplikace je realizována pomocí [JAAS] (http://docs.oracle.com/javase/7/docs/technotes/guides/security/jaas/JAASRefGuide.html). 
+Autentizace aplikace je realizována pomocí [JAAS] (http://docs.oracle.com/javase/7/docs/technotes/guides/security/jaas/JAASRefGuide.html).  Vytvořte soubor s tímto obsahem
+```
+search {
+ cz.incad.kramerius.security.jaas.K4LoginModule required debug=true;
+};
+```
+Před spouštěním tomcatu je nutno nastavit systémouvou proměnnou, která ukazuje na na tento soubor:
+
+Linux:
+```
+export JAVA_OPTS="-Djava.security.auth.login.config=<path_to_jaas>/jaas.conf"
+```
+
+Windows:
+```
+set JAVA_OPTS="-Djava.security.auth.login.config=<path_to_jaas>\jaas.conf"
+```
 
 #Instalace databáze postgres
 Instalace databáze je stejná jako u standardní verze. Z vytvářených databází je nutné vytvouřit pouze databázi `kramerius4`. Zde je popis instalace [databáze](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#postgresql) a [konfigurace databáze](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#konfigurace-datasource). 
