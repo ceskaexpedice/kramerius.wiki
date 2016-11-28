@@ -2,8 +2,7 @@
 
 #Úvod
 
-Článek popisuje instalaci systému kramerius pro repositáře Jackrabbit  a Fedora 4 repo. Nejedná se o plnou implementaci ale 
-pouze o Proof of Concept viz ...  
+Článek popisuje instalaci systému kramerius pro repositáře Jackrabbit  a Fedora commons 4 repository. Nejedná se o plnou implementaci ale pouze o [[Proof of Concept|POC]]   
 
 #Instalace repositářů
 
