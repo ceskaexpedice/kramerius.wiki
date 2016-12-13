@@ -84,6 +84,7 @@ Tedy pro příklad, pokud má systém zkoumat zda má uživatel právo na čten�
 Od verze 5.3.5 je podporováno přidávání práv na úrovni virtuálních sbírek. V případě, že titul patří do virtuální sbírky (případně do více sbírek) je jeho strom obohacen o  patřičnou virtuální sbírku (či sbírky). Strom pak může vypdat následovně.
  
 
+![Sbírky](rights/collections-path.png)
 
 
 
