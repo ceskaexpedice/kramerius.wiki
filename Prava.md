@@ -80,6 +80,12 @@ Příklad hierarchie:
 
 Tedy pro příklad, pokud má systém zkoumat zda má uživatel právo na čtení dat pro určitou stránku periodika, nejdřív zkoumá zda není právo nadefinováno přímo na stránce, pokud není (nebo je ale nemohlo rozhodnout), pak se přejde o úroveň výš a to opakuje dokud systém nerozhodne nebo neskončí na nejvyšším objektu.
 
+##Virtuální sbírky
+Od verze 5.3.5 je podporováno přidávání práv na úrovni virtuálních sbírek. V případě, že titul patří do virtuální sbírky (případně do více sbírek) je jeho strom obohacen o  patřičnou virtuální sbírku (či sbírky). Strom pak může vypdat následovně.
+ 
+
+
+
 
 #Dodatečná podmínka a parametry podmínky
 
