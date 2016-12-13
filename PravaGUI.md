@@ -23,6 +23,17 @@ Popis částí:
 - Tlačítko pro přidání nového práva
 - Tlačítka pro manipulaci. Rušení a editace existujícího. 
 
+##Administrace práv pro virtuální sbírky
+
+Administrace virtuálních sbírek je dostupná z administrativního menu. Viz
+
+Po odkliknutí se objeví dialog správy práv pro virtuální sbírky. 
+
+
+Po výběru virtuální sbírky se objeví standardní dialog práv pro vybraný objekt, stejný jako se objevuje v kontextovém menu.  
+
+
+
 
 ##Administrace objektu pomocí kontextového menu
 
