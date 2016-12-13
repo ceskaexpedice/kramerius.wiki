@@ -36,8 +36,6 @@ Po odkliknutí se objeví dialog správy práv pro virtuální sbírky.
 Po výběru virtuální sbírky se objeví standardní dialog práv pro vybraný objekt, stejný jako se objevuje v kontextovém menu.  
 
 
-
-
 ##Administrace objektu pomocí kontextového menu
 
 Kontextové menu doznalo změn od poslední verze.  Nyní je možné pomocí něj administrovat více objektů. Nejdříve si uživatel musí zvolit objekty, se kterými chce pracovat a následně zavolat položku  *Zobrazení práv...*
