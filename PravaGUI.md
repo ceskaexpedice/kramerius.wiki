@@ -27,6 +27,7 @@ Popis částí:
 
 Administrace virtuálních sbírek je dostupná z administrativního menu. Položka *Nastavení práv pro virtuální sbírky...*
 
+![Výběr akce](rights/rights/rights_virtual_collection.jpg)
 
 Po odkliknutí se objeví dialog správy práv pro virtuální sbírky. 
 
