@@ -31,6 +31,7 @@ Administrace virtuálních sbírek je dostupná z administrativního menu. Polo�
 
 Po odkliknutí se objeví dialog správy práv pro virtuální sbírky. 
 
+![Zobrazení dialogu pro sbírky](rights/prava-sbirky-editace.png)
 
 Po výběru virtuální sbírky se objeví standardní dialog práv pro vybraný objekt, stejný jako se objevuje v kontextovém menu.  
 
