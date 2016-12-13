@@ -1,7 +1,7 @@
 #Přechod na SOLR 6.X
 Článek popisuje způsob přechodu na novější verzi vyhledávače SOLR. 
 
-- Nejdříve je nutné stáhnout SOLR jako stamostatný [server](http://www.apache.org/dyn/closer.lua/lucene/solr/6.3.0). (Možnost mít SOLR jako vedlejší webovou aplikaci v rámci jednoho tomcatu už není podporována. Viz:https://wiki.apache.org/solr/WhyNoWar) 
+- Nejdříve je nutné stáhnout SOLR jako stamostatný [server](http://www.apache.org/dyn/closer.lua/lucene/solr/6.3.0). (Možnost mít SOLR jako vedlejší webovou aplikaci v rámci jednoho tomcatu už není podporována.) Viz:https://wiki.apache.org/solr/WhyNoWar) 
 - Nainstalujte server dle [návodu](https://cwiki.apache.org/confluence/display/solr/Installing+Solr).
 - Stáhněte si konfigurační soubory a slovníky buď z instalačního balíčku nebo přímo z git [repozitáře](https://github.com/ceskaexpedice/kramerius/tree/master/installation/solr-6.x/kramerius).
 - Stáhnuté soubory umístěte do adresáře `<solr_home>/server/solr/kramerius`. 
