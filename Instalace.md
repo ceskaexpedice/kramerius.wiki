@@ -43,7 +43,7 @@ V následujících odstavcích jsou uvedeny požadavky aplikace Kramerius na spe
 
 * Nastavit systémovou proměnnou pro instalaci Fedora Commons( `FEDORA_HOME`).
 * Nastavit dodatečné spouštěcí parametry pro aplikační server : `-Djava.awt.headless=true  -Dsolr.solr.home=$FEDORA_HOME/solr -XX:MaxPermSize=128m -Xms512m -Xmx1024m` 
-
+(Poznámka: Nastavení proměnné můžete vynechat, pokud hodláte provozovat nový SOLR verze 6.X. Viz: https://github.com/ceskaexpedice/kramerius/wiki/P%C5%99echod-na-novou-verzi-SOLR)
 
 [[Příklad konfigurace systémových proměnných|PrikladKonfigurace#System-Variables]]
 
