@@ -43,7 +43,9 @@ V následujících odstavcích jsou uvedeny požadavky aplikace Kramerius na spe
 
 * Nastavit systémovou proměnnou pro instalaci Fedora Commons( `FEDORA_HOME`).
 * Nastavit dodatečné spouštěcí parametry pro aplikační server : `-Djava.awt.headless=true  -Dsolr.solr.home=$FEDORA_HOME/solr -XX:MaxPermSize=128m -Xms512m -Xmx1024m` 
-(Poznámka: Nastavení proměnné můžete vynechat, pokud hodláte provozovat nový SOLR verze 6.X. Viz: https://github.com/ceskaexpedice/kramerius/wiki/P%C5%99echod-na-novou-verzi-SOLR)
+(Poznámka: Nastavení proměnné můžete vynechat, pokud hodláte provozovat SOLR jako samostatnou instanci. Viz:
+[Solr 6](#Instalace Apache SOLR - standalone)
+
 
 [[Příklad konfigurace systémových proměnných|PrikladKonfigurace#System-Variables]]
 
@@ -95,7 +97,11 @@ XACML pravidla jsou uložena ve složce `$FEDORA_HOME/data/fedora-xacml-policies
 
 Přes administrátorské rozhraní Fedory je třeba naimportovat FOXML objekty obsažené v distribučním souboru  installation-x.x.zip, adresář `fedora`. _Pokud budete importovat i [[OAI Fedora model|#Fedora-model]], je před jeho importem nutné provést konfiguraci ._ Popis administrátorského rozhraní je součástí dokumentace Fedora Commons.
 
-#Instalace Apache SOLR
+#Instalace Apache SOLR - standalone
+
+Od verze 5.3.5 je možnost provozovat systém kramerius s novou verzí vyhledávače SOLR. Popis instanace je [zde](https://github.com/ceskaexpedice/kramerius/wiki/P%C5%99echod-na-novou-verzi-SOLR).
+
+#Instalace Apache SOLR - embedded
 
 Na aplikační server nainstalovat aplikaci `solr.war` z distribučního souboru installation-x.x.zip.
 
