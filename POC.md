@@ -1,8 +1,9 @@
-#Přechod na nový repozitář - Proof of concept
+#Ověření možnosti přechod na nový repozitář systému Kramerius - Proof of concept
 [[_TOC_]]
 
 #Úvod
-Účelem realizace PoC je potřeba přechodu na novější repositář pro ukládání digitálních objektů pro systém Kramerius. Tento text popisuje ověřované varianty migrace:
+Účelem realizace PoC je blížící se potřeba přechodu na novější repositář pro ukládání digitálních objektů pro systém Kramerius. Potřeba je dána technologickým vývojem používaných komponent (Nové verze Java, Fedora commons, SOLR) a s ním jejich končicí podporou.
+Tento text popisuje ověřované varianty migrace:
 
 1. Fedora Commons 4
 2. Java content repository (v implementaci Jackrabbit)
