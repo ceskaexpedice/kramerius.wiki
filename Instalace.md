@@ -99,7 +99,7 @@ Přes administrátorské rozhraní Fedory je třeba naimportovat FOXML objekty o
 
 #Instalace Apache SOLR - standalone
 
-Od verze 5.3.5 je možnost provozovat systém kramerius s novou verzí vyhledávače SOLR. Popis instanace je [zde](https://github.com/ceskaexpedice/kramerius/wiki/P%C5%99echod-na-novou-verzi-SOLR).
+Od verze 5.3.5 je možnost provozovat systém kramerius s novou verzí vyhledávače SOLR. Popis instalace je [zde](https://github.com/ceskaexpedice/kramerius/wiki/P%C5%99echod-na-novou-verzi-SOLR).
 
 #Instalace Apache SOLR - embedded
 
