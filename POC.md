@@ -102,6 +102,6 @@ Důležité vlastnosti shrnuje následující tabulka:
 | Migrace na jiný repoziář  | Snadná (v rámci JCR) |              Těžká                           |
 
 
-Z výše uvedeného se přikláníme k názoru použít pro přechod repozitář JCR (Jackrabbit) . 
+Nebude-li projektovým týmem systému Kramerius v nadcházejícím období požadována některá specifická funkcionalita repozitáře Fedora r4, přikláníme k názoru použít pro následující verzi Krameria standardní repozitář JCR (Jackrabbit) . 
 
 
