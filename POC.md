@@ -17,7 +17,8 @@ Bližší popis modelu [[zde|Data]].
 
 Pro zobrazení objektu v GUI systému Kramerius nebo prostřednictvím API Krameria je zapotřebí dvou komponent. První je samotný repozitář s uloženými daty. Druhý je vyhledávací systém SOLR, který poskytuje funkcionalitu hledání a zároveň umožňuje rychlý přístup k datům, které je relativně složité z repozitáře získat, případně získat v odpovídajícím čase.
 
-Schéma deploymentu a komunikace s aplikací 
+![Deployment](POC_imgs/repository_implementation.png)
+
 
 #Fedora 4
 Nová verze úložiště Fedora implementuje [Linkded data platform](https://www.w3.org/TR/ldp/#ldpc). 
