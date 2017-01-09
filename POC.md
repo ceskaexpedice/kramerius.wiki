@@ -49,7 +49,7 @@ Poznámka: **Ve výsledné implementaci se uložení objektů může (a nejspí�
 # Komunikace s repozitářem
 Komunikaci s repozitářem zajišťuje objekt [ FedoraAccess ](https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/FedoraAccess.java). Stará o všechny typy volání (datové nebo získání metadat). Podpora je zajištěna implementací tříd, které realizují komunikaci s repozitářem. Situace jde vidět na následujícím obrázku: 
 
-![Schéma implementace přístupu do repozitáře](POC_illustrations/repository_implemenation.png)
+![Schéma implementace přístupu do repozitáře](POC_imgs/repository_implementation.png)
 
 V rámci konfigurace je možno měnit a zvolený repozitář. Viz konfigurační soubor (https://github.com/ceskaexpedice/kramerius/blob/POC/common/src/main/java/res/configuration.properties#L6) a  (https://github.com/ceskaexpedice/kramerius/blob/POC/common/src/main/java/res/configuration.properties#L12). Základní komunikační jednotkou, která zůstává FOXML a to z důvodů snažšího přechodu mezi jednotlivými instancemi repozitářů. 
 
