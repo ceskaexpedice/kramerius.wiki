@@ -9,13 +9,15 @@ Tento text popisuje ověřované varianty repozitáře:
 2. Java content repository (v implementaci Jackrabbit)
 
 #Fedora 3
-Současné verze Krameria (5.*) využívají Fedoru 3, konkrétně verze 3.4-3.8
-Základním problémem migrace z využívané verze 3 je interní reprezentace dat v úložišti Fedora. Starší verze Fedory je postavena nad digitálním objektem, který je reprezentovaný pomocí FOXML. Popis modelu je vidět v následujícím popisu: 
+Současné verze Krameria (5.*) využívají Fedoru 3, konkrétně verze 3.4-3.8. 
 
-[[Datový model|Data]]
+Prvním a základním problémem je reprezentace dat v uložišti.  Starší verze repozitáře Fedora využívá pro reprezentaci popisný formát FOXML, který popisuje jeden bibliografický objekt. Může obsahovat datové streamy jako jsou obrázky nebo popisná metadata a zároveň metadata, která drží relace mezi jednotlivými objekty, datový stream RELS-EXT. Bližší popis modelu [[zde|Data]]. 
 
 Pro reprezentaci objektu v GUI systému Kramerius nebo prostřednictvím API Krameria je zapotřebí dvou komponent. První je samotný repozitář s uloženými daty. Druhý je vyhledávací systém SOLR, který poskytuje funkcionalitu hledání a zároveň umožňuje rychlý přístup k datům, které je relativně složité z repozitáře Fedora rychle získat.
 
+Schéma zapojení 
+
+Schéma komponent a jejich zapojení
 
 #Fedora 4
 Nová verze úložiště Fedora implementuje [Linkded data platform](https://www.w3.org/TR/ldp/#ldpc). 
@@ -53,7 +55,7 @@ Komunikaci s repozitářem zajišťuje objekt [ FedoraAccess ](https://github.co
 
 V rámci konfigurace je možno měnit a zvolený repozitář. Viz konfigurační soubor (https://github.com/ceskaexpedice/kramerius/blob/POC/common/src/main/java/res/configuration.properties#L6) a  (https://github.com/ceskaexpedice/kramerius/blob/POC/common/src/main/java/res/configuration.properties#L12). Základní komunikační jednotkou, která zůstává FOXML a to z důvodů snažšího přechodu mezi jednotlivými instancemi repozitářů. 
 
-
+Pro jednotlivé 
 
 #Externí závislosti
 
