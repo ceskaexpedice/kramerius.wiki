@@ -1,6 +1,6 @@
 #Přehled změn v jednotlivých verzích
 
-#Proof of concpept version -  ([f38914b](https://github.com/ceskaexpedice/kramerius/releases/tag/POC)
+#Proof of concpept version -  ([f38914b](https://github.com/ceskaexpedice/kramerius/releases/tag/POC))
 
 **Experimentální testovací** release. Release je určen pouze pro demonstraci přechodu ne některý z následujících repozitářů 
 
