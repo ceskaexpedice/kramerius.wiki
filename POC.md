@@ -11,13 +11,13 @@ Tento text popisuje ověřované varianty repozitáře:
 #Fedora 3
 Současné verze Krameria (5.*) využívají Fedoru 3, konkrétně verze 3.4-3.8. 
 
-Prvním a základním problémem je reprezentace dat v uložišti.  Starší verze repozitáře Fedora využívá pro reprezentaci popisný formát FOXML, který popisuje jeden bibliografický objekt. Může obsahovat datové streamy jako jsou obrázky nebo popisná metadata a zároveň metadata, která drží relace mezi jednotlivými objekty, datový stream RELS-EXT. Bližší popis modelu [[zde|Data]]. 
+Prvním a základním problémem je reprezentace dat v uložišti.  Starší verze repozitáře Fedora využívá pro reprezentaci popisný formát FOXML, který popisuje jeden bibliografický objekt. Může obsahovat datové streamy jako jsou obrázky nebo popisná metadata a zároveň metadata, která drží relace mezi jednotlivými objekty, datový stream RELS-EXT. 
 
-Pro reprezentaci objektu v GUI systému Kramerius nebo prostřednictvím API Krameria je zapotřebí dvou komponent. První je samotný repozitář s uloženými daty. Druhý je vyhledávací systém SOLR, který poskytuje funkcionalitu hledání a zároveň umožňuje rychlý přístup k datům, které je relativně složité z repozitáře Fedora rychle získat.
+Bližší popis modelu [[zde|Data]]. 
 
-Schéma zapojení 
+Pro zobrazení objektu v GUI systému Kramerius nebo prostřednictvím API Krameria je zapotřebí dvou komponent. První je samotný repozitář s uloženými daty. Druhý je vyhledávací systém SOLR, který poskytuje funkcionalitu hledání a zároveň umožňuje rychlý přístup k datům, které je relativně složité z repozitáře získat, případně získat v odpovídajícím čase.
 
-Schéma komponent a jejich zapojení
+
 
 #Fedora 4
 Nová verze úložiště Fedora implementuje [Linkded data platform](https://www.w3.org/TR/ldp/#ldpc). 
