@@ -63,20 +63,18 @@ Komunikaci s repozitářem zajišťuje objekt [ FedoraAccess ](https://github.co
 
 V rámci konfigurace je možno měnit a zvolený repozitář. Viz konfigurační soubor (https://github.com/ceskaexpedice/kramerius/blob/POC/common/src/main/java/res/configuration.properties#L6) a  (https://github.com/ceskaexpedice/kramerius/blob/POC/common/src/main/java/res/configuration.properties#L12). Základní komunikační jednotkou, která zůstává FOXML a to z důvodů snažšího přechodu mezi jednotlivými instancemi repozitářů. 
 
-Pro jednotlivé 
 
 #Externí závislosti
 
 ## Vyhledávací engine SOLR 
-
-Předmětem POC nebyly změny ve vyhledávání s pohledu UI Krameria. Rozdíl je v implmentaci novější verzi SOLRu, která je nyní dodávána pouze jako samostatná aplikace. 
+Předmětem POC nebyly změny ve vyhledávání s pohledu UI Krameria. Rozdíl je v implmentaci novější verzi SOLRu, která je nyní dodávána pouze jako samostatná aplikace. Bylo zde využito práce, které byly provedeny v rámci Issue 458 
 
 ## OAI provider
-Od verze 5.3.4 je využíván [OAI provider](https://github.com/ceskaexpedice/kramerius/tree/master/installation/oai) postaven na indexu SOLRu. 
-Tato změna je jedním z kroků k postupnému nahrazení Resource indexu.
+Od verze 5.3.4 je využíván [OAI provider](https://github.com/ceskaexpedice/kramerius/tree/master/installation/oai) postaven na indexu SOLRu. Tato změna je jedním z kroků k postupnému nahrazení Resource indexu.
 
 ## Resource index
-V POC jsme se resource indexu záměrně vyhnuli a to zejména z důvodu výkonostních problémů na větších instancích (NKP, ČDK, MZK). Potřebné vazby jsou během importu ukládány v pomocném indexu.
+V POC jsme se resource indexu záměrně vyhnuli a to zejména z důvodu výkonostních problémů na větších instancích (NKP, ČDK, MZK). Potřebné vazby jsou během importu ukládány v pomocném indexu. U Fedory 4 je nutno 
+
 Finální řešení pro produkční nasazení bude řešeno společně s migračními nástroji. Předpokládá se jeho vynechání a nahrazení funkčnosti vyhledávačem.
 
 # Realizace a testování
@@ -84,11 +82,10 @@ V rámci Poc byla vytvořena distribuce, která umožňuje naimportovat, zaindex
 
 ## Co v konceptu není řešeno 
 1. Realizace referencovaných streamů
-   - Referencované streamy jsou využívány v případech, kdy je využito IIP serveru
 2. Virtuální sbírky
-  - V konceptu nejsou řešené vůbec, nic
 3. Import dat z jiných formátů než z FOXML
 4. Replikace dat 
+5. Procesy nakládající s FOMXL  
 6. Rozhraní pro ČDK 
  
 # Porovnání obou přístupů
