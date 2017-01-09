@@ -1,6 +1,19 @@
 #Přehled změn v jednotlivých verzích
 
-#5.3.4 - 1Q16 ([669c3f4](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.3))
+
+
+#5.3.5 -  ([9a939cb](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.5))
+
+Přehled změn a řešené issues: 
+* Práva - nový filtr, který umožní nastavovat práva dle modelu - souvisí s Issue [406](https://github.com/ceskaexpedice/kramerius/issues/406#issuecomment-231060892)
+* Podpora práv pro virtuální sbírky. Issue [471](https://github.com/ceskaexpedice/kramerius/issues/471) a Issue [234](https://github.com/ceskaexpedice/kramerius/issues/234)
+   Viz: [Dokumentace práv](https://github.com/ceskaexpedice/kramerius/wiki/Prava)
+* Přechod na novou verzi SOLRu a lepší podpora češtiny. Issue [458](https://github.com/ceskaexpedice/kramerius/issues/458). 
+   Viz: [Dokumentace](https://github.com/ceskaexpedice/kramerius/wiki/P%C5%99echod-na-novou-verzi-SOLR) 
+
+
+
+#5.3.4 - ([669c3f4](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.4))
 
 Řešené issues a přehled změn:
  * Nová komponenenta PDFBox - souvisí s issues [#431](https://github.com/ceskaexpedice/kramerius/issues/431) a  [#414](https://github.com/ceskaexpedice/kramerius/issues/414) 
