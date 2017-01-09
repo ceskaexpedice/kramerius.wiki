@@ -1,5 +1,15 @@
 #Přehled změn v jednotlivých verzích
 
+#5.3.4 - 1Q16 ([669c3f4](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.3))
+
+Řešené issues a přehled změn:
+ * Nová komponenenta PDFBox - souvisí s issues [#431](https://github.com/ceskaexpedice/kramerius/issues/431) a  [#414](https://github.com/ceskaexpedice/kramerius/issues/414) 
+ * Zobrazeni pdf dokumentů, zejména PDF článků 
+ * Nový OAI provider  - bližší informace [zde](https://github.com/ceskaexpedice/kramerius/tree/master/installation/oai)
+ * Změna distribučního balíčku issue [#441](https://github.com/ceskaexpedice/kramerius/issues/441)
+    
+
+
 #5.3.3 - 1Q16 ([9e9b779](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.3))
 Řešené issues:
 
