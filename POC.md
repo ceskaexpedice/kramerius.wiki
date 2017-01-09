@@ -26,11 +26,10 @@ Deployment scháma je vidět na následujícím obrázku:
 
 
 #Fedora 4
-Nová verze 
-Nová verze úložiště Fedora implementuje [Linkded data platform](https://www.w3.org/TR/ldp/#ldpc). 
-Základními prvkem je uzel -  LDP Resource. Může obsahovat dětské uzly, pak se jedná Container.  
+Nová verze repozitáře nevyužívá pro popis objektu FOXML, naopak chápe objekt jako uzel grafu a využívá k tomu  [Linkded data platform](https://www.w3.org/TR/ldp/#ldpc). Základními prvkem je uzel -  LDP Resource. Může obsahovat dětské uzly, pak se jedná Container. 
 
-Samotná reprezentace objektu může vypadat následovně: 
+V rámci konceptu bylo nutno data přemapovat. Tedy zvolit novou reprezentaci dat v novém repozitáři tak, aby převod dat byl co nejméně bolestivý. Zvolili jsme následující: 
+
 ```
 <Container Digital object> 
  - <Non-RDF resource DC>
@@ -39,7 +38,7 @@ Samotná reprezentace objektu může vypadat následovně:
  - <Non-RDF resource RELS-EXT>
 ```
 
-Důležitým aspektem zde je fakt, že samotný RELS-EXT, který drží vazby mezi objekty, je zde uložen jako standardní datastream. (Tak tomu ostatně bylo u i fedory 3). Tím je  zaručeno _"stejné"_ nakládání s objektem jako bylo u dřívější  verze.
+Samotný objekt obsahuje jednotlivé streamy jako dětské uzly. Důležitým aspektem zde je fakt, že samotný RELS-EXT, který drží vazby mezi objekty, je zde uložen jako standardní datastream. (Tak tomu ostatně bylo u i fedory 3). Tím je  zaručeno _"stejné"_ nakládání s objektem jako bylo u dřívější  verze.
 
 #Java content repository
 Podobným způsobem lze modelovat data i v repozitáři JCR. Nutno je jen oddělit typy uzlů, které reprezentují digitální objekt od uzlů reprezentujících datastream.  To je možné nastavením repozitáře. Viz: (https://github.com/ceskaexpedice/kramerius/wiki/POC_install#jackrabbit). 
