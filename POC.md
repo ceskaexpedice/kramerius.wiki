@@ -73,7 +73,7 @@ Předmětem POC nebyly změny ve vyhledávání s pohledu UI Krameria. Rozdíl j
 Od verze 5.3.4 je využíván [OAI provider](https://github.com/ceskaexpedice/kramerius/tree/master/installation/oai) postaven na indexu SOLRu. Tato změna je jedním z kroků k postupnému nahrazení Resource indexu.
 
 ## Resource index
-V POC jsme se resource indexu záměrně vyhnuli a to zejména z důvodu výkonostních problémů na větších instancích (NKP, ČDK, MZK). Potřebné vazby jsou během importu ukládány v pomocném indexu. U Fedory 4 je nutno 
+V POC jsme se resource indexu záměrně vyhnuli a to zejména z důvodu výkonostních problémů na větších instancích (NKP, ČDK, MZK). Potřebné vazby jsou během importu ukládány v pomocném indexu.  Tento pomocný index je v případě Fedory 4 plněn externí aplikací, která poslouchá JMS zprávy (stejně tomu bylo i u plnění standardního resource indexu), u Jackrabbitu je využit princip listeneru. 
 
 Finální řešení pro produkční nasazení bude řešeno společně s migračními nástroji. Předpokládá se jeho vynechání a nahrazení funkčnosti vyhledávačem.
 
@@ -90,9 +90,18 @@ V rámci Poc byla vytvořena distribuce, která umožňuje naimportovat, zaindex
  
 # Porovnání obou přístupů
 
-Oba dva repozitáře Fedora4 a JackRabbit jsou z pohledu reprezentace dat zcela srovnatelné. 
-Pokud vezmeme v úvahu možnost snadného přechodu na jiný repozitář, resp. jinou implementaci repozitáře (například z důvodu výkonnostních), jeví se výhodnější využití standardu JCR. 
+Oba dva repozitáře Fedora4 a JackRabbit jsou z pohledu reprezentace dat zcela srovnatelné. Oba umožňují škálování, což je důležité především u větších instancí jako jsou například instance v Národní knihovně, Moravsko zemské knihovně či v Knihovně akademie věd. Z pohledu snaží možnosti migrace na jiný repozitář v případě nutnosti se naopak jeví líp repozitář Jackrabbit. Díky standardu JCR je umožněn snadný přechod mezi různými implementacemi repozitářů jako jsou například Jackrabbit, Modeshape, atd..   
+
+Důležité vlastnosti shrnuje následující tabulka:
+
+| Vlastnosti                |    JCR(Jackrabbit)   |            Fedora 4                          |
+| -------------------       |:--------------------:| --------------------------------------------:|
+| Škálovatelnost            |       ANO            |               ANO                            |
+| Reprezentace dat          | Podobně jako u FC4   | Podobně jako u Jackrabbitu                   |
+| Nutnost další aplikace    |       Není           | Nutná pro poslouchání JMS zpráv při importu  |
+| Migrace na jiný repoziář  | Snadná (v rámci JCR) |              Těžká                           |
 
 
+Z výše uvedeného se přikláníme k názoru použít pro přechod repozitář JCR (Jackrabbit) . 
 
 
