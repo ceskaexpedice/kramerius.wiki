@@ -94,3 +94,5 @@ Oba dva repozitáře Fedora4 a JackRabbit jsou z pohledu reprezentace dat zcela 
 Pokud vezmeme v úvahu možnost snadného přechodu na jiný repozitář, resp. jinou implementaci repozitáře (například z důvodu výkonnostních), jeví se výhodnější využití standardu JCR. 
 
 
+
+
