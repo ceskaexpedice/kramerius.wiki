@@ -41,10 +41,9 @@ V rámci konceptu bylo nutno data přemapovat. Tedy zvolit novou reprezentaci da
 Samotný objekt obsahuje jednotlivé streamy jako dětské uzly. Důležitým aspektem zde je fakt, že samotný RELS-EXT, který drží vazby mezi objekty, je zde uložen jako standardní datastream. (Tak tomu ostatně bylo u i fedory 3). Tím je  zaručeno _"stejné"_ nakládání s objektem jako bylo u dřívější  verze.
 
 #Java content repository
-Podobným způsobem lze modelovat data i v repozitáři JCR. Nutno je jen oddělit typy uzlů, které reprezentují digitální objekt od uzlů reprezentujících datastream.  To je možné nastavením repozitáře. Viz: (https://github.com/ceskaexpedice/kramerius/wiki/POC_install#jackrabbit). 
+Podobným způsobem lze modelovat data i v repozitáři JCR pouze je nutno oddělit tyto dva typy uzlů, tedy uzly reprezentující objekt a uzly reprezentující stream. To je možné nastavením repozitáře. Viz: (https://github.com/ceskaexpedice/kramerius/wiki/POC_install#jackrabbit). 
 
 Poznámka: **Nastavení repozitáře se  může ve výsledné implementaci lišit.** 
-
  
 ##Uložení digitálních objektů v repozitáři
 Objekty mohou být uloženy v repozitáři několika způsoby. V implementaci PoC bylo využito nejjednodužší varianty a to 
@@ -69,6 +68,7 @@ Pro jednotlivé
 #Externí závislosti
 
 ## Vyhledávací engine SOLR 
+
 Předmětem POC nebyly změny ve vyhledávání s pohledu UI Krameria. Rozdíl je v implmentaci novější verzi SOLRu, která je nyní dodávána pouze jako samostatná aplikace. 
 
 ## OAI provider
