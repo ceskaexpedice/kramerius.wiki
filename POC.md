@@ -95,7 +95,7 @@ Oba dva repozitáře Fedora4 a JackRabbit jsou z pohledu reprezentace dat zcela 
 Důležité vlastnosti shrnuje následující tabulka:
 
 | Vlastnosti                |    JCR(Jackrabbit)   |            Fedora 4                          |
-| -------------------       |:--------------------:| --------------------------------------------:|
+|---------------------------|:--------------------:|:--------------------------------------------:|
 | Škálovatelnost            |       ANO            |               ANO                            |
 | Reprezentace dat          | Podobně jako u FC4   | Podobně jako u Jackrabbitu                   |
 | Nutnost další aplikace    |       Není           | Nutná pro poslouchání JMS zpráv při importu  |
