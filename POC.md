@@ -11,16 +11,22 @@ Tento text popisuje ověřované varianty repozitáře:
 #Fedora 3
 Současné verze Krameria (5.*) využívají Fedoru 3, konkrétně verze 3.4-3.8. 
 
-Prvním a základním problémem je reprezentace dat v uložišti.  Starší verze repozitáře Fedora využívá pro reprezentaci popisný formát FOXML, který popisuje jeden bibliografický objekt. Může obsahovat datové streamy jako jsou obrázky nebo popisná metadata a zároveň metadata, která drží relace mezi jednotlivými objekty, datový stream RELS-EXT. 
+Fedora 3 využívá pro modelování dat formát FOXML. Každý objekt v repozitáři je formálně popsán pomocí jednoho FOXML souboru. Může obsahovat datové  streamy jako jsou například obrázky a metadatové streamy, které objekt popisují případně drží relace mezi jednotlivými objekty. (To je případ streamu RELS-EXT). 
 
-Bližší popis modelu [[zde|Data]]. 
+Bližší popis modelu  a stremů [[zde|Data]]. 
 
-Pro zobrazení objektu v GUI systému Kramerius nebo prostřednictvím API Krameria je zapotřebí dvou komponent. První je samotný repozitář s uloženými daty. Druhý je vyhledávací systém SOLR, který poskytuje funkcionalitu hledání a zároveň umožňuje rychlý přístup k datům, které je relativně složité z repozitáře získat, případně získat v odpovídajícím čase.
+Data importovaná v do repozitáře jsou pak zobrazitelné buď v samotné aplikaci nebo případně pomocí API. Systém kramerius pro zobrazení využívá následující komponenty: 
+  * Samotný Fedora repozitář - slouží k samotnému získávání dat.  
+  * Resource index - je součástí Fedory a slouží k získávání dat, která nejsou z objektu dostupná. 
+  * SOLR index - slouží pro vyhledávání a rychlému získání informací. 
+
+Deployment scháma je vidět na následujícím obrázku: 
 
 ![Deployment](POC_imgs/fedora3-deployment.png)
 
 
 #Fedora 4
+Nová verze 
 Nová verze úložiště Fedora implementuje [Linkded data platform](https://www.w3.org/TR/ldp/#ldpc). 
 Základními prvkem je uzel -  LDP Resource. Může obsahovat dětské uzly, pak se jedná Container.  
 
@@ -79,13 +85,16 @@ V rámci Poc byla vytvořena distribuce, která umožňuje naimportovat, zaindex
 
 ## Co v konceptu není řešeno 
 1. Realizace referencovaných streamů
+   - Referencované streamy jsou využívány v případech, kdy je využito IIP serveru
 2. Virtuální sbírky
+  - V konceptu nejsou řešené vůbec, nic
 3. Import dat z jiných formátů než z FOXML
 4. Replikace dat 
 6. Rozhraní pro ČDK 
  
-# Porovnání
+# Porovnání obou přístupů
 
 Oba dva repozitáře Fedora4 a JackRabbit jsou z pohledu reprezentace dat zcela srovnatelné. 
 Pokud vezmeme v úvahu možnost snadného přechodu na jiný repozitář, resp. jinou implementaci repozitáře (například z důvodu výkonnostních), jeví se výhodnější využití standardu JCR. 
+
 
