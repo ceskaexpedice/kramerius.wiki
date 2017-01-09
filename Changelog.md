@@ -1,5 +1,13 @@
 #Přehled změn v jednotlivých verzích
 
+#5.3.6 -  ([9a939cb](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.6))
+
+Přehled změn a řešené issues:
+* Podpora třídění virtuálních sbírek. Souvisí s issue #409  
+    - V administračním rozhraní řízeno konfigurační proměnnou `search.collection.sort=ASC | DESC | OFF`
+    - V API podporováno dodatečným parameterem dotazu `sort` 
+* Podpora náhledů a velkých obrázků. Souvisí s issue #408  
+    - V administračním rozhraní řízeno konfigurační proměnnou `search.collection.thumbs=true | false`
 
 
 #5.3.5 -  ([9a939cb](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.5))
