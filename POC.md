@@ -17,7 +17,7 @@ Bližší popis modelu [[zde|Data]].
 
 Pro zobrazení objektu v GUI systému Kramerius nebo prostřednictvím API Krameria je zapotřebí dvou komponent. První je samotný repozitář s uloženými daty. Druhý je vyhledávací systém SOLR, který poskytuje funkcionalitu hledání a zároveň umožňuje rychlý přístup k datům, které je relativně složité z repozitáře získat, případně získat v odpovídajícím čase.
 
-
+Schéma deploymentu a komunikace s aplikací 
 
 #Fedora 4
 Nová verze úložiště Fedora implementuje [Linkded data platform](https://www.w3.org/TR/ldp/#ldpc). 
@@ -35,7 +35,10 @@ Samotná reprezentace objektu může vypadat následovně:
 Důležitým aspektem zde je fakt, že samotný RELS-EXT, který drží vazby mezi objekty, je zde uložen jako standardní datastream. (Tak tomu ostatně bylo u i fedory 3). Tím je  zaručeno _"stejné"_ nakládání s objektem jako bylo u dřívější  verze.
 
 #Java content repository
-Podobným způsobem lze modelovat data i v repozitáři JCR. Nutno je jen oddělit typy uzlů, které reprezentují digitální objekt od uzlů reprezentujících datastream.  
+Podobným způsobem lze modelovat data i v repozitáři JCR. Nutno je jen oddělit typy uzlů, které reprezentují digitální objekt od uzlů reprezentujících datastream.  To je možné nastavením repozitáře. Viz: (https://github.com/ceskaexpedice/kramerius/wiki/POC_install#jackrabbit). 
+
+Poznámka: **Nastavení repozitáře se  může ve výsledné implementaci lišit.** 
+
  
 ##Uložení digitálních objektů v repozitáři
 Objekty mohou být uloženy v repozitáři několika způsoby. V implementaci PoC bylo využito nejjednodužší varianty a to 
