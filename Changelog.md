@@ -1,6 +1,19 @@
 #Přehled změn v jednotlivých verzích
 
-#5.3.6 -  ([9a939cb](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.6))
+#Proof of concpept version -  ([f38914b](https://github.com/ceskaexpedice/kramerius/releases/tag/POC)
+
+**Experimentální testovací** release. Release je určen pouze pro demonstraci přechodu ne některý z následujících repozitářů 
+
+* Java content repository - jackrabbit
+* Fedora commons verze 4
+
+**! Testovací  realease - NENÍ URČEN PRO PRODUKČNÍ PROSTŘEDÍ !** 
+
+Dokumentace přechodu: 
+[zde](https://github.com/ceskaexpedice/kramerius/wiki/POC) a [zde](https://github.com/ceskaexpedice/kramerius/wiki/POC_install)
+
+
+#5.3.6 -  ([0b61b02](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.6))
 
 Přehled změn a řešené issues:
 * Podpora třídění virtuálních sbírek. Souvisí s issue #409  
