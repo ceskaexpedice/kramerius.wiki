@@ -604,6 +604,11 @@ Výstup:
 ]
 ```
 
+Výstup je možno získat setříděný a to pomocí parametrů `sort` a `langCode`.  Sestupně setříděný výstup podle českého pokisku je možno dostat následovně: 
+
+`GET http://localhost:8080/search/api/v5.0/vc?sort=DESC&langCode=cs`
+
+
 Info o jedné sbírce:
 
 `GET http://localhost:8080/search/api/v5.0/vc/<pid>`
