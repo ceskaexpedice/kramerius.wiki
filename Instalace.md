@@ -21,7 +21,7 @@ Každou komponentu systému Kramerius (tedy repository Fedora, vlastní aplikaci
 
 ###Distribuční soubory
 
-Distribuční soubory aplikace Kramerius najdete v sekci [Releases](https://github.com/ceskaexpedice/kramerius/releases/latest)  
+Distribuční soubory aplikace Kramerius najdete v sekci [Releases](https://github.com/ceskaexpedice/kramerius/releases)  
 
 #### Pro verzi 5.3.4 a novější
 Jsou všechny soubory zabaleny do jednoho archivního souboru kramerius-x.x.x.zip (znaky x.x.x jsou samozřejmě nahrazeny konkrétním číslem verze). 
