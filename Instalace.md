@@ -95,7 +95,7 @@ XACML pravidla jsou uložena ve složce `$FEDORA_HOME/data/fedora-xacml-policies
 
 ##Import FOXML modelů
 
-Přes administrátorské rozhraní Fedory je třeba naimportovat FOXML objekty obsažené v distribučním souboru  installation-x.x.zip, adresář `fedora`. _Pokud budete importovat i [[OAI Fedora model|#Fedora-model]], je před jeho importem nutné provést konfiguraci ._ Popis administrátorského rozhraní je součástí dokumentace Fedora Commons.
+Přes administrátorské rozhraní Fedory je třeba naimportovat FOXML objekty obsažené v distribučním souboru  installation-x.x.zip, adresář `fedora`. _Pokud budete importovat i OAI Fedora model, je před jeho importem nutné provést konfiguraci ._ Popis administrátorského rozhraní je součástí dokumentace Fedora Commons.
 
 #Instalace Apache SOLR - standalone
 
