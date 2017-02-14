@@ -177,7 +177,7 @@ Obsah defaultních hodnot jednotlivých konfiguračních souborů najdete zde:
 [[client.properties|https://github.com/ceskaexpedice/kramerius/blob/master/client/src/main/resources/res/configuration.properties]]
 
 Texty jednotlivých součástí GUI Krameria jsou lokalizovány pomocí standardního mechanismu resource bundle jazyka Java (viz např. [[http://docs.oracle.com/javase/6/docs/api/java/util/ResourceBundle.html]]), výchozí obsah lokalizačního souboru `labels.properties` je k dispozici zde: [[labels_cs.properties pro K5|https://github.com/ceskaexpedice/kramerius/blob/master/search/src/java/labels_cs.properties]] 
-[[labels_cs.properties pro editor uživatelů|https://github.com/ceskaexpedice/kramerius/blob/master/rightseditor/src/labels_cs.properties]]
+[[labels_cs.properties pro editor uživatelů|https://github.com/ceskaexpedice/rightseditor/blob/master/src/main/resources/labels_cs.properties]]
 
 Požadované změny je možno provádět přepsáním hodnoty příslušného klíče v souboru `~/.kramerius4/bundles/labels.properties`, resp. `~/.kramerius4/bundles/labels_cs.properties` .
 
