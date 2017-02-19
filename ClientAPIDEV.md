@@ -8,7 +8,8 @@ Cílem je vytvořit ucelené API, pomocí kterého je možno vytvářet nové al
 
 Implementačně se vychází z [RemoteAPI] a to je obohacováno o nové zdroje nesoucí informace o zobrazovaných titulech. Standardním formátem je JSON, při získávání xml metadat (mods, dc) pak xml. 
 
-První implementace samostatneho klienta pracujici nad timto api se predpoklada pro system CDK. (http://cdk.lib.cas.cz/client/) 
+První implementace samostatného klienta pracující nad tímto api vznikla pro system ČDK (http://cdk.lib.cas.cz/client/) a je součástí instalace systému Kramerius. 
+Toto API dále využívají mobilní aplikace pro Android a iOS a web digitalniknihovna.cz. 
 
 
 #Části
