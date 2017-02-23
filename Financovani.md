@@ -1,16 +1,9 @@
 #Financování
 
-V současné době je na roky 2012 - 2015 financování vývoje zajištěno díky projektu "Česká digitální knihovna a nástroje pro zajištění komplexních digitalizačních procesů" - DF12P01OVV002 z Programu aplikovaného výzkumu a vývoje národní a kulturní identity (NAKI) Ministerstva kultury ČR
+Open source systém Kramerius je vyvíjen již od roku 2003, kdy byl jeho vývoj iniciován Národní knihovnou ČR. Knihovna AV ČR od počátku spolupracovala při jeho vývoji a od roku 2008 se stala garantem jeho vývoje. Nová generace systému Kramerius dostala označení Kramerius 4 a od této verze se stal jádrem systému open source repozitář Fedora vyvíjený ve Spojených státech. Tato verze byla k dispozici od roku 2010. V té době byl hlavním zdrojem financování jeho vývoje projekt programu MK ČR – DC08P02OUK008 Evidence digitalizovaných dokumentů, sledování procesu zpracování a vývoj systému pro zpřístupnění. Ze stejného projektu byl financován také vývoj Registru digitalizace. Od roku 2012 byl Kramerius vyvíjen v rámci projektu podpořeného z programu MK ČR NAKI – DF12P01OVV002 Česká digitální knihovna a nástroje pro zajištění komplexních digitalizačních procesů. V roce 2014 byla dokončena verze K5, která přinesla REST API rozhraní umožňující napojení dalších aplikací včetně zajištění nového uživatelského rozhraní. Tato verze umožnila zahájit např. vývoj klientů pro mobilní zařízení (Android, iOS) a nového webového klienta. V průběhu roku 2014 bylo zahájeno sklízení dat do jedné centrální instalace a vytváření indexu. Takto získaná data jsou základem České digitální knihovny, jejímž účelem je agregace dat z digitálních knihoven v České republice, jejich zprostředkování z jednoho místa a zároveň poskytnutí dat dalším zastřešujícím projektům (Europeana, Knihovny.cz – Centrální portál knihoven). Financování vývoje z programu MK ČR NAKI skončilo v roce 2015. V roce 2016 byl rozvoj financován z programu VISK1.
 
-V předchozích letech byl vývoj systému Kramerius průběžně financován z různých dotačních programů Akademie věd ČR a Ministerstva kultury ČR. 
-Jedním ze zdrojů byly nepravidelné jednoleté granty z programu Ministerstva kultury ČR Veřejné informační služby knihoven (VISK).
+Projekt, který byl financován z programu VISK 1 v roce 2016 zajistil tři základní okruhy:
 
-Nejvýznamněji přispělo financování z různých programů podpory výzkumu a vývoje Akademie věd ČR a Ministerstva kultury ČR:
-
-"Digitální knihovna Akademie věd ČR" - projekt: 1ET200830526 z programu AV ČR „Informační společnost" (2005–2009)
-
-"Česká digitální matematická knihovna - projekt: 1ET200190513 z programu AV ČR „Informační společnost" (2005–2009)
-
-"Optimalizace nástrojů pro digitalizaci tištěných dokumentů ohrožených degradací kyselého papíru" - projekt: DC06P02OUK002 z programu MK ČR „Zpřístupnění a ochrana kulturních, uměleckých a vědeckých zdrojů" (2006-2010)
-
-"Evidence digitalizovaných dokumentů, sledování procesu zpracování a vývoj systému pro zpřístupnění" - projekt: DC08P02OUK008 z programu MK ČR-„Zpřístupnění a ochrana kulturních, uměleckých a vědeckých zdrojů" (2008-2011)
+-	podporu vývoje, která zahrnovala správu projektu Kramerius na https://github.com/ceskaexpedice/kramerius, komunikaci s uživateli a administrátory systému Kramerius v knihovnách (s využitím mailové konference kramerius@lib.cas.cz) a jejich technickou podporu, opravy zdrojového kódu a průběžnou aktualizaci systému v souvislosti s updaty a novými verzemi subsystémů používanými v rámci celého řešení (např. repozitáře Fedora)
+-	vývoj nových funkcí, který byl definován na základě požadavků od knihoven, které Krameria používají
+-	proof of concept přechodu na Fedoru 4 – analýza potřebná pro přechod na novou verzi repozitáře Fedora, kterou je možné považovat za zcela nové jádro a přechod není možné řešit v rámci běžných updatů, proof of koncept zahrnuje návrh a otestování realizací přechodu na nový repozitář, výsledek je k využití v následujícím období.
