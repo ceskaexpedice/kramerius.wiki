@@ -1,4 +1,4 @@
-#Publikováno o projektu 
+##  Publikováno o projektu 
 
 *5/2016 L. Damborská - Mobilní aplikace pro digitální knihovnu Kramerius
 http://www.inforum.cz/pdf/2016/damborska-lenka-1.pdf 
