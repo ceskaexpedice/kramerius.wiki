@@ -9,16 +9,16 @@ Knihovna Akademie věd ČR zajistila v rámci čtyřletého projektu financovan�
 Programátorské a administrátorské práce zajistí firma Incad/Search technologies, která se dlouhodobě podílí na vývoji systému Kramerius.
 
 
-#Plánovaný rozvoj pro období 2013-14
+# Plánovaný rozvoj pro období 2013-14
 Rozvojové úkoly na letošní rok byly dohodnuty a odhlasovány v rámci realizační skupiny. 
 
-##K4
+## K4
 
 * 2 Automatické / ruční (dodatečné) řazení na základě obsahu  (periodik a částí monografií)
 * 7 Rozšíření Statistik pro konkrétní UUID a sledování dostupných/nedostupných objektů, využití tisku a pdf
 
 
-##K4/K5 
+## K4/K5 
 * 4 Propojení na Autority NKCR pro ověřování (podpora procesu rozhodnutí o nastavení přístupu)
 * 9 Generování eBook formátu z fultextu
 * 10 Podpora image serveru mets konvertorem
@@ -26,7 +26,7 @@ Rozvojové úkoly na letošní rok byly dohodnuty a odhlasovány v rámci realiz
 * 17 Možnost přidat datastream do existujícího objektu
 
 
-##K5
+## K5
 * 1 Kramerius jako aplikace pro mobilní zařízení + API pro zobrazovací část - rozšíření API (musí předcházet detailní analýza)
 * 3 Zobrazení Periodikum (první strana ročníku) / Ročník (první strana čísla) - nejbližší nižší úroveň; ruční označení jiné než první stránky (dopad na aplikace)
 * 5 Generování dvouvrstvého pdf z obrázku a ALTO
@@ -43,7 +43,7 @@ Rozvojové úkoly na letošní rok byly dohodnuty a odhlasovány v rámci realiz
 
 
 
-#Plánovaný rozvoj pro rok 2012
+# Plánovaný rozvoj pro rok 2012
 
 
 * Statistiky - modul, který bude sbírat a zpracovávat informace o úložišti a uživatelských přístpech
