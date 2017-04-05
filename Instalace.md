@@ -1,12 +1,12 @@
-#Popis instalace a nastavení
+# Popis instalace a nastavení
 
 
 Před instalací aplikace Kramerius je třeba nainstalovat následující systémové komponenty:
 
   * Java:  Oracle JDK 1.6 a vyšší
-  * Aplikační server: podporující specifikace Servlet 2.5 a JSP 2.1 nebo novější (popsaná ukázková instalace předpokládá použití Apache Tomcat 6)
+  * Aplikační server: podporující specifikace Servlet 2.5 a JSP 2.1 nebo novější (popsaná ukázková instalace předpokládá použití Apache Tomcat 6), nepoužívat Tomcat verze >= 8.0.39 ([#470](https://github.com/ceskaexpedice/kramerius/issues/470))
   * Databáze: Postgres 8.4 nebo novější
-  * Úložiště: Fedora Commons 3.4, 3.5, 3.6, 3.7 nebo 3.8
+  * Úložiště: Fedora Commons 3.4, 3.5, 3.6, 3.7, 3.8 nebo 3.8.1
   * SMTP server: libovolný
 
 Kramerius 5 nevyžaduje žádné specifické revize uvedených komponent, obecně je rozumné používat jejich pokud možno nejnovější aktualizace. Popis instalace a administrace těchto systémových komponent není součástí této dokumentace, předpokládáme, že administrátor aplikace Kramerius 5 ovládá instalaci a administraci výše uvedených komponent.
@@ -19,7 +19,7 @@ V produkčním prostředí je před J2EE server (Tomcat) vhodné předřadit web
 
 Každou komponentu systému Kramerius (tedy repository Fedora, vlastní aplikaci Kramerius (search.war), indexer SOLR, databázi PostgreSQL)  je možné nainstalovat na samostatný server.  
 
-###Distribuční soubory
+### Distribuční soubory
 
 Distribuční soubory aplikace Kramerius najdete v sekci [Releases](https://github.com/ceskaexpedice/kramerius/releases)  
 
@@ -51,18 +51,18 @@ V následujících odstavcích jsou uvedeny požadavky aplikace Kramerius na spe
 
 (v uvedených příkladech konfigurace předpokládáme instalaci Tomcatu a Fedory do domácího adresáře uživatele kramerius4)
 
-#PostgreSQL
+# PostgreSQL
 
 *Vytvořit uživatele `fedoraAdmin` a pro něj databáze `fedora3`, `kramerius4` a (při použití implementace Fedora Resource Indexu MPTTripleStore) `riTriples`.
 
 
-#Fedora Commons
+# Fedora Commons
 
 Nainstalujte úložiště Fedora Commons podle jeho dokumentace.
 
 [[Příklad instalace Fedora Commons|PrikladKonfigurace#Fedora]]
 
-##Nastavení aliasů
+## Nastavení aliasů
 
 Po instalaci fedory je třeba do souboru `$FEDORA_HOME/server/config/fedora.fcfg` do sekce začínající `<module role="fedora.server.resourceIndex.ResourceIndex" ` přidat následující parametry (definice aliasů pro XML namespace):
 
@@ -75,13 +75,13 @@ Po instalaci fedory je třeba do souboru `$FEDORA_HOME/server/config/fedora.fcfg
  </param>
 ```
 
-##Nastavení implementace resource indexu
+## Nastavení implementace resource indexu
 
 Ve stejné sekci `fedora.fcfg`, jako pro nastavení aliasů (resource index), je třeba změnit u parametru `datastore` hodnotu na `localPostgresMPTTriplestore`. V odpovídající sekci `localPostgresMPTTriplestore`, kde je definován datasource pro MPTTriplesotre, je třeba nastavit databázové heslo na heslo, které jste přiřadili uživateli `fedoraAdmin`. 
 
 _(Poznámka: Kramerius podporuje implementaci Resource index Mulgara i MPTtripleStore. To, která implementace bude použita, je určeno konfigurační property `resource.index.service.class` v souboru `configuration.properties` - viz níže. Výchozí hodnota této property je nastavena na MPTtripleStore, protože implementace Mulgara není v současné podobě použitelná se službou OAI provider. )_
 
-##Nastavení přístupových práv
+## Nastavení přístupových práv
 
 Aplikace Kramerius má vlastní systém řízení přístupových práv a nevyužívá systém XACML pravidel Fedora Commons. Pokud nepotřebujete k úložišti přistupovat odjinud, než z aplikace Kramerius, je tedy nejjednodušší úložiště vůbec nezveřejňovat a systém pravidel XACML nevyužívat. Deaktivace autorizačního systému je popsána v dokumentaci Fedora Commons, jednou z možností je v souboru fedora.fcfg v sekci `<module role="org.fcrepo.server.security.Authorization"` nastavit parametr `<param name="ENFORCE-MODE" value="permit-all-requests"/>`.
 
@@ -93,15 +93,15 @@ Jestliže z nějakého důvodu autorizační systém Fedora Commons potřebujete
 
 XACML pravidla jsou uložena ve složce `$FEDORA_HOME/data/fedora-xacml-policies/repository-policies`. Deaktivaci lze provést buď editací xacml pravidel v souboru nebo jeho prostým odstraněním. Editace xacml pravidel je popsána v dokumentaci úložiště Fedora Commons.
 
-##Import FOXML modelů
+## Import FOXML modelů
 
 Přes administrátorské rozhraní Fedory je třeba naimportovat FOXML objekty obsažené v distribučním souboru  installation-x.x.zip, adresář `fedora`. _Pokud budete importovat i OAI Fedora model, je před jeho importem nutné provést konfiguraci ._ Popis administrátorského rozhraní je součástí dokumentace Fedora Commons.
 
-#Instalace Apache SOLR - standalone
+# Instalace Apache SOLR - standalone
 
 Od verze 5.3.5 je možnost provozovat systém kramerius s novou verzí vyhledávače SOLR. Popis instalace je [zde](https://github.com/ceskaexpedice/kramerius/wiki/P%C5%99echod-na-novou-verzi-SOLR).
 
-#Instalace Apache SOLR - embedded
+# Instalace Apache SOLR - embedded
 
 Na aplikační server nainstalovat aplikaci `solr.war` z distribučního souboru installation-x.x.zip.
 
@@ -111,18 +111,18 @@ V adresáři  $FEDORA_HOME/solr/conf editovat soubor solrconfig.xml - položka `
 
 Nastavit systémovou property JDK `solr.solr.home` na cestu k adresáři s instalací solr (tedy obvykle $FEDORA_HOME/solr, pro Tomcat se nastavuje jako součást systémové proměnné `JAVA_OPTS`)
 
-#Instalace K5
+# Instalace K5
 
 Na aplikační server nainstalovat aplikaci search.war, client.war, editor.war a rightseditor.war z distribučních balíčků. U verze `5.3.4` jsou balíčky v souboru `kramerius-5.3.4`, u starších verzí jsou souby v balíčcích  Core-x.x.x.tar.gz,Client-x.x.x.tar.gz a souboru Editors-x.x.zip. 
 
 
-##Konfigurace datasource
+## Konfigurace datasource
 
 V aplikačním serveru nakonfigurujte JDBC datasource pro databázi `kramerius4` ( [[příklad pro Tomcat|PrikladKonfigurace#Konfigurace-datasource]]). 
 
 Do adresáře sdílených knihoven aplikačního serveru (v případě Tomcatu `$CATALINA_HOME/lib`) přidejte jar soubor s JDBC ovladačem pro PostgreSQL, který je součástí instalace vašeho databázového serveru.
 
-##Instalace sdílených knihoven
+## Instalace sdílených knihoven
 
 Do adresáře sdílených knihoven  (v případě Tomcatu `$CATALINA_HOME/lib`) je třeba nainstalovat knihovnu `security-core.jar` z distribučního souboru kramerius-5.3.4.zip u verze 5.3.4 resp secutity-core-x.x.x.tar.gz u verzí předchozích.
 
@@ -132,7 +132,7 @@ Pokud instalujete aplikaci Kramerius na stejnou instanci aplikačního serveru, 
 * `commons-logging`  (pro Fedora Commons 3.4 a novější již není třeba)
 * `log4j` (pro Fedora Commons 3.4 a novější již není třeba)
 
-##Nastavení kódování URI
+## Nastavení kódování URI
 
 V aplikačním serveru nastavte kódování URI na UTF-8  ([[příklad pro Tomcat|PrikladKonfigurace#URIEncoding]])
 
@@ -153,7 +153,7 @@ Po prvním spuštění aplikace se v databázi vytvoří databázové tabulky s 
 `krameriusAdmin`
 
 
-#Konfigurace
+# Konfigurace
 
 Po prvním spuštění aplikačního serveru s nainstalovanou aplikací Kramerius (pod systémovým uživatelem kramerius4) je v domovském adresáři uživatele kramerius4 vytvořen adresář `.kramerius4` a v něm prázdné soubory `configuration.properties`, `search.properties`,`client.properties`, `indexer.properties` a `migration.properties`. Konfigurační soubory K5 využívají rozšířené syntaxe properties podporované použitou knihovnou Apache commons-configuration.  Soubory jsou uspořádány ve dvoustupňové hierarchii: Základní sdílené properties jsou v souboru configuration.properties, jednotlivé plugin moduly externích procesů je pak rozšiřují ve svých konfiguračních souborech (např. migration.properties, indexer.properties). Konfigurační properties specifické pro GUI K5 jsou v souboru search.properties.
 
@@ -235,7 +235,7 @@ registeruser.mail.message=Pro aktivaci uživatele {0} ({1}) je nutné kliknout n
 
 #Přizpůsobení vzhledu uživatelského rozhraní
 
-##Pořadí záložek, obsah úvodní stránky
+## Pořadí záložek, obsah úvodní stránky
 
 Tyto základní atributy uživatelského rozhraní je možno měnit bez zásahu do aplikace změnou konfiguračních souborů uvedených v předchozí sekci [Konfigurace].
 
@@ -244,19 +244,19 @@ Obsah záložky s vybranými položkami i to, které záložky jsou zobrazeny, s
 Důležité jsou tyto položky:
 
 ```
-#Seznam a poradi zalozek
+# Seznam a poradi zalozek
 search.home.tabs=custom,mostDesirables,newest,facets,browseAuthor,browseTitle,info,collections,favorites
 ```
 
 ```
-#Seznam pids (oddelene carkou) objektu, zobrazenych na zalozce custom
+# Seznam pids (oddelene carkou) objektu, zobrazenych na zalozce custom
 search.home.tab.custom.uuids=
 ```
 (zde stačí doplnit např. uuid:045b1250-7e47-11e0-add1-000d606f5dc6,uuid:0eaa6730-9068-11dd-97de-000d606f5dc6 …)
 
 Obsah záložky informace je možno nahradit souborem `~/.kramerius4/texts/intro`.
 
-##Styly, grafika, ikony
+## Styly, grafika, ikony
 
 Šablona stránek lze měnit pouze přímo jejich editací v rozbalené aplikaci v adresáři `tomcat/webapps/search`, důležité jsou zejména adresáře css a img (tam je např. soubor `logo.png`). 
 
@@ -272,13 +272,13 @@ Chcete-li např. použít předdefinované téma  jQuery  `sunny`, stáhněte a 
 Pokud chcete svoje téma nastavit jako výchozí,  v souboru search/inc/html_header.jsp můžete změnit řádek 76, a misto "smoothness" napsat název svého tématu.
 
 
-#Podpora protokolů deepZoom a zoomify
+# Podpora protokolů deepZoom a zoomify
 
 (volitelné nastavení)
 
 Kromě standardního zobrazení obrázků v jejich nativním formátu má aplikace Kramerius 5 možnost prezentovat je pomocí integrované prohlížečky Seadragon (http://www.zoom.it). Prohlížečka Seadragon je aktivována pro konkrétní zobrazovaný digitální objekt (například stránku monografie), pokud jeho FOXML definice obsahuje v datastreamu RELS-EXT RDF literál `<kramerius4:tiles-url>`.  Je možno využít dvě alternativy: 
 
-##Využít produkt IIP server (http://help.oldmapsonline.org/jpeg2000)
+## Využít produkt IIP server (http://help.oldmapsonline.org/jpeg2000)
 
 Zde slouží Kramerius jako prostředník. Klientské dotazy na jednotlivé dlaždice přeposílá IIP serveru a sám se stará pouze o autorizaci požadavku. Hodnotou literálu `<kramerius4:tiles-url>` je přímo URL na zoomovaný obrázek v IIP serveru. 
 
@@ -294,7 +294,7 @@ Příklady definic v RELS-EXT:
 ```
 
 
-##Systémem kramerius si vygenerovat soubory do interní cache.
+## Systémem kramerius si vygenerovat soubory do interní cache.
 
 Tato interní cache vlastně nahrazuje funkci externího image serveru. V tomto případě je nutné mít v literálu kramerius4:tiles-url mít uvedenou konstantu 
 `kramerius4://deepZoomCache`. 
@@ -312,7 +312,7 @@ Od verze 4.7 je možno volitelně používat buď prohlížečku Seadragon (prot
 Upozornění: U verze 4.8 a protokolu deepZoom byla opravena chyba při dotazování *dzi* deskriptoru. Deskriptor byl dotazován pomocí postfixu url_to_jp2/deepzoom.dzi na misto url_to_jp2.dzi (viz [[http://iipimage.sourceforge.net/documentation/protocol/]]).  Pokud máte již nastaven mod_url rewriting modul na toto chybné chování, prosím, přenastavte si ho.    
 
 
-#Instalace klientské části
+# Instalace klientské části
 (volitelné nastavení)
 
 Jedná se o samstatnou aplikaci. Instaluje se kopírováním souboru client.war na aplikační server (viz instalace Krameria)
@@ -322,7 +322,7 @@ Pro spuštění je potřeba upravit soubor `client.properties`  proměnnou `api.
 
 `api.point=${k4.host}/api/v5.0`
 
-#Editor pořadí částí dokumentu
+# Editor pořadí částí dokumentu
 
 (volitelné nastavení)
 
@@ -352,23 +352,23 @@ k4.editor.user=krameriusAdmin
 k4.editor.pswd=*
 ```
 
-#Instalace OAI  (defaultní implementace fedora proai)
+# Instalace OAI  (defaultní implementace fedora proai)
 
 (volitelné nastavení)
 
-##Fedora model
+## Fedora model
 
 V  souborech `service_ESEDep.xml` a `model_repository.xml` v adresáři `fedora` z distribučního souboru `installation-x.x.zip` upravte všechna místa označená `FIXME` podle vaší konkrétní instalace. Soubory potom nainstalujte jako ostatní FOXML modely do úložiště Fedora Commons.
 
-##PostgreSQL
+## PostgreSQL
 
 Vytvořte uživatele `proai` a databázi `proai`.
 
-##Aplikační server
+## Aplikační server
 
 Aplikaci *OAI Provider* naleznete na stránkách [[Fedora Commons Downloads|http://www.fedora-commons.org/software/current]] pro patřičnou verzi Fedory. `oaiprovider.zip` obsahuje `oaiprovider.war`, který se instaluje na aplikační server. Nejjednodušší je upravit `proai.properties` v `oaiprovider.war` před instalací.
 
-###Konfigurace
+### Konfigurace
 V nainstalované aplikaci `oaiprovider` upravte soubor `proai.properties`. Pro Tomcat je to soubor `$CATALINA_HOME/webapps/oaiprovider/WEB-INF/classes/proai.properties`.
 
 Jakékoli změny v proai.properties se projeví *až po restartu* aplikace `oaiprovider` (např. Tomcat manager).
@@ -409,7 +409,7 @@ driver.fedora.itemSetSpecPath = $item <info:fedora/fedora-system:def/model#hasMo
 
 Popis všech parametrů je na stránkách [[Fedory|https://wiki.duraspace.org/display/FCSVCS/OAI+Provider+Configuration+Reference]].
 
-###Konfigurace OAI Formátů
+### Konfigurace OAI Formátů
 Ukázka definice formátu `ese` pro Europeana.
 ```
 # seznam formátů
@@ -421,11 +421,11 @@ driver.fedora.md.format.ese.dissType = info:fedora/*/service:ESEDef/get
 ```
 
 
-#Instalace OAI (alternativní implementace oai4solr)
+# Instalace OAI (alternativní implementace oai4solr)
 
 Standardní implementace OAI (fedora proai) má bohužel výkonnostní problémy při použití s většími úložišti (desítky milionů dokumentů). Jako alternativní implementace OAI je od verze K5.3.3 k dispozici implementace oai4solr, která pracuje přímo nad daty indexu SOLR. Intsalční soubory a popis instalece a konfigurace je k dipozici v modulu installation/oai (https://github.com/ceskaexpedice/kramerius/tree/master/installation/oai). 
 
-#Aktualizace na novou verzi Krameria
+# Aktualizace na novou verzi Krameria
 
 Při aktualizaci existující instalace Krameria stačí na aplikační server nainstalovat nové verze souborů `*.war` (a případně sdílené knihovny `securtiy-core.jar` ) z distribučního balíčku `Core-x.x.x.tar.gz` a `security-core-x.x.x.tar.gz`. Konfiguraci systému a ostatních komponent z balíčku `installation-x.x.x.zip` a `Editors-x.x.x.zip` není obvykle třeba měnit (pokud u konkrétní verze není uvedeno jinak). Pokud je v distribučním balíčku soubor `schema.xml`, nakopírujte jej do adresáře $FEDORA_HOME/solr/conf. 
 
