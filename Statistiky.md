@@ -30,7 +30,7 @@
  
 Výsledné číslo se rovná počtu všech akcí prohlížení v zadaném období a je možné ho použít v ročním výkazu pro knihovny (Počet zobrazených (stažených) digitálních dokumentů).
 
-Úskalí: výběr typů dokumentů pro roční výkaz se odvíjí od toho, jak knihovna eviduje výpůjčky, jaké části dokumentů mají čárový kód atp. (např. je periodikum na jednom čárovém kódu nebo se skládá z více ročníků, které mají čárový kód, a ty jsou vedeny jako výpůjčka?). Toto je ještě potřeba dořešit.
+Úskalí: výběr typů dokumentů pro roční výkaz se odvíjí od toho, jak knihovna eviduje výpůjčky, jaké části dokumentů mají čárový kód atp. (např. je periodikum na jednom čárovém kódu nebo se skládá z více ročníků, které mají čárový kód, a ty jsou vedeny jako výpůjčka?). Toto bude ještě potřeba dořešit.
 
 
 
