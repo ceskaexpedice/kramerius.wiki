@@ -1,4 +1,5 @@
-# Modul Statistiky
+# Statistiky
+## Modul Statistiky
 * filtrování dle data od-do, typu akce (prohlížení, generování PDF, tisk, všechny akce) a viditelnosti (veřejné, neveřejné, všechny)
 * k filtru se vybírá z následujích reportů - dle modelu, autorů nebo jazyků
 * reporty se nedají kombinovat, lze vybrat pouze jeden report
