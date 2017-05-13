@@ -1,4 +1,5 @@
 # Statistiky
+
 ## Modul Statistiky
 * filtrování dle data od-do, typu akce (prohlížení, generování PDF, tisk, všechny akce) a viditelnosti (veřejné, neveřejné, všechny)
 * k filtru se vybírá z následujích reportů - dle modelu, autorů nebo jazyků
@@ -14,7 +15,12 @@
 
 ## Nastavení Statistik
 * v konfiguračním souboru Krameria lze nastavit filtrování IP adres, které ve statistikách nechceme (např. zaměstnanecká síť knihovny)
-* (bude dodán konkrétnější popis)
+
+## Další info
+* u jednotlivých dokumentů ve statistikách je uvedena četnost dané akce v zadaném období (např. počet prohlížení)
+* prohlížení dokumentu znamená otevření dokumentu alespoň na jedné straně
+* ve statistikách prohlížení nejsou zahrnuty neveřejné dokumenty, které se nezobrazí (není načten obrázek img_full)
+* jsou zahrnuty i akce provedené přes API Krameria (tedy přes webové a mobilní klienty)
 
 ## Jak získat počet zobrazených/prohlížených digitálních dokumentů za rok (roční výkaz)
 1. V konfiguračním souboru Krameria nastavit filtrování IP adres, které ve statistikách nechceme (např. zaměstnanecká síť knihovny). 
@@ -26,9 +32,6 @@ Výsledné číslo se rovná počtu všech akcí prohlížení v zadaném obdob�
 
 Úskalí: výběr typů dokumentů pro roční výkaz se odvíjí od toho, jak knihovna eviduje výpůjčky, jaké části dokumentů mají čárový kód atp. (např. je periodikum na jednom čárovém kódu nebo se skládá z více ročníků, které mají čárový kód, a ty jsou vedeny jako výpůjčka?). Toto je ještě potřeba dořešit.
 
-* Do statistik jsou zahrnuty jak dokumenty prohlížené vícekrát, tak dokumenty prohlížené pouze jednou. Prohlížení dokumentu znamená otevření dokumentu alespoň na jedné straně.
-* Nejsou zahrnuty neveřejné dokumenty, které se nezobrazí např. mimo budovu knihovny (pokud není načten obrázek img_full).
-* Do statistik jsou zahrnuty i akce provedené přes API Krameria (tedy přes webové a mobilní klienty).
 
 
 
