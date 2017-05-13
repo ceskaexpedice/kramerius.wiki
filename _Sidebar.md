@@ -52,4 +52,6 @@
 
 * [[Publicita|Publicita]]
 
+* [[Statistiky|Statistiky]]
+
 
