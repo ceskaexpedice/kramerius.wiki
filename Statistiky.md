@@ -17,10 +17,10 @@
 * (bude dodán konkrétnější popis)
 
 ## Jak získat počet zobrazených/prohlížených digitálních dokumentů za rok (roční výkaz)
-* V konfiguračním souboru Krameria nastavit filtrování IP adres, které ve statistikách nechceme (např. zaměstnanecká síť knihovny). 
-* V modulu Statistiky zadat: datum - 1.1.-31.12., akce - prohlížení, viditelnost - všechny, report dle modelu - výběr konkrétního typu dokumentu (nezapočítávat stránky a další modely, které nejsou samostatnými jednotkami v rámci katalogu knihovny), poté vygenerovat XML nebo CSV dokument.
-* Po vygenerování všech modelů sečíst počty prohlížení jednotlivých dokumentů v rámci každého modelu/typu dokumentu.
-* Následně sečíst celkové počty pro jednotlivé typy dokumentů.
+1. V konfiguračním souboru Krameria nastavit filtrování IP adres, které ve statistikách nechceme (např. zaměstnanecká síť knihovny). 
+2. V modulu Statistiky zadat: datum - 1.1.-31.12., akce - prohlížení, viditelnost - všechny, report dle modelu - výběr konkrétního typu dokumentu (nezapočítávat stránky a další modely, které nejsou samostatnými jednotkami v rámci katalogu knihovny), poté vygenerovat XML nebo CSV dokument.
+3. Po vygenerování všech modelů sečíst počty prohlížení jednotlivých dokumentů v rámci každého modelu/typu dokumentu.
+4. Následně sečíst celkové počty pro jednotlivé typy dokumentů.
  
 Výsledné číslo se rovná počtu všech akcí prohlížení v zadaném období a je možné ho použít v ročním výkazu pro knihovny (Počet zobrazených (stažených) digitálních dokumentů).
 
