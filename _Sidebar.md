@@ -52,6 +52,6 @@
 
 * [[Publicita|Publicita]]
 
-* [[Statistiky v Krameriu|Statistiky]]
+* [[Statistiky Krameria|Statistiky]]
 
 
