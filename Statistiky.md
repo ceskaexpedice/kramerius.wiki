@@ -15,14 +15,13 @@
 * v konfiguračním souboru Krameria lze nastavit filtrování IP adres, které ve statistikách nechceme (např. zaměstnanecká síť knihovny)
 * (bude dodán konkrétnější popis)
 
-# Jak získat počet zobrazených/prohlížených digitálních dokumentů za rok (roční výkaz)
-* V konfiguračním souboru Krameria nastavit filtrování IP adres, které ve statistikách nechceme (např. zaměstnanecká síť knihovny), 
-* v modulu Statistiky zadat: datum - 1.1.-31.12., akce - prohlížení, viditelnost - všechny, report dle modelu - výběr konkrétního modelu, poté vygenerovat XML nebo CSV dokument,
-* report dle modelu - výběr typů dokumentů pro roční výkaz se odvíjí od toho, jak knihovna eviduje výpůjčky (např. je periodikum na jednom čárovém kódu nebo se skládá z více ročníků, které mají čárový kód, a ty jsou vedeny jako výpůjčka?), toto je ještě potřeba sjednotit,
-* po vygenerování všech modelů sečíst počty prohlížení jednotlivých dokumentů v rámci každého modelu/typu dokumentu,
-* následně sečíst celkové počty pro jednotlivé typy dokumentů.
+## Jak získat počet zobrazených/prohlížených digitálních dokumentů za rok (roční výkaz)
+* V konfiguračním souboru Krameria nastavit filtrování IP adres, které ve statistikách nechceme (např. zaměstnanecká síť knihovny). 
+* V modulu Statistiky zadat: datum - 1.1.-31.12., akce - prohlížení, viditelnost - všechny, report dle modelu - výběr konkrétního modelu, poté vygenerovat XML nebo CSV dokument.
+* Po vygenerování všech modelů sečíst počty prohlížení jednotlivých dokumentů v rámci každého modelu/typu dokumentu.
+* Následně sečíst celkové počty pro jednotlivé typy dokumentů.
  
-* Výsledné číslo se rovná počtu všech akcí prohlížení v zadaném období a je možné ho použít v ročním výkazu pro knihovny (Počet zobrazených (stažených) digitálních dokumentů).
+Výsledné číslo se rovná počtu všech akcí prohlížení v zadaném období a je možné ho použít v ročním výkazu pro knihovny (Počet zobrazených (stažených) digitálních dokumentů).
 * Jsou zahrnuty jak dokumenty prohlížené vícekrát, tak dokumenty prohlížené pouze jednou. Prohlížení dokumentu znamená otevření dokumentu alespoň na jedné straně.
 * Nejsou zahrnuty neveřejné dokumenty, které se nezobrazí např. mimo budovu knihovny (není načten obrázek img_full).
 * Do statistik jsou zahrnuty i akce provedené přes API Krameria (tedy přes webové i mobilní klienty).
