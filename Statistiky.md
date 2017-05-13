@@ -25,10 +25,9 @@ Výsledné číslo se rovná počtu všech akcí prohlížení v zadaném obdob�
 
 Úskalí: výběr typů dokumentů pro roční výkaz se odvíjí od toho, jak knihovna eviduje výpůjčky, jaké části dokumentů mají čárový kód atp. (např. je periodikum na jednom čárovém kódu nebo se skládá z více ročníků, které mají čárový kód, a ty jsou vedeny jako výpůjčka?). Toto je ještě potřeba dořešit.
 
-* Do součtu jsou zahrnuty jak dokumenty prohlížené vícekrát, tak dokumenty prohlížené pouze jednou. Prohlížení dokumentu znamená otevření dokumentu alespoň na jedné straně.
-* Nejsou zahrnuty neveřejné dokumenty, které se nezobrazí např. mimo budovu knihovny (není načten obrázek img_full).
-* Do statistik jsou zahrnuty i akce provedené přes API Krameria (tedy přes webové i mobilní klienty).
+* Do statistik jsou zahrnuty jak dokumenty prohlížené vícekrát, tak dokumenty prohlížené pouze jednou. Prohlížení dokumentu znamená otevření dokumentu alespoň na jedné straně.
+* Nejsou zahrnuty neveřejné dokumenty, které se nezobrazí např. mimo budovu knihovny (pokud není načten obrázek img_full).
+* Do statistik jsou zahrnuty i akce provedené přes API Krameria (tedy přes webové a mobilní klienty).
 
-Pozn.: Postup se dá použít i pro jiné typy akcí (generování PDF, tisk, všechny). Tento návod byl vytvořen pro potřeby ročního výkazu knihoven, kde je nutno dodat počet zobrazených (stažených) dokumentů. 
 
 
