@@ -12,7 +12,7 @@
 
 ## Nastavení Statistik
 * v konfiguračním souboru Krameria (data/kramerius/configuration.properties) lze nastavit filtrování IP adres, které ve statistikách nechceme
-* příklad nastavení: statistics.ipaddress=193.113.155.102
+  * příklad nastavení: statistics.ipaddress=193.113.155.102
 * v případě filtrování více IP adres lze použít oddělovací znak |
 
 ## Další info
