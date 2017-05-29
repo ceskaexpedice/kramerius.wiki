@@ -1,7 +1,7 @@
 #Přístupová práva
 [[_TOC_]]
 
-#Úvod
+# Úvod
 
 Práva systému Kramerius 5  jsou na rozdíl od bibliografických dat ukládána v servisní 
 databázi postgres, ve stejném tabulkovém prostoru jako například tabulky pro správu 
@@ -24,7 +24,7 @@ Pokud je zde ještě vazba na dodatečnou podmínku, lze to interpretovat jako:
 Dále popíšu jednotlivé aktéry vazby.
 
 
-#Akce
+# Akce
 
 Akce zde reprezentuje formálně zapsanou opraci, kterou uživatel provadí. Krameriem definované akce jsou následující: 
 
@@ -53,7 +53,7 @@ Akce zde reprezentuje formálně zapsanou opraci, kterou uživatel provadí. Kra
 
 
 
-#Uživatelské role
+# Uživatelské role
 
 Každý přihlášený uživatel figuruje v jedné nebo více rolích. Vazby uživatele a role jsou definovány buď v [[editoru uživatelů|PravaUsers]] a nebo mapujícím [[souborem|Shibboleth#nastavení-aplikace]]. V případě uživatelů autentizujicích pomocí protokolu shibboleth.
 
@@ -64,12 +64,12 @@ Standardně K4 definuje následující role:
  
 
 
-#Chráněný objekt
+# Chráněný objekt
 
 Chráněný objekt reprezentuje entitu, na kterou je akce aplikována. Většinou se jedná o součást repositáře 
 fedory (Monografie, Periodikum, Ročník, Výtisk, Stránka...) případně se může jednat o celý repositář (objekt REPOSITORY). 
 
-###Dědičnost objektů
+### Dědičnost objektů
 
 Jednotlivé objekty jsou spolu spojeny vazbami a vytváří strom. Systém práv respektuje dědičnost mezi objekty a právo, které je definované na vyšší úrovni, je platné i pro úrovně nižší. Interpretace jde vždy odspodu (od listů) až po vrchní objekt REPOSITORY. 
 
@@ -80,7 +80,7 @@ Příklad hierarchie:
 
 Tedy pro příklad, pokud má systém zkoumat zda má uživatel právo na čtení dat pro určitou stránku periodika, nejdřív zkoumá zda není právo nadefinováno přímo na stránce, pokud není (nebo je ale nemohlo rozhodnout), pak se přejde o úroveň výš a to opakuje dokud systém nerozhodne nebo neskončí na nejvyšším objektu.
 
-##Virtuální sbírky
+## Virtuální sbírky
 Od verze 5.3.5 je podporováno přidávání práv na úrovni virtuálních sbírek. V případě, že titul patří do virtuální sbírky (případně do více sbírek) je jeho strom obohacen o  patřičnou virtuální sbírku (či sbírky). Strom pak může vypdat následovně.
  
 
@@ -88,7 +88,7 @@ Od verze 5.3.5 je podporováno přidávání práv na úrovni virtuálních sbí
 
 Popis administrace virtuálních sbírek [zde](https://github.com/ceskaexpedice/kramerius/wiki/PravaGUI#administrace-pr%C3%A1v-pro-virtu%C3%A1ln%C3%AD-sb%C3%ADrky)
 
-#Dodatečná podmínka a parametry podmínky
+# Dodatečná podmínka a parametry podmínky
 
 Dodatečná podmínka umožňuje rozhodovat na základě dalších dodatečných kritérií, které jsou známy 
 až  při běhu programu (IP adresa, metadata objektu atd..).  Podmínka 
@@ -99,7 +99,7 @@ rozhodnutí na "vyšší instanci".
 Parametry podmínky jsou další potřebné informace pro vyhodnocení pomdmínky. Parametry jsou uživatelsky 
 definované.
 
-##Modelový příklad
+## Modelový příklad
 
 ![Příklad](rights/prava-scenardefault.png)
 
@@ -112,7 +112,7 @@ pro objekt REPOSITORY a akci ČÍST - read.
 * Poslední pravidlo rozhoduje na základě metadat. Pokud má dotazovaný objekt v metadatech řečeno, že je veřejný, povolí jeho zobrazení.  V opačném případě zobrazení dokumentu zakáže.
  
 
-##Krameriem definované dodatečné podmínky
+## Krameriem definované dodatečné podmínky
 
 - *Příznak kramerius:policy* - Podmínka rozhodne stavy ANO nebo NE. Zkoumá metadata dotazovaného objektu a rozhoduje se podle příznaku kramerius:policy. Pokud obsahuje literal policy:private, pak se jedná o neveřejný dokument, v opačném případě o veřejný.
 - *IP Filter benevolentní* - Benevolentní filter rozhodne stavy ANO nebo NEVIM. Zkoumá IP adresy návštěvníků. Jako parametry očekává regulární výrazy oddělěné středníkem. Pokud některá z IP adres vyhovuje některému z patternů zapsaném v parametrech práva,  vrací stav ANO, v opačném případě vrací stav NEVIM. 
@@ -124,14 +124,14 @@ pro objekt REPOSITORY a akci ČÍST - read.
 - *Model's filter, negace - benevolentní* - Negace předchozího filtru. Rozhoduje stavem ANO a NEVIM. Pokud je v parametrech kritéria uveden model objektu na který se uživatel dotazuje, či model některého z nadřazených objektů, rozhodne stavem NEVIM. V opačném případě rozhodne stavem ANO.
 
 
-#Interpretace definovaných pravidel
+# Interpretace definovaných pravidel
 
 Před rozhodováním, které pravidlo se uplatní, dochází nejdřív k jejich seřazení.  Poté se seřazená množina prochází a interpretuje. 
 
 Pořadí vykonávání si může administrátor zkontrolovat v dialogu práv. Zde platí, čím výš je pravidlo tím dřív se aplikuje.
 
 
-#Řazení pravidel
+# Řazení pravidel
 
 Řazení pravidel se řídí dle následujících principů: 
 
@@ -148,16 +148,16 @@ Dále se řadí dle priority pokud je větší nebo rovna 1. Platí, že čím v
 
 Následuje rozdělění dle úrovně kritéria. Kriteria jsou formálně rozdelena na úrovně MAX, NORMAL a MIN. Nejdříve se řadí kriteria v "přihrádce" MAX, poté NORMAL a nakonec MIN. V každé "příhrádce" se respektuje řazení dle dědičnosti (tzn. Pravidla blíž listu stromu má výšší váhu, směrem ke kořenu se pak váha snižuje)  a pokud jsou pravidla na stejné hierarchické úrovni, pak dle času přidání. 
 
-###Poznámka
+### Poznámka
 V K4 jsou v úrovni MAX definovány pouze filtry (IP i Domain), ostatní kritéria mají úroveň NORMAL. Tímto jsou reflektovány případy, kdy na nejvyšší úrovni repositáře (REPOSITORY) jsou definovaná adresy pro přístup (IP filtry) a na různých, nižších úrovních pak ostatní dodatečné podmínky (MovingWall, Příznak, atd..). IP filtry se budou zpracovávat dřív, než ostatní dodatečné podmínky i když jsou (ty dodatečné podmínky) definované na nižší konkrétnější úrovni.
 
 
   
-#Příklady nastavení krameria
+# Příklady nastavení krameria
 V další části uvedu pár příkladů nastavení krameria. 
 
   
-###Pohyblivá zeď
+### Pohyblivá zeď
 Rohoduje na základě data vydaní a počtu let, po které má být dílo chráněno.  Datum vydání je přístupné v metadatech objektu (konkrétně BIBLIO_MODS), počet let je parametrem dodatečné podmínky.  Zde je zobrazaná tabulka práv pro periodikum Dějiny a současnost.  
 
 ![Moving wall](rights/prava-scenarmw.png)
@@ -165,7 +165,7 @@ Rohoduje na základě data vydaní a počtu let, po které má být dílo chrán
 Z obrázku je patrno, že je podmínka pohyblivé zdi nastavena na dvou úrovních. Na celém repositáři, kde je nastaven počet let  70 a na samotném titulu,  kde je pak podmínka předefinována na hodnotu 110.
  
 
-####Poznámky k implementaci
+#### Poznámky k implementaci
 Pravidlo zkoumá stream BIBLIO_MODS hledá datum v následujícíh elementech:
 
 - Element *originInfo* 
@@ -207,13 +207,13 @@ Očekávaný formát datumu může dle specifikace (http://www.ndk.cz/standardy-
 Pokud datum vydání není v metadatech uvedeno, rozhodne stavem NOT_APPLICABLE
 
 
-###Předplatitelé
+### Předplatitelé
 Podmínku předplatitelů určitého ročníku periodika lze vyjádřit jako vazbu speciálně definované skupiny uživatelů (PREDPLATITELE_1996) a 
 ročníku, kterého se toto právo dotýká. Zde není potřeba žádné dodatečné podmínky. 
 
 ![Předplatitelé](rights/prava-scenarpredplatitele.png)
   
-###Exkluzivní přistup dle IP address (administrátorské akce)
+### Exkluzivní přistup dle IP address (administrátorské akce)
 Poslední příklad ukazuje způsob jak omezit přístup (např. k administátorským akcím) tím, že je umožníme spouštět jenom 
 ze nám známého rozsahu adres. 
 
