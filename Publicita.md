@@ -4,6 +4,8 @@
 
 [*5/2016 L. Damborská - Mobilní aplikace pro digitální knihovnu Kramerius](http://www.inforum.cz/pdf/2016/damborska-lenka-1.pdf)
 
+[*5/2016 A. Brožek - Systém Kramerius v českých a slovenských knihovnách na konci roku 2015](http://ctenar.svkkl.cz/clanky/2016-roc-68/5-2016/kramerius-v-ceskych-a-slovenskych-knihovnach-na-konci-roku-2015-158-2210.htm)
+
 [*11/2015 J. Vašková, J. Řihák - Digitalizace historického fondu a jeho prezentace](http://repozitar.techlib.cz/record/984/files/idr-984_1.pdf)
 
 [*10/2014 Knihovna chce díky skenování zachránit a zpřístupnit staré tiskoviny](http://ceskobudejovicky.denik.cz/zpravy_region/knihovna-chce-diky-skenovani-zachranit-a-zpristupnit-stare-tiskoviny-20141016.html)
@@ -39,7 +41,7 @@ Pavel Kocourek - Kramerius*](https://joinup.ec.europa.eu/software/k4/description
 
 [*5/2012 Kramerius 4 a Kramerius 5](http://www.inflow.cz/kramerius-4-kramerius-5)
 
-[*4/2012 Systém Kramerius v českých a slovenských knihovnách na konci roku 2011](
+[*4/2012 A. Brožek - Systém Kramerius v českých a slovenských knihovnách na konci roku 2011](
 http://ctenar.svkkl.cz/clanky/2012-roc-64/4-2012/system-kramerius-v-ceskych-a-slovenskych-knihovnach-na-konci-roku-2011-96-1182.htm)
 
 [*3/2012 OPEN SOURCE & praxe: Robert Krátký - Česká digitální knihovna a open-source systém Kramerius](http://osspraxe.cz/)
