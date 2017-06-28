@@ -43,5 +43,3 @@ Pavel Kocourek - Kramerius*](https://joinup.ec.europa.eu/software/k4/description
 
 [*4/2012 A. Brožek - Systém Kramerius v českých a slovenských knihovnách na konci roku 2011](
 http://ctenar.svkkl.cz/clanky/2012-roc-64/4-2012/system-kramerius-v-ceskych-a-slovenskych-knihovnach-na-konci-roku-2011-96-1182.htm)
-
-[*3/2012 OPEN SOURCE & praxe: Robert Krátký - Česká digitální knihovna a open-source systém Kramerius](http://osspraxe.cz/)
