@@ -1,11 +1,11 @@
-#Menu administrátorských procesů
+# Menu administrátorských procesů
 [[_TOC_]]
 _Dokumentace na této stránce je organizována podle jednotlivých logicky souvisejích činností, které nemusí nutně odpovídat samostatným položkám v administrátorském menu. _
 Administrátorské rozhraní Krameria verze 5 je shodné s rozhraním Kramerius verze 4.
 
 Administrátorské úlohy může spouštět autentizovaný uživatel s příslušnou rolí. Operace prováděné na konkrétním dokumentu nebo jeho části se spouštějí z kontextové nabídky v příslušné záložce pravého panelu na obrazovce Zobrazení titulu. Obecné operace, nesouvisející s konkrétním titulem, se spouštějí z menu Administrace v záhlaví stránky. Všechny operace je také možno spustit zadáním URL s potřebnými parametry (popsáno v závěru tohoto dokumentu). Po spuštění procesu jak z menu nebo pomocí URL je pouze zobrazena informace o tom, že proces byl spuštěn, průběh a výsledky jeho zpracování je možné sledovat pomocí  příkazu Správa dlouhotrvajících procesů (viz níže)
 
-#Import dat
+# Import dat
 
 Data je možno importovat ze 4 zdrojů: 
 
@@ -13,7 +13,7 @@ Data je možno importovat ze 4 zdrojů:
 
 Příkazy *Import monografií* nebo *Import periodik* spustí replikaci monografií nebo periodik. Import probíhá ve 3 fázích: Nejprve jsou data stažena přes replikační rozhraní K3 z původní instance K3 do pracovního adresáře na serveru K4. K4 je zde v roli replikačního klienta. V druhé fázi jsou XML soubory a obrázky v pracovním adresáři převedeny z formátu K3 do FOXML souborů K4, výsledné soubory jsou uloženy do dalšího pracovního adresáře na serveru K4. Ve třetí fázi je obsah tohoto pracovního adresáře naimportován do úložiště Fedora K4.  
 
-###Nastavení replikačního rozhraní K3 a komunikace K3-K4
+### Nastavení replikačního rozhraní K3 a komunikace K3-K4
 
 Podrobný popis replikačního rozhraní K3 najdete v dokumentaci K3, zde jsou jen shrnuty jednotlivé kroky.
  
@@ -37,13 +37,13 @@ V konfiguraci databázového serveru Krameria 3 je také potřeba povolit vzdál
 
 Všem dokumentům, které chcete z Krameria 3 replikovat, musíte také pro tuto replikační instituci nastavit potřebná replikační práva. Abyste tento krok nemuseli dělat ručně v GUI Krameria 3 pro velké množství dokumentů, Kramerius 4 nabízí příkaz * K3 - replikační práva, * který v jedné dávce nastaví potřebná práva k replikaci pro všechny dokumenty. 
 
-###Určení titulů pro replikaci
+### Určení titulů pro replikaci
 
 To, které dokumenty se budou z K3 replikovat, se řídí podle obsahu souborů `monographs.txt` nebo `periodicals.txt` . Umístění a názvy těchto souborů jsou definovány v souboru .kramerius4/migration.properties, property `migration.periodicals` a `migration.monographs`.
 
 Seznam všech identifikátorů dokumentů obsažených v Krameriovi 3 můžete získat spuštěním příkazu  * K3 - seznam identifikátorů * (proces Enumerator). Připojí se k databázi Krameria 3 a do souborů monographs.txt a periodicals.txt vypíše její kompletní obsah (interní ID pro monografie, ISSN a ročník pro periodika - toto jsou údaje, se kterými umí pracovat replikační rozhraní K3). Vytvořené soubory můžete přejmenovat a rozdělit na menší kusy a řídit tak, po jakých  úsecích se bude replikovat příkazem *Import...*. Vždy se replikuje vše, co je v souboru `monographs.txt`, resp. `periodicals.txt`. Importní proces čte tyto řídící soubory řádek po řádku, a pro každý řádek parsuje identifikátor dokumentu a postupně provede všechny 3 fáze importu. 
 
-###Nastavení pracovních adresářů
+### Nastavení pracovních adresářů
 
 V souboru `.kramerius4/migration.properties` jsou definovány i pracovní adresáře.
 
@@ -53,12 +53,12 @@ Property `migration.target.directory` určuje adresář, do kterého jsou uklád
 
 Pokud je property `convert.useContractSubfolders` false, podadresáře se nevytvářejí a obsah cílového adresáře je před každým dalším procesem konverze smazán.
 
-###Omezení importu pouze na fázi konverze
+### Omezení importu pouze na fázi konverze
 
 Nastavením property `ingest.skip` na hodnotu true je proces importu zastaven po skončení fáze konverze a neproběhne fáze importu do úložiště Fedora. Proces importu se tak vlastně stává procesem konverze. 
 
 
-###Kódování binárních datastreamů FOXML
+### Kódování binárních datastreamů FOXML
 
 Property `convert.files`, `convert.previews` a `convert.thumbnails` určují způsob kódování binárních datastreamů v konvertovaných FOXML souborech.
 
@@ -80,7 +80,7 @@ Vlastní FOXML soubory jsou ve všech případech přímo ve výstupním adresá
 
 Při použití hodnot external a referenced musí být výstupní adresář konvertoru přístupný ze serveru, na kterém běží úložiště Fedora, tedy musí být součástí  filesystému tohoto serveru.
 
-#Konverze formátu obrazových souborů do JPG
+# Konverze formátu obrazových souborů do JPG
 
 Nastavením vlastnosti `convert.originalToJPG=true` (výchozí hodnota je `false`) určíte, že při konverzi dat z K3 budou soubory v plné velikosti převedeny z formátu DjVu, případně z formátů podporovaných knihovnou Java Advanced Imaging, do formátu JPG, při zachování původního rozlišení a s výchozí kompresí JAI (0.75).
 
@@ -99,11 +99,11 @@ Výchozí algoritmus je tedy BICUBIC_STEPPED, význam jednotlivých hodnot je po
 
 
 
-##Import dokumentů ve formátu DTD Krameria 3
+## Import dokumentů ve formátu DTD Krameria 3
 
 Příkaz *Konverze a import* je analogický s procesem Import periodik či monografií, je v něm ale vynechána první fáze. Namísto replikace dat z K3 proces projde obsah serverového adresáře definovaného v property `convert.directory`  a jeho podadresářů, pokud obsahují data ve formátu DTD Kramerius3, překonvertuje je do formátu FOXML a naimportuje do Krameria 4. Každý podadresář může obsahovat data (XML + obrázky + OCR) pro jeden titul.
 
-##Import dokumentů ve formátu FOXML Krameria 4
+## Import dokumentů ve formátu FOXML Krameria 4
 
 Příkaz *Import FOXML* projde obsah serverového adresáře `.kramerius4/import` (případně jiného adresáře definovaného v `migration.properties`) a jeho podadresářů a soubory ve formátu FOXML 1.1 naimportuje do Krameria 4. Tuto funkci je možné též použít pro manuální replikaci dat mezi dvěma instancemi systému K4 (data ze zdrojové instance jsou vyexportována příkazem *Export FOXML*).
 
@@ -119,7 +119,7 @@ uuid:abcdcfd0-e6c3-11e3-8e46-5ef3fc9ae867 POLICY
 Importní proces u objektů uvedených v souboru update.list nebude při importu nahrazovat celý obsah původního FOXML, ale z příslušného nově importovaného objektu vybere pouze datastreamy uvedené ve výčtu na příslušném řádku v souboru update.list a nahradí jimi odpovídající datastreamy v objektu existujícím v úložišti Fedora.
 
 
-##Replikace dokumentů z jiné instalace Krameria 4
+## Replikace dokumentů z jiné instalace Krameria 4
 
 Od verze 4.6 je možno importovat dokumenty automaticky z jiné instalace Krameria 4 přes replikační rozhraní. Replikace vyžaduje dva kroky:
 
@@ -128,16 +128,16 @@ Od verze 4.6 je možno importovat dokumenty automaticky z jiné instalace Kramer
 
 Podrobný popis procesu replikace je uveden na stránce [[Replikace]].
 
-#Indexace dokumentů
+# Indexace dokumentů
 
 Data naimportovaná do Krameria 4 jsou pouze uložena v úložišti Fedora. Aby je mohl Kramerius zpřístupnit uživatelům, musí se importované soubory indexovat pro vyhledávač SOLR. Indexací a případným odebíráním dokuemntů z indexu je tak možné řídit, jestli jsou dokumenty v úložišti zveřejněné.
  
-##Indexace nových dokumentů
+## Indexace nových dokumentů
 
 Příkaz *Indexace dokumentů* v menu administrace otevře seznam všech titulů pro indexaci,  nahoře můžete vybrat typ monograph nebo periodical, v tabulce se objeví příslušný seznam, kliknutím na titul spustíte jeho indexaci, po ukončení indexace je titul vyhledatelný v uživatelském GUI. Tituly, které již jsou v indexu, jsou označeny zeleným zaškrtávátkem. Kliknutím na položku index vedle přepínače typů spustíte indexaci všech titulů daného typu.
 
 
-##Reindexace existujících dokumentů
+## Reindexace existujících dokumentů
 
 Příkaz *Reindexace* v kontextové nabídce dokumentu umožňuje opakovanou reindexaci daného dokumentu, například po změně v jeho datech. 
 
@@ -147,14 +147,14 @@ Příkaz *Odstranit dokument z indexu* v kontextové nabídce odstraní daný do
 
 _Pozn.: Autoři odstraněných dokumentů se mohou ještě určitý čas objevovat v seznamu na záložce Autoři. Toto prodlení je závislé na konfiguraci indexu SOLR. Okamžité odstranění autorů smazaných dokumentů ze seznamu můžete provést optimalizaci indexu SOLR příkazem `http://adresa_serveru_solr:8080/solr/update?stream.body=<optimize/>`. Tato optimalizace však u větších indexů může být poměrně časově náročná. _
 
-##Odstranění dokumentu z indexu i úložiště
+## Odstranění dokumentu z indexu i úložiště
 
 Příkaz *Odstranit dokument z fedory* v kontextové nabídce odstraní daný dokument z úložiště Fedora i z indexu SOLR.
 Od verze K5.0.0 je proces Delete doplněn o booleovský parametr deleteEmptyParents. Při hodnotě false se proces mazání chová dosavadním způsobem, při hodnotě true kontroluje, zda je odstraňovaný objekt posledním objektem referencovaným RDF vazbami z nadřazeného objektu a pokud ano, odstraní i tento nadřazený objekt. Tato kontrola proběhne rekurzivně na všech úrovních hierarchie objektů, takže např. při odstranění (deaktivaci) posledního čísla v posledním ročníku periodika dojde automaticky i k odstranění příslušného periodika.    
 
 
 
-###Odstranění dokumentů pomocí REST API
+### Odstranění dokumentů pomocí REST API
 
 K mazání dokumentů z fedory slouží proces "delete" s parametrem uuid, který smaže z fedory daný foxml objekt a dále rekurzivně všechny objekty, které jsou tomuto objektu podřízeny v hierarchické struktuře. Pokud má odstraňovaný objekt v hierarchii nějaký nadřazený objekt, je z tohoto nadřazeného objektu odstraněna odpovídající RDF vazba. Nakonec je tento nadřazený objekt automaticky přeindexován a všechny smazané objekty jsou také odstraněny z indexu.
 
@@ -163,12 +163,12 @@ K mazání dokumentu pouze z indexu slouží proces "reindex" s parametry delete
 Pokud byste potřebovali smazat z fedory pouze jediný foxml objekt a v zápětí jej nahrát zpět kvůli aktualizaci metadat, byl by uvedený postup s mazáním celé hierarchie objektů poněkud neefektivní. V takovém případě bude vhodnější použít přímo SOAP nebo REST API fedory, konkrétně metody purgeObject a ingest. Případně můžete přes stejná API aktualizovat přímo datastreamy DC a BIBLIO_MODS, bez nutnosti mazání celého objektu, k tomu slouží metoda modifyDatastreamByValue. Ve všech těchto případech je pak nutné změněný dokument přeindexovat pomocí REST API K4, spuštěním procesu reindex s parametry reindexDoc a uuid.  Od verze K5.0.0 je k aktualizaci objektů možno použít proces importu s parametrem updateExisting = true.
 
 
-##Změna viditelnosti (přístupových práv)
+## Změna viditelnosti (přístupových práv)
 
 Příkaz *Změna viditelnosti* v kontextové nabídce umožňuje měnit příznak `kramerius:policy` dokumentu a všech jeho podřízených částí mezi stavy public a private a ovládat tak, jestli jsou plná obrazová data dokumentu přístupná i z počítačů mimo prostory knihovny. Seznam povolených IP adres je definován v editoru práv v kritériu IP Filtr (viz [Prava Práva]) .  
 
 
-###Přehled parametrů volání indexeru
+### Přehled parametrů volání indexeru
 
 Kromě možnosti spouštění indexace z administrátorského rozhraní je indexer možno spustit jako kterýkoli jiný administrátorský proces pomocí API spouštění procesů, proces je v seznamu procesů definován s identifikátorem `indexer` a má vždy následující 3 parametry: akce, subjekt a název. Možné hodnoty parametrů akce a subjekt jsou popsány v následující tabulce, parametr název je název příslušného indexačního procesu v tabulce přehledu procesů.
 
@@ -197,34 +197,34 @@ checkIntegrityByModel | MODEL | smaže z indexu rekursivně dokumenty daného mo
 checkIntegrityByDocument | PID | smaže z indexu rekursivně všechny dokumenty, které nejsou v úložišti fedora
 reindexCollection | PID sbírky | reindexuje rekursivně dokumenty dané virtuální sbírky
 
-#Export dokumentů
+# Export dokumentů
 
-##Export PDF
+## Export PDF
 
 Příkaz *Generování PDF* v kontextové nabídce umožňuje vyexportovat podmnožinu vybraných stránek daného dokumentu do PDF souboru.
 
-##Export FOXML
+## Export FOXML
 
 Příkaz *Exportovat FOXML* v kontextové nabídce vyexportuje všechny soubory daného dokumentu ve formátu FOXML 1.1 do složky `.kramerius4/export` na serveru. 
 
-##Export METS
+## Export METS
 
 Příkaz *Záznam METS* v kontextové nabídce zobrazí data daného dokumentu ve formátu METS v samostatném okně prohlížeče.
 
-#Podpora prohlížeče Deep Zoom
+# Podpora prohlížeče Deep Zoom
 
-##Generování cache dlaždic
+## Generování cache dlaždic
 
 Příkaz *Generovat cache pro deep zoom* v kontextové nabídce vytvoří pro vybraný dokument dlaždice pro jednotlivá přiblížení v prohlížečce Seadragon.
  
-##Smazání cache dlaždic
+## Smazání cache dlaždic
 
 Příkaz *Smazat cache pro deep zoom* v kontextové nabídce smaže ro vybraný dokument dlaždice pro jednotlivá přiblížení v prohlížečce Seadragon.
 
-#Procesy v systému Kramerius
+# Procesy v systému Kramerius
 Pro dlouho trvající akce má system kramerius definován termín dlouhotrvající procesy. Spouští se jako standardní systémové procesy a lze je spravovat systemovými prodstředky (ps, kill, top, apod.). Vždy se jedná o java programy. 
 
-##Správa dlouhotrvajících procesů
+## Správa dlouhotrvajících procesů
 
 Příkaz *Správa dlouhotrvajících procesů* v menu administrace otevře okno se seznam všech procesů, které kdy byly spuštěny, defaultně seřazené podle času spuštění sestupně, takže na první stránce vidíte nejčerstvější procesy. Kliknutím na hlavičku sloupce se podle něj  řadí. 
 
@@ -232,7 +232,7 @@ V posledním sloupci tabulky procesů jsou k dispozici kontextové operace. Klik
 
 Procesy spuštěné pro více dokumentů najednou a také procesy, které jsou automaticky spouštěny následně po jiném procesu (např. indexace po importu dat nebo po změně přístupových práv) jsou sdruženy do skupin - skupina je v tabulce označena ikonkou + před názvem hlavního procesu, kliknutím na tuto ikonku jsou zobrazeny další procesy ve skupině.
 
-###Definice procesu
+### Definice procesu
 Všechny procesy jsou definovány v souboru lp.st, který je součástí distribučního war souboru. Obsah definičního souboru procesů najdete v úložišti SVN na této adrese: [https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/processes/res/lp.st]  
 
 (Definice procesů jsou rozšiřitelné - administrátor může definovat vlastní procesy případně předefinovavat existující. K tomu slouží textový soubor `{user_home}/.kramerius4/lp.xml`. Jeho syntaxe je stejná, jako u "vestavěného" souboru lp.st. Pokud obsahuje definici procesu se stejným id, tato definice přepisuje odpovídající definici v lp.st). 
@@ -259,12 +259,12 @@ V definicích procesu jsou všechny náležitosti potřebné ke spuštění. Uk�
 ```
 
 
-###Manipulace s procesy
+### Manipulace s procesy
 
 Pro manipulaci doporučujeme použít [[RemoteAPI]]
 
 
-###Stavy procesů
+### Stavy procesů
 
 Spouštěné procesy mohou mít stavy, které vypovídají o fázi života procesu. Jedná se o stavy:
 * *PLANNED* - Proces byl naplánován ke spuštění.
@@ -274,7 +274,7 @@ Spouštěné procesy mohou mít stavy, které vypovídají o fázi života proce
 * *FAILED* - Proces skončil s chybami.
 
 
-###Dávkové stavy procesů
+### Dávkové stavy procesů
 
 Pocesy rovněž mohou v rámci svého života naplánovat nový, dětský podproces. V takovém případě se hlavní proces stává dávkovým a může mít jeden z 
 následujících dávkových stavů. 
@@ -287,7 +287,7 @@ Poznámka: V případě, že server nemůže např. z důvodu nedostatku paměti
 
 
 
-#Editor pořadí částí dokumentu
+# Editor pořadí částí dokumentu
 
 Položka Editor v hlavním administrátorském menu otevře v samostatném okně prohlížeče aplikaci, umožňující přesouvání jednotlivých podčástí dokumentu v rámci dané úrovně (například změnu pořadí stránek), případně přesun jednotlivých podčástí mezi dokumenty (např. přesun čísla periodika mezi dvěma ročníky nebo sloučení dvou rozdělených ročníků do jednoho).
 
@@ -299,7 +299,7 @@ Pořadí částí v rámci daného dokumentu můžete změnit přesouváním iko
 
 Opakovaným použitím příkazu načíst můžete otevřít více dokuemntů současně. K přesouvání částí mezi různými dokumenty slouží v aplikaci Editor schránka (clipboard). Schránku otevřete stažením oddělovacího proužku na dolním okraji záhlaví okna editoru. Části dokumentů mezi různými dokumenty přesunete tak, že je nejprve přetáhnete ze zdrojového dokumentu do schránky, pak přejdete do cílového dokumentu (klepnutím na jeho záložku) a pak do něj na požadovanou pozici přesunete příslušný objekt ze schránky. Změny opět uložíte příkazem Uložit. 
 
-#Další funkce
+# Další funkce
 
 Další funkce administrátorského prostředí jsou popsány na stránkách [[NovinkyVeVerzi46]], [[NovinkyVeVerzi47]] a [[NovinkyVeVerzi48]]  
 
