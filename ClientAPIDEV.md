@@ -584,7 +584,7 @@ Testovací třída:
 
 
 
-##VirtualCollectionResource / Informace o virtualní sbírce
+## VirtualCollectionResource / Informace o virtualní sbírce
 Slouží k získání informací o virtuálních sbírkách
 
 `GET http://localhost:8080/search/api/v5.0/vc`
@@ -636,7 +636,7 @@ Testovací třída:
 
 
 
-##RightsResource / Informace o právech uživatele
+## RightsResource / Informace o právech uživatele
 
 Slouží k získávání informací o právech pro aktuálního uživatele. 
 
@@ -696,14 +696,14 @@ Výstup:
 [RightsClient.java](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/RightsClient.java)
 
 
-#Administrační část
+# Administrační část
 Tato část obsahuje zdroje, které vyžadují autorizaci a jsou chráněny právy.
 
-##UsersResource / Administrace uživatelů
+## UsersResource / Administrace uživatelů
 
 Umožňuje administraci uživatelů
 
-###Seznam všech uživatelů 
+### Seznam všech uživatelů 
 
 `GET http://localhost:8080/search/api/v5.0/admin/users`
 
@@ -765,12 +765,12 @@ Dotaz musí obsahovat data o uživateli. Tímto způsobem je možno měnit klí�
 Výstupem je JSON reprezentující uživatele obohacený klíčem `deleted` nastaveným na příznak `true`.
 
 
-##RolesResource / Administrace rolí
+## RolesResource / Administrace rolí
 
 Podobný přístup jako u UsersResource
 
 
-###Seznam všech rolí
+### Seznam všech rolí
 
 `GET http://localhost:8080/search/api/v5.0/admin/roles`
 
@@ -784,7 +784,7 @@ Výstup :
 ...
 ```
 
-###Informace o konkrétní roli
+### Informace o konkrétní roli
 
 `GET http://localhost:8080/search/api/v5.0/admin/roles/<id>`
 
@@ -796,7 +796,7 @@ Výstup :
 }
 ```
 
-###Smazání konkrétní role
+### Smazání konkrétní role
 
 `DELETE http://localhost:8080/search/api/v5.0/admin/roles/<id>`
 
@@ -807,7 +807,7 @@ Testovací třída:
 
 [UsersAndRolesClient.java](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/admin/UsersAndRolesClient.java)
 
-##RightsResource / Administrace práv
+## RightsResource / Administrace práv
 Slouží pro administraci práv
 
 Výpis všech práv:
@@ -934,17 +934,17 @@ Testovací třída:
 [RightsClient.java](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/admin/RightsClient.java)
 
 
-##VirtualCollectionsResource / Administrace virtuálních sbírek
+## VirtualCollectionsResource / Administrace virtuálních sbírek
 
 Zdroj umožňuje správu virtuálních sbírek. 
 
-###Seznam všech virt. sbírek. 
+### Seznam všech virt. sbírek. 
 
 `GET http://localhost:8080/search/api/v5.0/admin/vc`
 
 Výstup je stejný jako u klientské části.
 
-###Informace o konkrétní sbírce.
+### Informace o konkrétní sbírce.
 
 `GET http://localhost:8080/search/api/v5.0/admin/vc/<pid>`
 
@@ -956,7 +956,7 @@ Poznámka:  Virtuální sbírka je objekt v repositáři, lze na něj uplatnit d
 `GET http://localhost:8080/search/api/v5.0/item/<pid>/streams`
 atd..
 
-###Smazání virtuální sbírky
+### Smazání virtuální sbírky
 
 `DELETE http://localhost:8080/search/api/v5.0/admin/vc/<pid>`
 
@@ -967,6 +967,6 @@ Testovací třída:
 [VirtualCollectionsResourceClient.java](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/admin/VirtualCollectionsResourceClient.java)
 
 
-##Rozšíření výstupních JSON objektů
+## Rozšíření výstupních JSON objektů
 
 [[JSON exts|https://github.com/ceskaexpedice/kramerius/wiki/ClientAPIDevjson]]
