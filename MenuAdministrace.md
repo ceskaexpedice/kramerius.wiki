@@ -9,7 +9,7 @@ Administrátorské úlohy může spouštět autentizovaný uživatel s příslu�
 
 Data je možno importovat ze 4 zdrojů: 
 
-##Automatický import z Krameria verze 3 přes replikační rozhraní
+## Automatický import z Krameria verze 3 přes replikační rozhraní
 
 Příkazy *Import monografií* nebo *Import periodik* spustí replikaci monografií nebo periodik. Import probíhá ve 3 fázích: Nejprve jsou data stažena přes replikační rozhraní K3 z původní instance K3 do pracovního adresáře na serveru K4. K4 je zde v roli replikačního klienta. V druhé fázi jsou XML soubory a obrázky v pracovním adresáři převedeny z formátu K3 do FOXML souborů K4, výsledné soubory jsou uloženy do dalšího pracovního adresáře na serveru K4. Ve třetí fázi je obsah tohoto pracovního adresáře naimportován do úložiště Fedora K4.  
 
