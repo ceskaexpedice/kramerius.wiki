@@ -44,7 +44,7 @@
 
 * [[Vývojový tým|Tym]] 
 
-* [[Kontakty a emailová konference|Mail]]
+* [[Kontakty a emailová konference|Kontakty]]
 
 * [[Kramerius v knihovnách|Knihovny]]
 
