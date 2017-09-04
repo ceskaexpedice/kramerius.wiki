@@ -1,6 +1,6 @@
-#Přehled změn v jednotlivých verzích
+# Přehled změn v jednotlivých verzích
 
-#Proof of concpept version -  ([f38914b](https://github.com/ceskaexpedice/kramerius/releases/tag/POC))
+# Proof of concpept version -  ([f38914b](https://github.com/ceskaexpedice/kramerius/releases/tag/POC))
 
 **Experimentální testovací** release. Release je určen pouze pro demonstraci přechodu ne některý z následujících repozitářů 
 
@@ -13,7 +13,7 @@ Dokumentace přechodu:
 [zde](https://github.com/ceskaexpedice/kramerius/wiki/POC) a [zde](https://github.com/ceskaexpedice/kramerius/wiki/POC_install)
 
 
-#5.3.6 -  ([0b61b02](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.6))
+# 5.3.6 -  ([0b61b02](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.6))
 
 Přehled změn a řešené issues:
 * Podpora třídění virtuálních sbírek. Souvisí s issue #409  
@@ -23,7 +23,7 @@ Přehled změn a řešené issues:
     - V administračním rozhraní řízeno konfigurační proměnnou `search.collection.thumbs=true | false`
 
 
-#5.3.5 -  ([9a939cb](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.5))
+# 5.3.5 -  ([9a939cb](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.5))
 
 Přehled změn a řešené issues: 
 * Práva - nový filtr, který umožní nastavovat práva dle modelu - souvisí s Issue [406](https://github.com/ceskaexpedice/kramerius/issues/406#issuecomment-231060892)
@@ -34,7 +34,7 @@ Přehled změn a řešené issues:
 
 
 
-#5.3.4 - ([669c3f4](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.4))
+# 5.3.4 - ([669c3f4](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.4))
 
 Řešené issues a přehled změn:
  * Nová komponenenta PDFBox - souvisí s issues [#431](https://github.com/ceskaexpedice/kramerius/issues/431) a  [#414](https://github.com/ceskaexpedice/kramerius/issues/414) 
@@ -44,7 +44,7 @@ Přehled změn a řešené issues:
     
 
 
-#5.3.3 - 1Q16 ([9e9b779](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.3))
+# 5.3.3 - 1Q16 ([9e9b779](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.3))
 Řešené issues:
 
   * [#403](../issues/403) - Změna hesla - Nyní je požadováno původní heslo.
@@ -58,7 +58,7 @@ Přehled změn a řešené issues:
   * [#316](../issues/316) - Proces změna viditelnosti. 
   * [#393](../issues/393) - Souhlas s cookie.
 
-#5.3.2 ([9efe698](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.2))
+# 5.3.2 ([9efe698](https://github.com/ceskaexpedice/kramerius/releases/tag/5.3.2))
 Řešené issues:
 
  * [#333](../issues/333) - ukládání virtuálních sbírek
@@ -76,7 +76,7 @@ Přehled změn a řešené issues:
  * [#109](../issues/109) - HTTP range u audio souborů
  * [#250](../issues/250) - HTTP range u audio souborů
 
-#5.2.0 ([bfc9bd7](https://github.com/ceskaexpedice/kramerius/releases/tag/5.2.0)) 
+# 5.2.0 ([bfc9bd7](https://github.com/ceskaexpedice/kramerius/releases/tag/5.2.0)) 
 Řešené issues
 
 * [#278](../issues/278) - odstranění vyskakovacích bublin s metadaty
@@ -104,7 +104,7 @@ Změny na straně API.
 
 Přidán nový resource umožňující generování PDF.
 
-#5.1.0 ([cbabe8a](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.1.0))
+# 5.1.0 ([cbabe8a](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.1.0))
 
 Distribuční soubory jsou nyní rozděleny do 4 balíčků: 
   * Installation - se základními konfiguračními soubory pro fedoru, solr a OAI provider
@@ -132,7 +132,7 @@ Vyřešené problémy v hlavní aplikaci:
   * [#134](../issues/134)  API - obohacený feed
   * [#133](../issues/133)  Import METS balíčku bez přípony jp2
 
-#5.0.1 ([c38d30d](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.0.1))
+# 5.0.1 ([c38d30d](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.0.1))
 
   * [#128](../issues/128)  Nesprávná výška elementu prohlížeče OpenLayers
   * [#121](../issues/121)  Nefunguje přecházení mezi stránkami vyhledanými uvnitř titulu
@@ -140,7 +140,7 @@ Vyřešené problémy v hlavní aplikaci:
   * [#125](../issues/125)  Duplikovat zaškrtávací políčka ve stromu dokumentu a pásu ikon
   * [#127](../issues/127)  Konvertor METS->K5 - automatické promazávání adresáře "convert-converted/"
 
-#5.0.0 ([039fbaa](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.0.0))
+# 5.0.0 ([039fbaa](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.0.0))
 
   * doplněno REST API pro klientskou část  
   * [#87](../issues/87)  zobrazení textu s hledaným výrazem
