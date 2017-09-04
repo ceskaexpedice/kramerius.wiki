@@ -39,7 +39,7 @@ Pokud v konkrétním release některý z uvedených souborů chybí, znamená to
 
 V následujících odstavcích jsou uvedeny požadavky aplikace Kramerius na specifickou konfiguraci systémových komponent, pokud možno i s odkazy na příklady konkrétních úprav příslušných konfiguračních souborů. Tyto příklady jsou uvedeny pouze pro ilustraci jedné z možných konfigurací a nenahrazují dokumentaci k jednotlivým systémovým komponentám. V případě distribuované instalace je třeba uvedené příklady konfiguračních URL (localhost) nahradit adresami příslušných serverů. 
 
-#Operační systém
+# Operační systém
 
 * Nastavit systémovou proměnnou pro instalaci Fedora Commons( `FEDORA_HOME`).
 * Nastavit dodatečné spouštěcí parametry pro aplikační server : `-Djava.awt.headless=true  -Dsolr.solr.home=$FEDORA_HOME/solr -XX:MaxPermSize=128m -Xms512m -Xmx1024m` 
@@ -136,7 +136,7 @@ Pokud instalujete aplikaci Kramerius na stejnou instanci aplikačního serveru, 
 
 V aplikačním serveru nastavte kódování URI na UTF-8  ([[příklad pro Tomcat|PrikladKonfigurace#URIEncoding]])
 
-##Autentizace a single sign-on
+## Autentizace a single sign-on
 
 Pro autentizaci a jednotné přihlášení uživatele pro všechny 3 webové aplikace systému Kramerius (tedy hlavní `search` a administrátorské `editor` a `rightseditor`), aktivujte single sign-on v konfiguraci aplikačního serveru. 
 
@@ -233,7 +233,7 @@ registeruser.mail.message=Pro aktivaci uživatele {0} ({1}) je nutné kliknout n
 
 Čísla ve složených závorkách jsou parametry, které budou nahrazeny skutečnými hodnotami proměnných login, heslo , resp login, jméno a potvrzující URL.
 
-#Přizpůsobení vzhledu uživatelského rozhraní
+# Přizpůsobení vzhledu uživatelského rozhraní
 
 ## Pořadí záložek, obsah úvodní stránky
 
@@ -347,7 +347,7 @@ Případný alternativní editor tedy musí být schopen zpracovat parametry z t
 V případě, že je použité jiné neź defaulní heslo je nutné aplikaci editor.war nakonfigurovat.
 
 ``` 
-#editor.properties
+# editor.properties
 k4.editor.user=krameriusAdmin
 k4.editor.pswd=*
 ```
