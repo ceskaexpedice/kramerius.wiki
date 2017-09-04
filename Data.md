@@ -1,4 +1,4 @@
-#Datový model
+# Datový model
 
 [[_TOC_]]
 
@@ -9,11 +9,11 @@ Kramerius 5 používá zobecněný datový model vycházející z návrhu spole�
 Příklad jednoduché monografie ve formátu FOXML pro Kramerius 5 je v sekci Downloads, soubor PrikladFOXML.zip.
 
 
-#Identifikátor digitálních objektů
+# Identifikátor digitálních objektů
 Každý digitální objekt systému Kramerius 5 má jednoznačný identifikátor UUID, generovaný stejným algoritmem, který byl použit v systému Kramerius 4 (tedy UUID version 1, viz [[http://tools.ietf.org/html/rfc4122 RFC4122]]), doplněný prefixem uuid:, například uuid:0eaa6730-9068-11dd-97de-000d606f5dc6
  
 
-#Datové streamy
+# Datové streamy
 Objekty používají datové streamy navržené v rámci POC, povinné streamy jsou DC, BIBLIO_MODS a RELS_EXT. 
 
 Objekty, které obsahují binární stream IMG_FULL s obrázkem v plném rozlišení, jsou oproti POC rozšířeny o další binární stream IMG_THUMB s miniaturou obrázku (ve formátu JPG se šířkou 128 px) pro zobrazení v souhrnných přehledech a binární stream IMG_PREVIEW se zmenšeným náhledem obrázku (ve formátu JPG se šířkou 512 px)
@@ -39,11 +39,11 @@ V budoucích verzích Krameria bude podporováno vyznačování vyšších logic
 Atributy elementu part jsou převzaty z odpovídajícího elementu div v logické struktuře METS dle nového standardu NKP pro digitalizaci (viz níže)
 
 
-#Hierarchie digitálních objektů
+# Hierarchie digitálních objektů
 
 Dokumenty v původním formátu DTD Kramerius 3 mají hierarchickou stromovou strukturu (typicky monografie/svazek/stránka nebo periodikum/ročník/číslo/stránka). Úložiště Fedora není hierarchické. Každému uzlu původní stromové struktury odpovídá digitální objekt FOXML s příslušným content modelem, jednotlivé objekty jsou do stromové struktury propojeny pomocí RDF vazeb definovaných v datovém streamu RELS-EXT.
 
-##Pořadí objektů v hierarchii
+## Pořadí objektů v hierarchii
 
 Pořadí objektů zobrazovaných v hierarchické stromové struktuře Krameria je určeno výhradně pořadím RDF vazeb uvedených v datastreamu RELS-EXT. 
 
@@ -56,7 +56,7 @@ Pokud je při postupném importu samostatných částí titulu nastavena konfigu
 Pořadí vazeb je možno setřídit stejným algoritmem jako při importu příkazem Třídit z kontextového administrátorského menu. Správnost tohoto automatického třídění je závislá na správném obsahu dat v datstreamu BIBLIO-MODS ve tříděných objektech. Pokud objekty nejsou automaticky setříděny požadovaným způsobem (například kvůli nesprávnému číslování stran), je pořadí vazeb v datstreamu RELS-EXT možné editovat ručně pomocí editoru, který je součástí instalace Krameria ([[popis zde|MenuAdministrace]])
 
  
-##Content modely
+## Content modely
 
 Datová struktura, vycházející z formátu dat Kramerius 3, předpokládá následující content modely:
 
@@ -73,7 +73,7 @@ Definiční soubory těchto modelů jsou součástí  [[POC|http://digit.lib.cas
 Modely monograph a periodical jsou přiřazeny digitálním objektům, které tvoří kořen stromové struktury jednotlivých dokumentů. Při případném rozšiřování datové struktury Kramerius 5 o nové typy objektů je třeba pro každý nový typ definovat odpovídající content model a nový kořenový model přidat do seznamu kořenových modelů, definovaných konfiguračním parametrem fedora.topLevelModels (viz [[Instalace]])
 
 
-##RDF vazby
+## RDF vazby
 
  *název vazby* | *namespace* | *RDF:resource* | *poznámka* 
  --------------|-------------|----------------|-----------
@@ -91,12 +91,12 @@ policy | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | liter
 itemId | xmlns:oai="http://www.openarchives.org/OAI/2.0/" | literal | identifikátor, pod kterým bude objekt zveřejněn v protokolu OAI-PMH, obvykle identický s PID objektu
 
 
-##Rozšiřování modelu o nové typy dokumentů
+## Rozšiřování modelu o nové typy dokumentů
 Digitální objekty v systému Kramerius 5 tvoří obecnou stromovou strukturu s vazbami definovanými  pomocí RDF vazeb, které jsou potomky vazeb fedora:hasPart a fedora:isPartOf. 
 
 Systém lze libovolně rozšiřovat o nové typy objektů přidáním příslušného objektu cmodel s povinnými datovými streamy DC, BIBLIO_MODS a RELS_EXT.  
 
-#Zobrazení loga donátora
+# Zobrazení loga donátora
 
 Ikona donátora se u titulu v K4 zobrazuje, pokud je v FOXML daného titulu v datastreamu `RELS-EXT` uvedena RDF vazba `kramerius:hasDonator`. V ukázkové monografii Drobnůstky, která je k dispozici v sekci Downloads na http://code.google.com/p/kramerius/downloads/detail?name=PrikladFOXML.zip, je následující RDF vazba:    
 
@@ -115,9 +115,9 @@ _Poznámka - import z K3:_
 K3 takto obecně ikony donátora nepodporuje, obsahuje jen specifickou podporu pro případ Norských fondů, kde se jejich logo zobrazuje u titulů, které mají v poli CreatorSurname uveden text `***Donator NF***`. Konvertor K3->K4 pro takovéto tituly automaticky přidává do RELS-EXT zmiňovanou vazbu  `<kramerius:hasDonator rdf:resource="info:fedora/donator:norway"/>`. _
 
 
-#Přehled obsahu streamů DC a RELS_EXT pro jednotlivé typy objektů
+# Přehled obsahu streamů DC a RELS_EXT pro jednotlivé typy objektů
 
-##monograph
+## monograph
 
 RELS_EXT:
   hasModel
@@ -168,7 +168,7 @@ DC:
   rights
 
 
-##monographUnit
+## monographUnit
 
 RELS_EXT:
   hasModel
@@ -205,7 +205,7 @@ DC:
 IMG_FULL, IMG_THUMB, IMG_FULL_ADM, TEXT_OCR, TEXT_OCR_ADM
 
 
-##monograph internalpart
+## monograph internalpart
 
 RELS_EXT: 
   hasModel
@@ -232,7 +232,7 @@ DC:
   rights
 
 
-##monograph page
+## monograph page
 
 RELS_EXT: 
   hasModel
@@ -257,7 +257,7 @@ DC:
 IMG_FULL, IMG_THUMB, IMG_FULL_ADM, TEXT_OCR, TEXT_OCR_ADM
 
 
-##periodical
+## periodical
 
 RELS_EXT:
   hasModel
@@ -300,7 +300,7 @@ DC:
   rights
 
 
-##periodicalvolume
+## periodicalvolume
 
 RELS_EXT:
   hasModel
@@ -341,7 +341,7 @@ DC:
   rights
 
 
-##periodicalitem
+## periodicalitem
 
 RELS_EXT:
   hasModel
@@ -382,7 +382,7 @@ DC:
 IMG_FULL, IMG_THUMB, IMG_FULL_ADM, TEXT_OCR, TEXT_OCR_ADM
 
 
-##periodical internalpart
+## periodical internalpart
 
 RELS_EXT: 
   hasModel
@@ -409,7 +409,7 @@ DC:
   rights
 
 
-##periodical page
+## periodical page
 
 RELS_EXT: 
   hasModel
@@ -434,11 +434,11 @@ DC:
 IMG_FULL, IMG_THUMB, IMG_FULL_ADM, TEXT_OCR, TEXT_OCR_ADM
  
 
-#Budoucí definice datových formátů
+# Budoucí definice datových formátů
 
 Od roku 2012 jsou v platnosti nové standardy datových formátů pro digitalizaci, vyvíjené v NK. K dispozici jsou na této adrese: http://www.ndk.cz/standardy-digitalizace
 
-#Mapování struktury formátu NDK do K5 
+# Mapování struktury formátu NDK do K5 
 
 
 *název DIV v NDK* | *model v K5* | *rodičovská vazba v K5* 
