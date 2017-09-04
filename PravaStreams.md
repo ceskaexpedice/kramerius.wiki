@@ -1,14 +1,14 @@
-#Práva k datastreamům
+# Práva k datastreamům
 [[_TOC_]]
 
-#O článku
+# O článku
 Článek popisuje rozšíření systému práv o možnost zviditelnění technických a administrativních metadat pouze autorizovaným uživatelům. 
 
-#Popis
+# Popis
 V systému práv je základní chráněnou jednotku objekt. Může to být jakýkykoliv objekt: stránka, monografie, periodikum, atd..  Pro 
 potřeby autorizace přístupu na jednotlivé datastreamy ([Issue #186](https://github.com/ceskaexpedice/kramerius/issues/186)) bylo nutné v určitých případech jemněji chráněný objekt granulovat. Vzniklo rozšíření, které umožňuje chránit jednotlivé části objektu - jednotlivé streamy.
 
-#Chráněný objekt v db
+# Chráněný objekt v db
 V původním konceptu je chráněný objekt určen jeho unikátním PIDem. Ten je definován přímo repositářem fedora viz https://wiki.duraspace.org/display/FEDORA34/Fedora+Identifiers.  V rozšíření je navíc přidán postfix streamu. Celý identifikátor chráněného objektu pak vypadá:
 ```    
     PID "/" datastream. 
@@ -20,7 +20,7 @@ Příklad:
 ``` 
 
 
-##Dědičnost mezi chráněnými objekty specifikující datastream
+## Dědičnost mezi chráněnými objekty specifikující datastream
 Zde je situace o něco komplikovanější než tomu bylo u prostých objektů. Systém při posuzování nepostupuje po celých objektech ale po streamech u daných objektů v hierarchii až k objektu REPOSITORY. Situaci lépe ilustruje následující obrázek. 
 
 
@@ -33,21 +33,21 @@ Pokud by například přišel požadavek na čtení dat ze streamu TEXT-OCR pro 
 - *REPOSITORY* - Zde se už zkoumá pouze samotný objekt REPOSITORY. 
 
 
-#Konfigurace
+# Konfigurace
 Doplněné chování je extenze ke stávajícímu mechanismu. Aby začal systém K5 jednotlivé datastreamy chránit, musí být v prvé řadě definovaná proměnná `securedstreams`.Ta by měla obsahovat výčet všech streamů u kterých je chtěno aby podléhaly autorizačnímu mechanismu. Jsou zde ale výjimky. 
 
-##Vždy chráněné streamy
+## Vždy chráněné streamy
 - *IMG_FULL*
 - *IMG_PREVIEW*
 
-##Vždy volné streamy
+## Vždy volné streamy
 - *DC*
 - *MODS*
 - *RELS-EXT*
 
 Všechny ostatní streamy mohou být uvedené v konfigurační položce. 
 
-#Nastavování práv a UI
+# Nastavování práv a UI
 Samotné vytváření práv je realizováno přes kontextové menu. 
 
 ![Kontextové menu](rights/prava-streamy-contextmenu.png)
