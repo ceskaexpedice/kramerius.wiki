@@ -2,7 +2,7 @@
 
 [[_TOC_]]
 
-Digitální objekty systému Kramerius 5 jsou uloženy v úložišti Fedora Commons ve formátu FOXML 1.1. Popis tohoto formátu je zde: [[https://wiki.duraspace.org/display/FCR30/Introduction+to+FOXML]] Pozn.: dostupné pouze po přihlášení.
+Digitální objekty systému Kramerius 5 jsou uloženy v úložišti Fedora Commons ve formátu FOXML 1.1. Popis tohoto formátu je zde: [[https://wiki.duraspace.org/display/FCR30/Introduction+to+FOXML]] (pozn.: dostupné pouze po přihlášení).
 
 Kramerius 5 používá zobecněný datový model vycházející z návrhu společnosti Qbizm vytvořeném v rámci proof of concept převodu dat ze struktury Kramerius 3 do úložiště Fedora (dále POC). Dokumentace tohoto původního návrhu je k dispozici zde: [[http://digit.lib.cas.cz/index.php?cat=fedora]].
 
