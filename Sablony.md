@@ -1,7 +1,7 @@
-#Přehled šablonovacího systému
+# Přehled šablonovacího systému
 
 
-##Zobrazovací šablony
+## Zobrazovací šablony
 
 Obsah většiny částí uživatelského rozhraní K4 je získáván z FOXML objektů nebo z výsledků dotazů do indexu SOLR a jejich transformací do požadovaného tvaru pomocí XSLT šablon. Výchozí šablony je možno přepsat umístěním vlastní šablony se stejným názvem jako má výchozí šablona do adresáře  `~/.kramerius4/xsl`. 
 
@@ -38,7 +38,7 @@ treeNode.xsl | [[/inc/details/xsl/treeNode.xsl|https://github.com/ceskaexpedice/
 uncollapsed.xsl | [[/inc/results/xsl/uncollapsed.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/results/xsl/uncollapsed.xsl]] | SOLR response xml | Zobrazení rozbalených výsledků
 
 
-##Indexovací šablona
+## Indexovací šablona
 
 Vstupem procesu indexace jsou jednotlivé objekty FOXML, na něž je aplikována indexační XSLT šablona, která data transformuje do tvaru definovaného v [[konfiguračním schematu SOLR|https://github.com/ceskaexpedice/kramerius/blob/master/installation/solr/conf/schema.xml]].
 
