@@ -1,9 +1,9 @@
-#Úvod
+# Úvod
 
 Aplikaci Kramerius je možné integrovat s autentizačním systémem Shibboleth. Integrace je postavena na standardních komponentách dodávaných konzorciem 
 [[Internet2|http://internet2.edu/]]. 
 
-#Předpoklady
+# Předpoklady
 Článek předpokládá, že čtenář má zkušenosti s konfigurací webového serveru apache, servlet kontejneru tomcat, služby shibboleth service provider . 
 Důležité odkazy: 
 
@@ -13,14 +13,14 @@ Důležité odkazy:
  * http://tomcat.apache.org/tomcat-7.0-doc/index.html
 
 
-#Nastavení aplikace
+# Nastavení aplikace
 
 Správně nastavený service provider propaguje přihlášeného uživatele (identitu a atributy získáné z IdP) přímo do servlet kontaineru 
 tomcat, aplikace K5 umí tyto atributy svázat (pomocí mapovacího souboru) s rolí resp. rolemi.  
 
 
 
-###Mapující soubor
+### Mapující soubor
 
 Mapování je definováno souborem `~/.kramerius4/shibrules.txt`. Struktura souboru je následující:
 
@@ -46,7 +46,7 @@ Mapování je definováno souborem `~/.kramerius4/shibrules.txt`. Struktura soub
 ```
 
 
-###Příklady
+### Příklady
 
 ```
 
@@ -73,13 +73,13 @@ match((principal(),"happy") {
 ```
 
 
-###Poznámky k sémantice
+### Poznámky k sémantice
 
-####Pravidlo match
+#### Pravidlo match
 
 Řídí se podmínkou definovanou v závorkách. Pokud je podmínka splněna, provádí se kód v těle pravidla. Při vykonávání se provedou všechna pravidla mapovacího souboru pro která platí, že podmínka je rovna `true`
 
-####Přiřazení vlastnosti uživateli (příkaz user)
+#### Přiřazení vlastnosti uživateli (příkaz user)
 
 Umožňuje přiřadit vlastnost uživateli. Momentálně systém umožňuje přiřadit jméno a příjmení:  
 ```
@@ -89,11 +89,11 @@ Umožňuje přiřadit vlastnost uživateli. Momentálně systém umožňuje při
 
 Opakované volání funkce přepíše původní hodnotu. 
 
-####Přiřazení role (příkaz role)
+#### Přiřazení role (příkaz role)
 
 Umožňuje přiřadit roli uživateli. Pokud se přiřazuje role, která není aplikací K5 definována, aplikace vypíše chybovou hláškou ale vykonávání pravidla pokračuje dál.  
 
-####Funkce principal
+#### Funkce principal
 
 Vrací indentifikátor přihlášeného uživatele. Obvykle se jedná o přihlašovací jméno. 
 
