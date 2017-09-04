@@ -452,6 +452,6 @@ PICTURE | picture | hasIntCompPart
 VOLUME | monograph | -
 CHAPTER | internalpart | hasIntCompPart 
 
-#Optimalizace relací
+# Optimalizace relací
 
 V rámci dalšího vývoje K4 vznikl dokument [[Optimalizace relací v Kramerius 5|OptimalizaceRelaci]]  
