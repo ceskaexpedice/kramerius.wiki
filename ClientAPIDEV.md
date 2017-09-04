@@ -1,9 +1,9 @@
-#Client API
+# Client API
 
-###O článku
+### O článku
 Popis klientského API. 
 
-##Cíl
+## Cíl
 Cílem je vytvořit ucelené API, pomocí kterého je možno vytvářet nové alternativní klienty pro systém K5. API by mělo pokrývat veškerou funkcionalitu klientské části, případně část část administrace. 
 
 Implementačně se vychází z [RemoteAPI] a to je obohacováno o nové zdroje nesoucí informace o zobrazovaných titulech. Standardním formátem je JSON, při získávání xml metadat (mods, dc) pak xml. 
@@ -12,11 +12,11 @@ První implementace samostatného klienta pracující nad tímto api vznikla pro
 Toto API dále využívají mobilní aplikace pro Android a iOS a web digitalniknihovna.cz. 
 
 
-#Části
+# Části
 
-#Čistě klientská část
+# Čistě klientská část
 
-##ItemResource
+## ItemResource
 
 Základní bod - nese informace o zobrazovaném titulu.
 
@@ -91,7 +91,7 @@ Příklad výstupu:
 ```
 
 
-###Získání dětí
+### Získání dětí
 
 Všechny děti titulu lze získat lze následujícím příkazem:
 
@@ -212,7 +212,7 @@ Výstup je pak něco chudší - významy jednotlivých polí jsou stejné jako v
 ....
 ```
 
-###Získání sourozenců
+### Získání sourozenců
 Získání sourozenců vypadá následovně:
 
 `GET http://localhost:8080/search/api/v5.0/item/<pid>/siblings`
@@ -259,7 +259,7 @@ Výstup:
 Poznámka: Výstupem je pole objektů. Každý z nich obsahuje klíč `path`, tam je definovaná cesta k uzlu, a klíč `siblings` obsahující samotné sourozence požadovaného objektu.  Zprávu nejlépe popíšu příkladem: Mějme objekt typu stránka, která je součástí periodika a zároveň součástí článku. V tomto případě by výsledný json obsahoval pole o dvou objektech. První by reprezentoval sourozence pro článek, druhý pro výtisk periodika.  
 
 
-###Získání dat
+### Získání dat
 Data jsou uložena v datových streamech. Viz datový [model](https://github.com/ceskaexpedice/kramerius/wiki/Data). Seznam datových streamů lze získat následujícím:
 
 `GET http://localhost:8080/search/api/v5.0/item/<pid>/streams`
@@ -278,14 +278,14 @@ Výstup:
 }	
 ```
 
-###Získání dat ze streamu
+### Získání dat ze streamu
 
 `GET http://localhost:8080/search/api/v5.0/item/<pid>/streams/<stream_id>`
 
 Výstup bude odpovídat datům ze streamu (stejně tak i MIME-TYPE odpovědi). Nutno podotknout, že v tomto případě jsou na chráněné streamy aplikována práva.
 
 
-###Získání obrazových streamů
+### Získání obrazových streamů
 Obrazové streamy lze krom výše uvedené postupu ještě získat následujícím: 
 
 `GET http://localhost:8080/search/api/v5.0/item/<pid>/full`
@@ -294,7 +294,7 @@ Obrazové streamy lze krom výše uvedené postupu ještě získat následujíc�
 
 Výsledkem jsou data ze streamů IMG_FULL, IMG_PREVIEW a IMG_THUMB. Na rozdíl od výše popsaného způsobu, tyto metody přesměrují na servlet, který umí projít strom a podat obrázek i pro objekt, který nenese data (nemá IMG_FULL, IMG_PREVIEW nebo IMG_THUMB). 
 
-###Získání dat plného foxml objektu
+### Získání dat plného foxml objektu
 `GET http://localhost:8080/search/api/v5.0/item/<pid>/foxml`
 
 Vrátí plný foxml objekt pokud má dotazovaný právo číst. V opačném případě vrátí status 403 access denied.
@@ -306,7 +306,7 @@ Pro lepší orientaci a experimenty je připravena testovací třída:
 
 
 
-##SearchResource
+## SearchResource
 Zdroj pro vyhledávání. Dotazuje přímo SOLR a data modifikuje tak, aby neobsahovala chráněná data (pole text_ocr a text) a přeposílá ve formátu SOLRU.
 
 Ukázka dotazu: 
@@ -325,11 +325,11 @@ Třída pro testy:
 
 [SearchResourceClient.java](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/SearchResourceClient.java)
 
-##Generování PDF 
+## Generování PDF 
 
-###AbstractPDFResource
+### AbstractPDFResource
 
-####Maximální počet stran při generování PDF:
+#### Maximální počet stran při generování PDF:
 
 Vrací JSON s aktuální nakonfigurovanou hodnotou generatePdfMaxRange a hodnotou boolean, která indikuje, zda je limit uplatňován.
 
@@ -341,9 +341,9 @@ Výstup:
 
 `{"maxpage":"1800","turnOffPdfCheck":false}`
 
-###PDFResource
+### PDFResource
 
-####Vybrané strany: 
+#### Vybrané strany: 
 
 Vrací vybrané strany na základě seznamu PID. Seznam je ve tvaru řetězce identifikátorů oddělených čárkou.
 
@@ -357,7 +357,7 @@ Příklad:
 
 `GET http://localhost:8080/search/api/v5.0/pdf/selection?pids=uuid:ee78ecb0-2af3-11e5-8454-005056825209,uuid:ee898e80-2af3-11e5-8454-005056825209&firstPageType=IMAGES`
 
-####Rozsah stran: 
+#### Rozsah stran: 
 
 Vrací rozsah stran na základě identifikátoru rodičovského elementu, parametru number, který určuje počet stran, případně i nepovinného parametru offset. 
 
@@ -367,9 +367,9 @@ Příklad:
 
 Je možné specifikovat způsob vygenerování první strany (viz oddíl Vybrané strany)
 
-###AsyncPDFResource
+### AsyncPDFResource
 
-####Asynchronní generování - rozsah stran: 
+#### Asynchronní generování - rozsah stran: 
 
 Vrací identifikátor handle k vygenerovanému PDF.
 
@@ -383,7 +383,7 @@ Výstup:
 
 Je možné specifikovat způsob vygenerování první strany (viz PDFResource - Vybrané strany)
 
-####Asynchronní generování - získání výsledku: 
+#### Asynchronní generování - získání výsledku: 
 
 Na základě handle identifikártoru vrací vygenerované PDF.
 
@@ -393,10 +393,10 @@ Příklad:
 
 
 
-##FeederResource
+## FeederResource
 Slouží pro získávání informací  o nejoblíbenějších a nejnovějších titulech.
 
-###Nejoblíbenější
+### Nejoblíbenější
 
 Ukázka dotazu: 
 
@@ -434,7 +434,7 @@ Dotaz je možno filtrovat dle modelu a definovat počet výsledků a offset. Př
 
 
 
-###Nejnovější
+### Nejnovější
 
 Ukázka dotazu: 
 
@@ -469,7 +469,7 @@ Dotaz je možno filtrovat dle modelu a definovat počet výsledků a offset. Př
 
 `GET http://localhost:8080/search/api/v5.0/feed/newest?type=page&limit=3&offset=0`
 
-###Vybrané
+### Vybrané
 
 Ukázka dotazu:
 
@@ -498,7 +498,7 @@ Třída pro testy:
 [FeederResourceClient.java](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/client/v50/client/FeederResourceClient.java)
 
 
-##ClientUserResource / Informace o uživateli
+## ClientUserResource / Informace o uživateli
 Umožňuje získat informace o uživateli, získat jeho profil, měnit ho případně měnit jeho heslo.
 
 Příklad dotazu
