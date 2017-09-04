@@ -1,10 +1,10 @@
-#PODPORA SYSTÉMU K5
+# PODPORA SYSTÉMU K5
 
 Systém Kramerius je opensource řešení. 
 SW podporu poskytuje vývojový tým.
 Pro garantované termíny musí mít instituce uzavřenu samostatnou smlouvu o podpoře.
 
-##INSTALACE K5
+## INSTALACE K5
 Instalační postup a konfigurace systému jsou popsány na Wiki.
 Realizované instalace s informací kdo je provedl : [[Knihovny]]
 
@@ -12,15 +12,15 @@ Službu instalace lze také objednat na [[http://www.unidata.cz/system-kramerius
 
 Distribuovanou instalaci u společnosti Incad, která zajišťuje vývoj K5 [[http://www.incad.cz]].
 
-#SPRÁVA SYSTÉMU K5
+# SPRÁVA SYSTÉMU K5
 Správa a dohled instalovaného systému může být zajištěna na základě individuální dohody [[http://www.incad.cz]].
 
-##HLÁŠENÍ A OPRAVY CHYB
+## HLÁŠENÍ A OPRAVY CHYB
 Hlášení o chybách a požadavky na novou funkcionalitu zadávejte pomocí formuláře New Issue v sekci Issues. 
 
 Prosíme o stručnost, věcnost a správné zařazení.
 
-###Label
+### Label
 * 	bug – chyba software
 * 	enhancement – požadavek na rozšíření
 * 	question – úkol bez zásahu do kódu nebo dokumentace
@@ -28,7 +28,7 @@ Prosíme o stručnost, věcnost a správné zařazení.
 
 Položky Milestone a Assignees nevyplňujte
 
-##VÝVOJOVÉ PRÁCE
+## VÝVOJOVÉ PRÁCE
 Úkoly pro dané období domlouvá realizační tým.
 V případě specifického požadavku, lze podmínky vývoje dohodnout individuálně. 
 
