@@ -141,7 +141,7 @@ Příkaz *Indexace dokumentů* v menu administrace otevře seznam všech titulů
 
 Příkaz *Reindexace* v kontextové nabídce dokumentu umožňuje opakovanou reindexaci daného dokumentu, například po změně v jeho datech. 
 
-##Odstranění dokumentu z indexu
+## Odstranění dokumentu z indexu
 
 Příkaz *Odstranit dokument z indexu* v kontextové nabídce odstraní daný dokument z indexu SOLR a dokument tak není veřejně přístupný a vyhledatelný v aplikaci Kramerius 4. Opětovné zveřejnění je možné příkazem *Indexace dokumentů* v menu administrace.
 
