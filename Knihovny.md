@@ -1,4 +1,4 @@
-#Kramerius v produkčním nasazení
+# Kramerius v produkčním nasazení
 
 Aktuální seznam knihoven a dalších institucí využívajících systém Kramerius od verze 4 výše najdete zde:
 http://registrkrameriu.mzk.cz/
