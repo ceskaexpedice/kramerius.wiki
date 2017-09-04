@@ -1,9 +1,9 @@
-#Přehled servletů v K5
+# Přehled servletů v K5
 [[_TOC_]]
 
-#Veřejné služby
+# Veřejné služby
 
-##img
+## img
 
 Univerzální servlet, který zpřístupňuje obrázky (případně modifikované).  
 
@@ -34,7 +34,7 @@ Příklad:  `img?pid=uuid:0...&stream=IMG_FULL&action=GETRAW`
 * *scaledHeight, scaledWidth, scaled* - požadovaná velikost výstupního obrázku pro akci SCALE - viz příklady výše
 
  
-##i18n
+## i18n
 
 třída  `cz.incad.Kramerius.I18NServlet`
 
@@ -56,7 +56,7 @@ Příklad:
 
 
 
-##mets 
+## mets 
 
 třída `cz.incad.Kramerius.METSServlet`
 
@@ -67,7 +67,7 @@ Použití:
 `mets?pid=<pid>`
 
 
-##mimetype
+## mimetype
 
 třída `cz.incad.Kramerius.MimeTypeServlet`
 
@@ -77,7 +77,7 @@ Použití:
 
 `mimetype?pid=<pid>`
 
-##handle
+## handle
 
 třída `cz.incad.Kramerius.HandleServlet`
 
@@ -90,7 +90,7 @@ Použití:
 `handle/ABA001/12b34a` 
 
 
-##dsProxyServlet
+## dsProxyServlet
 
 třída `cz.incad.Kramerius.ProxyDatastreamServlet`
 
@@ -101,7 +101,7 @@ Použití:
 `dsProxyServlet?pid=uuid:8b0b25e0-49b7-11de-a45e-000d606f5dc6&dsname=DC` 
 
 
-##deepZoomServlet
+## deepZoomServlet
 
 třída `cz.incad.Kramerius.imaging.DeepZoomServlet`
 
@@ -114,7 +114,7 @@ Podpora protokolu deepZoom. Použití definuje protokol deepZoom -> nelze měnit
 
 
 
-##oaiExport 
+## oaiExport 
 
 třída `cz.incad.Kramerius.oai.OaiServlet`
 
@@ -129,23 +129,23 @@ nebo
 `info:fedora/uuid:0eaa6730-9068-11dd-97de-000d606f5dc6/service:OAIExportDef/getDigitizationRegistry`
 
 
-#Interní a historické
+# Interní a historické
 
-##pdf
+## pdf
 
 třída `cz.incad.Kramerius.GeneratePDFServlet` 
 
 Generuje PDF soubor
 
 
-##startupServlet
+## startupServlet
 
 třída `cz.incad.Kramerius.StartupServlet` 
 
 Slouží k inicializaci aplikace. Spouští se při startu a provádí následující operace:
 Vytváří, případně modifikuje tabulky pro security, procesy a oblíbené.
 
-##viewInfoServlet  
+## viewInfoServlet  
 
 třída `cz.incad.Kramerius.ViewInfoServlet`
 
@@ -158,21 +158,21 @@ Použití:
 `viewInfo?pid=uuid:4502faf0-4953-11de-9ddf-000d606f5dc6` - json informace o objektu
 
 
-##rightsServlet
+## rightsServlet
 
 třída `cz.incad.Kramerius.security.RightsServlet`
 
 Podpora pro UI práv, podává json objekty a html pro dialogy.  (seznamy práv pro objekt atd..)
 
 
-##usersServlet  
+## usersServlet  
 
 třída `cz.incad.Kramerius.security.UsersServlet`
 
 Podpora pro UI práv, podává json objekty a html pro dialogy (seznamy uživatelů - nápověda)
 
 
-##adminActionsServlet
+## adminActionsServlet
 
 třída `cz.incad.Kramerius.security.AdministratorsActions`
 
@@ -181,15 +181,15 @@ Podpora pro pro administrátorské akce, nyní pouze získání informace a změ
 Akce setPublic/setPrivate flag
 
 
-##privateContent
+## privateContent
 
 nepoužíván, nahradil ho `viewInfoServlet`
 
-##iip
+## iip
 
 podpora IIP protokolu, vznikl ještě před deepZoom servletem v době, kdy ještě nebyla vybrána prohlížečka.   - Mohlo by obživnout pokud by byla potřeba 
 
-##fullImageServlet
+## fullImageServlet
 
 třída `cz.incad.Kramerius.FullImageServlet`
 
@@ -210,7 +210,7 @@ Servlet podává mime typ obrázku (jako text?):  `fullImage?uuid=<uuid>&imageTy
 Servlet  podává   obsah IMG_FULL jako soubor ke stažení :  	`fullImageServlet?uuid=<uuid>&outputFormat=RAW&asFile`
 
 
-##thumb  
+## thumb  
 
 třída `cz.incad.Kramerius.SmallThumbnailImageServlet`
 
@@ -222,7 +222,7 @@ Použití:
 
 `thumb?uuid=<uuid> &[outputFormat=(RAW|JPEG| PNG | VNDDJVU| XDVJU| DVJU )] &[(scale=<percent> | scaledWidth=<scaledWidth> | scaledHeight=<scaledHeight>)]` 
  
-##fullThumb
+## fullThumb
 
 třída `cz.incad.Kramerius.FullThumbnailImageServlet`
 
