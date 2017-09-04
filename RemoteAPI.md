@@ -1,4 +1,4 @@
-#Remote API
+# Remote API
 [[_TOC_]]
 
 Verze 4.6 přinesla možnost třetím stranám využít vzdálené API pro: 
@@ -10,7 +10,7 @@ API je verzováno a je připojeno na kontextu ../search/api/v4.6. Vyžaduje aute
 autentizovat pomocí protokolu BASIC. Nutno podotknout, že je vhodné tuto autentizaci používat pouze v kombinaci se zapnutým HTTPS protokolem. 
 
 
-##Správa procesů
+## Správa procesů
 Správa procesů umožňuje základní operace 
 
 * Získávat výpisy procesů  
@@ -21,7 +21,7 @@ Správa procesů umožňuje základní operace
 * Získat logy procesů
 
 
-###Výpisy procesů
+### Výpisy procesů
 Prostý výpis procesů 
 ```
     GET http://xxx.xxx.xxx.xxx/search/api/v4.6/processes/
@@ -100,7 +100,7 @@ Pokud je některý proces dávkový, obsahuje klíč `children` s podprocesy:
 	]	
 ```
 
-###Filtr
+### Filtr
 Filtrování výsledků je možné pomocí standardních atritubutů dotazu. Tedy dotaz na procesy spuštěné ukončené stavem  `FAILED` by vypadal následovně:
 ```
     GET http://xxx.xxx.xxx.xxx/search/api/v4.6/processes?state=FAILED
@@ -109,19 +109,19 @@ Výpis procesů vypadá stejně jako v předchozím případě.
 
 Pozn.:Filtrovat lze dle všech klíčů json objektu krom datumových. 
 
-###Velikost výsledného pole
+### Velikost výsledného pole
 Velikost vraceného pole je implicitně nastavena na hodnotu 25. Je možno to změnit parametrem `resultSize`. Dotaz vypadá následovně:
 ```
     GET http://xxx.xxx.xxx.xxx/search/api/v4.6/processes?resultSize=2
 ```
 
-###Offset
+### Offset
 Offset lze měnit parametrem offset 
 ```
     GET http://xxx.xxx.xxx.xxx/search/api/v4.6/processes?offset=100
 ```
 
-###Plánování nového procesu
+### Plánování nového procesu
 Nejjednodušší je plánování nového procesu bez parametrů
 ```
     POST http://xxx.xxx.xxx.xxx/search/api/v4.6/processes?def=mock
@@ -142,7 +142,7 @@ Pokud v K4 není nadefinován proces s identifikátorem předávaným v parametr
     {"message":"cannot find definition 'moc'","status":404}
 ```
 
-####Plánování nového procesu s parametry
+#### Plánování nového procesu s parametry
 Parametry pro spuštění procesů se předávají v těle dotazu jako JSON objekt, který musí obsahovat klíč `parameters`. Hodnotou je pole parametrů procesu.
 ```
     {"parameters":["first","second","third"]}
@@ -163,7 +163,7 @@ curl -u krameriusAdmin:krameriusAdmin -H "Content-Type: application/json" -d '{"
 ```
 _Pokud nahradíte parametr fromKrameriusModel parametrem reindexDoc, nebude přeindexován celý strom dokumentu, ale jen ty větve, které mají novější datum ve fedoře než v indexu_
 
-####Plánování nového procesu s pojmenovanými parametry
+#### Plánování nového procesu s pojmenovanými parametry
 Podobně jako v předchozím připadě, API očekává v těle dotazu JSON objekt, tenktokrát by měl objekt obsahovat klíč `mapping`. Očekává se, že položka klíč obsahuje objekt popisující jendotlivé parametry.
   
 ```
@@ -180,7 +180,7 @@ Příklad: Spuštění importního procesu ndkmets
 curl -u krameriusAdmin:krameriusAdmin -H "Content-Type: application/json" -d '{"mapping":{"convertDirectory":"/data/import","convertTargetDirectory":"/data/converted","ingestSkip":"false","startIndexer":"true","defaultRights":"true" }}' -X POST http://localhost:8080/search/api/v4.6/processes?def=ndkmets
 ``` 
 
-###Popis procesu
+### Popis procesu
 ```
     GET http://xxx.xxx.xxx.xxx/search/api/v4.6/processes/<uuid>
 ```
@@ -188,7 +188,7 @@ curl -u krameriusAdmin:krameriusAdmin -H "Content-Type: application/json" -d '{"
 Vrací JSON objekt reprezentující daný proces
 
 
-###Výpis logů
+### Výpis logů
 ```
     GET http://xxx.xxx.xxx.xxx/search/api/v4.6/processes/<uuid>/logs
 ```
@@ -202,7 +202,7 @@ Výstupem je objekt obsahující dva klíče `sout` a `serr`. Hodnoty jsou logy 
 }
 ```
 
-###Zastavení procesu
+### Zastavení procesu
 ```
     PUT http://xxx.xxx.xxx.xxx/search/api/v4.6/processes/<uuid>?stop
 ```
@@ -228,7 +228,7 @@ Výstupem je JSON objekt reprezentující proces:
 Opětovný pokus o zastavení procesu způsobí chybu 409. 
  
  
-###Smazání procesu
+### Smazání procesu
 ```
     DELETE http://xxx.xxx.xxx.xxx/search/api/v4.6/processes/<uuid>
 ```
@@ -244,7 +244,7 @@ Další informace o procesech
 [[Processes]], [[MenuAdministrace#Procesy-v-systému-Kramerius]]
 
 
-##Replikace
+## Replikace
 
 Rozhraní pro replikace umožňuje tři operace
 
@@ -253,7 +253,7 @@ Rozhraní pro replikace umožňuje tři operace
 * Získání FOXML dat
 
 
-###Získání popisu replikovaného objektu
+### Získání popisu replikovaného objektu
 ```
     GET http://xxx.xxx.xxx.xxx/search/api/v4.6/replication/uuid:1a43499e-c953-11df-84b1-001b63bd97ba
 ```
@@ -269,7 +269,7 @@ Výstupem je JSON popisný objekt, který vypadá následovně
 }
 ```
 
-###Získání seznamu všech objektů zahrnutých do replikace
+### Získání seznamu všech objektů zahrnutých do replikace
 ```
     GET http://xxx.xxx.xxx.xxx/search/api/v4.6/replication/uuid:1a43499e-c953-11df-84b1-001b63bd97ba/tree
 ```
@@ -289,7 +289,7 @@ Výstupem je pole všech objektů nutných replikovat do cílové instance K4. V
 }
 ```
 
-###Získání FOXML objektu
+### Získání FOXML objektu
 ```
     GET http://xxx.xxx.xxx.xxx/search/api/v4.6/replication/uuid:1a43499e-c953-11df-84b1-001b63bd97ba/foxml
 ```
@@ -305,7 +305,7 @@ XML výstup pak
 <foxml:digitalObject PID="uuid:045b1250.....
 ```
 
-####Poznámky k implementaci
+#### Poznámky k implementaci
 Exportování FOXML objektů z fedory je implementováno pomocí APIM metodou export (https://wiki.duraspace.org/display/FEDORA36/API-M#API-M-exportexport). 
 Formát exportu je  `"info:fedora/fedora-system:FOXML-1.1"` a parametr kontext je volen `"archive"`.  
 
