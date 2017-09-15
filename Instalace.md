@@ -435,3 +435,9 @@ Postup instalace je závislý na konkrétním aplikačním serveru. Pro server T
 * **Důležité:** smažte rozbalené adresáře `search`, `editor` a `rightseditor` z adresáře `tomcat/webapps` a `tomcat/work/Catalina/localhost`
 * do adresáře `tomcat/webapps` nakopírujte nové verze souborů `search.war`, `editor.war` a `rightseditor.war`, do adresáře `tomcat/lib` soubor `security-core.jar`   
 * restartujte Tomcat
+
+
+# Doporučení pro instalaci 
+
+* Klientské systémy (klientská aplikace a administrační aplikace) by měly být provozovány za systémem apache a propojené pomocí `mod_ajp`
+* Doporučujeme pro provozování systému Kramerius  použít protokol `https`. 
