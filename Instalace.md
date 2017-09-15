@@ -439,5 +439,5 @@ Postup instalace je závislý na konkrétním aplikačním serveru. Pro server T
 
 # Doporučení pro instalaci 
 
-* Klientské systémy (klientská aplikace a administrační aplikace) by měly být provozovány za systémem apache a propojené pomocí `mod_ajp`
+* Klientské systémy (klientská aplikace a administrační aplikace) by měly být provozovány za systémem apache a propojené pomocí `mod_ajp` případně `mod_jk`.
 * Doporučujeme pro provozování systému Kramerius  použít protokol `https`. 
