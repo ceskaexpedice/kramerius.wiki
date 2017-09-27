@@ -32,9 +32,9 @@
 * akce - prohlížení, 
 * viditelnost - všechny, 
 * report dle modelu - výběr konkrétního typu dokumentu, 
-* poté vygenerovat XML nebo CSV dokument.
+* poté vygenerovat XML nebo CSV dokument (výsledkem bude seznam všech prohlížených dokumentů daného modelu a počet akcí prohlížení).
 
-3. Provést bod 2 pro všechny příslušné modely, které by měly být zahrnuty do ročního výkazu (výsledkem bude seznam všech prohlížených dokumentů daného modelu a počet akcí prohlížení): 
+3. Provést bod 2 pro všechny příslušné modely, které by měly být zahrnuty do ročního výkazu: 
 * monograph, 
 * periodicalvolume, 
 * supplement, 
