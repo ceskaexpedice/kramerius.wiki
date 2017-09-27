@@ -28,25 +28,24 @@
 1. V konfiguračním souboru Krameria nastavit filtrování IP adres, které ve statistikách nechceme (např. zaměstnanecká síť knihovny).
 
 2. V modulu Statistiky zadat: 
-  * datum - 1.1.-31.12.,
-  * akce - prohlížení, 
-  * viditelnost - všechny, 
-  * report dle modelu - výběr konkrétního typu dokumentu, 
-  * poté vygenerovat XML nebo CSV dokument.
+* datum - 1.1.-31.12.,
+* akce - prohlížení, 
+* viditelnost - všechny, 
+* report dle modelu - výběr konkrétního typu dokumentu, 
+* poté vygenerovat XML nebo CSV dokument.
 
 3. Provést bod 2 pro všechny příslušné modely, které by měly být zahrnuty do ročního výkazu: 
-  * monograph, 
-  * periodicalvolume, 
-  * supplement, 
-  * issue, 
-  * sheetmusic, 
-  * manuscript, 
-  * archive, 
-  * soundrecording, 
-  * graphic, 
-  * map. 
-
-Výsledkem bude seznam všech prohlížených dokumentů daného modelu a počet akcí prohlížení
+* monograph, 
+* periodicalvolume, 
+* supplement, 
+* issue, 
+* sheetmusic, 
+* manuscript, 
+* archive, 
+* soundrecording, 
+* graphic, 
+* map. 
+  * Výsledkem bude seznam všech prohlížených dokumentů daného modelu a počet akcí prohlížení
 
 4. Sečíst akce prohlížení jednotlivých dokumentů v rámci každého modelu/typu dokumentu.
 
