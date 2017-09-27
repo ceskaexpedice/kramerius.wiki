@@ -46,8 +46,8 @@
 * graphic, 
 * map. 
 
-4. Sečíst akce prohlížení jednotlivých dokumentů v rámci každého modelu/typu dokumentu.
+4. Sečíst akce prohlížení všech dokumentů v rámci každého modelu.
 
-5. Následně sečíst celkové počty pro jednotlivé typy dokumentů.
+5. Následně sečíst celkové počty všech příslušných modelů.
 
 Výsledné číslo se rovná počtu všech akcí prohlížení v zadaném období a je možné ho použít v ročním výkazu pro knihovny (Počet zobrazených (stažených) digitálních dokumentů).
