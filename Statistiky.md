@@ -25,7 +25,7 @@
 ## Jak získat počet zobrazených/prohlížených digitálních dokumentů za rok (roční výkaz)
 1. V konfiguračním souboru Krameria nastavit filtrování IP adres, které ve statistikách nechceme (např. zaměstnanecká síť knihovny).
 2. V modulu Statistiky zadat: 
-* datum - 1.1.-31.12.,
+** datum - 1.1.-31.12.,
 * akce - prohlížení, 
 * viditelnost - všechny, 
 * report dle modelu - výběr konkrétního typu dokumentu, 
