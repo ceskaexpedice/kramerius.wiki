@@ -24,10 +24,25 @@
 
 ## Jak získat počet zobrazených/prohlížených digitálních dokumentů za rok (roční výkaz)
 1. V konfiguračním souboru Krameria nastavit filtrování IP adres, které ve statistikách nechceme (např. zaměstnanecká síť knihovny).
-2. V modulu Statistiky zadat: datum - 1.1.-31.12., akce - prohlížení, viditelnost - všechny, report dle modelu - výběr konkrétního typu dokumentu (nezapočítávat stránky a další modely, které nejsou samostatnými jednotkami v rámci katalogu knihovny), poté vygenerovat XML nebo CSV dokument.
-3. Po vygenerování všech modelů sečíst počty prohlížení jednotlivých dokumentů v rámci každého modelu/typu dokumentu.
-4. Následně sečíst celkové počty pro jednotlivé typy dokumentů.
+2. V modulu Statistiky zadat: 
+* datum - 1.1.-31.12.,
+* akce - prohlížení, 
+* viditelnost - všechny, 
+* report dle modelu - výběr konkrétního typu dokumentu, 
+* poté vygenerovat XML nebo CSV dokument.
+3. Provést bod 2 pro všechny příslušné modely, které by měly být zahrnuty do ročního výkazu: 
+* monograph, 
+* periodicalvolume, 
+* supplement, 
+* issue, 
+* sheetmusic, 
+* manuscript, 
+* archive, 
+* soundrecording, 
+* graphic, 
+* map. 
+Výsledkem bude seznam všech prohlížených dokumentů daného modelu a počet akcí prohlížení.
+4. Sečíst akce prohlížení jednotlivých dokumentů v rámci každého modelu/typu dokumentu.
+5. Následně sečíst celkové počty pro jednotlivé typy dokumentů.
 
 Výsledné číslo se rovná počtu všech akcí prohlížení v zadaném období a je možné ho použít v ročním výkazu pro knihovny (Počet zobrazených (stažených) digitálních dokumentů).
-
-Úskalí: Výběr typů dokumentů pro roční výkaz se odvíjí od toho, jak knihovna eviduje výpůjčky, jaké části dokumentů mají čárový kód atp. (např. je periodikum na jednom čárovém kódu nebo se skládá z více ročníků, které mají čárový kód, a ty jsou vedeny jako výpůjčka?). Kvůli jednotnosti bude nutné se shodnout na modelech, které budou knihovny do statistik započítávat. 
