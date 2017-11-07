@@ -268,6 +268,7 @@ Pro manipulaci doporučujeme použít [[RemoteAPI]]
 
 Spouštěné procesy mohou mít stavy, které vypovídají o fázi života procesu. Jedná se o stavy:
 * *PLANNED* - Proces byl naplánován ke spuštění.
+* *NOT_RUNNING* - Proces se nepodařilo spustit. (Většinou se jedná o závažnou chybu při spouštění JVM - například: proces má přiděleno více paměti než je fyzicky přítomno)
 * *RUNNING* - Proces běží. Výpis běžících procesů (příkaz ps resp. tasklist) by měl proces zobrazit.
 * *FINISHED* - Proces skončil bez chyb.
 * *KILLED* - Proces byl zabit.
