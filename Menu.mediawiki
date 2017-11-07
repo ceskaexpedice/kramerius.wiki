@@ -1,4 +1,3 @@
-
 # About
 Článek popisuje možnosti přidání nebo potlačení položek menu v systému K4. 
 
