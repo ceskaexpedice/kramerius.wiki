@@ -59,10 +59,8 @@ Podpůrné moduly procesů import a import-mets:
 
 # Build
 
-Kramerius využívá standardní buildovací systém [[Maven|http://maven.apache.org]]. Základní deskriptor [[https://github.com/ceskaexpedice/kramerius-googlecode-backup/blob/master/import/pom.xml]] aplikace je v kořenovém adresáři projektu, slouží zároveň jako multi-module POM i parent POM pro jednotlivé moduly systému.
-
-Distribuční archiv search.war lze vytvořit příkazem `mvn install` v kořenovém adresáři projektu. Potřebné knihovny závislostí jsou automaticky staženy z centrálního úložiště systému Maven.
-
+Kramerius využívá buildovací systém [[Gradle|http://gadle.org]]. Instrukce k buildu jsou vidět zde:
+[[https://raw.githubusercontent.com/ceskaexpedice/kramerius/master/BUILD-README.txt]]
 
 # Programátorské konvence
 
