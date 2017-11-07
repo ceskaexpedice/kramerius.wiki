@@ -8,6 +8,9 @@ Menu v systému K4 je možno rozdělit do dvou oblastí:  `Hlavní` a `kontextov
 Hlavní menu je "schované" pod tlačítkem `Více`, je dostupné odkudkoliv a obsahuje 
 akce, které nejsou závislé na aktuálním výběru.  
 
+![Datový model](rights/prava-wiki-secversion.png)
+
+
 ![Hlavní menu](features_46/main-menu.png)
 
 ===Kontextové menu===
