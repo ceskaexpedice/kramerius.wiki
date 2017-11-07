@@ -1,6 +1,6 @@
-#Client API - extensions
+# Client API - extensions
 
-##Rozšíření výstupních JSON formátů
+## Rozšíření výstupních JSON formátů
 Výstupní data je možno programově obohatit o vlastní klíče. Základem rozšíření je rozhraní:  
 
 [JSONDecorator](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/api/k5/client/JSONDecorator.java)
@@ -13,15 +13,12 @@ Implementace třídy je schopna obohatit výstup v následujících případech:
 
 To zda bude třída aplikována rozhoduje třída sama a to metodou `apply(JSONObject jsonObject, String context)`. První parametr je výstupní JSON objekt a druhý kontext, na který se dekorátor právě aplikuje, resp. snaží aplikovat. 
 
-##Guice modul  
+## Guice modul  
 
 Aby o třídě systém vědel je nutno udělat nový guice modul, který bude obsahovat `binding` implementovaných tříd a definovat textový soubor (`guice.modul`) obsahující plné jméno třídy reprezentující guice modul. Tento soubor pak umístit na cestu `res/guice.modul`.
 
 Výsledný jar umístit na classpath tak, aby o něm aplikace K5 věděla. 
 
-Příklad modulu:
-
-[decorators module](https://github.com/pavel-stastny/jsondec)
 
 
 
