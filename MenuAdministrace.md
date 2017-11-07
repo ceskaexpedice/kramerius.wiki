@@ -272,6 +272,7 @@ Spouštěné procesy mohou mít stavy, které vypovídají o fázi života proce
 * *RUNNING* - Proces běží. Výpis běžících procesů (příkaz ps resp. tasklist) by měl proces zobrazit.
 * *FINISHED* - Proces skončil bez chyb.
 * *KILLED* - Proces byl zabit.
+* *WARNING* - Proces doběhl v pořádku ale do chybového logu vypsal chybovou hlášku nebo warning
 * *FAILED* - Proces skončil s chybami.
 
 
@@ -283,6 +284,7 @@ následujících dávkových stavů.
 * *BATCH_STARTED* - Alespoň jeden z procesů je běžící.
 * *BATCH_FAILED* - Všechny procesy doběhly a alespoň jeden je ve stavu FAILED nebo KILLED.
 * *BATCH_FINISHED* - Všechny procesy doběhly se stavem FINISED.
+* *BATCH_WARNING* - Všechny procesy doběhly a alespoň jeden je ve stavu WARNING.
 
 Poznámka: V případě, že server nemůže např. z důvodu nedostatku paměti spustit instanci JVM pro daný proces, nedojde ani k vytvoření adresáře s logy procesu a v rootu složky procesu se ale objeví soubor hs_err_pid*.log
 
