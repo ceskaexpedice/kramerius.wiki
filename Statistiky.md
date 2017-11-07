@@ -36,7 +36,7 @@
 
 3. Provést bod 2 pro všechny příslušné modely, které by měly být zahrnuty do ročního výkazu: 
 * monograph, 
-* issue, 
+* periodicalvolume, 
 * supplement, 
 * sheetmusic, 
 * manuscript, 
