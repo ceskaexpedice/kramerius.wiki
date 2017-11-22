@@ -59,7 +59,7 @@ Podpůrné moduly procesů import a import-mets:
 
 # Build
 
-Kramerius využívá buildovací systém [[Gradle|http://gadle.org]]. Instrukce k buildu jsou vidět zde:
+Kramerius využívá buildovací systém [[Gradle|http://gradle.org]]. Instrukce k buildu jsou vidět zde:
 [[https://raw.githubusercontent.com/ceskaexpedice/kramerius/master/BUILD-README.txt]]
 
 # Programátorské konvence
