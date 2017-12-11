@@ -70,8 +70,8 @@ Pro import dat lze využít standardních importních procesů.
 
 # Migrace celého repositáře
 
-Byl vytvořen nový proces, který umožňuje procházet vzdálený repositář a replikovat data do nového. 
-Proces je k nalezení pod položkou   
+Byl vytvořen nový proces, který umožňuje procházet vzdálený repositář a replikovat data do nového. Postup je vidět na následujících screenshotech. 
+ 
  
  
 
