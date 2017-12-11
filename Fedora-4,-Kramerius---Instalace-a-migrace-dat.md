@@ -57,6 +57,12 @@ set JAVA_OPTS="-Djava.security.auth.login.config=<path_to_jaas>\jaas.conf"
 ## Klientská aplikace 
  Postup instalace je stejný jako u předchozí. Zkopírujte soubor `client.war` do adresáře `<catalina_home>/webapps`.
 
+## Nastavení single sign-on 
+Postupujte podle návodu [zde] (https://github.com/ceskaexpedice/kramerius/wiki/Instalace#autentizace-a-single-sign-on)
+
+## Instalace editorů 
+Soubory `kramerius-6.0.0-alpha.zip/rightseditor.war` a `kramerius-6.0.0-alpha.zip/editor.war` zkopírujte do adresáře `<catalina_home>/webapps`.
+
 # Instalace databáze postgres
 Instalace databáze je stejná jako u standardní verze. Z vytvářených databází je nutné vytvouřit pouze databázi `kramerius4`. Pro ni je nutno vytvořit uživatele (standardně `fedoraAdmin`) a [nastavit datasource](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#konfigurace-datasource). 
 
