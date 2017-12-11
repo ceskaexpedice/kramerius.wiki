@@ -26,3 +26,38 @@ Vyhledávací jádro nahrazuje funkcionalitu resource indexu. Každý nově impo
     - Změna portu nebo názvu jádra je opět možná pomocí  možná pomocí [konf. souboru](https://github.com/ceskaexpedice/kramerius/blob/fcrepo4/shared/common/src/main/java/res/configuration.properties#L12).
 2. Konf soubory pro jádro processing jsou v instalačním adresáři [kramerius-6.0.0-alpha.zip/installation-6.0.0-alpha/solr-7.x/processing](https://github.com/ceskaexpedice/kramerius/tree/fcrepo4/installation/solr-7.x/processing/). 
 
+
+#Instalace tomcatu 
+
+## Administrační aplikace 
+Kramerius aplikace. Postup instalace je stejný jako u předchozí. Zkopírujte soubor `search.war` do adresáře `<catalina_home>/webapps`.
+
+## Instalace sdílených knihoven 
+Do adresáře `<catalina_home>/libs` zkopírujte soubor [security-core.jar](https://github.com/ceskaexpedice/kramerius/tree/POC/installation) a [postgres jdbc driver](https://github.com/ceskaexpedice/kramerius/tree/POC/installation)
+
+## Instalace autentizace. 
+Autentizace aplikace je realizována pomocí [JAAS] (http://docs.oracle.com/javase/7/docs/technotes/guides/security/jaas/JAASRefGuide.html).  Vytvořte soubor s tímto obsahem
+```
+search {
+ cz.incad.kramerius.security.jaas.K4LoginModule required debug=true;
+};
+```
+Před spouštěním tomcatu je nutno nastavit systémouvou proměnnou, která ukazuje na na tento soubor:
+
+Linux:
+```
+export JAVA_OPTS="-Djava.security.auth.login.config=<path_to_jaas>/jaas.conf"
+```
+
+Windows:
+```
+set JAVA_OPTS="-Djava.security.auth.login.config=<path_to_jaas>\jaas.conf"
+```
+
+## Klientská aplikace 
+ Postup instalace je stejný jako u předchozí. Zkopírujte soubor `client.war` do adresáře `<catalina_home>/webapps`.
+
+
+#Instalace databáze postgres
+Instalace databáze je stejná jako u standardní verze. Z vytvářených databází je nutné vytvouřit pouze databázi `kramerius4`. Pro ni je nutno vytvořit uživatele (standardně `fedoraAdmin`) a [nastavit datasource](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#konfigurace-datasource). 
+
