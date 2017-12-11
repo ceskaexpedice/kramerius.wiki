@@ -27,7 +27,7 @@ Vyhledávací jádro nahrazuje funkcionalitu resource indexu. Každý nově impo
 2. Konf soubory pro jádro processing jsou v instalačním adresáři [kramerius-6.0.0-alpha.zip/installation-6.0.0-alpha/solr-7.x/processing](https://github.com/ceskaexpedice/kramerius/tree/fcrepo4/installation/solr-7.x/processing/). 
 
 
-#Instalace tomcatu 
+#Instalace tomcatu (verze 9.0.1) 
 
 ## Administrační aplikace 
 Kramerius aplikace. Postup instalace je stejný jako u předchozí. Zkopírujte soubor `search.war` do adresáře `<catalina_home>/webapps`.
@@ -57,7 +57,20 @@ set JAVA_OPTS="-Djava.security.auth.login.config=<path_to_jaas>\jaas.conf"
 ## Klientská aplikace 
  Postup instalace je stejný jako u předchozí. Zkopírujte soubor `client.war` do adresáře `<catalina_home>/webapps`.
 
-
 # Instalace databáze postgres
 Instalace databáze je stejná jako u standardní verze. Z vytvářených databází je nutné vytvouřit pouze databázi `kramerius4`. Pro ni je nutno vytvořit uživatele (standardně `fedoraAdmin`) a [nastavit datasource](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#konfigurace-datasource). 
+
+
+# Import a  migrace dat
+
+Pro import dat lze využít standardních importních procesů. 
+* Import standardních foxml dat 
+* Import NDK  balíčků 
+* Replikace K4.
+
+# Migrace celého repositáře
+
+Byl vytvořen nový proces, který umožňuje procházet vzdálený repositář a replikovat data do nového. Proces je pod  
+ 
+ 
 
