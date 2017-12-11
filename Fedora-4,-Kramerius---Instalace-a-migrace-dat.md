@@ -27,7 +27,9 @@ Vyhledávací jádro nahrazuje funkcionalitu resource indexu. Každý nově impo
 2. Konf soubory pro jádro processing jsou v instalačním adresáři [kramerius-6.0.0-alpha.zip/installation-6.0.0-alpha/solr-7.x/processing](https://github.com/ceskaexpedice/kramerius/tree/fcrepo4/installation/solr-7.x/processing/). 
 
 
-#Instalace tomcatu (verze 9.0.1) 
+# Instalace tomcatu a aplikací 
+Stáhněte si nejnověší verzi serveru apache tomcat (verze 9.0.1) a postupujte podle instalačního návudu zde. 
+ 
 
 ## Administrační aplikace 
 Kramerius aplikace. Postup instalace je stejný jako u předchozí. Zkopírujte soubor `search.war` do adresáře `<catalina_home>/webapps`.
@@ -70,7 +72,11 @@ Pro import dat lze využít standardních importních procesů.
 
 # Migrace celého repositáře
 
-Byl vytvořen nový proces, který umožňuje procházet vzdálený repositář a replikovat data do nového. Postup je vidět na následujících screenshotech. 
+Byl vytvořen nový proces, který umožňuje procházet vzdálený repositář a replikovat data do nového. Je k nalezení 
+ 
+
+Důležité je aby na vzdáleném repositáři bylo vytvořeno uživatel s právem 
+replikovat data do nového. Postup je vidět na následujících screenshotech. 
  
  
  
