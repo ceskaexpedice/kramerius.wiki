@@ -58,6 +58,6 @@ set JAVA_OPTS="-Djava.security.auth.login.config=<path_to_jaas>\jaas.conf"
  Postup instalace je stejný jako u předchozí. Zkopírujte soubor `client.war` do adresáře `<catalina_home>/webapps`.
 
 
-#Instalace databáze postgres
+# Instalace databáze postgres
 Instalace databáze je stejná jako u standardní verze. Z vytvářených databází je nutné vytvouřit pouze databázi `kramerius4`. Pro ni je nutno vytvořit uživatele (standardně `fedoraAdmin`) a [nastavit datasource](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#konfigurace-datasource). 
 
