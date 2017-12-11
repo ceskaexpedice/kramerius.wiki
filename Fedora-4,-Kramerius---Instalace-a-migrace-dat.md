@@ -28,8 +28,6 @@ Vyhledávací jádro nahrazuje funkcionalitu resource indexu. Každý nově impo
 
 
 # Instalace tomcatu a aplikací 
-Stáhněte si nejnověší verzi serveru apache tomcat (verze 9.0.1) a postupujte podle instalačního návudu zde. 
- 
 
 ## Administrační aplikace 
 Kramerius aplikace. Postup instalace je stejný jako u předchozí. Zkopírujte soubor `search.war` do adresáře `<catalina_home>/webapps`.
@@ -72,11 +70,9 @@ Pro import dat lze využít standardních importních procesů.
 
 # Migrace celého repositáře
 
-Byl vytvořen nový proces, který umožňuje procházet vzdálený repositář a replikovat data do nového. Je k nalezení 
- 
+Byl vytvořen nový proces, který umožňuje procházet vzdálený repositář a replikovat data do nového. Je k nalezení v hlavním adminitrátorském menu pod položkou  `Data migration(Kramerius -> Kramerius) ...`
 
-Důležité je aby na vzdáleném repositáři bylo vytvořeno uživatel s právem 
-replikovat data do nového. Postup je vidět na následujících screenshotech. 
+Poznámka: Pro migraci dat je důležité mít na zdrojovém krameriovi povolené právo `export_k4_replications` pro uživatele, kterým data replikujete 
  
  
  
