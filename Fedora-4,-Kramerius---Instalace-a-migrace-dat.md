@@ -16,12 +16,12 @@ Jádro je určeno pro vyhledávání v aplikaci search a v klientech. Popis inst
 
 1. V [administračním rozhraní](http://localhost:8983/) spuštěné instance vyhledávacího enginu solr vytvořte nové vyhledávací jádro pro vyhledávání v aplikacích. 
     - Standardní název je `kramerius`. Pokud je potřeba zvolit jiný název nebo je nutno provozovat solr na jiném portu, je nutno  změnit defaultní [konfiguraci](https://github.com/ceskaexpedice/kramerius/blob/fcrepo4/shared/common/src/main/java/res/configuration.properties#L9). 
-2. Dále je třeba změnit nastavení vyhledávacího jádra. Nejednodužší způsob je zkopírovat vše z [instalačního adresáře](https://github.com/ceskaexpedice/kramerius/tree/fcrepo4/installation/solr-7.x/kramerius) do 
-adresáře `<solr_home>/server/solr/kramerius` a postupovat analogicky jako je uvedeno [zde](https://github.com/ceskaexpedice/kramerius/wiki/P%C5%99echod-na-novou-verzi-SOLR)
+2. Postup pro vytvoření jádra je analogický k tomu, co je uvedeno [zde](https://github.com/ceskaexpedice/kramerius/wiki/P%C5%99echod-na-novou-verzi-SOLR).
 
 ### Processing - core
 Vyhledávací jádro nahrazuje funkcionalitu resource indexu. Každý nově importovaný objekt je nyní popsán v tomto indexu spolu se svými vazbami.  Postup instalace je následující: 
-1. V [administračním rozhraní](http://localhost:8983/) spuštěné instance vytvořte jádro `processing`.  Změna portu nebo názvu jádra je opět možná pomocí  možná pomocí [konf. souboru](https://github.com/ceskaexpedice/kramerius/blob/fcrepo4/shared/common/src/main/java/res/configuration.properties#L12).
+1. V [administračním rozhraní](http://localhost:8983/) spuštěné instance vytvořte jádro `processing`.  
+    - Změna portu nebo názvu jádra je opět možná pomocí  možná pomocí [konf. souboru](https://github.com/ceskaexpedice/kramerius/blob/fcrepo4/shared/common/src/main/java/res/configuration.properties#L12).
 2. Změňte nastevení jádra zkopírováním [souborů](https://github.com/ceskaexpedice/kramerius/tree/fcrepo4/installation/solr-7.x//processing/)
 do adresáře `<solr_home>/server/solr/processing`. 
 
