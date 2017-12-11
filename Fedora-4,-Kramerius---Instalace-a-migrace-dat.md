@@ -33,7 +33,7 @@ Vyhledávací jádro nahrazuje funkcionalitu resource indexu. Každý nově impo
 Kramerius aplikace. Postup instalace je stejný jako u předchozí. Zkopírujte soubor `search.war` do adresáře `<catalina_home>/webapps`.
 
 ## Instalace sdílených knihoven 
-Do adresáře `<catalina_home>/libs` zkopírujte soubor [security-core.jar](https://github.com/ceskaexpedice/kramerius/tree/POC/installation) a [postgres jdbc driver](https://github.com/ceskaexpedice/kramerius/tree/POC/installation)
+Do adresáře `<catalina_home>/libs` zkopírujte soubor `kramerius-6.0.0-alpha.zip/security-core.jar` a `kramerius-6.0.0-alpha.zip/postgresql-42.1.4.jar`
 
 ## Instalace autentizace. 
 Autentizace aplikace je realizována pomocí [JAAS] (http://docs.oracle.com/javase/7/docs/technotes/guides/security/jaas/JAASRefGuide.html).  Vytvořte soubor s tímto obsahem
