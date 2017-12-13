@@ -1,5 +1,7 @@
 ##  Publikováno o projektu 
 
+[11/2017 M. Lhoták - Systém Kramerius: nové uživatelské rozhraní a přechod na repozitář Fedora 4](http://bulletin.skipcr.cz/prezentace/archivy-2017/Lhotak.pdf)
+
 [11/2016 M. Lhoták - Systém Kramerius: aktuální vývoj a nová verze](http://kramerius-info.nkp.cz/wp-content/uploads/2016/11/Kramerius_aktualni_vyvoj_a_nova_verze.pdf)
 
 [*5/2016 L. Damborská - Mobilní aplikace pro digitální knihovnu Kramerius](http://www.inforum.cz/pdf/2016/damborska-lenka-1.pdf)
