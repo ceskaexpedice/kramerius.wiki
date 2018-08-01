@@ -118,11 +118,11 @@ Podpora protokolu deepZoom. Použití definuje protokol deepZoom -> nelze měnit
 
 třída `cz.incad.Kramerius.oai.OaiServlet`
 
-Disseminátor obsahu fedora objektů v různých formátech určených pro OAI. V současnosti je implementován jediný formát drkramerius pro Registr digitalizace CZ.
+Disseminátor obsahu fedora objektů v různých formátech určených pro OAI. V současnosti je implementován jediný formát drkramerius4 pro Registr digitalizace CZ.
 
 Použití:
 
-`oaiExport?pid=uuid:0eaa6730-9068-11dd-97de-000d606f5dc6&format=drkramerius` vrací XML pro pid
+`oaiExport?pid=uuid:0eaa6730-9068-11dd-97de-000d606f5dc6&format=drkramerius4` vrací XML pro pid
 
 nebo
 
