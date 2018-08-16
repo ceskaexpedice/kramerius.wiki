@@ -101,6 +101,16 @@ Přes administrátorské rozhraní Fedory je třeba naimportovat FOXML objekty o
 
 Od verze 5.3.5 je možnost provozovat systém kramerius s novou verzí vyhledávače SOLR. Popis instalace je [zde](https://github.com/ceskaexpedice/kramerius/wiki/P%C5%99echod-na-novou-verzi-SOLR).
 
+## Obnovení schématu v SOLRu
+
+U některých verzí se může objevit poznámka o změně schématu. V tom případě je nutno změnit soubory přímo v solru. (Zejména schéma).  Postup je následující: 
+
+- Stáhněte si konfigurační soubory a slovníky buď z instalačního balíčku nebo přímo z git [repozitáře](https://github.com/ceskaexpedice/kramerius/tree/master/installation/solr-6.x/kramerius).
+- Stáhnuté soubory umístěte do adresáře `<solr_home>/server/solr/kramerius`. 
+- Otevřte administrační prostředí solru `http://localhost:8983/`. 
+- V záložce core-admin vyberte odpovídající jádro a zmáčkněte tlačítko `reload`.
+
+
 # Instalace Apache SOLR - embedded
 
 **Poznámka: Podporováno jenom pro verze 5.3.9 a starší**
