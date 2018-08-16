@@ -103,7 +103,7 @@ Od verze 5.3.5 je možnost provozovat systém kramerius s novou verzí vyhledáv
 
 # Instalace Apache SOLR - embedded
 
-Poznámka: Podporováno jenom pro verze 5.3.9 a starší
+**Poznámka: Podporováno jenom pro verze 5.3.9 a starší**
 
 Na aplikační server nainstalovat aplikaci `solr.war` z distribučního souboru installation-x.x.zip.
 
