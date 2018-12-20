@@ -222,6 +222,7 @@ ze nám známého rozsahu adres.
 
 ![IP adresy](rights/prava-scenarexcluisveips.png)
 
+[[Díla nedostupná na trhu|DNNT]]
 
 [[Popis uživatelského rozhraní|PravaGUI]]
 
