@@ -107,8 +107,9 @@ Do adresáře `$CATALINA_HOME/conf/Catalina/localhost` přidat soubory `search.x
 <Context>
 	<Realm className="org.apache.catalina.realm.JAASRealm"                 
 	appName="search"
-roleClassNames="cz.incad.kramerius.security.jaas.K4RolePrincipal"
-		debug="99"/>
+	roleClassNames="cz.incad.kramerius.security.jaas.K4RolePrincipal"
+	userClassNames="cz.incad.kramerius.security.jaas.K4User"
+	debug="99"/>
 </Context>
 ```
 
