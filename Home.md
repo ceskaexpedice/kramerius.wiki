@@ -1,3 +1,5 @@
+**# Vývojový tým Vám přeje šťastný a úspěšný začínající rok 2019. Těšíme se na další spoupráci.**
+
 # Kramerius
 
 Podrobné informace o systému Kramerius jsou k dispozici na webových stránkách: [https://system-kramerius.cz/](https://system-kramerius.cz/).
