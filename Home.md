@@ -1,4 +1,4 @@
-**# Vývojový tým Vám přeje šťastný a úspěšný začínající rok 2019. Těšíme se na další spoupráci.**
+**Vývojový tým Vám přeje šťastný a úspěšný začínající rok 2019. Těšíme se na další spoupráci.**
 
 # Kramerius
 
