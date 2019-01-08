@@ -4,7 +4,7 @@
 
 ## Práva
 
-Byly přidány tři nová pravidla. Dvě určené pro přístup pro čtení  a jeden pro zabezpečení přístupu k PDF a tisku. Očekávané (a podporované) scénáře potom mohou být: 
+Byly přidány tři nová pravidla. Dvě určené pro přístup pro čtení  a jeden pro zabezpečení přístupu k PDF a tisku (Tisk a PDF musí být pro díla poskytnutá v rámci DDNT zakázaný). Očekávané scénáře mohou být následující: 
 
 1) Zabezpečení pro autentizované uživatele. Nastavení práv by v tomto případě mohlo vypadat následovně: 
 
@@ -25,6 +25,8 @@ Byly přidány tři nová pravidla. Dvě určené pro přístup pro čtení  a j
 
  * Zabezpečení pro PDF je stejné jako v předchozím případě
 
+
+V případě, že je nastaven příznak pro čtení 
 
 ## Logování
 
@@ -47,9 +49,12 @@ Jeden z možných scénářů jak zpracovávat a zobrazit výsledky je pomocí n
 _**Poznámka: Očekává se, že se rozsah logovaných informací může ještě změnit s ohledem na budoucí požadavky. **_ 
 
 
-## Příznak dnnt a způsob uložení  
+## Příznak dnnt a způsob uložení a propagace 
 
-Příznak dnnt je ukládán v RELS-EXT vazbě koře
+Příznak dnnt je ukládán v RELS-EXT vazbě kořenovém titulu v elementu: 
+```
+<dnnt xmlns="http://www.nsdl.org/ontologies/relationships#">true</dnnt>
+```
 
 ## Proces pro zpracování  
 
