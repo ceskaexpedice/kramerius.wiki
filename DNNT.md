@@ -10,7 +10,7 @@ Byly přidány tři nová pravidla. Dvě určené pro přístup pro čtení  a j
 
  * Pro čtení 
 ![Globální akce READ](dnnt_images/GlobalActions-read.PNG)
-![Nastavenení pro čtení](dnnt_images/read_auth_users.PNG)
+![Nastavenení pro čtení](dnnt_images/read_ip_filter.PNG)
 
  * Pro zakázání generování PDF a tisku 
 ![Globální akce PDF](dnnt_images/GlobalActions-pdf.PNG)
@@ -28,10 +28,28 @@ Byly přidány tři nová pravidla. Dvě určené pro přístup pro čtení  a j
 
 ## Logování
 
-Přístupy ke konkrétním titulům jsou logovány do souboru samostatným loggerem. Předpokládá se, že budou poté zpracovány samostatně. 
+Přístupy ke konkrétním titulům jsou logovány do souboru samostatným loggerem a poté zpracovávány.  Logger má vyhrazené jméno `dnnt.access` a předpokládá se, že hlášky z tohoto loggeru boudou konfiguračně odděleny do samostatného souboru.  Jedna z možných konfigurací je.   Konfigurace pro logování je možno najít zde. 
+
+Oproti předchozímu návrhu je rozšířený počet logovaných informací.  Nyní se pro každý přístup na objekt loguje následující: 
+
+ - PID - pid objektu který byl dotazován.  Může se jednat o obrázek případně o deskriptor obrázku pro zoomify prohlížečku. 
+ - remoteAddr - Adresa ze které se byl poslán request
+ - username, email - Pokud je přihlášený uživatel, vypisuje přihlašovací jméno a email. 
+ - rootTitle - Titulek kořenového titulu.  
+ - dcTitle - Titulek dotazované stránky.  
+ - date - Datum přístupu.  
+ - rootPid- PID hlavního dokumentu.   
+ - rootModel - Model hlavního dokumentu.   
 
 
-## Příznak dnnt 
+Jeden z možných scénářů jak zpracovávat a zobrazit výsledky je pomocí nástrojů ELK stacku. Pro demonstrační účely byl vytvořen konfigurační soubor logstash, který je ke stažení zde.  
+
+_**Poznámka: Očekává se, že se rozsah logovaných informací může ještě změnit s ohledem na budoucí požadavky. **_ 
+
+
+## Příznak dnnt a způsob uložení  
+
+Příznak dnnt je ukládán v RELS-EXT vazbě koře
 
 ## Proces pro zpracování  
 
