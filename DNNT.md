@@ -8,6 +8,9 @@ Byly přidány tři nová pravidla. Dvě určené pro přístup pro čtení  a j
 
 1) Zabezpečení pro autentizované uživatele. Nastavení práv by v tomto případě mohlo vypadat následovně: 
 
+
+![Globální akce READ](dnnt_images/GlobalActions-read.PNG)
+
 2) Zabezpečení pro uživatele přistupující z konkrétních IP adres. Nastavení práv by mohlo následovně: 
  
 
