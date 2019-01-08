@@ -30,7 +30,7 @@ Poznámka: V případě, že je nastaven příznak pro čtení a není k němu p
 
 ## Logování
 
-Přístupy ke konkrétním titulům jsou logovány do souboru samostatným loggerem a poté zpracovávány.  Logger má vyhrazené jméno `dnnt.access` a předpokládá se, že hlášky z tohoto loggeru boudou konfiguračně odděleny do samostatného souboru.     Konfigurace pro logování je možno najít zde. 
+Přístupy ke konkrétním titulům jsou logovány do souboru samostatným loggerem a poté zpracovávány.  Logger má vyhrazené jméno `dnnt.access` a předpokládá se, že hlášky z tohoto loggeru boudou konfiguračně odděleny do samostatného souboru.     Konfigurace pro logování je možno najít [zde](https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/elk/tomcat/conf/logging.properties#L16-L27). 
 
 Oproti předchozímu návrhu je rozšířený počet logovaných informací.  Nyní se pro každý přístup na objekt loguje následující: 
 
@@ -44,7 +44,7 @@ Oproti předchozímu návrhu je rozšířený počet logovaných informací.  Ny
  - **rootModel** - Model hlavního dokumentu.   
 
 
-Jeden z možných scénářů jak zpracovávat a zobrazit výsledky je pomocí nástrojů ELK stacku. Pro demonstrační účely byl vytvořen konfigurační soubor logstash, který je ke stažení zde.  
+Jeden z možných scénářů jak zpracovávat a zobrazit výsledky je pomocí nástrojů ELK stacku. Pro demonstrační účely byl vytvořen konfigurační soubor logstash, který je ke stažení [zde](https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/elk/logstash/dnnt.yml).  
 
 _**Poznámka: Očekává se, že se rozsah logovaných informací může ještě změnit s ohledem na budoucí požadavky. **_ 
 
