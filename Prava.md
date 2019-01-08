@@ -122,9 +122,9 @@ pro objekt REPOSITORY a akci ČÍST - read.
 - *Pohyblivá zeď* - Podmínka rozhodne stavy ANO nebo NE. Zkoumá metadata dotazovaného objektu a nadřazených objektů. Jako parametr podmínka očekává počet let, po kterých musí být objekt chráněný. Z metadat vyčte rok vydání a porovná ho s vypočítaným datem (nyní - počet let z paremetru podmínky). **Pozn.: Jedná se o dynamické pravidlo které se vyhodnocuje v rámci běhového prostředí. Neaplikuje se při vyhledávání a pokud uživatel chce toto pravidlo použít pro zobrazení veřejně dostupných dokumentů doporučujeme následující postup. [[Veřejně přístupné dokumenty|verejne_dokumenty]]** 
 - *Model's filter benevolentní* - Rozhoduje stavem ANO a NEVIM. Pokud je v parametrech kritéria uveden model objektu na který se uživatel dotazuje, či model některého z nadřazených objektů, rozhodne stavem ANO. V opačném případě rozhodne staven NEVIM.
 - *Model's filter, negace - benevolentní* - Negace předchozího filtru. Rozhoduje stavem ANO a NEVIM. Pokud je v parametrech kritéria uveden model objektu na který se uživatel dotazuje, či model některého z nadřazených objektů, rozhodne stavem NEVIM. V opačném případě rozhodne stavem ANO.
-- *DNNT Flag* - Příznak DNNT. Více v části o DNNT 
-- *DNNT Flag combined with IP Filter* - Příznak DNNT kombinovaný s IP filtrem. Více v části o DNNT 
-
+- *DNNT Flag* - Příznak DNNT. Slouží pro zapezpečení titulu, který má být zpřístupněn v režimu DNNT. Pravidlo mělo by být kombinováno s konkrétní rolí.
+- *DNNT Flag combined with IP Filter* - Příznak DNNT s IP filtrem. 
+- *PDFDNNTFlag* - Příznak umožňuje zakázat tisk a generování PDF pro díla, která byla poskytnuta v DNNT. 
 
 
 # Interpretace definovaných pravidel
@@ -154,6 +154,12 @@ Následuje rozdělění dle úrovně kritéria. Kriteria jsou formálně rozdele
 ### Poznámka
 V K4 jsou v úrovni MAX definovány pouze filtry (IP i Domain), ostatní kritéria mají úroveň NORMAL. Tímto jsou reflektovány případy, kdy na nejvyšší úrovni repositáře (REPOSITORY) jsou definovaná adresy pro přístup (IP filtry) a na různých, nižších úrovních pak ostatní dodatečné podmínky (MovingWall, Příznak, atd..). IP filtry se budou zpracovávat dřív, než ostatní dodatečné podmínky i když jsou (ty dodatečné podmínky) definované na nižší konkrétnější úrovni.
 
+
+# Řazení pravidel podmínek pro DNNT 
+
+Práva, která obsahují podmínku DNNT mají svoji vlastní prioritu a řadí se mimo výše zmíněná pravidla. Řazení je následující: 
+ - Dodatečná podmínka DNNT Flag a DNNT Flag combined with IP Filter je zařazena vždy na posledním místě
+ - Dodatečná PDFDNNTFlag je zařazena vždy na prvním místě
 
   
 # Příklady nastavení krameria
