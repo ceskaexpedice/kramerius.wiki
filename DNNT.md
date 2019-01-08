@@ -79,7 +79,27 @@ Klientské api se rozšířilo o možnost získat informace o tom, zda požadova
 }
 ```
 
-## Proces pro označování děl  do režimu DNNT 
+## Proces přidělování příznaku
+
+Pro přidávání příznaku dnnt byl vytvořen proces, který čte data ze vstupního souboru a vytváří příznak v RELS-EXT a následně v indexu. Nejedná se o plnou indexaci záznamu pouze přidání příznaku.  
+
+Konfigurační proces je možné spustit z hlavní nabídky, položka `Set DNNT Flag`. Standardně proces očekává vstupní csv soubor uložený v adresáři `~/.kramerius4/dnnt.csv` kde první sloupec musí být PID kořenového objektu u kterého se má příznak nastavit.   Proces má následující konfigurační proměnné: 
+
+```properties
+
+# Path to CSV file - default is ~/.kramerius4/dnnt.csv  
+dnnt.file = /some/path/to/file
+
+# Column number - default value is 0
+dnnt.pidcolumn = 0
+
+# If the process should skip the csv header. Default value is true 
+dnnt.skipheader = true
+
+# How many threads the process should start. Default value is 2 
+dnnt.threads = 2
+
+```
 
 
 
