@@ -63,10 +63,10 @@ Klientské api se rozšířilo o možnost získat informace o tom, zda požadova
 
 ```json
 {
-	"dnnt": true
-	"datanode": false,
-
+	"dnnt": true,
 	"providedByDnnt": true,
+
+	"datanode": false,
 	"context": [
 		[{
 			"pid": "uuid:5035a48a-5e2e-486c-8127-2fa650842e46",
