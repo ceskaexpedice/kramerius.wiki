@@ -32,14 +32,14 @@ Přístupy ke konkrétním titulům jsou logovány do souboru samostatným logge
 
 Oproti předchozímu návrhu je rozšířený počet logovaných informací.  Nyní se pro každý přístup na objekt loguje následující: 
 
- - PID - pid objektu který byl dotazován.  Může se jednat o obrázek případně o deskriptor obrázku pro zoomify prohlížečku. 
- - remoteAddr - Adresa ze které se byl poslán request
- - username, email - Pokud je přihlášený uživatel, vypisuje přihlašovací jméno a email. 
- - rootTitle - Titulek kořenového titulu.  
- - dcTitle - Titulek dotazované stránky.  
- - date - Datum přístupu.  
- - rootPid- PID hlavního dokumentu.   
- - rootModel - Model hlavního dokumentu.   
+ - **PID** - pid objektu který byl dotazován.  Může se jednat o obrázek případně o deskriptor obrázku pro zoomify prohlížečku. 
+ - **remoteAddr** - Adresa ze které se byl poslán request
+ - **username, email** - Pokud je přihlášený uživatel, vypisuje přihlašovací jméno a email. 
+ - **rootTitle** - Titulek kořenového titulu.  
+ - **dcTitle** - Titulek dotazované stránky.  
+ - **date** - Datum přístupu.  
+ - **rootPid**- PID hlavního dokumentu.   
+ - **rootModel** - Model hlavního dokumentu.   
 
 
 Jeden z možných scénářů jak zpracovávat a zobrazit výsledky je pomocí nástrojů ELK stacku. Pro demonstrační účely byl vytvořen konfigurační soubor logstash, který je ke stažení zde.  
