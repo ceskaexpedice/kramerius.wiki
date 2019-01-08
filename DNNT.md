@@ -59,9 +59,27 @@ Do indexu se během reindexace propaguje do všech podúrovní až na úroveň s
 
 ## API 
 
-Klientské api se rozšířilo o možnost získat informace o tom, zda požadovaný objekt má příznak dnnt a zda je stránka uživateli podána z důvodu, že se jedná o 
+Klientské api se rozšířilo o možnost získat informace o tom, zda požadovaný objekt má příznak dnnt a zda je stránka je přistup na stránku možný právě z tohoto důvodu.  Výstup z API může vypadat následovně: 
 
-## Proces pro zpracování  
+```json
+{
+	"dnnt": true
+	"datanode": false,
+
+	"providedByDnnt": true,
+	"context": [
+		[{
+			"pid": "uuid:5035a48a-5e2e-486c-8127-2fa650842e46",
+			"model": "monograph"
+		}]
+	],
+	"pid": "uuid:5035a48a-5e2e-486c-8127-2fa650842e46",
+	"model": "monograph"
+        ....
+}
+```
+
+## Proces pro označování děl  do režimu DNNT 
 
 
 
