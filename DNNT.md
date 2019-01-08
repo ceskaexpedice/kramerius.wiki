@@ -1,6 +1,6 @@
 # Díla nedostupná na trhu 
 
-Článek popisuje zmněny v systému Kramerius které byly provedeny pro potřeby poskytování děl nedostupných na trhu, zkráceně DNNT. 
+Článek popisuje zmněny v systému Kramerius, které byly provedeny pro potřeby poskytování děl nedostupných na trhu, zkráceně DNNT. 
 
 ## Práva
 
@@ -26,11 +26,11 @@ Byly přidány tři nová pravidla. Dvě určené pro přístup pro čtení  a j
  * Zabezpečení pro PDF je stejné jako v předchozím případě
 
 
-V případě, že je nastaven příznak pro čtení 
+Poznámka: V případě, že je nastaven příznak pro čtení a není k němu přidáno pravidlo zakazující přístup k PDF, objevuje se v logu výjimka.  
 
 ## Logování
 
-Přístupy ke konkrétním titulům jsou logovány do souboru samostatným loggerem a poté zpracovávány.  Logger má vyhrazené jméno `dnnt.access` a předpokládá se, že hlášky z tohoto loggeru boudou konfiguračně odděleny do samostatného souboru.  Jedna z možných konfigurací je.   Konfigurace pro logování je možno najít zde. 
+Přístupy ke konkrétním titulům jsou logovány do souboru samostatným loggerem a poté zpracovávány.  Logger má vyhrazené jméno `dnnt.access` a předpokládá se, že hlášky z tohoto loggeru boudou konfiguračně odděleny do samostatného souboru.     Konfigurace pro logování je možno najít zde. 
 
 Oproti předchozímu návrhu je rozšířený počet logovaných informací.  Nyní se pro každý přístup na objekt loguje následující: 
 
@@ -49,12 +49,17 @@ Jeden z možných scénářů jak zpracovávat a zobrazit výsledky je pomocí n
 _**Poznámka: Očekává se, že se rozsah logovaných informací může ještě změnit s ohledem na budoucí požadavky. **_ 
 
 
-## Příznak dnnt a způsob uložení a propagace 
+## Příznak dnnt a způsob uložení ve fedoře a v indexu 
 
-Příznak dnnt je ukládán v RELS-EXT vazbě kořenovém titulu v elementu: 
-```
+Ve fedoře je příznak dnnt je ukládán v RELS-EXT kořenového titulu následujícím způsobem. 
+```xml
 <dnnt xmlns="http://www.nsdl.org/ontologies/relationships#">true</dnnt>
 ```
+Do indexu se během reindexace propaguje do všech podúrovní až na úroveň stránek.  
+
+## API 
+
+Klientské api se rozšířilo o možnost získat informace o tom, zda požadovaný objekt má příznak dnnt a zda je stránka uživateli podána z důvodu, že se jedná o 
 
 ## Proces pro zpracování  
 
