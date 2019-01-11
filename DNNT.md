@@ -94,7 +94,7 @@ dnnt.file = /some/path/to/file
 dnnt.pidcolumn = 0
 
 # If the process should skip the csv header. Default value is false 
-dnnt.skipheader = true
+dnnt.skipheader = false
 
 # How many threads the process should start. Default value is 2 
 dnnt.threads = 2
