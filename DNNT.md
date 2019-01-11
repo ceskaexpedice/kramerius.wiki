@@ -93,13 +93,14 @@ dnnt.file = /some/path/to/file
 # Column number - default value is 0
 dnnt.pidcolumn = 0
 
-# If the process should skip the csv header. Default value is true 
+# If the process should skip the csv header. Default value is false 
 dnnt.skipheader = true
 
 # How many threads the process should start. Default value is 2 
 dnnt.threads = 2
 
 ```
+Příklad csv, ve kterém je seznam pidů pro update je vidět [zde](https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/csv/dnnt.csv)
 
 
 
