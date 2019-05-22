@@ -1,6 +1,6 @@
 # Kramerius v produkčním nasazení
 
-Aktuální seznam knihoven a dalších institucí využívajících systém Kramerius od verze 4 výše najdete zde:
+Aktuální seznam knihoven a dalších institucí využívajících systém Kramerius najdete zde:
 http://registrkrameriu.mzk.cz/
 
 Seznam by měl obsahovat aktuální informace o verzi Krameria, kontaktní osoby, požadavky pro přidání do mobilní aplikace (Veřejné, Vybrané, Zkratka, Ikona) a další. Verze jsou barevně odlišeny dle jejich vhodnosti pro mobilní aplikace.
