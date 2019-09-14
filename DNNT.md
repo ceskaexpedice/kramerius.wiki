@@ -83,12 +83,9 @@ Klientské api se rozšířilo o možnost získat informace o tom, zda požadova
 
 Pro přidávání příznaku dnnt byl vytvořen proces, který čte data ze vstupního souboru a vytváří příznak v RELS-EXT a následně v indexu. Nejedná se o plnou indexaci záznamu pouze přidání příznaku.  
 
-Konfigurační proces je možné spustit z hlavní nabídky, položka `Set DNNT Flag`. Standardně proces očekává vstupní csv soubor uložený v adresáři `~/.kramerius4/dnnt.csv` kde první sloupec musí být PID kořenového objektu u kterého se má příznak nastavit.   Proces má následující konfigurační proměnné: 
+Konfigurační proces je možné spustit z hlavní nabídky, položka `Set DNNT Flag`. Proces spustí dialog kde uživatel může specifikovat vstupní csv soubor.  Proces má následující konfigurační proměnné: 
 
 ```properties
-
-# Path to CSV file - default is ~/.kramerius4/dnnt.csv  
-dnnt.file = /some/path/to/file
 
 # Column number - default value is 0
 dnnt.pidcolumn = 0
@@ -103,9 +100,9 @@ dnnt.threads = 2
 Příklad csv, ve kterém je seznam pidů pro update je vidět [zde](https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/csv/dnnt.csv)
 
 
+## Proces rušení příznaku
 
-
-
+Pro rušení příznaku dnnt byl vytvořen analogický proces k procesu předchozímu.  Je dostupný z hlavního menu. Uživatel pomocí dialogu definuje vstup, který nyní slouží k odebrání příznaku DNNT.  Procesy přirazování a rušení příznaku dnnt sdílejí stejné konfigurační proměnné. 
 
 
 ## Proces exportu příznaků dnnt
