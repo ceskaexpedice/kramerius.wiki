@@ -110,8 +110,24 @@ Příklad csv, ve kterém je seznam pidů pro update je vidět [zde](https://git
 
 ## Proces exportu příznaků dnnt
 
-Proces umožní vyexportovat DNNT díla do csv souboru. Exportovaný soubor leží na cestě :  `~/.kramerius4/export-dnnt/dnnt-export-<date_time>.csv`
+Proces umožní vyexportovat DNNT díla do csv souboru. Exportovaný soubor leží na cestě :  `~/.kramerius4/export-dnnt/dnnt-export-<date_time>.csv`. Proces je možno parametrizovat násedlujícími konfiguračními parametry: 
 
+
+
+```properties
+
+# Models which will be exported into csv file   
+export.dnnt.models = monograph, periodical..
+
+# Redefine default name of file 
+export.dnnt.file = ...
+
+# Redefine default dnnt export directory 
+export.dnnt.directory = ...
+
+# Redefine default solr query used by process 
+export.dnnt.query = ..
+```
 
 
 
