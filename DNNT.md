@@ -108,3 +108,12 @@ Příklad csv, ve kterém je seznam pidů pro update je vidět [zde](https://git
 
 
 
+## Proces exportu příznaků dnnt
+
+Proces umožní vyexportovat DNNT díla do csv souboru. Exportovaný soubor leží na cestě :  `~/.kramerius4/export-dnnt/dnnt-export-<date_time>.csv`
+
+
+
+
+
+
