@@ -5,3 +5,5 @@ Kramerius je založený na vyhledávání a procházení dokumentů. Pomocí dot
 Popis uživatelského rozhraní je v okně nápověda, přístupném ze záhlaví hlavní stránky aplikace Kramerius. 
 
 Popis změn uživatelského rozhraní různých verzí Krameria najdete [[zde|Changelog]].
+
+UI systému je testováno s aktuální verzí prohlížeče CHrome 76+, Opera a Firefox.
