@@ -6,4 +6,4 @@ Popis uživatelského rozhraní je v okně nápověda, přístupném ze záhlav�
 
 Popis změn uživatelského rozhraní různých verzí Krameria najdete [[zde|Changelog]].
 
-UI systému je testováno s aktuální verzí prohlížeče CHrome 76+, Opera 63+ a Firefox 67+.
+UI systému je testováno s aktuální verzí prohlížeče Google Chrome 76+, Opera 63+ a Firefox 67+.
