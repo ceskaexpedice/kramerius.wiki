@@ -1,5 +1,18 @@
 Popis instalace a konfigurace systému Kramerius 6 s integrovaným úložištěm Akubra.
 
+## Konfigurace úložiště Akubra
+
+Základní změnou Krameria 6 oproti předchozí verzi 5 je nahrazení dokumentového repozitáře Fedora Commons 3, resp. integrace jeho souborového úložiště Akubra přímo do jádra Krameria při zachování zpětné kompatibility datové struktury.
+Umístění datových souborů je určeno následujícími parametry v souboru `configuration.properties`:
+```
+objectStore.path=${sys:user.home}/.kramerius4/data/objectStore
+objectStore.pattern=##/##
+datastreamStore.path=${sys:user.home}/.kramerius4/data/datastreamStore
+datastreamStore.pattern=##/##
+```
+
+Při migraci z existující instalace Krameria 5 je potřeba uvedené výchozí hodnoty změnit podle skutečného umístění původního datového úložiště Fedora. 
+
 ## Instalace indexu (SOLR)
 1. Stáhněte si poslední verzi vyhledávacího enginu [SOLR](https://lucene.apache.org/solr/downloads.html) 
 2. Spustěte příkazem  `<solr_home>/bin/solr start`
