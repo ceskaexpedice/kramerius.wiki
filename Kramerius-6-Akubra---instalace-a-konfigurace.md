@@ -77,6 +77,67 @@ Pro import dat lze využít standardních importních procesů.
 * Import NDK  balíčků 
 * Replikace K4.
 
+# Legacy low level storage
 
+Knihovna low level storage použitá v Krameriu 6.1 podporuje i starší formát úložiště (legacy file store). Zapíná se nastavením property legacyfs=true, další potřebné parametry s výchozími hodnotami jsou uvedené níže:   
+
+```
+legacyfs=false
+
+#The java class used to determine the path algorithm;
+path_algorithm=org.fcrepo.server.storage.lowlevel.TimestampPathAlgorithm
+
+#The root directory for the internal storage of Fedora
+#objects. This value should be adjusted based on your installation
+#environment. This value should not point to the same location as
+#datastream_store_base.
+object_store_base=/export/home/fedora/data/objects
+
+#Whether the escape character (i.e. (the token beginning an
+#escape sequence) for the backing database (which includes
+#registry tables) is the backslash character. This is needed to
+#correctly store and retrieve filepaths from the registry
+#tables, if running under Windows/DOS. (Set to true for MySQL and
+#Postgresql, false for Derby and Oracle)
+backslash_is_escape=false
+
+#The root directory for the internal storage of Managed
+#Content datastreams. This value should be adjusted based on your
+#installation environment. This value should not point to the same
+#location as object_store_base.
+datastream_store_base=/filestore/part1
+
+#The java class used to determine the path registry
+path_registry=org.fcrepo.server.storage.lowlevel.DBPathRegistry
+
+#The java class that determines the filesystem  implementation class;
+file_system=org.fcrepo.server.storage.lowlevel.GenericFileSystem
+
+
+legacyfs.minIdle=0
+legacyfs.validationQuery="select 1"
+legacyfs.maxWait=-1
+legacyfs.whenExhaustedAction=1
+legacyfs.numTestsPerEvictionRun=3
+legacyfs.dbUsername=fedoraAdmin
+legacyfs.maxIdle=10
+legacyfs.testOnBorrow=true
+legacyfs.testWhileIdle=true
+legacyfs.minEvictableIdleTimeMillis=1800000
+legacyfs.timeBetweenEvictionRunsMillis=-1
+legacyfs.testOnReturn=true
+legacyfs.jdbcURL=jdbc:postgresql:fedora3
+legacyfs.ddlConverter=org.fcrepo.server.utilities.PostgresDDLConverter
+legacyfs.jdbcDriverClass=org.postgresql.Driver
+legacyfs.dbPassword=fedoraAdmin
+legacyfs.maxActive=100
+```
  
- 
+# Synchronizace paralelních zápisů
+
+Synchronizace paralelních zápisů do jednoho úložiště z více souběžných procesů a případně více instancí Krameria je zajištěna sdílenou tabulkou zámků v paměťové databázi Hazelcast. Synchronizace probíhá automaticky a defaultní nastavení není obvykle třeba měnit. K nastavení jména instance a uživatele lze případně použít následující property:  
+
+```
+hazelcast.instance=akubrasync
+hazelcast.user=dev
+``` 
