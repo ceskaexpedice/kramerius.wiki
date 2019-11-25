@@ -208,6 +208,7 @@ Nově založenému uživateli je aplikací rightseditor přiděleno heslo a zasl
 
 ```
 # Mail properties bez SSL
+mail.from.user=kramerius@gmail.com
 mail.smtp.user=hudlibudli@gmail.com
 mail.smtp.pass=blablabla
 mail.smtp.host=smtp.gmail.com
@@ -218,6 +219,7 @@ nebo
 
 ```
 # Mail properties s podporou SSL
+mail.from.user=kramerius@gmail.com
 mail.smtp.user=hudlibudli@gmail.com
 mail.smtp.pass=blablabla
 mail.smtp.host=smtp.gmail.com
