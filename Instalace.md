@@ -294,6 +294,7 @@ Kromě standardního zobrazení obrázků v jejich nativním formátu má aplika
 
 ## Využít produkt IIP server (http://help.oldmapsonline.org/jpeg2000)
 
+Konfigurace imageserveru je popsána na wiki stránce [[Konfigurace imageserveru pro podporu IIIF|Konfigurace-imageserveru-pro-podporu-IIIF]]
 Zde slouží Kramerius jako prostředník. Klientské dotazy na jednotlivé dlaždice přeposílá IIP serveru a sám se stará pouze o autorizaci požadavku. Hodnotou literálu `<kramerius4:tiles-url>` je přímo URL na zoomovaný obrázek v IIP serveru. 
 
 Příklady definic v RELS-EXT:
