@@ -160,29 +160,54 @@ Konverzní nástroj je součást distribuce Krameria 7 v souboru `migration-7.0.
 
 ## Konverze legacy-fs -> akubra
 
+Příkaz:
 ```
-LEGACY 0 0 false
+bin/migration LEGACY 0 0 false
 ```
+1. číselný parametr: počáteční tokendbid z tabulky datastreampaths
+2. číselný parametr: počáteční tokendbid z tabulky objectpaths
+boolean parametr: jestli má být v rámci konverze automaticky proveden i rebuild processing indexu
+
+Standardně je proces spuštěn s parametry 0 0 false - tedy od první položky v databázi. Jiné počáteční hodnoty tokendbid by se použily při případném restartu konverze po jejím předchozím neúspěšném ukončení - poslední úspěšně zpracovaná hodnota tokendbid je v tom případě vypsaná v logu procesu.
+
+Pro větší úložiště je výhodnější spustit rebuild processing indexu samostatně až po skončení konverze (tedy ponechat hodnotu booleovského parametru false).
+
+Nutné konfigurační proměnné:
 
 ```
-
-Nutné konfigurační proměnné pro migraci:
-
-```
-legacyfs.jdbcURL - db konekce do fedory
-legacyfs.dbUsername - db uzivatel
+legacyfs.jdbcURL - spojení do databáze fedora3
+legacyfs.dbUsername - db uživatel
 legacyfs.dbPassword - db password
 
-datastreamStore.path - adresar ciloveho akubra_fs pro datastreamy
-objectStore.path - adresar ciloveho akubra_fs pro objekty
-datastreamStore.pattern -  struktura ciloveho adresare akubra_fs pro datastreamy;
-objectStore.pattern - struktura ciloveho adresare akubra_fs pro objekty
+datastreamStore.path - adresář cílového akubra_fs pro datastreamy
+objectStore.path - adresář cílového akubra_fs pro objekty
+datastreamStore.pattern -  struktura cílového adresáře akubra_fs pro datastreamy;
+objectStore.pattern - struktura cílového adresáře akubra_fs pro objekty
 ```
 
-Frekvence logování průbhu konverze je řézena property `akubra.migration.logfrequency`, výchozí hodnota je 10000
+Frekvence logování průbhu konverze je řízena property `akubra.migration.logfrequency`, výchozí hodnota je 10000
 
 ## Konverze akubra -> akubra
 
+```
+bin/migration AKUBRA false
+```
+
+Nutné konfigurační proměnné:
+
+```
+datastreamStore.migrationsource - adresář zdrojového akubra_fs pro datastreamy
+objectStore.migrationsource - adresář zdrojového akubra_fs pro objekty
+
+datastreamStore.path - adresář cílového akubra_fs pro datastreamy
+objectStore.path - adresář cílového akubra_fs pro objekty
+datastreamStore.pattern -  struktura cílového adresáře akubra_fs pro datastreamy;
+objectStore.pattern - struktura cílového adresáře akubra_fs pro objekty
+```
+
+
 # Rebuild processing indexu
+
+Kramerius 7 nahrazuje resource index fedory 3 novým jádrem indexu SOLR s identifikátorem `processing`. Pokud Kramerius 7 nasazujete na již existující úložiště ve formátu akubra nebo jste formát úložiště konvertovali utilitou `migration`, je potřeba processing index inicializovat pomocí administrátorského procesu `Rebuild processing indexu`, který můžete  spustit odpovídající položkou v administrátorském menu.  
 
 # Migrace vyhledávacího indexu
