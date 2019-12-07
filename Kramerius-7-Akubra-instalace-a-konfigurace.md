@@ -1,8 +1,8 @@
-Popis instalace a konfigurace systému Kramerius 6 s integrovaným úložištěm Akubra.
+Popis instalace a konfigurace systému Kramerius 7 s integrovaným úložištěm Akubra.
 
 ## Konfigurace úložiště Akubra
 
-Základní změnou Krameria 6 oproti předchozí verzi 5 je nahrazení dokumentového repozitáře Fedora Commons 3, resp. integrace jeho souborového úložiště Akubra přímo do jádra Krameria při zachování zpětné kompatibility datové struktury.
+Základní změnou Krameria 7 oproti předchozí verzi 5 je nahrazení dokumentového repozitáře Fedora Commons 3, resp. integrace jeho souborového úložiště Akubra přímo do jádra Krameria při zachování zpětné kompatibility datové struktury.
 Umístění datových souborů je určeno následujícími parametry v souboru `configuration.properties`:
 ```
 objectStore.path=${sys:user.home}/.kramerius4/data/objectStore
@@ -11,7 +11,11 @@ datastreamStore.path=${sys:user.home}/.kramerius4/data/datastreamStore
 datastreamStore.pattern=##/##
 ```
 
-Při migraci z existující instalace Krameria 5 je potřeba uvedené výchozí hodnoty změnit podle skutečného umístění původního datového úložiště Fedora. 
+Při přechodu z existující instalace Krameria 5 je potřeba uvedené výchozí hodnoty změnit podle skutečného umístění původního datového úložiště Fedora. 
+
+Pokud vaše instalace Fedory nepoužívá úložiště Akubra, ale starší formát Legacy-fs, můžete využít podporu tohoto fotmátu nastavením konfigurační property `legacyfs=true`. Podrobnosti ke konfiguraci Legacy-fs najdete níže na této stránce v sekci **Legacy low level storage**
+
+Alternativní možnost je konvertovat úložiště z formátu Legacy-fs do formátu Akubra pomocí nástroje popsaného v sekci **Konvertor formátu úložiště** na konci této stránky. 
 
 ## Instalace indexu (SOLR)
 1. Stáhněte si poslední verzi vyhledávacího enginu [SOLR](https://lucene.apache.org/solr/downloads.html) 
@@ -23,32 +27,32 @@ Jádro je určeno pro vyhledávání v aplikaci search a v klientech. Popis inst
 1. V [administračním rozhraní](http://localhost:8983/) spuštěné instance vyhledávacího enginu solr vytvořte nové vyhledávací jádro pro vyhledávání v aplikacích. 
     - Standardní název je `kramerius`. Pokud je potřeba zvolit jiný název nebo je nutno provozovat solr na jiném portu, je nutno  změnit defaultní [konfiguraci](https://github.com/ceskaexpedice/kramerius/blob/akubra/shared/common/src/main/java/res/configuration.properties#L9). 
 2. Postup pro vytvoření jádra je analogický k tomu, co je uvedeno [zde](https://github.com/ceskaexpedice/kramerius/wiki/P%C5%99echod-na-novou-verzi-SOLR). 
-    - Nejdříve je nutno zkopírovat vše z instalačního adresáře [kramerius-6.1.0-alpha.zip/installation-6.1.0-alpha/solr-7.x/kramerius](https://github.com/ceskaexpedice/kramerius/tree/akubra/installation/solr-7.x/kramerius) do 
+    - Nejdříve je nutno zkopírovat vše z instalačního adresáře [kramerius-7.0.0-beta1.zip/installation-7.0.0-beta1/solr-7.x/kramerius](https://github.com/ceskaexpedice/kramerius/tree/akubra/installation/solr-7.x/kramerius) do 
 adresáře `<solr_home>/server/solr/kramerius` a poté v administračním rozhraní přidat jádro se jménem `kramerius` a instalačním adresářem `kramerius`.
 
 ### Processing - core
 Vyhledávací jádro nahrazuje funkcionalitu resource indexu. Každý nově importovaný objekt je nyní popsán v tomto indexu spolu se svými vazbami.  Postup instalace je následující: 
 1. V [administračním rozhraní](http://localhost:8983/) spuštěné instance vytvořte jádro `processing` obdobným způsobem, jako bylo vytvořeno jádro `kramerius`.  
     - Změna portu nebo názvu jádra je opět možná pomocí  možná pomocí [konf. souboru](https://github.com/ceskaexpedice/kramerius/blob/akubra/shared/common/src/main/java/res/configuration.properties#L12).
-2. Konf soubory pro jádro processing jsou v instalačním adresáři [kramerius-6.1.0-alpha.zip/installation-6.1.0-alpha/solr-7.x/processing](https://github.com/ceskaexpedice/kramerius/tree/akubra/installation/solr-7.x/processing/). 
+2. Konf soubory pro jádro processing jsou v instalačním adresáři [kramerius-7.0.0-bet1.zip/installation-7.0.0-beta1/solr-7.x/processing](https://github.com/ceskaexpedice/kramerius/tree/akubra/installation/solr-7.x/processing/). 
 
 
 # Instalace tomcatu a aplikací 
 
 ## Administrační aplikace 
-Kramerius aplikace. Postup instalace je stejný jako u předchozí. Zkopírujte soubor `search.war` do adresáře `<catalina_home>/webapps`.
+Postup instalace je stejný jako u předchozí verze Kramerius 5. Zkopírujte soubor `search.war` do adresáře `<catalina_home>/webapps`.
 
 ## Instalace sdílených knihoven 
-Do adresáře `<catalina_home>/libs` zkopírujte soubor `kramerius-6.1.0-alpha.zip/security-core.jar` a `kramerius-6.1.0-alpha.zip/postgresql-42.1.4.jar`
+Do adresáře `<catalina_home>/libs` zkopírujte soubor `kramerius-7.0.0-beta1.zip/security-core.jar` a `kramerius-7.0.0-beta1.zip/postgresql-42.1.4.jar`
 
 ## Instalace autentizace. 
-Autentizace aplikace je realizována pomocí [JAAS] (http://docs.oracle.com/javase/7/docs/technotes/guides/security/jaas/JAASRefGuide.html).  Vytvořte soubor s tímto obsahem
+Autentizace aplikace je realizována pomocí [JAAS] (http://docs.oracle.com/javase/7/docs/technotes/guides/security/jaas/JAASRefGuide.html).  Vytvořte soubor `jaas.conf`s tímto obsahem
 ```
 search {
  cz.incad.kramerius.security.jaas.K4LoginModule required debug=true;
 };
 ```
-Před spouštěním tomcatu je nutno nastavit systémouvou proměnnou, která ukazuje na na tento soubor:
+Před spouštěním tomcatu je nutno nastavit systémovou proměnnou, která ukazuje na na tento soubor:
 
 Linux:
 ```
@@ -60,11 +64,13 @@ Windows:
 set JAVA_OPTS="-Djava.security.auth.login.config=<path_to_jaas>\jaas.conf"
 ```
 
+_Poznámka: V Tomcatu verze 9 se tato property nastavuje v souboru setenv.sh do systémové proměnné CATALINA_OPTS._
+
 ## Nastavení single sign-on 
 Postupujte podle návodu [zde](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#autentizace-a-single-sign-on)
 
 ## Instalace editoru uživatelů 
-Soubor `kramerius-6.0.0-alpha.zip/rightseditor.war` zkopírujte do adresáře `<catalina_home>/webapps`.
+Soubor `kramerius-7.0.0-beta1.zip/rightseditor.war` zkopírujte do adresáře `<catalina_home>/webapps`.
 
 # Instalace databáze postgres
 Instalace databáze je stejná jako u standardní verze. Z vytvářených databází je nutné vytvouřit pouze databázi `kramerius4`. Pro ni je nutno vytvořit uživatele (standardně `fedoraAdmin`) a [nastavit datasource](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#konfigurace-datasource). 
@@ -79,7 +85,7 @@ Pro import dat lze využít standardních importních procesů.
 
 # Legacy low level storage
 
-Knihovna low level storage použitá v Krameriu 6.1 podporuje i starší formát úložiště (legacy file store). Zapíná se nastavením property legacyfs=true, další potřebné parametry s výchozími hodnotami jsou uvedené níže:   
+Knihovna low level storage použitá v Krameriu 7 podporuje i starší formát úložiště (legacy file store). Zapíná se nastavením property legacyfs=true, další potřebné parametry s výchozími hodnotami jsou uvedené níže:   
 
 ```
 legacyfs=false
@@ -132,12 +138,51 @@ legacyfs.jdbcDriverClass=org.postgresql.Driver
 legacyfs.dbPassword=fedoraAdmin
 legacyfs.maxActive=100
 ```
+
+Využití podpory legacy-fs je předpokládáno pouze u existujících instalací fedory s tímto formátem, Kramerius 7 nepodporuje zakládání nové prázdné databáze `fedora3`. Pro nové instalace Krameria použijte formát úložiště Akubra.
  
 # Synchronizace paralelních zápisů
 
-Synchronizace paralelních zápisů do jednoho úložiště z více souběžných procesů a případně více instancí Krameria je zajištěna sdílenou tabulkou zámků v paměťové databázi Hazelcast. Synchronizace probíhá automaticky a defaultní nastavení není obvykle třeba měnit. K nastavení jména instance a uživatele lze případně použít následující property:  
+Synchronizace paralelních zápisů do jednoho úložiště z více souběžných procesů a případně více instancí Krameria je zajištěna sdílenou tabulkou zámků v distribuované paměťové databázi Hazelcast. Synchronizace probíhá automaticky a defaultní nastavení není obvykle třeba měnit. K nastavení jména instance a uživatele lze případně použít následující property:  
 
 ```
 hazelcast.instance=akubrasync
 hazelcast.user=dev
 ``` 
+
+# Konvertor formátu úložiště
+
+Součástí distribuce Krameria 7 je samostatný nástroj pro konverzi formátu úložiště z legacy-fs do formátu Akubra, případně z existujícího formátu Akubra do formátu AKubra s jinou strukturou (s jinou úrovní vnořených adresářů). V obou variantách je konverze prováděna přesouváním (přejmenováváním) souborů mezi kořenovými adresáři původního a nového úložiště v rámci jednoho disku. Soubory tedy nejsou kopírovány a obsah původního úložiště je nevratně odstraněn. 
+
+**Před použitím konvertoru je tedy vhodné původní úložiště zálohovat.**
+
+Konverzní nástroj je součást distribuce Krameria 7 v souboru `migration-7.0.0-beta1.zip`. Jeho obsah rozbalte do libovolného adresáře na serveru Krameria, konvertor se spouští příkazem `migration` v podadresáři `bin`. Parametry a nastavení procesu jsou popsány v následujících odstavcích 
+
+## Konverze legacy-fs -> akubra
+
+```
+LEGACY 0 0 false
+```
+
+```
+
+Nutné konfigurační proměnné pro migraci:
+
+```
+legacyfs.jdbcURL - db konekce do fedory
+legacyfs.dbUsername - db uzivatel
+legacyfs.dbPassword - db password
+
+datastreamStore.path - adresar ciloveho akubra_fs pro datastreamy
+objectStore.path - adresar ciloveho akubra_fs pro objekty
+datastreamStore.pattern -  struktura ciloveho adresare akubra_fs pro datastreamy;
+objectStore.pattern - struktura ciloveho adresare akubra_fs pro objekty
+```
+
+Frekvence logování průbhu konverze je řézena property `akubra.migration.logfrequency`, výchozí hodnota je 10000
+
+## Konverze akubra -> akubra
+
+# Rebuild processing indexu
+
+# Migrace vyhledávacího indexu
