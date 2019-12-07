@@ -6,6 +6,8 @@
 
 * [[Postup instalace a konfigurace, aktualizace|Instalace]]
 
+* [[Kramerius 7 - release notes|Kramerius-7-Akubra-instalace-a-konfigurace]]
+
 * [[Administrace|MenuAdministrace]]
 
 * [[Remote API - v4.6|RemoteAPI]]
