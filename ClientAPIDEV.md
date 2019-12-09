@@ -351,11 +351,17 @@ Příklad:
 
 `GET http://localhost:8080/search/api/v5.0/pdf/selection?pids=uuid:ee78ecb0-2af3-11e5-8454-005056825209,uuid:ee898e80-2af3-11e5-8454-005056825209`
 
-Dále je možné specifikovat způsob vygenerování první strany parametrem firstPageType s hodnotou TEXT nebo IMAGES; implicitní varianta první strany je textová.
+Dále je možné specifikovat způsob vygenerování první strany parametrem **firstPageType** s hodnotou TEXT nebo IMAGES; implicitní varianta první strany je textová.
 
 Příklad: 
 
 `GET http://localhost:8080/search/api/v5.0/pdf/selection?pids=uuid:ee78ecb0-2af3-11e5-8454-005056825209,uuid:ee898e80-2af3-11e5-8454-005056825209&firstPageType=IMAGES`
+
+Dalším parametrem je **language**, kterým se vybere text hlavičky (texts/first_page_nolines_xml) a texty labelů (base.properties). Podporované hodnoty jsou _cs_ (texts/first_page_nolines_xml_CZ_cs a base_cs.properties) pro češtinu a _en_ (texts/first_page_nolines_xml_EN_en a base_en.properties) pro angličtinu. Pokud není uvedeno, je použita defaultní lokalizace (český texts/first_page_nolines_xml a anglický base.properties).
+
+Příklad: 
+
+`GET http://localhost:8080/search/api/v5.0/pdf/selection?pids=uuid:ee78ecb0-2af3-11e5-8454-005056825209,uuid:ee898e80-2af3-11e5-8454-005056825209&language=en`
 
 #### Rozsah stran: 
 
