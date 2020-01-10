@@ -438,7 +438,7 @@ driver.fedora.md.format.ese.dissType = info:fedora/*/service:ESEDef/get
 
 # Instalace OAI (alternativní implementace oai4solr)
 
-Standardní implementace OAI (fedora proai) má bohužel výkonnostní problémy při použití s většími úložišti (desítky milionů dokumentů). Jako alternativní implementace OAI je od verze K5.3.3 k dispozici implementace oai4solr, která pracuje přímo nad daty indexu SOLR. Intsalční soubory a popis instalece a konfigurace je k dipozici v modulu installation/oai (https://github.com/ceskaexpedice/kramerius/tree/master/installation/oai). 
+Standardní implementace OAI (fedora proai) má bohužel výkonnostní problémy při použití s většími úložišti (desítky milionů dokumentů). Jako alternativní implementace OAI je od verze K5.3.3 k dispozici implementace oai4solr, která pracuje přímo nad daty indexu SOLR. Instalační soubory a popis instalace a konfigurace je k dipozici v modulu installation/oai4solr6 (https://github.com/ceskaexpedice/kramerius/tree/master/installation/oai4solr6) případně https://github.com/ceskaexpedice/kramerius/tree/master/installation/oai4solr7  pro SOLR 7 a vyšší. 
 
 # Aktualizace na novou verzi Krameria
 
