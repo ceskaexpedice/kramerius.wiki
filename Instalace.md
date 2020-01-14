@@ -173,17 +173,17 @@ Defaultní hodnoty properties (viz níže) jsou definovány uvnitř aplikačníh
 
 Obsah defaultních hodnot jednotlivých konfiguračních souborů najdete zde:
 
-  [[configuration.properties|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/res/configuration.properties]]
+  [[configuration.properties|https://github.com/ceskaexpedice/kramerius/blob/master/shared/common/src/main/java/res/configuration.properties]]
 
 [[search.properties|https://github.com/ceskaexpedice/kramerius/blob/master/search/src/java/res/configuration.properties]]
 
-[[indexer.properties|https://github.com/ceskaexpedice/kramerius/blob/master/indexer/src/res/configuration.properties]]
+[[indexer.properties|https://github.com/ceskaexpedice/kramerius/blob/master/processes/indexer/src/res/configuration.properties]]
 
-[[migration.properties (konverze z K3)|https://github.com/ceskaexpedice/kramerius/blob/master/import-cmdtool/src/main/resources/res/configuration.properties]]
+[[migration.properties (konverze z K3)|https://github.com/ceskaexpedice/kramerius/blob/master/processes/import-cmdtool/src/main/resources/res/configuration.properties]]
 
-[[migration.properties (konverze z METS-NDK)|https://github.com/ceskaexpedice/kramerius/blob/master/import-mets/src/main/resources/res/configuration.properties]]
+[[migration.properties (konverze z METS-NDK)|https://github.com/ceskaexpedice/kramerius/blob/master/processes/import-mets/src/main/resources/res/configuration.properties]]
 
-[[static_export.properties|https://github.com/ceskaexpedice/kramerius/blob/master/static-export/src/main/java/res/configuration.properties]]
+[[static_export.properties|https://github.com/ceskaexpedice/kramerius/blob/master/processes/static-export/src/main/java/res/configuration.properties]]
 
 
 [[client.properties|https://github.com/ceskaexpedice/kramerius/blob/master/client/src/main/resources/res/configuration.properties]]
@@ -195,11 +195,11 @@ Požadované změny je možno provádět přepsáním hodnoty příslušného kl
 
 V případě rozsáhlejších, víceřádkových textů, systém Kramerius disponuje mechanismem zápisu textu do samostatného souboru. Soubory mohou být předefinovány v adresáři `~/.kramerius4/texts`.
 
-  * `texts/first_page_nolines_xml`  - obsahuje text o nedostupnosti, který se objeví v dialogu při generování PDF i v samotném dokumentu. Implicitně zobrazovaný text je [[first_page_nolines_xml|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/texts/first_page_no_lines_xml]]
+  * `texts/first_page_nolines_xml`  - obsahuje text o nedostupnosti, který se objeví v dialogu při generování PDF i v samotném dokumentu. Implicitně zobrazovaný text je [[first_page_nolines_xml|https://github.com/ceskaexpedice/kramerius/blob/master/shared/common/src/main/java/texts/first_page_no_lines_xml]]
   * `texts/help`  - Obsahuje text nápovědy.  Pokud není definovaný, zobrazí interní nápovědu Krameria.
   * `texts/rightMsg`  - Obsahuje text o nedostupnosti dokumentu.  Pokud není definovaný, zobrazí krátký text z `labels.properties` určený klíčem `rightMsg`
-  * `texts/intro`  - Obsahuje popisný text o digitální knihovně.  Implicitně zobrazovaný text [[intro|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/service/impl/res/default_intro]].
-  * `texts/k5info`  - Obsahuje popisný zobrazovaný v klientské aplikaci.  Implicitně zobrazovaný text [[intro|https://github.com/ceskaexpedice/kramerius/blob/master/common/src/main/java/cz/incad/kramerius/pdf/impl/res/k5info]].
+  * `texts/intro`  - Obsahuje popisný text o digitální knihovně.  Implicitně zobrazovaný text [[intro|https://github.com/ceskaexpedice/kramerius/blob/master/shared/common/src/main/java/cz/incad/kramerius/service/impl/res/default_intro]].
+  * `texts/k5info`  - Obsahuje popisný zobrazovaný v klientské aplikaci.  Implicitně zobrazovaný text [[intro|https://github.com/ceskaexpedice/kramerius/blob/master/shared/common/src/main/java/cz/incad/kramerius/pdf/impl/res/k5info]].
 
 
 Poznámka: V adresáři `~/.kramerius4/texts/` mohou existovat soubory `first_page_xml`, `first_page_html`, `first_page`. Ty od verze 4.6 nejsou potřeba je možno je smazat. 
