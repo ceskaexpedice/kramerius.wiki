@@ -9,8 +9,8 @@ Příklad nastavení:
 # globalni nastaveni zdi
 mwprocess.wall= 70
 # nastaveni pro konkretni modely
-mwprocess.monograph.wall= 50
-mwprocess.periodical.wall= 50
+mwprocess.model.monograph.wall= 50
+mwprocess.model.periodical.wall= 50
 ```
 
 
