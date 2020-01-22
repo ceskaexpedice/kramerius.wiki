@@ -96,6 +96,12 @@ dnnt.skipheader = false
 # How many threads the process should start. Default value is 2 
 dnnt.threads = 2
 
+# Use cursor during iteration through solr documents  
+dnnt.usecursor = true | false
+
+# How many documents should be in one indexing batch  
+.dnnt.solr.batchsize = 100
+
 ```
 Příklad csv, ve kterém je seznam pidů pro update je vidět [zde](https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/csv/dnnt.csv)
 
