@@ -1,3 +1,7 @@
+# Plánovaný rozvoj pro rok 2020
+V letošním roce je plánována zejména integrace připravených komponent a jejich nasazení do Krameria 7. To zahrnuje zejména integraci úložiště Akubra, nového SOLR indexeru, administračního rozhraní a úprav pro DNNT. 
+Pokračovat bude průběžná podpora vývoje.
+
 # Plánovaný rozvoj pro rok 2019
 V roce 2019 je kromě průběžné podpory vývoje nutné v co nejkratší době zajistit přechod na úložiště Akubra. Důvodem jsou výkonostní problémy u největších instalacích s více než 30 milióny stran digitálních dokumentů (Národní digitální knihovna, Moravská zemská knihovna). V rámci navrhovaného projektu by měl být vytvořen proces pro zajištění migrace stávajících dat.
 
