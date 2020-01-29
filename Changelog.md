@@ -1,7 +1,7 @@
 # Přehled změn v jednotlivých verzích
 
-# Kramerius
-Probíhají práce na K7 - ([Kramerius 7 Akubra instalace a konfigurace] (https://github.com/ceskaexpedice/kramerius/wiki/Kramerius-7-Akubra-instalace-a-konfigurace))
+# Kramerius 7
+Úložiště Akubra - ([Kramerius 7 Akubra instalace a konfigurace] (https://github.com/ceskaexpedice/kramerius/wiki/Kramerius-7-Akubra-instalace-a-konfigurace))
 
 # Proof of concpept version -  ([f38914b](https://github.com/ceskaexpedice/kramerius/releases/tag/POC))
 
