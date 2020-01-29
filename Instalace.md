@@ -1,5 +1,6 @@
 # Popis instalace a nastavení
 
+Stránka popisuje instalaci a nastavení verze 5.3.*. Instalaci verze K7 bude řešena v samostatném repozitáři.
 
 Před instalací aplikace Kramerius je třeba nainstalovat následující systémové komponenty:
 
