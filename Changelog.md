@@ -1,9 +1,11 @@
 # Přehled změn v jednotlivých verzích
 
+# Kramerius 7 Akubra instalace a konfigurace"
+Probíhají práce na K7
+
 # Proof of concpept version -  ([f38914b](https://github.com/ceskaexpedice/kramerius/releases/tag/POC))
 
 **Experimentální testovací** release. Release je určen pouze pro demonstraci přechodu ne některý z následujících repozitářů 
-
 * Java content repository - jackrabbit
 * Fedora commons verze 4
 
