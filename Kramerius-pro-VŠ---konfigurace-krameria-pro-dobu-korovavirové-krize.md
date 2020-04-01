@@ -1,0 +1,1 @@
+Kramerius pro VŠ - konfigurace krameria pro dobu korovavirové krize
