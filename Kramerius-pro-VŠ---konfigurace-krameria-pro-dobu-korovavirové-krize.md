@@ -33,7 +33,7 @@ Do souboru attribute-map.xml přidat:
     <Attribute name="urn:oid:1.3.6.1.4.1.5923.1.1.1.13" id="eduPersonUniqueId"/>
 ```
 
-# Konfigurace a instalace shibbolethu
+# Konfigurace a instalace Apache
 
 Nainstalovat apache web server a smazat úvodní stránku:
 
