@@ -2,6 +2,8 @@
 
 [GIT repozitář se vzorovou konfiguraci](https://github.com/moravianlibrary/kramerius-vs)
 
+Placeholder kramerius.host v konfiguračních souborech a názvech adresářů přijde nahradit za jméno serveru, na kterým poběží kramerius pro VŠ.
+
 ## Konfigurace a instalace shibbolethu
 
 Do /etc/yum.repos.d/shibboleth.repo dát:
@@ -52,11 +54,22 @@ Listen 127.0.0.1.81
 
 Nakonfigurovat Apache podle vzoru:
 
-1. Vygenerovat filtr na IdP https://ds.eduid.cz/filter.php a obsah nakopírovat do /var/www/kramerius.host/wayf-filter.txt
-2. Vygenerovat soubor pro autorizaci podle IdP:
+1. Nastavení adresy Krameria se provádí v etc/httpd/conf.d/000-kramerius.host.conf v:
+```
+RewriteCond %{ENV:authorized_by_attr} =true
+RewriteCond %{ENV:authorized_by_idp} =true
+RewriteRule ^/search/(.*) http://localhost:8080/search/$1 [P,L]
+```
+2. V případě zoomify klienta povolit přístup na dlaždice imageserveru - zakomentovat či odstranit tento řádek:
+```
+RewriteCond %{QUERY_STRING} !stream=IMG_THUMB
+RewriteRule /search/img - [R=403,NC,L]
+```
 
+3. Vygenerovat filtr na IdP https://ds.eduid.cz/filter.php a obsah nakopírovat do /var/www/kramerius.host/wayf-filter.txt
+4. Vygenerovat soubor pro autorizaci podle IdP:
 ```
 scripts/auth_idp.rules.php /var/www/kramerius.host/wayf-filter.txt > /etc/httpd/conf.d/auth_idp.rules
 ```
-3. Zeditovat ve /var/www/kramerius.host/ soubory nedostatecne-opravneni a podminky-zpristupneni.
-4. Poslat metadata z https://kramerius.host/Shibboleth.sso/Metadata do federace eduid.cz.
+5. Zeditovat ve /var/www/kramerius.host/ soubory nedostatecne-opravneni a podminky-zpristupneni.
+6. Poslat metadata z https://kramerius.host/Shibboleth.sso/Metadata do federace eduid.cz.
