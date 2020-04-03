@@ -1,6 +1,8 @@
-Kramerius pro VŠ - konfigurace krameria pro dobu korovavirové krize
+# Kramerius pro VŠ - konfigurace krameria pro dobu korovavirové krize
 
-# Konfigurace a instalace shibbolethu
+[GIT repozitář se vzorovou konfiguraci](https://github.com/moravianlibrary/kramerius-vs)
+
+## Konfigurace a instalace shibbolethu
 
 Do /etc/yum.repos.d/shibboleth.repo dát:
 
@@ -33,7 +35,7 @@ Do souboru attribute-map.xml přidat:
     <Attribute name="urn:oid:1.3.6.1.4.1.5923.1.1.1.13" id="eduPersonUniqueId"/>
 ```
 
-# Konfigurace a instalace Apache
+## Konfigurace a instalace Apache
 
 Nainstalovat apache web server a smazat úvodní stránku:
 
