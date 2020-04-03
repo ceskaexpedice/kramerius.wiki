@@ -47,7 +47,7 @@ rm /etc/httpd/conf.d/welcome.conf
 Povolit poslouchání na portu 81 v /etc/httpd/conf/httpd.conf:
 
 ```
-Listen 81
+Listen 127.0.0.1.81
 ```
 
 Nakonfigurovat Apache podle vzoru.
