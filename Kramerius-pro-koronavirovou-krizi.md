@@ -50,4 +50,13 @@ Povolit poslouchání na portu 81 v /etc/httpd/conf/httpd.conf:
 Listen 127.0.0.1.81
 ```
 
-Nakonfigurovat Apache podle vzoru.
+Nakonfigurovat Apache podle vzoru:
+
+1. Vygenerovat filtr na IdP https://ds.eduid.cz/filter.php a obsah nakopírovat do /var/www/kramerius.host/wayf-filter.txt
+2. Vygenerovat soubor pro autorizaci podle IdP:
+
+```
+scripts/auth_idp.rules.php /var/www/kramerius.host/wayf-filter.txt > /etc/httpd/conf.d/auth_idp.rules
+```
+3. Zeditovat ve /var/www/kramerius.host/ soubory nedostatecne-opravneni a podminky-zpristupneni.
+4. Poslat metadata z https://kramerius.host/Shibboleth.sso/Metadata do federace eduid.cz.
