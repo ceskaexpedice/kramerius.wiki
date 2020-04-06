@@ -69,10 +69,16 @@ RewriteRule /search/img - [R=403,NC,L]
 3. Vygenerovat filtr na IdP https://ds.eduid.cz/filter.php a obsah nakopírovat do /var/www/kramerius.host/wayf-filter.txt
 4. Vygenerovat soubor pro autorizaci podle IdP:
 ```
-scripts/auth_idp.rules.php /var/www/kramerius.host/wayf-filter.txt > /etc/httpd/conf.d/auth_idp.rules
+scripts/auth_idp.rules.php  /var/www/kramerius.host/wayf-filter.txt > /etc/httpd/conf.d/auth_idp.rules
 ```
+Pokud chcete povolit autentizaci i pro VO s využitím Perunu, tak spusťte - první argument skriptu je soubor s WAYF filtrem, další nepovinné parametry jsou dodatečné IdP, které nejsou zahrnuté ve filtru:
+
+```
+scripts/auth_idp.rules.php  /var/www/kramerius.host/wayf-filter.txt "https://login.cesnet.cz/idp/" > /etc/httpd/conf.d/auth_idp.rules
+```
+
 5. Zeditovat ve /var/www/kramerius.host/ soubory nedostatecne-opravneni a podminky-zpristupneni.
-6. Poslat metadata z https://kramerius.host/Shibboleth.sso/Metadata do federace eduid.cz.
+6. Zvalidovat metadata stažená z https://kramerius.host/Shibboleth.sso/Metadata [validátorem](https://validator.eduid.cz/) a poté poslat do federace eduid.cz podepsaným mailem - viz [stránky federace eduId.cz](https://www.eduid.cz/cs/index).
 
 ## Autorizace uživatelů
 
