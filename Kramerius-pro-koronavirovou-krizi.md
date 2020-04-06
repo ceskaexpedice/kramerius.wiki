@@ -86,7 +86,7 @@ SetEnvIf Shib-Identity-Provider https\://idp\.amu\.cz/idp/shibboleth authorized_
 ...
 ```
 
-* musí mít správné atributy - buď mít member v affiliation nebo musí být členem virtuální organizace v perunu, která je povolená v konfiguraci v entitlement:
+* musí mít správné atributy - buď mít member v affiliation nebo musí být členem virtuální organizace v perunu, která je povolená v konfiguraci a chodí v atributu entitlement:
 
 ```
  SetEnvIf affiliation ^(.*)(member@(.+))(.*)$ authorized_by_attr=true
