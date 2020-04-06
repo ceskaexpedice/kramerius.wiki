@@ -74,6 +74,24 @@ scripts/auth_idp.rules.php /var/www/kramerius.host/wayf-filter.txt > /etc/httpd/
 5. Zeditovat ve /var/www/kramerius.host/ soubory nedostatecne-opravneni a podminky-zpristupneni.
 6. Poslat metadata z https://kramerius.host/Shibboleth.sso/Metadata do federace eduid.cz.
 
+## Autorizace uživatelů
+
+Autorizovaný musí:
+
+* autentizovat se povoleným IdP - samotný WAYF filtr nestačí, pokročilý uživatel se může se znalostí správné URL přihlásit jakýmkoliv IdP, takže to na straně Apache musíme hlídat v souboru /etc/httpd/conf.d/auth_idp.rules, který se generuje na základě WAYF filtru skriptem scripts/auth_idp.rules.php:
+
+```
+...
+SetEnvIf Shib-Identity-Provider https\://idp\.amu\.cz/idp/shibboleth authorized_by_idp=true
+...
+```
+
+* musí mít správné atributy - buď mít member v affiliation nebo musí být členem virtuální organizace v perunu, která je povolená v konfiguraci v entitlement:
+
+```
+ SetEnvIf affiliation ^(.*)(member@(.+))(.*)$ authorized_by_attr=true
+ SetEnvIf entitlement ^(.*)(urn\:geant\:cesnet\.cz\:group\:einfra\:Affiliations\:ucl\.cas\.cz#perun\.cesnet\.cz)(.*)$ authorized_by_attr=true
+```
 
 ## Konfigurace a instalace Klienta
 
