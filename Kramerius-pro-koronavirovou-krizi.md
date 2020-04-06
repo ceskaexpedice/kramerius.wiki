@@ -76,7 +76,7 @@ scripts/auth_idp.rules.php /var/www/kramerius.host/wayf-filter.txt > /etc/httpd/
 
 ## Autorizace uživatelů
 
-Autorizovaný musí:
+Autorizovaný uživatel musí:
 
 * autentizovat se povoleným IdP - samotný WAYF filtr nestačí, pokročilý uživatel se může se znalostí správné URL přihlásit jakýmkoliv IdP, takže to na straně Apache musíme hlídat v souboru /etc/httpd/conf.d/auth_idp.rules, který se generuje na základě WAYF filtru skriptem scripts/auth_idp.rules.php:
 
