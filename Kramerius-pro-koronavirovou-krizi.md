@@ -73,3 +73,105 @@ scripts/auth_idp.rules.php /var/www/kramerius.host/wayf-filter.txt > /etc/httpd/
 ```
 5. Zeditovat ve /var/www/kramerius.host/ soubory nedostatecne-opravneni a podminky-zpristupneni.
 6. Poslat metadata z https://kramerius.host/Shibboleth.sso/Metadata do federace eduid.cz.
+
+
+## Konfigurace a instalace Klienta
+
+Použijte poslední verzi klienta [v1.7.1](https://github.com/ceskaexpedice/kramerius-web-client/releases/tag/v1.7.1)
+
+
+
+_Tato verze není výhradně určena pro otevřeného Krameria pro VŠ. 
+Jen se rozšířila možnost konfigurace.
+http://www.digitalniknihovna.cz/ a https://kramerius-vs.mzk.cz/ používají stejnou verzi klienta, jen mají specifickou konfiguraci._
+
+Příklad konfigurace klienta https://kramerius-vs.mzk.cz/
+```
+var APP_GLOBAL = {
+  share_url: "http://www.digitalniknihovna.cz/mzk/uuid/${UUID}",
+  ga: "UA-00000000",
+  enablePeriodicalVolumesYearsLayout: true,
+  enablePeriodicalIsssuesCalendarLayout: true,
+  defaultPeriodicalVolumesLayout: "years",
+  defaultPeriodicalIssuesLayout: "calendar",
+  publicFilterDefault: false,
+  bigHomeLogo: true,
+  hideHomeTitle: false,
+  advancedSearch: false,
+  logoutUrl: 'https://kramerius-vs.mzk.cz/Shibboleth.sso/Logout?return=https://kramerius-vs.mzk.cz/podminky-zpristupneni',
+  showMetadata: 'never',
+  showCitation: 'allways',
+  showSharing: 'allways',
+  showPdfGeneration: 'never',
+  showPrintPreparation: 'never', 
+  showPageJpeg: 'never', 
+  showPageOcr: 'never', 
+  showTextSelection: 'never', 
+  showImageCrop: 'never',
+  newestAll: true,
+  aboutPage: {
+    cs: '/assets/shared/about.cs.html',
+    en: '/assets/shared/about.en.html'
+  },
+  footer: {
+    cs: '/assets/shared/footer.cs.html',
+    en: '/assets/shared/footer.cs.html'
+  },
+  krameriusList: [
+    {
+      title: "Národní digitální knihovna pro studenty VŠ",
+      subtitle: "Určeno pro pedagogy a vědecké pracovníky institucí na úrovni vysokých škol a jejich studenty",
+      code: "mzk2",
+      logo: 'https://kramerius-vs.mzk.cz/assets/shared/logo.png',
+      url: 'https://kramerius-vs.mzk.cz',
+      richCollections: true,
+      joinedDoctypes: true,
+      lemmatization: false,
+      iiif: false,
+      mapSearch: true,
+      customRightMessage: true,
+      doctypes: ['monograph', 'periodical', 'map', 'graphic', 'archive', 'manuscript', 'soundrecording', 'sheetmusic'],
+      filters: ['doctypes', 'authors', 'keywords', 'geonames', 'collections', 'locations', 'languages'],
+      hiddenLocks: true
+    }
+  ]
+};
+```
+
+Následující hodnoty jsou buď nové ve verzi 1.7.1 a/nebo specifické pro otevřeného VŠ klienta.
+
+#### share_url
+Šablona odkazů pro sdílení a odkazy u citací odkazuje na jiného klienta.
+https://kramerius-vs.mzk.cz/ je dočasný klient a není vhodné na něj odkazovat z citací či generovaných permanentních odkazů. Použije se tedy odkaz na stejný dokument na http://www.digitalniknihovna.cz
+Použijte odkaz na svého běžného klienta, který by měl být nadmnožinou VŠ klienta a tuďíž obsahovat všechny odkazované objekty
+
+#### logoutUrl
+Je-li vyplněno, pak se v toolbaru klienta zobrazí odkaz Odhlásit vedoucí na vyplněnou hodnotu.
+Použijte hodnotu
+VS_KRAMERIUS/Shibboleth.sso/Logout?return=VS_KRAMERIUS/podminky-zpristupneni
+
+#### showMetadata, showCitation, showSharing, showPrintPreparation, showPdfGeneration, showPageJpeg, showPageOcr, showImageCrop, showTextSelection
+Nastavuje viditelnost tlačítek pro Metadata,  Sdílení, Citace, Příprava tisku, PDF, JPEF, Textový přepis, Výřez obrázku, Výběr textu. 
+Každé může mít hodnotu
+- _allways_ = vždy zobrazit
+- _never_ = vždy schovat
+- _public_ = zobrazit jen u veřejných dokumentů
+
+Tady se skryjí všechna tlačítka, která souvisí se stahováním obrázků nebo plných textů a ponechají se pouze tlačítka Sdílet a Citace
+
+#### newestAll
+Mezi nejnovějšími na hlavní stránce se zobrazí také neveřejné dokumenty
+
+#### subtitle
+Podtitulek na hlavní stránce (tam kde bývalo Digitální knihovna Kramerius)
+
+#### iiif
+Zde je vypnuto a použije se Zoomify. Přes IIIF je možné získat obrázky v plném rozlišení.
+Celý IIIF Image API endpoint je potom blokovaný na úrovni Apache 
+
+#### filters
+Ve fiters chybí 'accessibility‘, čímž se skryje filtr dostupnost v hledání, procházení a zaškrtávátko Pouze veřejné na hlavní stránce
+
+#### hiddenLocks
+Kompletně skryje zámečky v celé aplikaci
+
