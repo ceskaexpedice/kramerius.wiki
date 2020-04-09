@@ -54,7 +54,7 @@ Listen 127.0.0.1.81
 
 Nakonfigurovat Apache podle vzoru:
 
-1. Nastavení adresy Krameria se provádí v etc/httpd/conf.d/000-kramerius.host.conf v:
+1. Nastavení adresy Krameria se provádí v /etc/httpd/conf.d/000-kramerius.host.conf v:
 ```
 RewriteCond %{ENV:authorized_by_attr} =true
 RewriteCond %{ENV:authorized_by_idp} =true
@@ -98,6 +98,22 @@ SetEnvIf Shib-Identity-Provider https\://idp\.amu\.cz/idp/shibboleth authorized_
  SetEnvIf affiliation ^(.*)(member@(.+))(.*)$ authorized_by_attr=true
  SetEnvIf entitlement ^(.*)(urn\:geant\:cesnet\.cz\:group\:einfra\:Affiliations\:ucl\.cas\.cz#perun\.cesnet\.cz)(.*)$ authorized_by_attr=true
 ```
+## Blokování uživatelů
+
+Přístupy se logují do souboru /var/log/httpd/kramerius_vs_access_log, u uživatele se loguje **eppn** a **eduPersonUniqueId**, které je tu kvůli sociální sítím, které neposílají **eppn**.
+
+Přidat toto pravidlo do /etc/httpd/conf.d/000-kramerius.host.conf - viz komentář:
+
+```
+# Blokovani pristupu pro konkretniho uzivatele
+SetEnvIf eppn ^1@mzk\.cz$ authorized_by_attr=false
+```
+
+Některé IdP neposkytují eppn, pak použít eduPersonUniqueId:
+
+```
+SetEnvIf eduPersonUniqueId ^1@mzk\.cz$ authorized_by_attr=false
+``` 
 
 ## Konfigurace a instalace Klienta
 
