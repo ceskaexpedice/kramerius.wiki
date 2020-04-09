@@ -96,7 +96,7 @@ SetEnvIf Shib-Identity-Provider https\://idp\.amu\.cz/idp/shibboleth authorized_
 
 ```
  SetEnvIf affiliation ^(.*)(member@(.+))(.*)$ authorized_by_attr=true
- SetEnvIf entitlement ^(.*)(urn\:geant\:cesnet\.cz\:group\:einfra\:Affiliations\:ucl\.cas\.cz#perun\.cesnet\.cz)(.*)$ authorized_by_attr=true
+ SetEnvIf voPersonExternalAffiliation ^(.*)(member@ucl\.cas\.cz)(.*)$ authorized_by_attr=true
 ```
 ## Blokování uživatelů
 
