@@ -92,13 +92,25 @@ SetEnvIf Shib-Identity-Provider https\://idp\.amu\.cz/idp/shibboleth authorized_
 ...
 ```
 
-* musí mít správné atributy - buď mít member v affiliation v případě propojených účtů nebo musí být členem virtuální organizace v perunu, která je povolená v konfiguraci a chodí v atributu entitlement (poslední řádek):
+* musí mít správné atributy:
+
+ 1. Buď mít member v affiliation - přihlášení přes institucionální IdP:
+```
+SetEnvIf affiliation ^(.*)(member@(.+))(.*)$ authorized_by_attr=true
+```
+
+ 2. V případě propojených účtů a přihlášením přes sociální sítě pak affilace chodí v voPersonExternalAffiliation:
+```
+SetEnvIf affiliation ^(.*)(member@(.+))(.*)$ authorized_by_attr=true
+```
+
+ 3. Nebo musí být členem virtuální organizace (VO) v perunu, která je povolená v konfiguraci a chodí v atributu entitlement - musí zažádat o členství ve VO a nechat si ji schválit správcem VO:
 
 ```
- SetEnvIf affiliation ^(.*)(member@(.+))(.*)$ authorized_by_attr=true
- SetEnvIf voPersonExternalAffiliation ^(.*)(member@ucl\.cas\.cz)(.*)$ authorized_by_attr=true
- SetEnvIf entitlement ^(.*)(urn\:geant\:cesnet\.cz\:group\:einfra\:Affiliations\:ucl\.cas\.cz#perun\.cesnet\.cz)(.*)$ authorized_by_attr=true
+SetEnvIf entitlement ^(.*)(urn\:geant\:cesnet\.cz\:group\:einfra\:Affiliations\:ucl\.cas\.cz#perun\.cesnet\.cz)(.*)$ authorized_by_attr=true
 ```
+
+
 ## Blokování uživatelů
 
 Přístupy se logují do souboru /var/log/httpd/kramerius_vs_access_log, u uživatele se loguje **eppn** a **eduPersonUniqueId**, které je tu kvůli sociální sítím, které neposílají **eppn**.
