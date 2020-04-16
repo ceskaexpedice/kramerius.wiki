@@ -103,7 +103,7 @@ SetEnvIf affiliation ^(.*)(member@(.+))(.*)$ authorized_by_attr=true
 
  2. V případě propojených účtů a přihlášením přes sociální sítě pak affilace chodí v voPersonExternalAffiliation:
 ```
-SetEnvIf affiliation ^(.*)(member@(.+))(.*)$ authorized_by_attr=true
+SetEnvIf voPersonExternalAffiliation ^(.*)(member@ucl\.cas\.cz)(.*)$ authorized_by_attr=true
 ```
 
  3. Nebo musí být členem virtuální organizace (VO) v perunu, která je povolená v konfiguraci a chodí v atributu entitlement - musí zažádat o členství ve VO a nechat si ji schválit správcem VO:
