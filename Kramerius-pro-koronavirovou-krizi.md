@@ -71,7 +71,7 @@ RewriteRule /search/img - [R=403,NC,L]
 ```
 scripts/auth_idp.rules.php  /var/www/kramerius.host/wayf-filter.txt > /etc/httpd/conf.d/auth_idp.rules
 ```
-Pokud chcete povolit autentizaci i pro VO s využitím Perunu, tak spusťte - první argument skriptu je soubor s WAYF filtrem, další nepovinné parametry jsou dodatečné IdP, které nejsou zahrnuté ve filtru:
+Pokud chcete povolit autentizaci i pro VO s využitím Perunu, tak spusťte - první argument skriptu je soubor s WAYF filtrem, další nepovinné parametry jsou dodatečné IdP, které nejsou zahrnuté ve filtru a zároveň zažádat o povolení služby [dle instrukcí](https://www.eduid.cz/cs/tech/socialidps):
 
 ```
 scripts/auth_idp.rules.php  /var/www/kramerius.host/wayf-filter.txt "https://login.cesnet.cz/idp/" > /etc/httpd/conf.d/auth_idp.rules
