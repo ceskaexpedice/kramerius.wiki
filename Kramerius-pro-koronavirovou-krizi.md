@@ -4,6 +4,12 @@
 
 Placeholder kramerius.host v konfiguračních souborech a názvech adresářů přijde nahradit za jméno serveru, na kterým poběží kramerius pro VŠ.
 
+## Konfigurace povolených IdP
+
+NK v spolupráci s CESNET zřizuje postupně organizace pro VŠ a VVI mimo eduID. Pro jejich povolení a povolení IdP z federace eduID je potřebný ověřit platné členství v organizaci.
+
+[Aktuální exktrakt apache konfigurace pro povolený IdP](https://github.com/NLCR/KramVS/blob/master/conf.d/confextract.conf)
+
 ## Konfigurace a instalace shibbolethu
 
 Do /etc/yum.repos.d/shibboleth.repo dát:
