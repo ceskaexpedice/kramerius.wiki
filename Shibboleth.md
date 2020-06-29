@@ -86,6 +86,7 @@ Umožňuje přiřadit vlastnost uživateli. Momentálně systém umožňuje při
        user("firstname",...
        user("surname", ....
 ```
+Uživateli jde přiřadit jakokoukoliv vlastnost ale pouze firstname a surname se propisuje do databáze, ostatní vlastnosti jsou viditelné pouze v rámci dané http session. 
 
 Opakované volání funkce přepíše původní hodnotu. 
 
