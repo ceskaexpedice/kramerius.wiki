@@ -98,6 +98,10 @@ Umožňuje přiřadit roli uživateli. Pokud se přiřazuje role, která není a
 
 Vrací indentifikátor přihlášeného uživatele. Obvykle se jedná o přihlašovací jméno. 
 
+Konkrétně se jedná o následující volání:
+* http://download.oracle.com/javaee/1.4/api/javax/servlet/http/HttpServletRequest.html#getUserPrincipal()
+* http://download.oracle.com/javase/1.4.2/docs/api/java/security/Principal.html#getName()
+
 #### Ladící výpisy
 
 Při ladění je možno zapnout ladící výpisy v souboru logging.properties. 
@@ -107,8 +111,9 @@ cz.incad.kramerius.auth.thirdparty.shibb.level=FINE
 cz.incad.kramerius.auth.thirdparty.shibb.rules.objects.level=FINE
 ````
 
+#### Ladící endpoint
 
+Pro ladění mapování hlaviček na hodnoty pomocí mapovácího souboru může sloužit endpoint: 
 
-Konkrétně se jedná o následující volání:
-* http://download.oracle.com/javaee/1.4/api/javax/servlet/http/HttpServletRequest.html#getUserPrincipal()
-* http://download.oracle.com/javase/1.4.2/docs/api/java/security/Principal.html#getName()
+`https://<kramerius_host>/search/api/v5.0/debug/headers`
+
