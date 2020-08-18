@@ -4,9 +4,9 @@
 
 * [Uživatelská dokumentace](Manual)
 
-* [[Postup instalace a konfigurace, aktualizace|Instalace]]
+* [[Kramerius 7 - instalace a konfigurace, aktualizace|Instalace]]
 
-* [[Kramerius 7 - release notes|Kramerius-7-Akubra-instalace-a-konfigurace]]
+* [[Instalace verze K5|Instalace verze K5]]
 
 * [[Administrace|MenuAdministrace]]
 
