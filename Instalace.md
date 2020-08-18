@@ -1,6 +1,6 @@
 # Popis instalace a nastavení
 
-Popis instalace a konfigurace systému Kramerius 7 s integrovaným úložištěm Akubra.
+Popis instalace a konfigurace systému Kramerius 7 s integrovaným úložištěm Akubra. Instalace předchozí verze Kramerius 5 je popsána [[zde|Instalace verze K5]]
 
 Před instalací aplikace Kramerius je třeba nainstalovat následující systémové komponenty:
 
