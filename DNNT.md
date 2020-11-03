@@ -30,9 +30,10 @@ Poznámka: V případě, že je nastaven příznak pro čtení a není k němu p
 
 ## Logování
 
-Přístupy ke konkrétním titulům jsou logovány do souboru samostatným loggerem a poté zpracovávány.  Logger má vyhrazené jméno `dnnt.access` a předpokládá se, že hlášky z tohoto loggeru boudou konfiguračně odděleny do samostatného souboru.     Konfigurace pro logování je možno najít [zde](https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/elk/tomcat/conf/logging.properties#L16-L27). 
+Přístupy ke konkrétním titulům jsou logovány do souboru samostatným loggerem a poté zpracovávány.  Logger má vyhrazené jméno `kramerius.access` a předpokládá se, že hlášky z tohoto loggeru boudou konfiguračně odděleny do samostatného souboru.     Konfigurace pro logování je možno najít [zde](https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/elk/tomcat/conf/logging.properties#L16-L27). 
 
 Oproti předchozímu návrhu je rozšířený počet logovaných informací.  Nyní se pro každý přístup na objekt loguje následující: 
+
 
  - **PID** - pid objektu který byl dotazován.  Může se jednat o obrázek případně o deskriptor obrázku pro zoomify prohlížečku. 
  - **remoteAddr** - Adresa ze které se byl poslán request
@@ -42,6 +43,22 @@ Oproti předchozímu návrhu je rozšířený počet logovaných informací.  Ny
  - **date** - Datum přístupu.  
  - **rootPid**- PID hlavního dokumentu.   
  - **rootModel** - Model hlavního dokumentu.   
+ - **pids_path** - Cesta kořene k zobrazené stránce - pidy
+ - **models_path** - Cesta kořene k zobrazené stránce - modely
+ - **dnnt** - DNNT příznak titulu
+ - **providedByDnnt** - Poskytnuto pod DNNT režimem
+ - **policy** - Příznak určuje zda titul je veřejný či nikoliv
+ - **authors** - Autoři uvedení ve metadatech  - stream DC
+ - **publishers** - Vydavatelé uvedení v metadatech  - stream DC
+ - **publishers** - Vydavatelé uvedení v metadatech  - stream DC
+ - **publishedDate** - Datum vydání  
+
+
+Poznámka: Logování bylo řešeno v issue [774](https://github.com/ceskaexpedice/kramerius/issues/774)
+
+
+   
+
 
 
 Jeden z možných scénářů jak zpracovávat a zobrazit výsledky je pomocí nástrojů ELK stacku. Pro demonstrační účely byl vytvořen konfigurační soubor logstash, který je ke stažení [zde](https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/elk/logstash/dnnt.yml).  
