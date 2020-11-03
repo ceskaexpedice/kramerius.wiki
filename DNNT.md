@@ -54,16 +54,13 @@ Oproti předchozímu návrhu je rozšířený počet logovaných informací.  Ny
  - **publishedDate** - Datum vydání  
 
 
-Poznámka: Logování bylo řešeno v issue [774](https://github.com/ceskaexpedice/kramerius/issues/774)
-
-
-   
+  
 
 
 
 Jeden z možných scénářů jak zpracovávat a zobrazit výsledky je pomocí nástrojů ELK stacku. Pro demonstrační účely byl vytvořen konfigurační soubor logstash, který je ke stažení [zde](https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/elk/logstash/dnnt.yml).  
 
-_**Poznámka: Očekává se, že se rozsah logovaných informací může ještě změnit s ohledem na budoucí požadavky. **_ 
+_** Poznámka: Logování bylo řešeno v issue [774](https://github.com/ceskaexpedice/kramerius/issues/774) **_ 
 
 
 ## Příznak dnnt a způsob uložení ve fedoře a v indexu 
