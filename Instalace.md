@@ -306,7 +306,7 @@ Požadované změny je možno provádět přepsáním hodnoty příslušného kl
 
 V případě rozsáhlejších, víceřádkových textů, systém Kramerius disponuje mechanismem zápisu textu do samostatného souboru. Soubory mohou být předefinovány v adresáři `~/.kramerius4/texts`.
 
-  * `texts/first_page_nolines_xml`  - obsahuje text o nedostupnosti, který se objeví v dialogu při generování PDF i v samotném dokumentu. Implicitně zobrazovaný text je [[first_page_nolines_xml|https://github.com/ceskaexpedice/kramerius/blob/master/shared/common/src/main/java/texts/first_page_no_lines_xml]]
+  * `texts/first_page_nolines_xml`  - obsahuje text o nedostupnosti, který se objeví v dialogu při generování PDF i v samotném dokumentu. Implicitně zobrazovaný text je [[first_page_nolines_xml|https://github.com/ceskaexpedice/kramerius/blob/master/shared/common/src/main/java/texts/first_page_nolines_xml]]
   * `texts/help`  - Obsahuje text nápovědy.  Pokud není definovaný, zobrazí interní nápovědu Krameria.
   * `texts/rightMsg`  - Obsahuje text o nedostupnosti dokumentu.  Pokud není definovaný, zobrazí krátký text z `labels.properties` určený klíčem `rightMsg`
   * `texts/intro`  - Obsahuje popisný text o digitální knihovně.  Implicitně zobrazovaný text [[intro|https://github.com/ceskaexpedice/kramerius/blob/master/shared/common/src/main/java/cz/incad/kramerius/service/impl/res/default_intro]].
