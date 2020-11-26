@@ -18,31 +18,31 @@ Konkrétní obsah formátu SOLR K4 je určen konfiguračním souborem schema.xml
 
 *Název souboru* (v adresáři `~/.kramerius4/xsl)` | *Výchozí šablona* (v souboru `search.war`) | *Vstupní data* | *Použití* 
 -------------------------------------------------|--------------------------------------------|----------------|---------- 
-alto.xsl | [[/inc/details/xsl/alto.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/details/xsl/alto.xsl]] | FOXML datastream  ALTO | Zobrazení rámečku kolem vyhledávaného slova v náhledu
-autocomplete.xsl | [[/inc/home/xsl/autocomplete.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/home/xsl/autocomplete.xsl]] | SOLR Terms Component response | Našeptávač 
-da.xsl | [[/inc/results/xsl/da.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/results/xsl/da.xsl]] | SOLR response xml | Časová osa
-dt.xsl | [[/inc/home/dt.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/home/dt.xsl]] | SOLR response xml | Animace "Digitální knihovna obsahuje" na úvodní stránce 
-extInfo.xsl | [[/inc/results/xsl/extInfo.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/results/xsl/extInfo.xsl]] | SOLR response xml | Zobrazení informace o nadřazených objektech ve výsledcích vyhledávání
-facets.xsl | [[/inc/results/xsl/facets.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/results/xsl/facets.xsl]] | SOLR response xml | Zobrazení facetu ve výsledcích vyhledávání
-facets_home.xsl | [[/inc/home/xsl/facets_home.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/home/xsl/facets_home.xsl]] | SOLR response xml | Zobrazení záložky "Navigace" na úvodní stránce
-grouped_results.xsl | [[/inc/results/xsl/grouped_results.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/results/xsl/grouped_results.xsl]] | SOLR response xml | Zobrazení centrální části výsledků vyhledávání
-indexer.xsl | [[/inc/admin/indexer.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/admin/indexer.xsl]] | SPARQL response xml | Zobrazení dokumentu v dialogu "indexace dokumentů"
-insearch.xsl | [[/inc/details/xsl/insearch.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/details/xsl/insearch.xsl]] | SOLR response xml | Zobrazení výsledků vyhledávaní uvnitř dokumentu
-mods.xsl | [[/inc/details/xsl/mods.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/details/xsl/mods.xsl]] | FOXML datastream BIBLIO-MODS | Zobrazení přehledu metadat dokumentu
-modsFull.xsl | [[/inc/details/xsl/modsFull.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/details/xsl/modsFull.xsl]] | FOXML datastream BIBLIO-MODS | Zobrazení metadat dokumentu
-not_grouped_results.xsl | [[/inc/results/xsl/not_grouped_results.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/results/xsl/not_grouped_results.xsl]] | SOLR response xml | Zobrazení centrální části výsledků vyhledávání
-results_header.xsl | [[/inc/results/xsl/results_header.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/results/xsl/results_header.xsl]] | SOLR response xml | Zobrazení lišty stránkování výsledků vyhledávání
-results_main_rss.xsl | [[/inc/results/xsl/results_main_rss.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/results/xsl/results_main_rss.xsl]] | SOLR response xml | Zobrazení rss výsledků vyhledávání
-suggest.xsl | [[/inc/details/xsl/suggest.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/details/xsl/suggest.xsl]] | SOLR response xml | Zobrazení výsledků vyhledávání souvisejících dokumentů
-treeNode.xsl | [[/inc/details/xsl/treeNode.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/details/xsl/treeNode.xsl]] | SOLR response xml | Zobrazení stromu v detailu
-uncollapsed.xsl | [[/inc/results/xsl/uncollapsed.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/results/xsl/uncollapsed.xsl]] | SOLR response xml | Zobrazení rozbalených výsledků
+alto.xsl | /inc/details/xsl/alto.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/details/xsl/alto.xsl | FOXML datastream  ALTO | Zobrazení rámečku kolem vyhledávaného slova v náhledu
+autocomplete.xsl | /inc/home/xsl/autocomplete.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/home/xsl/autocomplete.xsl | SOLR Terms Component response | Našeptávač 
+da.xsl | /inc/results/xsl/da.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/results/xsl/da.xsl | SOLR response xml | Časová osa
+dt.xsl | /inc/home/dt.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/home/dt.xsl | SOLR response xml | Animace "Digitální knihovna obsahuje" na úvodní stránce 
+extInfo.xsl | /inc/results/xsl/extInfo.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/results/xsl/extInfo.xsl | SOLR response xml | Zobrazení informace o nadřazených objektech ve výsledcích vyhledávání
+facets.xsl | /inc/results/xsl/facets.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/results/xsl/facets.xsl | SOLR response xml | Zobrazení facetu ve výsledcích vyhledávání
+facets_home.xsl | /inc/home/xsl/facets_home.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/home/xsl/facets_home.xsl | SOLR response xml | Zobrazení záložky "Navigace" na úvodní stránce
+grouped_results.xsl | /inc/results/xsl/grouped_results.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/results/xsl/grouped_results.xsl | SOLR response xml | Zobrazení centrální části výsledků vyhledávání
+indexer.xsl | /inc/admin/indexer.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/admin/indexer.xsl | SPARQL response xml | Zobrazení dokumentu v dialogu "indexace dokumentů"
+insearch.xsl | /inc/details/xsl/insearch.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/details/xsl/insearch.xsl | SOLR response xml | Zobrazení výsledků vyhledávaní uvnitř dokumentu
+mods.xsl | /inc/details/xsl/mods.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/details/xsl/mods.xsl | FOXML datastream BIBLIO-MODS | Zobrazení přehledu metadat dokumentu
+modsFull.xsl | /inc/details/xsl/modsFull.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/details/xsl/modsFull.xsl | FOXML datastream BIBLIO-MODS | Zobrazení metadat dokumentu
+not_grouped_results.xsl | /inc/results/xsl/not_grouped_results.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/results/xsl/not_grouped_results.xsl | SOLR response xml | Zobrazení centrální části výsledků vyhledávání
+results_header.xsl | /inc/results/xsl/results_header.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/results/xsl/results_header.xsl | SOLR response xml | Zobrazení lišty stránkování výsledků vyhledávání
+results_main_rss.xsl | /inc/results/xsl/results_main_rss.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/results/xsl/results_main_rss.xsl | SOLR response xml | Zobrazení rss výsledků vyhledávání
+suggest.xsl | /inc/details/xsl/suggest.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/details/xsl/suggest.xsl | SOLR response xml | Zobrazení výsledků vyhledávání souvisejících dokumentů
+treeNode.xsl | /inc/details/xsl/treeNode.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/details/xsl/treeNode.xsl | SOLR response xml | Zobrazení stromu v detailu
+uncollapsed.xsl | /inc/results/xsl/uncollapsed.xsl|https://github.com/ceskaexpedice/kramerius/blob/master/search/web/inc/results/xsl/uncollapsed.xsl | SOLR response xml | Zobrazení rozbalených výsledků
 
 
 ## Indexovací šablona
 
-Vstupem procesu indexace jsou jednotlivé objekty FOXML, na něž je aplikována indexační XSLT šablona, která data transformuje do tvaru definovaného v [[konfiguračním schematu SOLR|https://github.com/ceskaexpedice/kramerius/blob/master/installation/solr/conf/schema.xml]].
+Vstupem procesu indexace jsou jednotlivé objekty FOXML, na něž je aplikována indexační XSLT šablona, která data transformuje do tvaru definovaného v [konfiguračním schematu SOLR](https://github.com/ceskaexpedice/kramerius/blob/master/installation/solr-6.x/kramerius/conf/managed-schema)
 
-Defaultní šablona je v knihovně indexer.jar uvnitř search.war, její obsah je [[zde|https://github.com/ceskaexpedice/kramerius/blob/master/indexer/src/cz/incad/kramerius/indexer/res/K4.xslt]]. 
+Defaultní šablona je v knihovně indexer.jar uvnitř search.war, její obsah je [zde] (https://github.com/ceskaexpedice/kramerius/blob/master/processes/indexer/src/cz/incad/kramerius/indexer/res/K4.xslt). 
 
 Šablonu je možno předefinovat souborem `K4.xslt` v  adresáři `~/.kramerius4/xsl` 
 
