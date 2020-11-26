@@ -6,7 +6,7 @@ Digitální objekty systému Kramerius 5 jsou uloženy v úložišti Fedora Comm
 
 Kramerius 5 používá zobecněný datový model vycházející z návrhu společnosti Qbizm vytvořeném v rámci proof of concept převodu dat ze struktury Kramerius 3 do úložiště Fedora (dále POC). Dokumentace tohoto původního návrhu je k dispozici zde: [[http://digit.lib.cas.cz/index.php?cat=fedora]].
 
-Příklad jednoduché monografie ve formátu FOXML pro Kramerius 5 je v souboru [installation-x.x.x.zip](https://github.com/ceskaexpedice/kramerius/tree/master/installation) (soubor `0eaa6730-9068-11dd-97de-000d606f5dc6.zip`)
+Příklad jednoduché monografie ve formátu FOXML pro Kramerius 5 je v souboru [installation-x.x.x.zip](https://github.com/ceskaexpedice/kramerius/tree/kramerius5/installation) (soubor `0eaa6730-9068-11dd-97de-000d606f5dc6.zip`)
 
 
 # Identifikátor digitálních objektů
@@ -24,7 +24,7 @@ Pokud k OCR existuje i dokument ALTO (verze 1 nebo 2), musí být uložen v tomt
 
 Další rozšíření oproti POC je standardní datový stream POLICY, který obsahuje přístupová  práva ve formátu XACML - použit pouze u objektů s omezeným přístupem.
 
-Pokud pro digitální objekt existuje donátor, jehož logo má být zobrazeno spolu s titulem,  je uveden jako vazba v RELS-EXT na speciální FO-XML objekt, který obsahuje logo donátora v binárním datovém streamu LOGO.  Tento způsob umožňuje informace automaticky indexovat v RI a navíc je možno snáze přidávat nové donátory. Příklad FOXML objektu donátora (Norské fondy) je v souboru [installation-x.x.x.zip](https://github.com/ceskaexpedice/kramerius/tree/master/installation) v adresáři fedora, soubor donator_norway.xml.
+Pokud pro digitální objekt existuje donátor, jehož logo má být zobrazeno spolu s titulem,  je uveden jako vazba v RELS-EXT na speciální FO-XML objekt, který obsahuje logo donátora v binárním datovém streamu LOGO.  Tento způsob umožňuje informace automaticky indexovat v RI a navíc je možno snáze přidávat nové donátory. Příklad FOXML objektu donátora (Norské fondy) je v souboru [installation-x.x.x.zip](https://github.com/ceskaexpedice/kramerius/tree/kramerius5/installation) v adresáři fedora, soubor donator_norway.xml.
 
 V budoucích verzích Krameria bude podporováno vyznačování vyšších logických částí (např. článků) na jejich podřízených stránkách, založené na informacích v datastreamech ALTO příslušných  stránek. FOXML objekt nadřízené části (článku) v tom případě bude obsahovat datastream "STRUCT_MAP" (MIME type text/xml, kódování UTF-8) s následujícím obsahem:
 
@@ -68,7 +68,7 @@ Datová struktura, vycházející z formátu dat Kramerius 3, předpokládá ná
   * periodicalvolume
   * periodicalitem
 
-Definiční soubory těchto modelů jsou součástí  [[POC|http://digit.lib.cas.cz/index.php?cat=fedora]], aktuální verze jsou v souboru [installation-x.x.x.zip](https://github.com/ceskaexpedice/kramerius/tree/master/installation) v adresáři fedora.
+Definiční soubory těchto modelů jsou součástí  [[POC|http://digit.lib.cas.cz/index.php?cat=fedora]], aktuální verze jsou v souboru [installation-x.x.x.zip](https://github.com/ceskaexpedice/kramerius/tree/kramerius5/installation) v adresáři fedora.
 
 Modely monograph a periodical jsou přiřazeny digitálním objektům, které tvoří kořen stromové struktury jednotlivých dokumentů. Při případném rozšiřování datové struktury Kramerius 5 o nové typy objektů je třeba pro každý nový typ definovat odpovídající content model a nový kořenový model přidat do seznamu kořenových modelů, definovaných konfiguračním parametrem fedora.topLevelModels (viz [[Instalace]])
 
@@ -98,7 +98,7 @@ Systém lze libovolně rozšiřovat o nové typy objektů přidáním přísluš
 
 # Zobrazení loga donátora
 
-Ikona donátora se u titulu v K4 zobrazuje, pokud je v FOXML daného titulu v datastreamu `RELS-EXT` uvedena RDF vazba `kramerius:hasDonator`. V ukázkové monografii Drobnůstky, která je k dispozici v souboru [installation-x.x.x.zip](https://github.com/ceskaexpedice/kramerius/tree/master/installation), je následující RDF vazba:    
+Ikona donátora se u titulu v K4 zobrazuje, pokud je v FOXML daného titulu v datastreamu `RELS-EXT` uvedena RDF vazba `kramerius:hasDonator`. V ukázkové monografii Drobnůstky, která je k dispozici v souboru [installation-x.x.x.zip](https://github.com/ceskaexpedice/kramerius/tree/kramerius5/installation), je následující RDF vazba:    
 
 ```
  <kramerius:hasDonator rdf:resource="info:fedora/donator:norway"/>   
@@ -106,7 +106,7 @@ Ikona donátora se u titulu v K4 zobrazuje, pokud je v FOXML daného titulu v da
 
 Cílem této vazby je speciální FOXML objekt ( v tomto případě má PID `donator:norway`), ve kterém je v datastreamu `LOGO` uloženo logo příslušného donátora ve formátu JPG. Současně s logem je zobrazován informační text uvedený v datastreamu `TEXT-CS`, resp. `TEXT-EN`.
 
-Soubor s logem Norských fondů je součástí standardní distribuce K4, najdete jej v souboru [installation-x.x.x.zip](https://github.com/ceskaexpedice/kramerius/tree/master/installation) v adresáři fedora.
+Soubor s logem Norských fondů je součástí standardní distribuce K4, najdete jej v souboru [installation-x.x.x.zip](https://github.com/ceskaexpedice/kramerius/tree/kramerius5/installation) v adresáři fedora.
 
 Chcete-li tedy v Krameriovi zobrazovat ikonu jiných sponzorů, musíte jen  vytvořit podle vzoru `donator:norway` vlastní FOXML soubor s logem sponzora, jeho PID nastavit  například na `donator:mujSponzor` , nainstalovat jej do úložiště Fedora a v titulech, u kterých se má toto logo zobrazovat, doplnit RDF vazbu `<kramerius:hasDonator rdf:resource="info:fedora/donator:mujSponzor"/>`
 
