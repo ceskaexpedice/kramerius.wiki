@@ -4,7 +4,7 @@ Popis instalace a konfigurace systému Kramerius 7 s integrovaným úložištěm
 
 Před instalací aplikace Kramerius je třeba nainstalovat následující systémové komponenty:
 
-  * Java: JDK 1.8 a vyšší
+  * Java: JDK 1.8
   * Aplikační server: Tomcat 8.x nebo 9.x
   * Databáze: Postgres 8.4 nebo novější
   * SMTP server: libovolný
@@ -264,7 +264,7 @@ Pokud na Kramerius 7 přecházíte z verze starší než 5.3.5, která ještě p
 
 # OAI4SOLR
 
-Kramerius 7 podporuje protokal OAI pomocí implementace `oai4solr`, která pracuje přímo nad daty indexu SOLR. Instalační soubory a popis instalace a konfigurace je k dipozici v modulu installation/oai (https://github.com/ceskaexpedice/kramerius/tree/master/installation/oai). Pro verzi SOLR6 použijte knihovnu `oai4solr6`, pro SOLR 7 a vyšší knihovnu `oai4solr7`
+Kramerius 7 podporuje protokal OAI pomocí implementace `oai4solr`, která pracuje přímo nad daty indexu SOLR. Instalační soubory a popis instalace a konfigurace je k dipozici v modulu installation/oai (https://github.com/ceskaexpedice/kramerius/tree/master/installation). Pro verzi SOLR6 použijte knihovnu `oai4solr6`, pro SOLR 7 a vyšší knihovnu `oai4solr7`
 
 
 
