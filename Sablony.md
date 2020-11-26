@@ -42,7 +42,7 @@ uncollapsed.xsl | /inc/results/xsl/uncollapsed.xsl|https://github.com/ceskaexped
 
 Vstupem procesu indexace jsou jednotlivé objekty FOXML, na něž je aplikována indexační XSLT šablona, která data transformuje do tvaru definovaného v [konfiguračním schematu SOLR](https://github.com/ceskaexpedice/kramerius/blob/master/installation/solr-6.x/kramerius/conf/managed-schema)
 
-Defaultní šablona je v knihovně indexer.jar uvnitř search.war, její obsah je [zde] (https://github.com/ceskaexpedice/kramerius/blob/master/processes/indexer/src/cz/incad/kramerius/indexer/res/K4.xslt). 
+Defaultní šablona je v knihovně indexer.jar uvnitř search.war, její obsah je [zde](https://github.com/ceskaexpedice/kramerius/blob/master/processes/indexer/src/cz/incad/kramerius/indexer/res/K4.xslt)
 
 Šablonu je možno předefinovat souborem `K4.xslt` v  adresáři `~/.kramerius4/xsl` 
 
