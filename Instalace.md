@@ -111,6 +111,19 @@ set JAVA_OPTS="-Djava.security.auth.login.config=<path_to_jaas>\jaas.conf"
 
 _Poznámka: V Tomcatu verze 9 se tato property nastavuje v souboru setenv.sh do systémové proměnné CATALINA_OPTS._
 
+
+## Konfigurace datasource
+
+Do souboru `$CATALINA_HOME/conf/context.xml` přidat definici datasource: 
+```
+<Resource name="jdbc/kramerius4" auth="Container" type="javax.sql.DataSource"
+        initialSize="3"
+        maxActive="100" maxIdle="30" maxWait="10000"
+        username="fedoraAdmin" password="fedoraAdmin" driverClassName="org.postgresql.Driver"
+        url="jdbc:postgresql://localhost/kramerius4"/>
+
+```
+
 ## Nastavení kódování URI
 
 V aplikačním serveru nastavte kódování URI na UTF-8  ([[příklad pro Tomcat|PrikladKonfigurace#URIEncoding]])
