@@ -49,6 +49,10 @@ datastreamStore.pattern=##/##
 
 Při přechodu z existující instalace Krameria 5 je potřeba uvedené výchozí hodnoty změnit podle skutečného umístění původního datového úložiště Fedora. 
 
+Parametry `.path` udávají cestu ke kořenovému adresáři příslušného úložiště (objectStore nebo datastreamStore). 
+
+Parametry `.pattern` určují vnitřní strukturu úložiště, tedy počet úrovní stromu podadresářů a počet adresářů v jednotlivých úrovních. Názvy adresářů odpovídají počátečním znakům MD5 hashe názvu uloženého souboru, každému znaku # v patternu tedy odpovídá jeden hexadecimální znak (0 - f). Výchozí pattern ##/## tedy znamená, že úložiště bude mít dvě úrovně adresářů, v každé z nich je maximálně 256 adresářů (00-ff), celkem tedy přibližně 65000 adresářů. Při rovnoměrném rozložení souborů by tedy počet souborů v jednom adresáři neměl pro běžné instalace překročit 1000 souborů. Jen pro skutečně velké instituce se stovkami milionů dokumentů by bylo vhodné změnit pattern na 3 úrovně (##/##/##). Strukturu úložiště je možné měnit jen pokud nic neobsahuje, pro změnu struktury existujícího úložiště je potřeba použít **Konvertor formátu úložiště**.    
+
 Pokud vaše instalace Fedory nepoužívá úložiště Akubra, ale starší formát Legacy-fs, můžete využít podporu tohoto fotmátu nastavením konfigurační property `legacyfs=true`. Podrobnosti ke konfiguraci Legacy-fs najdete níže na této stránce v sekci **Legacy low level storage**
 
 Alternativní možnost je konvertovat úložiště z formátu Legacy-fs do formátu Akubra pomocí nástroje popsaného v sekci **Konvertor formátu úložiště** na konci této stránky. 
