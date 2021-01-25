@@ -82,6 +82,14 @@ Ve stejné sekci `fedora.fcfg`, jako pro nastavení aliasů (resource index), je
 
 _(Poznámka: Kramerius podporuje implementaci Resource index Mulgara i MPTtripleStore. To, která implementace bude použita, je určeno konfigurační property `resource.index.service.class` v souboru `configuration.properties` - viz níže. Výchozí hodnota této property je nastavena na MPTtripleStore, protože implementace Mulgara není v současné podobě použitelná se službou OAI provider. )_
 
+## Adresářová struktura úložiště Akubra
+
+Konfigurace úložiště Akubra je popsána na wiki Fedora Commons https://wiki.lyrasis.org/display/FEDORA38/Configuring+Low+Level+Storage
+
+Pro velká úložiště je vhodné změnit pattern úložiště z defaultní hodnoty `##` na `##/##`.
+
+(Parametr pattern určuje vnitřní strukturu úložiště, tedy počet úrovní stromu podadresářů a počet adresářů v jednotlivých úrovních. Názvy adresářů odpovídají počátečním znakům MD5 hashe názvu uloženého souboru, každému znaku # v patternu tedy odpovídá jeden hexadecimální znak (0 - f). Výchozí pattern ## tedy znamená, že úložiště bude mít jednu úroveň adresářů, v ní je maximálně 256 adresářů (00-ff). Pokud předpokládáte větší objemy dat, např. více než milion dokumentů, je vhodné změnit pattern na `##/##`. Úložiště pak bude mít dvě úrovně adresářů, v každé maximálně 256 adresářů (00-ff), celkem tedy přibližně 65000 adresářů. Při rovnoměrném rozložení souborů by tedy počet souborů v jednom adresáři neměl pro běžné instalace překročit 1000 souborů. Jen pro skutečně velké instituce se stovkami milionů dokumentů by bylo vhodné změnit pattern na 3 úrovně (##/##/##). Strukturu úložiště je možné měnit jen pokud nic neobsahuje).
+
 ## Nastavení přístupových práv
 
 Aplikace Kramerius má vlastní systém řízení přístupových práv a nevyužívá systém XACML pravidel Fedora Commons. Pokud nepotřebujete k úložišti přistupovat odjinud, než z aplikace Kramerius, je tedy nejjednodušší úložiště vůbec nezveřejňovat a systém pravidel XACML nevyužívat. Deaktivace autorizačního systému je popsána v dokumentaci Fedora Commons, jednou z možností je v souboru fedora.fcfg v sekci `<module role="org.fcrepo.server.security.Authorization"` nastavit parametr `<param name="ENFORCE-MODE" value="permit-all-requests"/>`.
