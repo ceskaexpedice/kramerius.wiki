@@ -158,7 +158,7 @@ Uživatel, který má roli `user_role_1` má právo na DNNT dokumenty (v indexu 
 
 Druhá možnost je kombinovat značku s IP filterem. Pro tyty účely slouží `DNNT značka kombinovaná s IP filtrem`. Zde je příklad
 
-Uživatel, který má roli `user_role_2` má právo na DNNT dokumenty (v indexu jsou zaindexované jako `dnnt:true`) a pouze, pokud mají značku `priznak_jedna` a uživatel se připojuje s adresy `192.168.*.`
+Uživatel, který má roli `user_role_2` má právo na DNNT dokumenty (v indexu jsou zaindexované jako `dnnt:true`) a pouze, pokud mají značku `priznak_jedna` a uživatel se připojuje z adresy `192.168.*.`
 
 Standardní DNNT přístup zůstáva nezměněn. Tedy uživatel, který má nadefinované právo `DNNT Flag`, má právo na všechny DNNT dokumenty. Bez ohledu na naindexované značky. 
 
