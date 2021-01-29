@@ -171,9 +171,12 @@ Standardní DNNT přístup zůstáva nezměněn. Tedy uživatel, který má nade
 
 ## Přidělování DNNT příznaků a značek 
 
-Administrátorské procesy pro přidělování DNNT příznaků byly obohaceny o možnost přidělovat značky. Viz obrázky. 
+Administrátorské procesy pro přidělování DNNT příznaků byly obohaceny o možnost přidělovat značky. 
+Viz obrázky:
 
-Při vypnutém checkboxu se jedná o standardní přidělování případně odebírání příznaku dnnt (dnnt:true, dnnt:false) .  Pokud je možnost zapnutá, jedná se o přidělování  značky dokumentu. V případě, že dokument není dnnt, bude mu automaticky nastaven. 
+![Přiřazení dnnt příznaku](dnnt_images/dnnt-process.PNG)
+
+Při vypnutém checkboxu se jedná o standardní přidělování případně odebírání příznaku dnnt (`dnnt:true`, `dnnt:false`) .  Pokud je možnost zapnutá, jedná se o přidělování  značky dokumentu. V případě, že dokument není dnnt, bude mu automaticky nastaven. 
 
 ## Rozšíření API
 
@@ -190,6 +193,14 @@ Pokud je dílo poskytnuto v režimu dnnt a podle značky, tak krom standardních
 ```  
 
 ## Rozšíření Logování 
+
+Stejně jako api i logování je obohaceno o příznak dnnt-labels. Příklad logované hlášky: 
+
+```json
+{"date":"2021-01-28T22:53:03.427","dnnt-labels":"priznak-jedna","rootTitle":"Katalog výstavy čes. severovýchodu v Hořicích roku 1903","affilation":"staff@mzk.cz;member@mzk.cz;employee@mzk.cz","dcTitle":"[1a]","pid":"uuid:e74b568b-894c-4720-9b2d-48648ae365fe","rootPid":"uuid:9cd57b03-0797-4e8f-90cb-6987dd633034","mujadmin":"true","models_path":["/monograph/page"],"rootModel":"monograph","providedByDnnt":true,"organization":"MZK","publishers":["Nákladem Výstavního výboru"],"publishedDate":"1903","pids_path":["/uuid:9cd57b03-0797-4e8f-90cb-6987dd633034/uuid:e74b568b-894c-4720-9b2d-48648ae365fe"],"remoteAddr":"127.0.0.1","username":"_shibboleth__user@mzk.cz","dnnt":true,"policy":"private","authors":["Výstava českého severovýchodu (1903 : Hořice, Česko)"]}
+
+```  
+
 
 
 
