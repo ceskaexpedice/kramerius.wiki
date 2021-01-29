@@ -158,15 +158,18 @@ Uživatel, který má roli `user_role_1` má právo na DNNT dokumenty (v indexu 
 
 Druhá možnost je kombinovat značku s IP filterem. Pro tyty účely slouží `DNNT značka kombinovaná s IP filtrem`. Zde je příklad
 
-Uživatel, který má roli `user_role_2` má právo na DNNT dokumenty (v indexu jsou zaindexované jako `dnnt:true`) a pouze, pokud mají značku `priznak_jedna` a uživatel se připojuje s adresy 192.168.*. 
+Uživatel, který má roli `user_role_2` má právo na DNNT dokumenty (v indexu jsou zaindexované jako `dnnt:true`) a pouze, pokud mají značku `priznak_jedna` a uživatel se připojuje s adresy `192.168.*.`
 
-Pokud má uživatel nadefinováno standardní DNNT přístup, tedy nastaveno právo `DNNT Flag` řídí se pouze dnnt příznakem a má právo na všechny dokumenty, bez ohledu na nadefinované DNNT značky (labels). 
+Standardní DNNT přístup zůstáva nezměněn. Tedy uživatel, který má nadefinované právo `DNNT Flag`, má právo na všechny DNNT dokumenty. Bez ohledu na naindexované značky. 
 
 
 ## Přidělování DNNT příznaků a značek 
 
-Administrátorské procesy pro přidělování DNNT příznaků byly obohaceny o možnost přidělovat značky. 
+Administrátorské procesy pro přidělování DNNT příznaků byly obohaceny o možnost přidělovat značky. Viz obrázky. 
 
+Při vypnutém checkboxu se jedná o standardní přidělování případně odebírání příznaku dnnt (dnnt:true, dnnt:false) .  Pokud je možnost zapnutá, jedná se o přidělování  značky dokumentu. V případě, že dokument není dnnt, bude mu automaticky nastaven. 
+
+  
 
 
 
