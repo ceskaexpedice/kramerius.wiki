@@ -163,6 +163,11 @@ Uživatel, který má roli `user_role_2` má právo na DNNT dokumenty (v indexu 
 Pokud má uživatel nadefinováno standardní DNNT přístup, tedy nastaveno právo `DNNT Flag` řídí se pouze dnnt příznakem a má právo na všechny dokumenty, bez ohledu na nadefinované DNNT značky (labels). 
 
 
+## Přidělování DNNT příznaků a značek 
+
+Administrátorské procesy pro přidělování DNNT příznaků byly obohaceny o možnost přidělovat značky. 
+
+
 
 
 
