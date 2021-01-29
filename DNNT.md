@@ -180,7 +180,8 @@ Pokud je dílo poskytnuto v režimu dnnt a podle značky, tak krom standardních
 	"providedByDnnt": true,
 	"dnnt": true,
         ...
-}```json  
+}
+```  
 
 ## Rozšíření Logování 
 
