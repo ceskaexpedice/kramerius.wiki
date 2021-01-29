@@ -148,5 +148,20 @@ export.dnnt.query = ..
 
 
 
+## Rozšíření systému práv o značky(labels)
+
+Systém DNNT byl rozšířen o možnost přidání vlastní značky do DNNT dokumentu. To umožní jeměji granulavat přístup k dokumentu v tom smyslu, že je možné na ni návázat přístupové právo DNNT značka a tím definovat skupiny uživatelů (v rámci DNNT) které na ni mají práva.  
+
+Zde je příklad:  
+
+Uživatel, který má roli user_role_1 má právo na DNNT dokumenty (v indexu jsou zaindexované jako dnnt:true) a pouze, pokud mají značku "priznak_jedna". V parametrech práva je definový příznak, na který se uživatel může dostat. 
+
+
+
+DNNT Značka je 
+
+
+
+
 
 
