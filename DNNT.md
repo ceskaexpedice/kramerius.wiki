@@ -154,9 +154,15 @@ Systém DNNT byl rozšířen o možnost přidání vlastní značky do DNNT doku
 
 Zde je příklad:  
 
+![Akce read pro dnnt labels](dnnt_images/dnnt_znacka.PNG)
+
 Uživatel, který má roli `user_role_1` má právo na DNNT dokumenty (v indexu jsou zaindexované jako `dnnt:true`) a pouze, pokud mají značku `priznak_jedna`.
 
-Druhá možnost je kombinovat značku s IP filterem. Pro tyty účely slouží `DNNT značka kombinovaná s IP filtrem`. Zde je příklad
+Druhá možnost je kombinovat značku s IP filterem. Pro tyty účely slouží `DNNT značka kombinovaná s IP filtrem`. 
+
+Zde je příklad:
+
+![Akce read pro dnnt labels kombinovaný s IP filtrem](dnnt_images/dnnt_znacka_ipfilter.PNG)
 
 Uživatel, který má roli `user_role_2` má právo na DNNT dokumenty (v indexu jsou zaindexované jako `dnnt:true`) a pouze, pokud mají značku `priznak_jedna` a uživatel se připojuje z adresy `192.168.*.`
 
