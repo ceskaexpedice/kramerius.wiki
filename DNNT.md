@@ -169,7 +169,19 @@ Administrátorské procesy pro přidělování DNNT příznaků byly obohaceny o
 
 Při vypnutém checkboxu se jedná o standardní přidělování případně odebírání příznaku dnnt (dnnt:true, dnnt:false) .  Pokud je možnost zapnutá, jedná se o přidělování  značky dokumentu. V případě, že dokument není dnnt, bude mu automaticky nastaven. 
 
-  
+## Rozšíření API
+
+Pokud je dílo poskytnuto v režimu dnnt a podle značky, tak krom standardních atributů je v odpovědi rovněž přítomna značka, podle které mu dokument byl poskytnutý. 
+
+```json
+{
+"dnnt-labels":"priznak-jedna",
+"datanode":false,"replicatedFrom":["http://vmkramerius.incad.cz:18080/search/handle/uuid:9cd57b03-0797-4e8f-90cb-6987dd633034"],
+"pid":"uuid:9cd57b03-0797-4e8f-90cb-6987dd633034",
+"handle":{"href":"http://localhost:8080/search/handle/uuid:9cd57b03-0797-4e8f-90cb-6987dd633034"},"title":"Katalog výstavy čes. severovýchodu v Hořicích roku 1903","providedByDnnt":true,"context":[[{"pid":"uuid:9cd57b03-0797-4e8f-90cb-6987dd633034","model":"monograph"}]],"model":"monograph","root_title":"Katalog výstavy čes. severovýchodu v Hořicích roku 1903","root_pid":"uuid:9cd57b03-0797-4e8f-90cb-6987dd633034","policy":"private","dnnt":true}  
+```json  
+
+## Rozšíření Logování 
 
 
 
