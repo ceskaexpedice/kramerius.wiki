@@ -175,11 +175,12 @@ Pokud je dílo poskytnuto v režimu dnnt a podle značky, tak krom standardních
 
 ```json
 {
-"dnnt-labels":"priznak-jedna",
-"datanode":false,"replicatedFrom":["http://vmkramerius.incad.cz:18080/search/handle/uuid:9cd57b03-0797-4e8f-90cb-6987dd633034"],
-"pid":"uuid:9cd57b03-0797-4e8f-90cb-6987dd633034",
-"handle":{"href":"http://localhost:8080/search/handle/uuid:9cd57b03-0797-4e8f-90cb-6987dd633034"},"title":"Katalog výstavy čes. severovýchodu v Hořicích roku 1903","providedByDnnt":true,"context":[[{"pid":"uuid:9cd57b03-0797-4e8f-90cb-6987dd633034","model":"monograph"}]],"model":"monograph","root_title":"Katalog výstavy čes. severovýchodu v Hořicích roku 1903","root_pid":"uuid:9cd57b03-0797-4e8f-90cb-6987dd633034","policy":"private","dnnt":true}  
-```json  
+        ...
+	"dnnt-labels": "priznak-jedna",
+	"providedByDnnt": true,
+	"dnnt": true,
+        ...
+}```json  
 
 ## Rozšíření Logování 
 
