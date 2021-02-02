@@ -122,7 +122,7 @@ Do souboru `$CATALINA_HOME/conf/context.xml` přidat definici datasource:
 ```
 <Resource name="jdbc/kramerius4" auth="Container" type="javax.sql.DataSource"
         initialSize="3"
-        maxActive="100" maxIdle="30" maxWait="10000"
+        maxTotal="100" maxIdle="30" maxWaitMillis="10000"
         username="fedoraAdmin" password="fedoraAdmin" driverClassName="org.postgresql.Driver"
         url="jdbc:postgresql://localhost/kramerius4"/>
 
