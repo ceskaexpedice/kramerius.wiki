@@ -180,7 +180,7 @@ Při vypnutém checkboxu se jedná o standardní přidělování případně ode
 
 ## Rozšíření API
 
-Pokud je dílo poskytnuto v režimu dnnt a podle značky, tak krom standardních atributů je v odpovědi rovněž přítomna značka, podle které mu dokument byl poskytnutý. 
+Pokud je dílo poskytnuto v režimu dnnt a podle značky, tak krom standardních atributů je v odpovědi rovněž přítomna značka podle které mu dokument byl poskytnutý. 
 
 ```json
 {
