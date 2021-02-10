@@ -1,4 +1,3 @@
-# Vyhledávací index
 Popis aktuální podoby schématu: [Google spreadsheet](https://docs.google.com/spreadsheets/d/1DoDnSIGPqPnYbb0U2RSNLKm9eAY2FQNimJyTPeQsC2A/edit#gid=0)
 
 # Přehled verzí a změn
