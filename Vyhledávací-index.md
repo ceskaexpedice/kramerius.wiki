@@ -11,5 +11,7 @@ Testy: [https://github.com/ceskaexpedice/kramerius/tree/indexer/search-index/src
 ## Verze 1 (ve vývoji) ##
 
 ### Změny ###
- * přidáno pole pro verzi, všechny nově (plně) zaindexované dokumenty budou mít hodnotu pole nastavenou na 1
+ * přidáno pole pro verzi, 
+   * všechny nově (plně) zaindexované dokumenty budou mít hodnotu pole nastavenou na 1
+   * číslo verze bude dostupné přes API (/api/client/v6.0/...)
  * přidáno pole pro evidenci probíhajících celkových indexací
