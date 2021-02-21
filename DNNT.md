@@ -201,6 +201,10 @@ Stejně jako api i logování je obohaceno o příznak dnnt-labels. Příklad lo
 
 ```  
 
+## Úprava SOLR schématu
+
+Z důvodu podpory labels bylo upraveno schéma. Viz (https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/solr-6.x/kramerius/conf/managed-schema#L567). 
+ 
 
 
 
