@@ -206,6 +206,17 @@ Stejně jako api i logování je obohaceno o příznak dnnt-labels. Příklad lo
 Z důvodu podpory labels bylo upraveno schéma. Viz (https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/solr-6.x/kramerius/conf/managed-schema#L567). 
  
 
+## Procesy označování přes API z příkazové řádky
+
+Přidání/Odebrání značky "label-1":
+
+```
+curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"true\","label-1",\"uuid:530719f5-ee95-4449-8ce7-12b0f4cadb22\", ..... ]}" -X POST http://localhost:8080/search/api/v4.6/processes?def=dnntlabel
+```
+
+
+
+
 
 
 
