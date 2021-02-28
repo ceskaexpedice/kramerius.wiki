@@ -185,7 +185,8 @@ Pokud je dílo poskytnuto v režimu dnnt a podle značky, tak krom standardních
 ```json
 {
         ...
-	"dnnt-labels": "priznak-jedna",
+        "providedByLabel":"priznak-jedna",
+	"dnnt-labels": ["priznak-jedna","priznak-jedna"],
 	"providedByDnnt": true,
 	"dnnt": true,
         ...
