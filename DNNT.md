@@ -193,6 +193,25 @@ Pokud je dílo poskytnuto v režimu dnnt a podle značky, tak krom standardních
 }
 ```  
 
+Pro potřeby filtrování je rozšířen endpoint o možnost získání všech labels  které jsou s aktuálním uživatelem svázány. (Buď přes roli nebo přes IP adresu).  
+
+Příklad: 
+
+```json
+{
+	"lname": "not_logged",
+	"firstname": "not_logged",
+	"surname": "not_logged",
+	"session": {},
+	"roles": [{
+		"name": "common_users",
+		"id": 1
+	}],
+	"id": -1,
+	"labels": ["terminal-dto"]
+}
+```  
+
 ## Rozšíření Logování 
 
 Stejně jako api i logování je obohaceno o příznak dnnt-labels. Příklad logované hlášky: 
