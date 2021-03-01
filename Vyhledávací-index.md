@@ -8,7 +8,7 @@ Popis aktuální podoby schématu: [Google spreadsheet](https://docs.google.com/
    * udává verzi Indexeru, ve které byl konkrétní (top-level) objekt indexován; hodnota se zvýší jen při úplné (re)indexaci
    * všechny doposud indexované dokumenty, které pole nemají, budou interpretovány, jako by měly _indexer_version_ s hodnotou 0
    * číslo aktuální verze Indexeru bude dostupné přes API (GET /api/client/v6.0/info)
- * přidáno pole _total_indexation_in_progress_ 
+ * přidáno pole _full_indexation_in_progress_ 
    * pro evidenci probíhajících celkových indexací (jen pro účely indexace)
    * k detekci dokumentů, u kterých úplná indexace nebyla dokončena kvůli chybám v datech některého potomka
 
