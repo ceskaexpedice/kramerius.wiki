@@ -9,8 +9,8 @@ Popis aktuální podoby schématu: [Google spreadsheet](https://docs.google.com/
    * všechny doposud indexované dokumenty, které pole nemají, budou interpretovány, jako by měly _indexer_version_ s hodnotou 0
    * číslo aktuální verze Indexeru bude dostupné přes API (GET /api/client/v6.0/info)
  * přidáno pole _full_indexation_in_progress_ 
-   * pro evidenci probíhajících celkových indexací (jen pro účely indexace)
-   * k detekci dokumentů, u kterých úplná indexace nebyla dokončena kvůli chybám v datech některého potomka
+   * pro evidenci probíhajících úplných indexací
+   * a k detekci dokumentů, u kterých úplná indexace nebyla dokončena kvůli chybám v datech některého potomka
 
 ## Verze 0 ##
 Nultá verze, ještě neobsahuje informaci o verzi indexu.
