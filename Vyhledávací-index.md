@@ -11,6 +11,7 @@ Popis aktuální podoby schématu: [Google spreadsheet](https://docs.google.com/
  * přidáno pole _full_indexation_in_progress_ 
    * pro evidenci probíhajících úplných indexací
    * a k detekci dokumentů, u kterých úplná indexace nebyla dokončena kvůli chybám v datech některého potomka
+ * typ bbox je stored, v opačném případě nefunguje atomic update 
 
 ## Verze 0 ##
 Nultá verze, ještě neobsahuje informaci o verzi indexu.
