@@ -241,10 +241,10 @@ curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"fal
 Přidání a odebrání značky "label-1" pro csv soubor:
 
 ```
-curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"true\","label-1",\"path_to_cvs_file\" ]}" -X POST http://localhost:8080/search/api/v4.6/processes?def=dnntcsvlabeledflag
+curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"true\","label-1",\"absolute_path_to_cvs_file\" ]}" -X POST http://localhost:8080/search/api/v4.6/processes?def=dnntcsvlabeledflag
 ```
 ```
-curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"false\","label-1",\"path_to_cvs_file\" ]}" -X POST http://localhost:8080/search/api/v4.6/processes?def=dnntcsvlabeledflag
+curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"false\","label-1",\"absolute_path_to_cvs_file\" ]}" -X POST http://localhost:8080/search/api/v4.6/processes?def=dnntcsvlabeledflag
 ```
 
 
