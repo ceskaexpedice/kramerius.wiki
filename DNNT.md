@@ -228,18 +228,24 @@ Z důvodu podpory labels bylo upraveno schéma. Viz (https://github.com/ceskaexp
 
 ## Procesy označování přes API z příkazové řádky
 
-Přidání značky "label-1":
+Přidání a odebrání značky "label-1" pro konkrétní pid:
 
 ```
 curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"true\","label-1",\"uuid:530719f5-ee95-4449-8ce7-12b0f4cadb22\" ]}" -X POST http://localhost:8080/search/api/v4.6/processes?def=dnntlabel
 ```
 
-Odebrání značky "label-1":
-
 ```
 curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"false\","label-1",\"uuid:530719f5-ee95-4449-8ce7-12b0f4cadb22\" ]}" -X POST http://localhost:8080/search/api/v4.6/processes?def=dnntlabel
 ```
 
+Přidání a odebrání značky "label-1" pro csv soubor:
+
+```
+curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"true\","label-1",\"path_to_cvs_file\" ]}" -X POST http://localhost:8080/search/api/v4.6/processes?def=dnntcsvlabeledflag
+```
+```
+curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"false\","label-1",\"path_to_cvs_file\" ]}" -X POST http://localhost:8080/search/api/v4.6/processes?def=dnntcsvlabeledflag
+```
 
 
 
