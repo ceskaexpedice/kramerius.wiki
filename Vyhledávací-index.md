@@ -12,6 +12,7 @@ Popis aktuální podoby schématu: [Google spreadsheet](https://docs.google.com/
    * pro evidenci probíhajících úplných indexací
    * a k detekci dokumentů, u kterých úplná indexace nebyla dokončena kvůli chybám v datech některého potomka
  * typ bbox je stored, v opačném případě nefunguje atomic update 
+ * při neplatných souřadnicích (zeměpisná šířka mimo interval <-90°,90°>, nebo zeměpisná výška mimo interval <-180°,180°>) Indexer souřadnice zahazuje (a zaloguje chybu v datech), doposud to způsobovalo nedokončenou indexaci v důsledku chyby od SOLR.
 
 ## Verze 0 ##
 Nultá verze, ještě neobsahuje informaci o verzi indexu.
