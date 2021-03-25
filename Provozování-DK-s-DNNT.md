@@ -19,6 +19,20 @@ Minimální verze:
 
 ## Informace a podmínky provozu
 
+### Povinné - vedení Statistics.log
+
+1. V souvislosti s provozováním DK s DNNT nebo COVID **je nutné** z **aprobované verze** generovat interní statistiky počtu užití jednotlivých stránek jednotlivými přihlášenými uživateli
+1. V tomcatu je to podmíněno nastavením rozšíření loggera v conf/logging.properties s názvem [kramerius.access](https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/elk/tomcat/conf/logging.properties#L16-L31)
+1. Takto tvořené logy dle citovaného nastavení se objevují samostatně jako denní _statistics.YYYY-MM-DD_  a obsahují [nezbytné údaje](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#logov%C3%A1n%C3%AD) pro rozúčtování kolektivních licencí 
+1. Tyto statistiky je nutné zabezpečit a uchovávat po dobu 1 roku ode dne vzniku
+1. V součastnosti do mergu verzí jenom aprobované verze umožňují generování statistik - specifických logů
+1. Statistiky musí být ošetřeny pro sdělení potřeb vykazování anonymizací
+1. Obecní informace k statistikám a spůsobu jejich nastavení:
+    1. [Logování](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#logov%C3%A1n%C3%AD)
+    1. [DNNT](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#roz%C5%A1%C3%AD%C5%99en%C3%AD-logov%C3%A1n%C3%AD)
+
+_Poznámka_: Bez zavedení příznaku pro licence v rámci setu děl (viz níže) se nedají cíleně specificky spřístupňovat a nejsou odlišené v statistikách jinak než na základě příznaku private
+
 ### Nepovinné - Označování licence děl
 _Zatím dobrovolné_ pro označování **značek**-> povinnost nastane od připravované aprobované verze 5.5 merge
 _Všechna díla, mimořádne spřístupňovaná na základě kolektivních licencí budou muset být označena tzv. licenčním labelem, rsp. značkou_
@@ -32,19 +46,6 @@ _Všechna díla, mimořádne spřístupňovaná na základě kolektivních licen
  - `dnnto` - pro díla dostupné online a na terminálu
  - `covid` - pro díla jinak nedostupná, dočasné nastavení pro specifickou licenci do 30.6.2021 NDK 
 
-### Statistics.log
-
-1. V souvislosti s provozováním DK s DNNT nebo COVID **je nutné** z **aprobované verze** generovat interní statistiky počtu užití jednotlivých stránek jednotlivými přihlášenými uživateli
-1. V tomcatu je to podmíněno nastavením rozšíření loggera v conf/logging.properties s názvem [kramerius.access](https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/elk/tomcat/conf/logging.properties#L16-L31)
-1. Takto tvořené logy dle citovaného nastavení se objevují samostatně jako denní _statistics.YYYY-MM-DD_  a obsahují [nezbytné údaje](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#logov%C3%A1n%C3%AD) pro rozúčtování kolektivních licencí 
-1. Tyto statistiky je nutné zabezpečit a uchovávat po dobu 1 roku ode dne vzniku
-1. V součastnosti do mergu verzí jenom aprobované verze umožňují generování statistik - specifických logů
-1. Statistiky musí být ošetřeny pro sdělení potřeb vykazování anonymizací
-1. Obecní informace k statistikám a spůsobu jejich nastavení:
-    1. [Logování](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#logov%C3%A1n%C3%AD)
-    1. [DNNT](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#roz%C5%A1%C3%AD%C5%99en%C3%AD-logov%C3%A1n%C3%AD)
-
-_Poznámka_: Bez zavedení příznaku pro licence v rámci setu děl (viz výše) se nedají cíleně specificky spřístupňovat a nejsou odlišené v statistikách jinak než na základě příznaku private
 
 
 ## Rozcestník dokumentace - Wiki
