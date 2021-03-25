@@ -19,10 +19,10 @@ Minimální verze:
 
 ## Informace a podmínky provozu
 
-### Označování licence děl
-_Všechna díla, mimořádne spřístupňovaná na základě kolektivních licencí musí být označena tzv. licenčním labelem, rsp. značkou_
+### Nepovinné - Označování licence děl
+_Zatím dobrovolné_ pro označování **značek**-> povinnost nastane od připravované aprobované verze 5.5 merge
+_Všechna díla, mimořádne spřístupňovaná na základě kolektivních licencí budou muset být označena tzv. licenčním labelem, rsp. značkou_
 
-_Zatím nepovinné_ pro označování **značek**-> povinnost od připravované aprobované verze 5.5 merge
 
 1. Díla pro takovéto označení jsou vybrána do seznamu UUID (co řádek to kořenové UUID nebo jenom UUID nejvyššího uzlu)
 1. Předpokladem je [zavést rozšírené schéma SOLR](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#%C3%9Aprava-solr-sch%C3%A9matu) 
@@ -44,7 +44,7 @@ _Zatím nepovinné_ pro označování **značek**-> povinnost od připravované 
     1. [Logování](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#logov%C3%A1n%C3%AD)
     1. [DNNT](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#roz%C5%A1%C3%AD%C5%99en%C3%AD-logov%C3%A1n%C3%AD)
 
-_Poznámka_: Bez zavedení příznaku pro dnnt v rámci setu děl se nedají specificky spřístupňovat a nejsou odlišené v statistikách
+_Poznámka_: Bez zavedení příznaku pro licence v rámci setu děl (viz výše) se nedají cíleně specificky spřístupňovat a nejsou odlišené v statistikách jinak než na základě příznaku private
 
 
 ## Rozcestník dokumentace - Wiki
