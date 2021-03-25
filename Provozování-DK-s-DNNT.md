@@ -9,7 +9,7 @@ Minimální verze:
 
 ## Testy
 
-1. V testu: [Kramerius 5.4.8-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.8-dnnt), release: 1.3.2021, aprobace: je blízko
+1. Právě probíhá: [Kramerius 5.4.8-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.8-dnnt), release: 1.3.2021
 
 ## Legacy
 
