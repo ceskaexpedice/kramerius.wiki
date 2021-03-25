@@ -40,7 +40,7 @@ _Všechna díla, mimořádne spřístupňovaná na základě kolektivních licen
 
 1. Díla pro takovéto označení jsou vybrána do seznamu UUID (co řádek to kořenové UUID nebo jenom UUID nejvyššího uzlu)
 1. Předpokladem je [zavést rozšírené schéma SOLR](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#%C3%9Aprava-solr-sch%C3%A9matu) 
-1. Spuštění procesu přidělování značky, rsp. licence nad dílama probíha v rámci [Administrátorského rozhraní](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#p%C5%99id%C4%9Blov%C3%A1n%C3%AD-dnnt-p%C5%99%C3%ADznak%C5%AF-a-zna%C4%8Dek) nebo [API jádra](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#procesy-ozna%C4%8Dov%C3%A1n%C3%AD-p%C5%99es-api-z-p%C5%99%C3%ADkazov%C3%A9-%C5%99%C3%A1dky)
+1. Spuštění procesu přidělování značky, rsp. licence nad tituly je řízeno v rámci [Administrátorského rozhraní](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#p%C5%99id%C4%9Blov%C3%A1n%C3%AD-dnnt-p%C5%99%C3%ADznak%C5%AF-a-zna%C4%8Dek) nebo [API jádra](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#procesy-ozna%C4%8Dov%C3%A1n%C3%AD-p%C5%99es-api-z-p%C5%99%C3%ADkazov%C3%A9-%C5%99%C3%A1dky)
 1. Povinná nomeklatura značek pro kolektivní licence:
  - `dnntt` - pro díla dostupné na terminálu
  - `dnnto` - pro díla dostupné online a na terminálu
