@@ -4,6 +4,7 @@ Popis verzí a historie verzí aprobovaných NK ČR pro provoz vlastní digitál
 
 ## Produkce
 
+Minimální verze:
 1. [Kramerius 5.4.6-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.6-dnnt), release: 3.11.2020, aprobace 3.11.2020
 
 ## Testy
@@ -17,9 +18,11 @@ Popis verzí a historie verzí aprobovaných NK ČR pro provoz vlastní digitál
 1. [Kramerius 5.4.3-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.3-dnnt) (beta), release: 18.1.2019, aprobace 1.4.2019
 
 ## Informace a podmínky provozu
-_Všechna díla, mimořádne spřístupňovaná na základě kolektivních licencí musí být označena tzv. licenčním labelem, rsp. značkou_
 
 ### Označování licence děl
+_Všechna díla, mimořádne spřístupňovaná na základě kolektivních licencí musí být označena tzv. licenčním labelem, rsp. značkou_
+
+- zatím _nepovinné_ pro označování **značek**-> povinnost od aprobované verze 5.5 merge
 
 1. Díla pro takovéto označení jsou vybrána do seznamu UUID (co řádek to kořenové UUID nebo jenom UUID nejvyššího uzlu)
 1. Předpokladem je [zavést rozšírené schéma SOLR](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#%C3%9Aprava-solr-sch%C3%A9matu) 
@@ -42,6 +45,7 @@ _Všechna díla, mimořádne spřístupňovaná na základě kolektivních licen
     1. [DNNT](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#roz%C5%A1%C3%AD%C5%99en%C3%AD-logov%C3%A1n%C3%AD)
 
 _Poznámka_: Bez zavedení příznaku pro dnnt v rámci setu děl se nedají specificky spřístupňovat a nejsou odlišené v statistikách
+
 
 ## Rozcestník dokumentace - Wiki
 
