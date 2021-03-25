@@ -22,7 +22,7 @@ Minimální verze:
 ### Označování licence děl
 _Všechna díla, mimořádne spřístupňovaná na základě kolektivních licencí musí být označena tzv. licenčním labelem, rsp. značkou_
 
-- zatím _nepovinné_ pro označování **značek**-> povinnost od aprobované verze 5.5 merge
+_Zatím nepovinné_ pro označování **značek**-> povinnost od připravované aprobované verze 5.5 merge
 
 1. Díla pro takovéto označení jsou vybrána do seznamu UUID (co řádek to kořenové UUID nebo jenom UUID nejvyššího uzlu)
 1. Předpokladem je [zavést rozšírené schéma SOLR](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#%C3%9Aprava-solr-sch%C3%A9matu) 
@@ -36,7 +36,7 @@ _Všechna díla, mimořádne spřístupňovaná na základě kolektivních licen
 
 1. V souvislosti s provozováním DK s DNNT **je nutné** z **aprobované verze** generovat interní statistiky počtu užití jednotlivých stránek
 1. V tomcatu je to podmíněno nastavením rozšíření loggera v conf/logging.properties s názvem [kramerius.access](https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/elk/tomcat/conf/logging.properties#L16-L31)
-1. Takto tvořené logy dle citovaného nastavení se objevují samostatně jako denní _statistics_.X  a obsahují [nezbytné údaje](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#logov%C3%A1n%C3%AD) pro rozúčtování kolektivních licencí 
+1. Takto tvořené logy dle citovaného nastavení se objevují samostatně jako denní _statistics.YYYY-MM-DD_  a obsahují [nezbytné údaje](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#logov%C3%A1n%C3%AD) pro rozúčtování kolektivních licencí 
 1. Tyto statistiky je nutné zabezpečit a uchovávat po dobu 1 roku ode dne vzniku
 1. V součastnosti do mergu verzí jenom aprobované verze umožňují generování statistik - specifických logů
 1. Statistiky musí být ošetřeny pro sdělení potřeb vykazování anonymizací
