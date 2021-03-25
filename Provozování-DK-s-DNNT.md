@@ -1,4 +1,4 @@
-# Aprobované verze pro zpřistupňovaní NDK-DNNT: 
+# Aprobované verze pro zpřístupňování NDK-DNNT: 
 
 Popis verzí a historie verzí aprobovaných NK ČR pro provoz vlastní digitálni knihovny s licencí pro DNNT:
 
