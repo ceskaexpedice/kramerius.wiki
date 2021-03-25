@@ -19,6 +19,13 @@ Minimální verze:
 
 ## Informace a podmínky provozu
 
+### Administrativní registrace
+
+- nahlášení provozních kontaktů (Jmeno, Prijmeni, mail, telefon) na adresu dnnt-registrace@nkp.cz
+  - Administrativní kontakt
+  - Technický správce 1 a 2 (Kramerius + Service Provider)
+  - Obsahový správce
+
 ### Povinné - vedení Statistics.log
 
 1. V souvislosti s provozováním DK s DNNT nebo COVID **je nutné** z **aprobované verze** generovat interní statistiky počtu užití jednotlivých stránek jednotlivými přihlášenými uživateli
