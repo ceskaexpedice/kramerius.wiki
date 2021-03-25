@@ -34,7 +34,7 @@ _Všechna díla, mimořádne spřístupňovaná na základě kolektivních licen
 
 ### Statistics.log
 
-1. V souvislosti s provozováním DK s DNNT **je nutné** z **aprobované verze** generovat interní statistiky počtu užití jednotlivých stránek
+1. V souvislosti s provozováním DK s DNNT nebo COVID **je nutné** z **aprobované verze** generovat interní statistiky počtu užití jednotlivých stránek jednotlivými přihlášenými uživateli
 1. V tomcatu je to podmíněno nastavením rozšíření loggera v conf/logging.properties s názvem [kramerius.access](https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/elk/tomcat/conf/logging.properties#L16-L31)
 1. Takto tvořené logy dle citovaného nastavení se objevují samostatně jako denní _statistics.YYYY-MM-DD_  a obsahují [nezbytné údaje](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#logov%C3%A1n%C3%AD) pro rozúčtování kolektivních licencí 
 1. Tyto statistiky je nutné zabezpečit a uchovávat po dobu 1 roku ode dne vzniku
