@@ -1,9 +1,11 @@
 Popis aktuální podoby schématu: [Google spreadsheet](https://docs.google.com/spreadsheets/d/1DoDnSIGPqPnYbb0U2RSNLKm9eAY2FQNimJyTPeQsC2A/edit#gid=0)
 
 # Přehled verzí a změn
-## Verze 1 (ve vývoji) ##
+## Verze 2 ##
+ * přidána další detekce neplatných souřadnic, opět v takovém případě špatná data nezpůsobí nezaindexování objektu, ale jen zalogování chyby
 
-### Změny ###
+## Verze 1 ##
+
  * přidáno pole _indexer_version_ 
    * udává verzi Indexeru, ve které byl konkrétní (top-level) objekt indexován; hodnota se zvýší jen při úplné (re)indexaci
    * všechny doposud indexované dokumenty, které pole nemají, budou interpretovány, jako by měly _indexer_version_ s hodnotou 0
