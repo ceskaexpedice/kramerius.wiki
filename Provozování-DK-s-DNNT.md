@@ -4,8 +4,9 @@ Popis verzí a historie verzí aprobovaných NK ČR pro provoz vlastní digitál
 
 ## Produkční verze
 
-Minimální verze:
 1. [Kramerius 5.4.8-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.8-dnnt), release: 1.3.2021, aprobace 30.3.2020, dop. klient [Kramerius klient 2.0.5](https://github.com/ceskaexpedice/kramerius-web-client/releases/tag/v2.0.5)
+
+Minimální verze:
 1. [Kramerius 5.4.6-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.6-dnnt), release: 3.11.2020, aprobace 3.11.2020
 
 ## Testy
