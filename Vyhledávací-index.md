@@ -4,7 +4,7 @@ Popis aktuální podoby schématu: [Google spreadsheet](https://docs.google.com/
 Jde jednak o změny v schématu indexu, ale také o úpravy logiky indexování (konverze dat).
 
 ## Verze 3 ##
- * upraveno zpracování souřadnic: indexují se i některé nestandardní zápisy, doposud ignorované
+ * upraveno zpracování souřadnic a datumů: indexují se i některé nestandardní zápisy, doposud ignorované
 
 ## Verze 2 ##
  * přidána další detekce neplatných souřadnic, opět v takovém případě špatná data nezpůsobí nezaindexování objektu, ale jen zalogování chyby
