@@ -1,6 +1,8 @@
 Popis aktuální podoby schématu: [Google spreadsheet](https://docs.google.com/spreadsheets/d/1DoDnSIGPqPnYbb0U2RSNLKm9eAY2FQNimJyTPeQsC2A/edit#gid=0)
 
-# Přehled verzí a změn
+# Přehled verzí a změn vyhledávacího indexu a Indexeru
+Jde jednak o změny v schématu indexu, ale také o úpravy logiky indexování (konverze dat).
+
 ## Verze 3 ##
  * upraveno zpracování souřadnic: indexují se i některé nestandardní zápisy, doposud ignorované
 
