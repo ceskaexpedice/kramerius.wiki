@@ -3,6 +3,16 @@ Popis aktuální podoby schématu: [Google spreadsheet](https://docs.google.com/
 # Přehled verzí a změn vyhledávacího indexu a Indexeru
 Jde jednak o změny v schématu indexu, ale také o úpravy logiky indexování (konverze dat).
 
+## Verze 4 ##
+ * upraveno zpracování datumů: indexují se i některé nestandardní zápisy, doposud ignorované
+   * rozsah let
+     * '[mezi 1695 a 1730]', 'mezi 1620 a 1630', 'mezi 1680 a 1730]', '[mezi 1739? a 1750?]'
+     * '[mezi 1897-1908]', '[mezi 1898-1914?]', '[mezi 1898?-1914]', '[mezi 1895-1919', 'mezi 1895-1919]'
+   * století
+     * '[18--]', '[18--?]', '18--?', '18--?]'
+   * desetiletí
+     * '[183-]', '[183-?]', '183-?', '183-?]', '183-'
+
 ## Verze 3 ##
  * upraveno zpracování souřadnic a datumů: indexují se i některé nestandardní zápisy, doposud ignorované
 
