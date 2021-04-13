@@ -279,7 +279,7 @@ V hlavním menu je nyní přístupný proces, který umožní vytvořit přístu
 Vstupní parametry procesu jsou následující: 
 
 * **Datum od, Datum do**  - Rozmezí pro které se mají logy vygenerovat
-* **Adresář pro logy**  - Adresář, kde se mají logy vygenerovat. Pro každý den jeden soubor. Název je složen z následujícího statistics-<instituce>-<datum>.log
+* **Adresář pro logy**  - Adresář, kde se mají logy vygenerovat. Pro každý den jeden soubor. Název je složen z následujícího statistics-``<instituce``>-``<datum``>.log
 * **Instituce**  - Instituce. Je součástí názvu log souborů. 
 * **Anonymizovat pole**  - Pole, která mají být ve výsledném JSONu anonymizována. Jedná se o seznnam klíčů. Standardní hodnota je:  `username,session_eppn,dnnt_user,eduPersonUniqueId,affilation`
  
