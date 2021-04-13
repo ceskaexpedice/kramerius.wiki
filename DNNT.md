@@ -272,7 +272,7 @@ Pro volání endpointu je nutno mít nastavení oprávnění `SHOW_STATISTICS`
 
 V hlavním menu je nyní přístupný proces, který umožní vytvořit přístupové logy za určité období. Vstupní parametry procesu jsou následující: 
 
-
+![Položka v menu](dnnt_images/process_access_log_menu.PNG)
 
 
 
