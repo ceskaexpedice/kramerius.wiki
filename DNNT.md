@@ -247,6 +247,34 @@ curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"tru
 curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"false\","label-1",\"absolute_path_to_cvs_file\" ]}" -X POST http://localhost:8080/search/api/v4.6/processes?def=dnntcsvlabeledflag
 ```
 
+# Rozšíření ve verzi 5.6
+
+
+## API pro výpis statistik
+
+Byl vytvořen endpoint pro výpis statistik, který umožňuje krom standardních exportů (statistky dle modelů, autorů, jazyků, roční výkaz) vytvořit i export přístupových logů ve formátu pro NK. Způsob volání je následující:  
+
+`GET http://<kramerius>/search/api/v5.0/admin/statistics/nkp/export?action=READ&dateFrom=<day>&dateTo=<day>&visibility=ALL&file=myoutput.txt`
+
+kde význam parametrů je následující:
+ * action - Typ akce. Pro výkaz pro NKP má smysl pouze READ. Další možnosti jsou PDF nebo PRINT
+ * dateFrom - Povinný parametr. Den od kterého se má statistika generovat. Formát zápisu je `yyyy.MM.dd`. 
+ * dateTo - Povinný parametr. Den do kterého se má statistika generovat. Formát zápisu je `yyyy.MM.dd`. 
+ * visbility - Povinný parametr. Dostupnost díla. Možné parametry jsou `ALL | PUBLIC | PRIVATE`. V případě logů má smysl pouze hodnota `ALL` 
+ * file - Název souboru. Pokud není uveden, použije defaultní název export.dat
+
+Příklad volání pro generování statitistik v období mezi 12.4 do 14.4.2021
+ 
+`http://localhost:8080/search/api/v5.0/admin/statistics/nkp/export?action=READ&dateFrom=2021.04.12&dateTo=2021.04.14&visibility=ALL&file=access-2021.04.14.txt`
+
+Pro volání endpointu je nutno mít nastavení oprávnění `SHOW_STATISTICS`
+  
+## Proces pro generování přístupů 
+
+V hlavním menu je nyní dostupná akce, která umožní 
+
+
+
 
 
 
