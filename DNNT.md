@@ -271,7 +271,8 @@ Pro volání endpointu je nutno mít nastavení oprávnění `SHOW_STATISTICS`
   
 ## Proces pro generování přístupů 
 
-V hlavním menu je nyní dostupná akce, která umožní 
+V hlavním menu je nyní přístupný proces, který umožní vytvořit přístupové logy za určité období. Vstupní parametry procesu jsou následující: 
+
 
 
 
