@@ -1,0 +1,85 @@
+# Aprobované verze pro zpřístupňování NDK-DNNT: 
+
+Popis verzí a historie verzí aprobovaných NK ČR pro provoz vlastní digitálni knihovny s licencí pro DNNT:
+
+## Produkční verze
+
+1. [Kramerius 5.4.8-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.8-dnnt), release: 1.3.2021, aprobace 30.3.2020, dop. klient [Kramerius klient 2.0.5](https://github.com/ceskaexpedice/kramerius-web-client/releases/tag/v2.0.5)
+
+Minimální verze:
+1. [Kramerius 5.4.6-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.6-dnnt), release: 3.11.2020, aprobace 3.11.2020
+
+## Testy
+
+1. V plánu: Kramerius 5.6 release: X.4.2021
+
+## Legacy verze
+
+1. [Kramerius 5.4.7-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.7-dnnt), release: 29.1.2021, test
+1. [Kramerius 5.4.5-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.5-dnnt), release: 18.1.2019, aprobace 1.4.2019, platnost: 3.11.2020
+1. [Kramerius 5.4.3-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.3-dnnt) (beta), release: 18.1.2019, aprobace 1.4.2019
+
+## Informace a podmínky provozu
+
+### Administrativní registrace
+
+- nahlášení provozních kontaktů (Jméno,  Příjmení, mail, telefon) na adresu dnnt-registrace@nkp.cz
+  - Administrativní kontakt
+  - Technický správce 1 a 2 (Kramerius + Service Provider)
+  - Hlavní obsahový správce
+
+### Povinné - vedení Statistics.log
+
+1. V souvislosti s provozováním DK s DNNT nebo COVID **je nutné** z **aprobované verze** generovat interní statistiky počtu užití jednotlivých stránek jednotlivými přihlášenými uživateli
+1. V tomcatu je to podmíněno nastavením rozšíření loggera v conf/logging.properties s názvem [kramerius.access](https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/elk/tomcat/conf/logging.properties#L16-L31)
+1. Takto tvořené logy dle citovaného nastavení se objevují samostatně jako denní _statistics.YYYY-MM-DD_  a obsahují [nezbytné údaje](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#logov%C3%A1n%C3%AD) pro rozúčtování kolektivních licencí 
+1. Tyto statistiky je nutné zabezpečit a uchovávat po dobu 1 roku ode dne vzniku
+1. V součastnosti do verze Kramerius 5.6, jenom aprobované verze umožňují generování statistik v požadovaném tvaru. Jde o specifické logy.
+1. Statistiky musí být ošetřeny pro sdělení potřeb vykazování anonymizací
+1. Obecní informace k statistikám a způsobu jejich nastavení:
+    1. [Logování](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#logov%C3%A1n%C3%AD)
+    1. [DNNT](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#roz%C5%A1%C3%AD%C5%99en%C3%AD-logov%C3%A1n%C3%AD)
+
+_Poznámka_: Bez zavedení příznaku pro licence v rámci setu děl (viz níže) se nedají cíleně specificky zpřístupňovat díla a nejsou odlišené v statistikách jinak než na základě příznaku private
+
+#### Povolené formáty:
+
+Primární log:
+```
+{"date":"2021-03-23T20:34:41.83","session_eppn":"xy@instituce","rootTitle":"Etika Nikomachova. Česky","dcTitle":"264",
+"pid":"uuid:db496160-8ca5-11e5-b433-5ef3fc9bb22f","rootPid":"uuid:233b1a90-7987-11e5-99af-005056827e52","type":"validuser","models_path":["/monograph/page"],
+"rootModel":"monograph",
+"providedByDnnt":false,
+**"dnnt_user":"xy@instituce",**"publishers":["P. Rezek"],"publishedDate":"1996","pids_path":["/uuid:233b1a90-7987-11e5-99af-005056827e52/uuid:db496160-8ca5-11e5-b433-5ef3fc9bb22f"],
+"remoteAddr":"IP","username":"xy@provider","policy":"private","authors":["Aristotelés","Kříž, Antonín"]} 
+```
+Alternativni log:
+```
+1616527772318 I access {"date":"2021-03-23T20:29:32.318","session_eppn":"xy@instituce","rootTitle":"Mateřídouška: časopis pro
+ malé čtenáře","dcTitle":"2","pid":"uuid:a8b41830-0ce1-11e8-8485-5ef3fc9ae867","rootPid":"uuid:82258550-b58e-11e7-91d5-005056825209","type":"validuser","models_path":
+["/periodical/periodicalvolume/periodicalitem/page"],"rootModel":"periodical",
+"providedByDnnt":false,
+**"dnnt_user":"",**"publishers":["Mladá fronta","Mladá fronta"],"publishedDate":"05.03.1968","pids_path":["/uuid:82258550-b58e-11e7-91d5-005056825209/uuid:57cdc970-00f2-11e8-b1a1-005056827e52/uuid:7c2b9281-0bfa-11e8-8485-5ef3fc9ae867/uuid:a8b41830-0ce1-11e8-8485-5ef3fc9ae867"],
+"remoteAddr":"IP","username":"xy@provider","policy":"private"}
+```
+
+
+### Nepovinné - Označování licence děl
+_Zatím dobrovolné_ pro označování **licencí - značek**-> povinnost nastane od připravované aprobované verze 5.6 merge
+_Všechna díla, mimořádně zpřístupňovaná na základě kolektivních licencí budou muset být označena tzv. licenčním labelem, resp. značkou_
+
+
+1. Díla pro takovéto označení jsou vybrána do seznamu UUID (co řádek to kořenové UUID nebo jenom UUID nejvyššího uzlu)
+1. Předpokladem je [zavést rozšírené schéma SOLR](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#%C3%9Aprava-solr-sch%C3%A9matu) 
+1. Spuštění procesu přidělování značky, resp. licence nad tituly je řízeno v rámci [Administrátorského rozhraní](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#p%C5%99id%C4%9Blov%C3%A1n%C3%AD-dnnt-p%C5%99%C3%ADznak%C5%AF-a-zna%C4%8Dek) nebo [API jádra](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#procesy-ozna%C4%8Dov%C3%A1n%C3%AD-p%C5%99es-api-z-p%C5%99%C3%ADkazov%C3%A9-%C5%99%C3%A1dky)
+1. Povinná nomeklatura značek pro kolektivní licence:
+ - `dnntt` - pro díla dostupné na terminálu
+ - `dnnto` - pro díla dostupné online a na terminálu
+ - `covid` - pro díla jinak nedostupná, dočasné nastavení pro specifickou licenci do 30.6.2021 NDK 
+
+
+
+## Rozcestník dokumentace - Wiki
+
+1. [Nastavení labelů, práva](https://github.com/ceskaexpedice/kramerius/wiki/DNNT)
+1. [Systém oprávnění](https://github.com/ceskaexpedice/kramerius/wiki/Prava)

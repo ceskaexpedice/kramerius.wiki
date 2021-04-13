@@ -154,9 +154,15 @@ Systém DNNT byl rozšířen o možnost přidání vlastní značky do DNNT doku
 
 Zde je příklad:  
 
+![Akce read pro dnnt labels](dnnt_images/dnnt_znacka.PNG)
+
 Uživatel, který má roli `user_role_1` má právo na DNNT dokumenty (v indexu jsou zaindexované jako `dnnt:true`) a pouze, pokud mají značku `priznak_jedna`.
 
-Druhá možnost je kombinovat značku s IP filterem. Pro tyty účely slouží `DNNT značka kombinovaná s IP filtrem`. Zde je příklad
+Druhá možnost je kombinovat značku s IP filterem. Pro tyty účely slouží `DNNT značka kombinovaná s IP filtrem`. 
+
+Zde je příklad:
+
+![Akce read pro dnnt labels kombinovaný s IP filtrem](dnnt_images/dnnt_znacka_ipfilter.PNG)
 
 Uživatel, který má roli `user_role_2` má právo na DNNT dokumenty (v indexu jsou zaindexované jako `dnnt:true`) a pouze, pokud mají značku `priznak_jedna` a uživatel se připojuje z adresy `192.168.*.`
 
@@ -165,25 +171,111 @@ Standardní DNNT přístup zůstáva nezměněn. Tedy uživatel, který má nade
 
 ## Přidělování DNNT příznaků a značek 
 
-Administrátorské procesy pro přidělování DNNT příznaků byly obohaceny o možnost přidělovat značky. Viz obrázky. 
+Administrátorské procesy pro přidělování DNNT příznaků byly obohaceny o možnost přidělovat značky. 
+Viz obrázky:
 
-Při vypnutém checkboxu se jedná o standardní přidělování případně odebírání příznaku dnnt (dnnt:true, dnnt:false) .  Pokud je možnost zapnutá, jedná se o přidělování  značky dokumentu. V případě, že dokument není dnnt, bude mu automaticky nastaven. 
+![Přiřazení dnnt příznaku](dnnt_images/dnnt-process.PNG)
+
+Při vypnutém checkboxu se jedná o standardní přidělování případně odebírání příznaku dnnt (`dnnt:true`, `dnnt:false`) .  Pokud je možnost zapnutá, jedná se o přidělování  značky dokumentu. V případě, že dokument není dnnt, bude mu automaticky nastaven. 
 
 ## Rozšíření API
 
-Pokud je dílo poskytnuto v režimu dnnt a podle značky, tak krom standardních atributů je v odpovědi rovněž přítomna značka, podle které mu dokument byl poskytnutý. 
+Pokud je dílo poskytnuto v režimu dnnt a podle značky, tak krom standardních atributů je v odpovědi rovněž přítomna značka podle které mu dokument byl poskytnutý. 
 
 ```json
 {
         ...
-	"dnnt-labels": "priznak-jedna",
+        "providedByLabel":"priznak-jedna",
+	"dnnt-labels": ["priznak-jedna","priznak-jedna"],
 	"providedByDnnt": true,
 	"dnnt": true,
         ...
 }
 ```  
 
+Pro potřeby filtrování je rozšířen endpoint o možnost získání všech labels  které jsou s aktuálním uživatelem svázány. (Buď přes roli nebo přes IP adresu).  
+
+Příklad: 
+
+```json
+{
+	"lname": "not_logged",
+	"firstname": "not_logged",
+	"surname": "not_logged",
+	"session": {},
+	"roles": [{
+		"name": "common_users",
+		"id": 1
+	}],
+	"id": -1,
+	"labels": ["terminal-dto"]
+}
+```  
+
 ## Rozšíření Logování 
+
+Stejně jako api i logování je obohaceno o příznak dnnt-labels. Příklad logované hlášky: 
+
+```json
+{"date":"2021-01-28T22:53:03.427","dnnt-labels":"priznak-jedna","rootTitle":"Katalog výstavy čes. severovýchodu v Hořicích roku 1903","affilation":"staff@mzk.cz;member@mzk.cz;employee@mzk.cz","dcTitle":"[1a]","pid":"uuid:e74b568b-894c-4720-9b2d-48648ae365fe","rootPid":"uuid:9cd57b03-0797-4e8f-90cb-6987dd633034","mujadmin":"true","models_path":["/monograph/page"],"rootModel":"monograph","providedByDnnt":true,"organization":"MZK","publishers":["Nákladem Výstavního výboru"],"publishedDate":"1903","pids_path":["/uuid:9cd57b03-0797-4e8f-90cb-6987dd633034/uuid:e74b568b-894c-4720-9b2d-48648ae365fe"],"remoteAddr":"127.0.0.1","username":"_shibboleth__user@mzk.cz","dnnt":true,"policy":"private","authors":["Výstava českého severovýchodu (1903 : Hořice, Česko)"]}
+
+```  
+
+## Úprava SOLR schématu
+
+Z důvodu podpory labels bylo upraveno schéma. Viz (https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/solr-6.x/kramerius/conf/managed-schema#L567). 
+ 
+
+## Procesy označování přes API z příkazové řádky
+
+Přidání a odebrání značky "label-1" pro konkrétní pid:
+
+```
+curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"true\","label-1",\"uuid:530719f5-ee95-4449-8ce7-12b0f4cadb22\" ]}" -X POST http://localhost:8080/search/api/v4.6/processes?def=dnntlabel
+```
+
+```
+curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"false\","label-1",\"uuid:530719f5-ee95-4449-8ce7-12b0f4cadb22\" ]}" -X POST http://localhost:8080/search/api/v4.6/processes?def=dnntlabel
+```
+
+Přidání a odebrání značky "label-1" pro csv soubor:
+
+```
+curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"true\","label-1",\"absolute_path_to_cvs_file\" ]}" -X POST http://localhost:8080/search/api/v4.6/processes?def=dnntcsvlabeledflag
+```
+```
+curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"false\","label-1",\"absolute_path_to_cvs_file\" ]}" -X POST http://localhost:8080/search/api/v4.6/processes?def=dnntcsvlabeledflag
+```
+
+# DNNT ve verzi 5.6
+
+## API pro výpis statistik
+
+Byl vytvořen endpoint pro výpis statistik, který umožňuje krom standardních exportů (statistky dle modelů, autorů, jazyků, roční výkaz) vytvořit i export přístupových logů ve formátu pro NK. Způsob volání je následující:  
+
+`GET http://<kramerius>/search/api/v5.0/admin/statistics/nkp/export?action=READ&dateFrom=<day>&dateTo=<day>&visibility=ALL&file=myoutput.txt`
+
+kde význam parametrů je následující:
+ * action - Typ akce. Pro výkaz pro NKP má smysl pouze READ. Další možnosti jsou PDF nebo PRINT
+ * dateFrom - Povinný parametr. Den od kterého se má statistika generovat. Formát zápisu je `yyyy.MM.dd`. 
+ * dateTo - Povinný parametr. Den do kterého se má statistika generovat. Formát zápisu je `yyyy.MM.dd`. 
+ * visbility - Povinný parametr. Dostupnost díla. Možné parametry jsou `ALL | PUBLIC | PRIVATE`. V případě logů má smysl pouze hodnota `ALL` 
+ * file - Název souboru. Pokud není uveden, použije defaultní název export.dat
+
+Příklad volání pro generování statitistik v období mezi 12.4 do 14.4.2021
+ 
+`http://localhost:8080/search/api/v5.0/admin/statistics/nkp/export?action=READ&dateFrom=2021.04.12&dateTo=2021.04.14&visibility=ALL&file=access-2021.04.14.txt`
+
+Pro volání endpointu je nutno mít nastavení oprávnění `SHOW_STATISTICS`
+  
+## Proces pro generování přístupů 
+
+V hlavním menu je nyní přístupný proces, který umožní vytvořit přístupové logy za určité období. Vstupní parametry procesu jsou následující: 
+
+
+
+
+
 
 
 

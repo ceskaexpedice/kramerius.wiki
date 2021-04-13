@@ -1,0 +1,40 @@
+Popis aktuální podoby schématu: [Google spreadsheet](https://docs.google.com/spreadsheets/d/1DoDnSIGPqPnYbb0U2RSNLKm9eAY2FQNimJyTPeQsC2A/edit#gid=0)
+
+# Přehled verzí a změn vyhledávacího indexu a Indexeru
+Jde jednak o změny v schématu indexu, ale také o úpravy logiky indexování (konverze dat).
+
+## Verze 4 ##
+ * upraveno zpracování datumů: indexují se i některé nestandardní zápisy, doposud ignorované
+   * rozsah let
+     * '[mezi 1695 a 1730]', 'mezi 1620 a 1630', 'mezi 1680 a 1730]', '[mezi 1739? a 1750?]'
+     * '[mezi 1897-1908]', '[mezi 1898-1914?]', '[mezi 1898?-1914]', '[mezi 1895-1919', 'mezi 1895-1919]'
+   * století
+     * '[18--]', '[18--?]', '18--?', '18--?]'
+   * desetiletí
+     * '[183-]', '[183-?]', '183-?', '183-?]', '183-'
+
+## Verze 3 ##
+ * upraveno zpracování souřadnic a datumů: indexují se i některé nestandardní zápisy, doposud ignorované
+
+## Verze 2 ##
+ * přidána další detekce neplatných souřadnic, opět v takovém případě špatná data nezpůsobí nezaindexování objektu, ale jen zalogování chyby
+
+## Verze 1 ##
+
+ * přidáno pole _indexer_version_ 
+   * udává verzi Indexeru, ve které byl konkrétní (top-level) objekt indexován; hodnota se zvýší jen při úplné (re)indexaci
+   * všechny doposud indexované dokumenty, které pole nemají, budou interpretovány, jako by měly _indexer_version_ s hodnotou 0
+   * číslo aktuální verze Indexeru bude dostupné přes API (GET /api/client/v6.0/info)
+ * přidáno pole _full_indexation_in_progress_ 
+   * pro evidenci probíhajících úplných indexací
+   * a k detekci dokumentů, u kterých úplná indexace nebyla dokončena kvůli chybám v datech některého potomka
+ * typ bbox je stored, v opačném případě nefunguje atomic update 
+ * při neplatných souřadnicích (zeměpisná šířka mimo interval <-90°,90°>, nebo zeměpisná výška mimo interval <-180°,180°>) Indexer souřadnice zahazuje (a zaloguje chybu v datech), doposud to způsobovalo nedokončenou indexaci v důsledku chyby od SOLR.
+
+## Verze 0 ##
+Nultá verze, ještě neobsahuje informaci o verzi indexu.
+
+Schéma: [https://github.com/ceskaexpedice/kramerius/blob/indexer/search-index/src/main/resources/solr_core/solr7x/search/conf/managed-schema](https://github.com/ceskaexpedice/kramerius/blob/indexer/search-index/src/main/resources/solr_core/solr7x/search/conf/managed-schema)
+
+Testy: [https://github.com/ceskaexpedice/kramerius/tree/indexer/search-index/src/test/resources/xmlTests](https://github.com/ceskaexpedice/kramerius/tree/indexer/search-index/src/test/resources/xmlTests)
+

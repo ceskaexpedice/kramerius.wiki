@@ -10,6 +10,8 @@
 
 * [[Administrace|MenuAdministrace]]
 
+* [[Provozování DK s DNNT|Provozování-DK-s-DNNT]]
+
 * [[Remote API - v4.6|RemoteAPI]]
 
 * [[Client Remote API - v5.0|ClientAPIDev]]
