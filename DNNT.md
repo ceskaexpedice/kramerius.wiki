@@ -247,8 +247,7 @@ curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"tru
 curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"false\","label-1",\"absolute_path_to_cvs_file\" ]}" -X POST http://localhost:8080/search/api/v4.6/processes?def=dnntcsvlabeledflag
 ```
 
-# Rozšíření ve verzi 5.6
-
+# DNNT ve verzi 5.6
 
 ## API pro výpis statistik
 
