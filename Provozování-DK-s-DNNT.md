@@ -11,7 +11,7 @@ Minimální verze:
 
 ## Testy
 
-1. V plánu: Kramerius 5.6 release: X.4.2021
+1. Testuje se: [Kramerius 5.6](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.6.0), release: 14.4.2021
 
 ## Legacy verze
 
