@@ -40,6 +40,8 @@ Minimální verze:
     1. [Logování](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#logov%C3%A1n%C3%AD)
     1. [DNNT](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#roz%C5%A1%C3%AD%C5%99en%C3%AD-logov%C3%A1n%C3%AD)
 
+1. Od verze 5.6 jde [statistiky generovat](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#dnnt-ve-verzi-56) z přímo z administrátorského rozhraní a via API endpoint v omezeném formátu 
+
 _Poznámka_: Bez zavedení příznaku pro licence v rámci setu děl (viz níže) se nedají cíleně specificky zpřístupňovat díla a nejsou odlišené v statistikách jinak než na základě příznaku private
 
 #### Povolené formáty:
@@ -72,6 +74,7 @@ _Všechna díla, mimořádně zpřístupňovaná na základě kolektivních lice
 1. Díla pro takovéto označení jsou vybrána do seznamu UUID (co řádek to kořenové UUID nebo jenom UUID nejvyššího uzlu)
 1. Předpokladem je [zavést rozšírené schéma SOLR](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#%C3%9Aprava-solr-sch%C3%A9matu) 
 1. Spuštění procesu přidělování značky, resp. licence nad tituly je řízeno v rámci [Administrátorského rozhraní](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#p%C5%99id%C4%9Blov%C3%A1n%C3%AD-dnnt-p%C5%99%C3%ADznak%C5%AF-a-zna%C4%8Dek) nebo [API jádra](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#procesy-ozna%C4%8Dov%C3%A1n%C3%AD-p%C5%99es-api-z-p%C5%99%C3%ADkazov%C3%A9-%C5%99%C3%A1dky)
+   1. Proces je možno spustit i [via API, napr. z příkazové řádky](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#procesy-označován%C3%AD-přes-api-z-př%C3%ADkazové-řádky)
 1. Povinná nomeklatura značek pro kolektivní licence:
  - `dnntt` - pro díla dostupné na terminálu
  - `dnnto` - pro díla dostupné online a na terminálu
