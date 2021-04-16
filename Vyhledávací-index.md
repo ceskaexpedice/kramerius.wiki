@@ -3,6 +3,9 @@ Popis aktuální podoby schématu: [Google spreadsheet](https://docs.google.com/
 # Přehled verzí a změn vyhledávacího indexu a Indexeru
 Jde jednak o změny v schématu indexu, ale také o úpravy logiky indexování (konverze dat).
 
+## Verze 5 ##
+ * odstraněno duplikování hodnot obecně pro všechna pole
+
 ## Verze 4 ##
  * upraveno zpracování datumů: indexují se i některé nestandardní zápisy, doposud ignorované
    * rozsah let
