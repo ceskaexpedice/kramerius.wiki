@@ -1,7 +1,7 @@
 Popis aktuální podoby schématu: [Google spreadsheet](https://docs.google.com/spreadsheets/d/1DoDnSIGPqPnYbb0U2RSNLKm9eAY2FQNimJyTPeQsC2A/edit#gid=0)
 
 # Přehled verzí a změn vyhledávacího indexu a Indexeru
-Jde jednak o změny v schématu indexu, ale také o úpravy logiky indexování (konverze dat).
+Jde jednak o změny v schématu indexu, ale také o úpravy logiky indexování (konverze dat). Pokud verze zahrnuje změnu schématu, je potřeba vypnout solr, aktualizovat schéma (soubor $SOLR_HOME/server/solr/search/conf/managed-schema) a zase nahodit solr.
 
 ## Verze 5 ##
  * odstraněno duplikování hodnot obecně pro všechna pole
