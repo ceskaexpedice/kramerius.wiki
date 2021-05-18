@@ -283,7 +283,11 @@ Vstupní parametry procesu jsou následující:
 * **Instituce**  - Instituce. Je součástí názvu log souborů. 
 * **Anonymizovat pole**  - Pole, která mají být ve výsledném JSONu anonymizována. Jedná se o seznnam klíčů. Standardní hodnota je:  `username,session_eppn,dnnt_user,eduPersonUniqueId,affilation`
  
+Spuštění procesu pomocí curl:
 
+```
+curl -u user:pass -H "Content-Type: application/json" -d "{\"mapping\":{\"dateFrom\":\"2021.03.18\",\"dateTo\":\"2021.05.19\",\"folder\":\"/C:/Users/happy/eclipse\",\"institution\":\"institution\",\"anonymization\":\"none\",}}" -X POST http://localhost:8080/search/api/v4.6/processes?def=nkplogs
+```
 
 
  
