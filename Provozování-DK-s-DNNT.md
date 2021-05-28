@@ -37,7 +37,7 @@ Tyto technické parametry je nutné splnit a připřavit si interně informace p
 
 - nainstalovaný nejnovější [aprobovaný systém Kramerius](https://github.com/ceskaexpedice/kramerius/wiki/Provozov%C3%A1n%C3%AD-DK-s-DNNT#produk%C4%8Dn%C3%AD-verze) pro použití v DK pro DNNT)
    - mít připřavenou dostupnou testovací verzi DK
-   - mít postavenou automatickou synchronizaci se Seznamem SDNNT pro označování děl DNNT
+   - mít postavenou automatickou synchronizaci se Seznamem SDNNT pro [označování děl DNNT](https://github.com/ceskaexpedice/kramerius/wiki/Provozov%C3%A1n%C3%AD-DK-s-DNNT#nepovinn%C3%A9---ozna%C4%8Dov%C3%A1n%C3%AD-licence-d%C4%9Bl) licenčními příznaky. 
    - ověření aktuální [tvorby statistik](https://github.com/ceskaexpedice/kramerius/wiki/Provozov%C3%A1n%C3%AD-DK-s-DNNT#povinn%C3%A9---veden%C3%AD-statisticslog) na testovací verzi DK
 - mít připraveného registrovaného Service Providera u federace EduID.cz pro účely poskytování služby. Viz [implementace řešení](https://www.eduid.cz/cs/tech/sp/shibboleth)
    - Ověřit nastavení rozsahu požadovaných metadat (`eduPersonUniqueId`, `eduPersonAffiliation`, `eduPersonEntitlement`)
