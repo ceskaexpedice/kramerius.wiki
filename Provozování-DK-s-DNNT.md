@@ -24,7 +24,7 @@ Minimální verze:
 
 ### Administrativní registrace partnerské smlouvy s NK
 
-- revize technického checklistu (viz níže)
+- revize technického checklistu ([viz níže](https://github.com/ceskaexpedice/kramerius/wiki/Provozov%C3%A1n%C3%AD-DK-s-DNNT/_edit#technick%C3%BD-checklist-p%C5%99ipravenosti-dk))
 - nahlášení provozních kontaktů (Jméno,  Příjmení, mail, telefon) na adresu dnnt-registrace@nkp.cz
   - Administrativní kontakt
   - Technický správce 1 a 2 (Kramerius + Service Provider)
@@ -33,12 +33,15 @@ Minimální verze:
 
 #### Technický Checklist připravenosti DK
 
-Tyto technické parametry je nutné splnit a připřavit si informace před podáním žádosti o administrativní registraci. NK následně ověrí připřavenost instituce:
-- mít registrovaného Service Providera u federace EduID.cz pro účely poskytování služby
-- nainstalovaný nejnovější aprobovaný systém Kramerius pro použití DNNT
-- mít postavenou automatickou synchronizaci se Seznamem SDNNT pro označování děl DNNT
-- ověření tvorby statistik na testovací verzi DK
-- být kapacitně připřaven denně přebírat konfigurace a rekonfigurace DK
+Tyto technické parametry je nutné splnit a připřavit si interně informace před podáním žádosti o administrativní registraci. NK následně ověrí připřavenost instituce v testovací verzi DK:
+
+- nainstalovaný nejnovější [aprobovaný systém Kramerius](https://github.com/ceskaexpedice/kramerius/wiki/Provozov%C3%A1n%C3%AD-DK-s-DNNT#produk%C4%8Dn%C3%AD-verze) pro použití v DK pro DNNT)
+   - mít připřavenou dostupnou testovací verzi DK
+   - mít postavenou automatickou synchronizaci se Seznamem SDNNT pro označování děl DNNT
+   - ověření aktuální [tvorby statistik](https://github.com/ceskaexpedice/kramerius/wiki/Provozov%C3%A1n%C3%AD-DK-s-DNNT#povinn%C3%A9---veden%C3%AD-statisticslog) na testovací verzi DK
+- mít připraveného registrovaného Service Providera u federace EduID.cz pro účely poskytování služby. Viz [implementace řešení](https://www.eduid.cz/cs/tech/sp/shibboleth)
+   - Ověřit nastavení rozsahu požadovaných metadat (`eduPersonUniqueId`, `eduPersonAffiliation`, `eduPersonEntitlement`)
+- být v instituci kapacitně připřaven denně přebírat konfigurace a rekonfigurace pro systém DK a sledovat aktivitu uživatelů
 
 ### Povinné - vedení Statistics.log
 
