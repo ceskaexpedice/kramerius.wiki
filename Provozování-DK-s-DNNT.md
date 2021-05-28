@@ -11,22 +11,34 @@ Minimální verze:
 
 ## Testy
 
-1. Testuje se: [Kramerius 5.6](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.6.0), release: 14.4.2021
+1. Očekáva se Kramerius 5.61, release: x.6.2021
 
 ## Legacy verze
 
+1. [Kramerius 5.6](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.6.0), release: 14.4.2021, test bez aprobace
 1. [Kramerius 5.4.7-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.7-dnnt), release: 29.1.2021, test
 1. [Kramerius 5.4.5-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.5-dnnt), release: 18.1.2019, aprobace 1.4.2019, platnost: 3.11.2020
 1. [Kramerius 5.4.3-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.3-dnnt) (beta), release: 18.1.2019, aprobace 1.4.2019
 
 ## Informace a podmínky provozu
 
-### Administrativní registrace
+### Administrativní registrace partnerské smlouvy s NK
 
+- revize technického checklistu (viz níže)
 - nahlášení provozních kontaktů (Jméno,  Příjmení, mail, telefon) na adresu dnnt-registrace@nkp.cz
   - Administrativní kontakt
   - Technický správce 1 a 2 (Kramerius + Service Provider)
   - Hlavní obsahový správce
+- uzavření smlouvy s NK
+
+#### Technický Checklist připravenosti DK
+
+Tyto technické parametry je nutné splnit a připřavit si informace před podáním žádosti o administrativní registraci. NK následně ověrí připřavenost instituce:
+- mít registrovaného Service Providera u federace EduID.cz pro účely poskytování služby
+- nainstalovaný nejnovější aprobovaný systém Kramerius pro použití DNNT
+- mít postavenou automatickou synchronizaci se Seznamem SDNNT pro označování děl DNNT
+- ověření tvorby statistik na testovací verzi DK
+- být kapacitně připřaven denně přebírat konfigurace a rekonfigurace DK
 
 ### Povinné - vedení Statistics.log
 
