@@ -151,11 +151,21 @@ export.dnnt.query = ..
 
 
 
-## Rozšíření systému práv o značky(labels)
+## Rozšíření systému práv o značky(labels)  ve verzi 5.6 a 5.7
 
-Systém DNNT byl rozšířen o možnost přidání vlastní značky do DNNT dokumentu. To umožní jeměji granulavat přístup k dokumentu v tom smyslu, že je možné na ni návázat přístupové právo **DNNT značka** a tím definovat skupiny uživatelů (v rámci DNNT) které na ni mají práva.  
+Systém DNNT byl rozšířen o možnost přidání vlastní značky do DNNT dokumentu. To umožní jeměji granulavat přístup k dokumentu v tom smyslu, že je možné na ni návázat přístupové právo **DNNT značka** a tím definovat skupiny uživatelů které na ni mají práva.  
 
-Zde je příklad:  
+### Správa labels (veze 5.7)
+
+Jednotlivé značky lze vidět a spravovat ve správci labels. Ten je dostupný přes administrátorské rozhraní : 
+
+![Menu labels](dnnt_images/dnnt_labels_manager_menu_57.PNG)
+
+
+![Správce labels](dnnt_images/dnnt_labels_manager_57.PNG)
+
+### Práva (veze 5.7)
+
 
 ![Akce read pro dnnt labels](dnnt_images/dnnt_znacka.PNG)
 
