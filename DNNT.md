@@ -147,116 +147,6 @@ Klientské api se rozšířilo o možnost získat informace o tom, zda požadova
 }
 ```
 
-## Proces přidělování příznaku
-
-Pro přidávání příznaku dnnt byl vytvořen proces, který čte data ze vstupního souboru a vytváří příznak v RELS-EXT a následně v indexu. Nejedná se o plnou indexaci záznamu pouze přidání příznaku.  
-
-Konfigurační proces je možné spustit z hlavní nabídky, položka `Set DNNT Flag`. Proces spustí dialog kde uživatel může specifikovat vstupní csv soubor.  Proces má následující konfigurační proměnné: 
-
-```properties
-
-# Column number - default value is 0
-dnnt.pidcolumn = 0
-
-# If the process should skip the csv header. Default value is false 
-dnnt.skipheader = false
-
-# How many threads the process should start. Default value is 2 
-dnnt.threads = 2
-
-# Use cursor during iteration through solr documents  
-dnnt.usecursor = true | false
-
-# How many documents should be in one indexing batch  
-.dnnt.solr.batchsize = 100
-
-```
-Příklad csv, ve kterém je seznam pidů pro update je vidět [zde](https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/csv/dnnt.csv)
-
-
-## Proces rušení příznaku
-
-Pro rušení příznaku dnnt byl vytvořen analogický proces k procesu předchozímu.  Je dostupný z hlavního menu. Uživatel pomocí dialogu definuje vstup, který nyní slouží k odebrání příznaku DNNT.  Procesy přirazování a rušení příznaku dnnt sdílejí stejné konfigurační proměnné. 
-
-
-## Proces exportu příznaků dnnt
-
-Proces umožní vyexportovat DNNT díla do csv souboru. Exportovaný soubor leží na cestě :  `~/.kramerius4/export-dnnt/dnnt-export-<date_time>.csv`. Proces je možno parametrizovat násedlujícími konfiguračními parametry: 
-
-
-
-```properties
-
-# Models which will be exported into csv file   
-export.dnnt.models = monograph, periodical..
-
-# Redefine default name of file 
-export.dnnt.file = ...
-
-# Redefine default dnnt export directory 
-export.dnnt.directory = ...
-
-# Redefine default solr query used by process 
-export.dnnt.query = ..
-```
-
-
-
-## Rozšíření systému práv o značky(labels)  ve verzi 5.6 a 5.7
-
-Systém DNNT byl rozšířen o možnost přidání vlastní značky do DNNT dokumentu. To umožní jeměji granulavat přístup k dokumentu v tom smyslu, že je možné na ni návázat přístupové právo **DNNT značka** a tím definovat skupiny uživatelů které na ni mají práva.  
-
-### Správa labels (veze 5.7)
-
-Jednotlivé značky lze vidět a spravovat ve správci labels. Ten je dostupný přes administrátorské rozhraní : 
-
-![Menu labels](dnnt_images/dnnt_labels_manager_menu_57.PNG)
-
-
-![Správce labels](dnnt_images/dnnt_labels_manager_57.PNG)
-
-### Práva (veze 5.7)
-
-
-![Akce read pro dnnt labels](dnnt_images/dnnt_znacka.PNG)
-
-Uživatel, který má roli `user_role_1` má právo na DNNT dokumenty (v indexu jsou zaindexované jako `dnnt:true`) a pouze, pokud mají značku `priznak_jedna`.
-
-Druhá možnost je kombinovat značku s IP filterem. Pro tyty účely slouží `DNNT značka kombinovaná s IP filtrem`. 
-
-Zde je příklad:
-
-![Akce read pro dnnt labels kombinovaný s IP filtrem](dnnt_images/dnnt_znacka_ipfilter.PNG)
-
-Uživatel, který má roli `user_role_2` má právo na DNNT dokumenty (v indexu jsou zaindexované jako `dnnt:true`) a pouze, pokud mají značku `priznak_jedna` a uživatel se připojuje z adresy `192.168.*.`
-
-Standardní DNNT přístup zůstáva nezměněn. Tedy uživatel, který má nadefinované právo `DNNT Flag`, má právo na všechny DNNT dokumenty. Bez ohledu na naindexované značky. 
-
-
-## Přidělování DNNT příznaků a značek 
-
-Administrátorské procesy pro přidělování DNNT příznaků byly obohaceny o možnost přidělovat značky. 
-Viz obrázky:
-
-![Přiřazení dnnt příznaku](dnnt_images/dnnt-process.PNG)
-
-Při vypnutém checkboxu se jedná o standardní přidělování případně odebírání příznaku dnnt (`dnnt:true`, `dnnt:false`) .  Pokud je možnost zapnutá, jedná se o přidělování  značky dokumentu. V případě, že dokument není dnnt, bude mu automaticky nastaven. 
-
-## Rozšíření API
-
-Pokud je dílo poskytnuto v režimu dnnt a podle značky, tak krom standardních atributů je v odpovědi rovněž přítomna značka podle které mu dokument byl poskytnutý. 
-
-```json
-{
-        ...
-        "providedByLabel":"priznak-jedna",
-	"dnnt-labels": ["priznak-jedna","priznak-jedna"],
-	"providedByDnnt": true,
-	"dnnt": true,
-        ...
-}
-```  
-
 Pro potřeby filtrování je rozšířen endpoint o možnost získání všech labels  které jsou s aktuálním uživatelem svázány. (Buď přes roli nebo přes IP adresu).  
 
 Příklad: 
@@ -272,18 +162,19 @@ Příklad:
 		"id": 1
 	}],
 	"id": -1,
-	"labels": ["terminal-dto"]
+	"labels": ["covid"]
 }
 ```  
 
-## Rozšíření Logování 
+## Přidělování DNNT příznaků a značek 
 
-Stejně jako api i logování je obohaceno o příznak dnnt-labels. Příklad logované hlášky: 
+Administrátorské procesy pro přidělování DNNT příznaků byly obohaceny o možnost přidělovat značky. 
+Viz obrázky:
 
-```json
-{"date":"2021-01-28T22:53:03.427","dnnt-labels":"priznak-jedna","rootTitle":"Katalog výstavy čes. severovýchodu v Hořicích roku 1903","affilation":"staff@mzk.cz;member@mzk.cz;employee@mzk.cz","dcTitle":"[1a]","pid":"uuid:e74b568b-894c-4720-9b2d-48648ae365fe","rootPid":"uuid:9cd57b03-0797-4e8f-90cb-6987dd633034","mujadmin":"true","models_path":["/monograph/page"],"rootModel":"monograph","providedByDnnt":true,"organization":"MZK","publishers":["Nákladem Výstavního výboru"],"publishedDate":"1903","pids_path":["/uuid:9cd57b03-0797-4e8f-90cb-6987dd633034/uuid:e74b568b-894c-4720-9b2d-48648ae365fe"],"remoteAddr":"127.0.0.1","username":"_shibboleth__user@mzk.cz","dnnt":true,"policy":"private","authors":["Výstava českého severovýchodu (1903 : Hořice, Česko)"]}
+![Přiřazení dnnt příznaku](dnnt_images/dnnt-process.PNG)
 
-```  
+Při vypnutém checkboxu se jedná o standardní přidělování případně odebírání příznaku dnnt (`dnnt:true`, `dnnt:false`) .  Pokud je možnost zapnutá, jedná se o přidělování  značky dokumentu. V případě, že dokument není dnnt, bude mu automaticky nastaven. 
+
 
 ## Úprava SOLR schématu
 
