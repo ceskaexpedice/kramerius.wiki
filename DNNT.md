@@ -1,9 +1,25 @@
 # Díla nedostupná na trhu 
 
+Článek popisuje zmněny v systému Kramerius, které byly provedeny pro potřeby poskytování děl nedostupných na trhu, zkráceně DNNT. Popisovaná verze: 5.7.x
+ 
+## DNNT značky, Úvod
 
-Článek popisuje zmněny v systému Kramerius, které byly provedeny pro potřeby poskytování děl nedostupných na trhu, zkráceně DNNT. 
+DNNT díla jsou poskytována v různých licenčních režimech a každý režim je reprezentován samostantou licenční značkou - labelem. Licenční značky mají mezi sebou definovanou prioritu, která zaručuje pořadí vyhodnocování licencí. Dílo může mít navázáno na sebe více licencí, poskytnuto však může být pouze podle jedné z nich. 
 
-*Důležitá poznámka: Od verze 5.7 již není podporován samostatný Dnnt příznak ale pouze licenční labely (značky). Viz informace pro verzi 5.7*
+V právech existuje vazba mezi rolí a licenční značkou, případně mezi rolí, seznamem ip adress a licenční značkou. Jinými slovy: Pokud je uživatel v dané roli, role je pravidlem svázána se licenční značkou a titul na který se uživatel snaží dostat má přířazenou licenci, je dílo poskytnuto. 
+
+## Správce značek
+
+Spravovat značky lze přes administrátorské rozhraní, položka `Editor labelů (značek) ...` 
+ 
+![Menu labels](dnnt_images/dnnt_labels_manager_menu_57.PNG)
+![Správce labels](dnnt_images/dnnt_labels_manager_57.PNG)
+
+Sloupce v administraci zobrazují krom názvu, popisu a priority rovněž informaci zda je značka použita v právech a zda existuje v indexu dokument, který má přiřazenu danou licenci. 
+ 
+*Poznámka: Pro import značek přiřazených krameriem 5.6 je ve správci dostupné tlačítko: `Importovat ze solru ... `*
+![Download from solr](dnnt_images/dnnt_label_download_from_solr_57.PNG)
+
 
 ## Práva
 
