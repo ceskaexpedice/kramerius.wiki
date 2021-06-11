@@ -70,16 +70,56 @@ Ukázka logování:
 
 _** Poznámka: Logování bylo řešeno v issue [774](https://github.com/ceskaexpedice/kramerius/issues/774) **_ 
 
-## Logování
+## Zpětné generování logů a statisky
+
+### API pro výpis statistik
+
+Byl vytvořen endpoint pro výpis statistik, který umožňuje krom standardních exportů (statistky dle modelů, autorů, jazyků, roční výkaz) vytvořit i export přístupových logů ve formátu pro NK. Způsob volání je následující:  
+
+`GET http://<kramerius>/search/api/v5.0/admin/statistics/nkp/export?action=READ&dateFrom=<day>&dateTo=<day>&visibility=ALL&file=myoutput.txt`
+
+kde význam parametrů je následující:
+ * action - Typ akce. Pro výkaz pro NKP má smysl pouze READ. Další možnosti jsou PDF nebo PRINT
+ * dateFrom - Povinný parametr. Den od kterého se má statistika generovat. Formát zápisu je `yyyy.MM.dd`. 
+ * dateTo - Povinný parametr. Den do kterého se má statistika generovat. Formát zápisu je `yyyy.MM.dd`. 
+ * visbility - Povinný parametr. Dostupnost díla. Možné parametry jsou `ALL | PUBLIC | PRIVATE`. V případě logů má smysl pouze hodnota `ALL` 
+ * file - Název souboru. Pokud není uveden, použije defaultní název export.dat
+
+Příklad volání pro generování statitistik v období mezi 12.4 do 14.4.2021
+ 
+`http://localhost:8080/search/api/v5.0/admin/statistics/nkp/export?action=READ&dateFrom=2021.04.12&dateTo=2021.04.14&visibility=ALL&file=access-2021.04.14.txt`
+
+Pro volání endpointu je nutno mít nastavení oprávnění `SHOW_STATISTICS`
+  
+### Proces pro generování přístupů 
+
+V hlavním menu je nyní přístupný proces, který umožní vytvořit přístupové logy za určité období. 
+
+![Položka v menu](dnnt_images/process_access_log_menu.PNG)
+![Parametry procesu](dnnt_images/process_access_log.PNG)
 
 
+Vstupní parametry procesu jsou následující: 
+
+* **Datum od, Datum do**  - Rozmezí pro které se mají logy vygenerovat
+* **Adresář pro logy**  - Adresář, kde se mají logy vygenerovat. Pro každý den jeden soubor. Název je složen z následujícího statistics-``<instituce``>-``<datum``>.log
+* **Instituce**  - Instituce. Je součástí názvu log souborů. 
+* **Anonymizovat pole**  - Pole, která mají být ve výsledném JSONu anonymizována. Jedná se o seznnam klíčů. Standardní hodnota je:  `username,session_eppn,dnnt_user,eduPersonUniqueId,affilation,`
+ 
+Spuštění procesu pomocí curl:
+
+```
+curl -u user:pass -H "Content-Type: application/json" -d "{\"mapping\":{\"dateFrom\":\"2021.03.18\",\"dateTo\":\"2021.05.19\",\"folder\":\"/C:/Users/happy/eclipse\",\"institution\":\"institution\",\"anonymization\":\"none\",}}" -X POST http://localhost:8080/search/api/v4.6/processes?def=nkplogs
+```
 
 
-## Příznak dnnt a způsob uložení ve fedoře a v indexu 
+## Příznak dnnt, dnnt-labels a způsob uložení ve fedoře a v indexu 
 
 Ve fedoře je příznak dnnt je ukládán v RELS-EXT kořenového titulu následujícím způsobem. 
 ```xml
 <dnnt xmlns="http://www.nsdl.org/ontologies/relationships#">true</dnnt>
+<dnnt-label xmlns="http://www.nsdl.org/ontologies/relationships#">covid</dnnt-label>
+
 ```
 Do indexu se během reindexace propaguje do všech podúrovní až na úroveň stránek.  
 
@@ -269,47 +309,8 @@ curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"tru
 curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"false\","label-1",\"absolute_path_to_cvs_file\" ]}" -X POST http://localhost:8080/search/api/v4.6/processes?def=dnntcsvlabeledflag
 ```
 
-# DNNT ve verzi 5.6
-
-## API pro výpis statistik
-
-Byl vytvořen endpoint pro výpis statistik, který umožňuje krom standardních exportů (statistky dle modelů, autorů, jazyků, roční výkaz) vytvořit i export přístupových logů ve formátu pro NK. Způsob volání je následující:  
-
-`GET http://<kramerius>/search/api/v5.0/admin/statistics/nkp/export?action=READ&dateFrom=<day>&dateTo=<day>&visibility=ALL&file=myoutput.txt`
-
-kde význam parametrů je následující:
- * action - Typ akce. Pro výkaz pro NKP má smysl pouze READ. Další možnosti jsou PDF nebo PRINT
- * dateFrom - Povinný parametr. Den od kterého se má statistika generovat. Formát zápisu je `yyyy.MM.dd`. 
- * dateTo - Povinný parametr. Den do kterého se má statistika generovat. Formát zápisu je `yyyy.MM.dd`. 
- * visbility - Povinný parametr. Dostupnost díla. Možné parametry jsou `ALL | PUBLIC | PRIVATE`. V případě logů má smysl pouze hodnota `ALL` 
- * file - Název souboru. Pokud není uveden, použije defaultní název export.dat
-
-Příklad volání pro generování statitistik v období mezi 12.4 do 14.4.2021
- 
-`http://localhost:8080/search/api/v5.0/admin/statistics/nkp/export?action=READ&dateFrom=2021.04.12&dateTo=2021.04.14&visibility=ALL&file=access-2021.04.14.txt`
-
-Pro volání endpointu je nutno mít nastavení oprávnění `SHOW_STATISTICS`
-  
-## Proces pro generování přístupů 
-
-V hlavním menu je nyní přístupný proces, který umožní vytvořit přístupové logy za určité období. 
-
-![Položka v menu](dnnt_images/process_access_log_menu.PNG)
-![Parametry procesu](dnnt_images/process_access_log.PNG)
 
 
-Vstupní parametry procesu jsou následující: 
-
-* **Datum od, Datum do**  - Rozmezí pro které se mají logy vygenerovat
-* **Adresář pro logy**  - Adresář, kde se mají logy vygenerovat. Pro každý den jeden soubor. Název je složen z následujícího statistics-``<instituce``>-``<datum``>.log
-* **Instituce**  - Instituce. Je součástí názvu log souborů. 
-* **Anonymizovat pole**  - Pole, která mají být ve výsledném JSONu anonymizována. Jedná se o seznnam klíčů. Standardní hodnota je:  `username,session_eppn,dnnt_user,eduPersonUniqueId,affilation`
- 
-Spuštění procesu pomocí curl:
-
-```
-curl -u user:pass -H "Content-Type: application/json" -d "{\"mapping\":{\"dateFrom\":\"2021.03.18\",\"dateTo\":\"2021.05.19\",\"folder\":\"/C:/Users/happy/eclipse\",\"institution\":\"institution\",\"anonymization\":\"none\",}}" -X POST http://localhost:8080/search/api/v4.6/processes?def=nkplogs
-```
 
 
  
