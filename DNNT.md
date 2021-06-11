@@ -129,8 +129,10 @@ Klientské api se rozšířilo o možnost získat informace o tom, zda požadova
 
 ```json
 {
-	"dnnt": true,
+        "providedByLabel":"priznak-jedna",
+	"dnnt-labels": ["priznak-jedna","priznak-jedna"],
 	"providedByDnnt": true,
+	"dnnt": true,
 
 	"datanode": false,
 	"context": [
