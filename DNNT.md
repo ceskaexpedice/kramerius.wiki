@@ -1,6 +1,9 @@
 # Díla nedostupná na trhu 
 
+
 Článek popisuje zmněny v systému Kramerius, které byly provedeny pro potřeby poskytování děl nedostupných na trhu, zkráceně DNNT. 
+
+*Důležitá poznámka: Od verze 5.7 již není podporován samostatný Dnnt příznak ale pouze licenční labely (značky). Viz informace pro verzi 5.7*
 
 ## Práva
 
