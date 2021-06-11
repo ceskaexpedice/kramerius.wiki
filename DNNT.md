@@ -6,7 +6,7 @@
 
 DNNT díla jsou poskytována v různých licenčních režimech a každý režim je reprezentován samostantou licenční značkou - labelem. Licenční značky mají mezi sebou definovanou prioritu, která zaručuje pořadí vyhodnocování licencí. Dílo může mít navázáno na sebe více licencí, poskytnuto však může být pouze podle jedné z nich. 
 
-V právech existuje vazba mezi rolí a licenční značkou, případně mezi rolí, seznamem ip adress a licenční značkou. Jinými slovy: Pokud je uživatel v dané roli, role je pravidlem svázána se licenční značkou a titul na který se uživatel snaží dostat má přířazenou licenci, je dílo poskytnuto. 
+V právech existuje vazba mezi rolí a licenční značkou, případně mezi rolí, seznamem ip adress a licenční značkou. Jinými slovy: Pokud je uživatel v dané roli, role je pravidlem svázána se licenční značkou a titul, na který se uživatel snaží dostat, má přířazenou licenci, je dílo poskytnuto. 
 
 ## Správce značek
 
@@ -23,29 +23,17 @@ Sloupce v administraci zobrazují krom názvu, popisu a priority rovněž inform
 
 ## Práva
 
-Byly přidány tři nová pravidla. Dvě určené pro přístup pro čtení  a jeden pro zabezpečení přístupu k PDF a tisku (Tisk a PDF musí být pro díla poskytnutá v rámci DDNT zakázaný). Očekávané scénáře mohou být následující: 
+Přístup je ošetřen pravidly: 
 
-1) Zabezpečení pro autentizované uživatele. Nastavení práv by v tomto případě mohlo vypadat následovně: 
+* `DNNT značka` - přiřazení licenční značky a role 
+* `DNNT značka kombinovaná s ip filtrem`  - přiřazení licenční značky, role a seznamu ip adres, ze kterých může uživatel přijít. 
 
- * Pro čtení 
 ![Globální akce READ](dnnt_images/GlobalActions-read.PNG)
-![Nastavenení pro čtení](dnnt_images/read_ip_filter.PNG)
+![Licenční značka](dnnt_images/dnnt_znacka_57.PNG)
 
- * Pro zakázání generování PDF a tisku 
-![Globální akce PDF](dnnt_images/GlobalActions-pdf.PNG)
-![Nastavenení pro přístup na PDF and Print endpoint](dnnt_images/pdf_dnnt.PNG)
- 
+![Licenční značka v kombinaci s IP filtrem ](dnnt_images/dnnt_znacka_ipfilter_57.PNG)
 
-2) Zabezpečení pro uživatele přistupující z konkrétních IP adres. Nastavení práv by mohlo následovně: 
- 
- * Pro čtení 
-![Globální akce READ](dnnt_images/GlobalActions-read.PNG)
-![Nastavenení pro čtení](dnnt_images/read_auth_users.PNG)
-
- * Zabezpečení pro PDF je stejné jako v předchozím případě
-
-
-Poznámka: V případě, že je nastaven příznak pro čtení a není k němu přidáno pravidlo zakazující přístup k PDF, objevuje se v logu výjimka.  
+Poznámka: Pravidla DNNT Flag  umožňuje přistupovat ke všem DNNT dokumentům bez ohledu na přidělenou značku a ve verzi 5.7 přítomný pouze z důvodu zpětné kompatibility 
 
 ## Logování
 
