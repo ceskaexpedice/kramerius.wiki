@@ -33,14 +33,13 @@ Přístup je ošetřen pravidly:
 
 ![Licenční značka v kombinaci s IP filtrem ](dnnt_images/dnnt_znacka_ipfilter_57.PNG)
 
-Poznámka: Pravidla DNNT Flag  umožňuje přistupovat ke všem DNNT dokumentům bez ohledu na přidělenou značku a ve verzi 5.7 přítomný pouze z důvodu zpětné kompatibility 
+*Poznámka: Pravidla DNNT Flag umožňuje přistupovat ke všem DNNT dokumentům bez ohledu na přidělenou značku a ve verzi 5.7 je přítomný pouze z důvodu zpětné kompatibility* 
 
 ## Logování
 
 Přístupy ke konkrétním titulům jsou logovány do souboru samostatným loggerem a poté zpracovávány.  Logger má vyhrazené jméno `kramerius.access` a předpokládá se, že hlášky z tohoto loggeru boudou konfiguračně odděleny do samostatného souboru.     Konfigurace pro logování je možno najít [zde](https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/elk/tomcat/conf/logging.properties#L16-L27). 
 
-Oproti předchozímu návrhu je rozšířený počet logovaných informací.  Nyní se pro každý přístup na objekt loguje následující: 
-
+Přehled logovaných informací:
 
  - **PID** - pid objektu který byl dotazován.  Může se jednat o obrázek případně o deskriptor obrázku pro zoomify prohlížečku. 
  - **remoteAddr** - Adresa ze které se byl poslán request
@@ -54,20 +53,26 @@ Oproti předchozímu návrhu je rozšířený počet logovaných informací.  Ny
  - **models_path** - Cesta kořene k zobrazené stránce - modely
  - **dnnt** - DNNT příznak titulu
  - **providedByDnnt** - Poskytnuto pod DNNT režimem
+ - **providedByLabel** - Poskytnuto pod konkrétní licenční značkou
  - **policy** - Příznak určuje zda titul je veřejný či nikoliv
  - **authors** - Autoři uvedení ve metadatech  - stream DC
  - **publishers** - Vydavatelé uvedení v metadatech  - stream DC
- - **publishers** - Vydavatelé uvedení v metadatech  - stream DC
  - **publishedDate** - Datum vydání  
-
-
-  
-
-
 
 Jeden z možných scénářů jak zpracovávat a zobrazit výsledky je pomocí nástrojů ELK stacku. Pro demonstrační účely byl vytvořen konfigurační soubor logstash, který je ke stažení [zde](https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/elk/logstash/dnnt.yml).  
 
+Ukázka logování: 
+
+```json
+{"date":"2021-01-28T22:53:03.427","dnnt-labels":"priznak-jedna","rootTitle":"Katalog výstavy čes. severovýchodu v Hořicích roku 1903","affilation":"staff@mzk.cz;member@mzk.cz;employee@mzk.cz","dcTitle":"[1a]","pid":"uuid:e74b568b-894c-4720-9b2d-48648ae365fe","rootPid":"uuid:9cd57b03-0797-4e8f-90cb-6987dd633034","mujadmin":"true","models_path":["/monograph/page"],"rootModel":"monograph","providedByDnnt":true,"organization":"MZK","publishers":["Nákladem Výstavního výboru"],"publishedDate":"1903","pids_path":["/uuid:9cd57b03-0797-4e8f-90cb-6987dd633034/uuid:e74b568b-894c-4720-9b2d-48648ae365fe"],"remoteAddr":"127.0.0.1","username":"_shibboleth__user@mzk.cz","dnnt":true,"policy":"private","authors":["Výstava českého severovýchodu (1903 : Hořice, Česko)"]}
+
+```  
+
 _** Poznámka: Logování bylo řešeno v issue [774](https://github.com/ceskaexpedice/kramerius/issues/774) **_ 
+
+## Logování
+
+
 
 
 ## Příznak dnnt a způsob uložení ve fedoře a v indexu 
