@@ -109,7 +109,7 @@ Vstupní parametry procesu jsou následující:
 Spuštění procesu pomocí curl:
 
 ```
-curl -u user:pass -H "Content-Type: application/json" -d "{\"mapping\":{\"dateFrom\":\"2021.03.18\",\"dateTo\":\"2021.05.19\",\"folder\":\"/C:/Users/happy/eclipse\",\"institution\":\"institution\",\"anonymization\":\"none\",}}" -X POST http://localhost:8080/search/api/v4.6/processes?def=nkplogs
+curl -u user:pass -H "Content-Type: application/json" -d "{\"mapping\":{\"dateFrom\":\"2021.03.18\",\"dateTo\":\"2021.07.19\",\"folder\":\"/C:/Users/happy/eclipse\",\"institution\":\"institution\",\"anonymization\":\"none\",\"visibility\":\"all\"}}" -X POST http://localhost:8080/search/api/v4.6/processes?def=nkplogs
 ```
 
 
