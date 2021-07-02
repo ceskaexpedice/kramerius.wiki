@@ -127,7 +127,13 @@ pro objekt REPOSITORY a akci ČÍST - read.
 
 - *DNNT Flag* - Příznak DNNT. Slouží pro zapezpečení titulu, který má být zpřístupněn v režimu DNNT. Pravidlo mělo by být kombinováno s konkrétní rolí.
 - *DNNT Flag combined with IP Filter* - Příznak DNNT s IP filtrem. 
-- *PDFDNNTFlag* - Příznak umožňuje zakázat tisk a generování PDF pro díla, která byla poskytnuta v DNNT. 
+- *PDF DNNT Flag for securing pdf resource* - Příznak umožňuje zakázat tisk a generování PDF pro díla, která byla poskytnuta v DNNT. 
+
+- *DNNT Label* - Kontroluje label. Zúžení pravidla dnnt. Uživatel musí mít právo na konkretní label. 
+- *DNNT Label combined with IP filter* - Kontroluje label a IP adresu.  Uživatel musí mít právo na konkretní label a zároveň musí přicházet z konkrétní ip adresy
+ 
+- *PDF DNNT Labels for securing pdf resource* - Příznak umožňuje zakázat tisk a generování PDF pro díla, která byla poskytnuta pod určitým labelem.  
+ 
 
 
 # Interpretace definovaných pravidel
