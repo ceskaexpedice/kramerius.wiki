@@ -35,6 +35,18 @@ Přístup je ošetřen pravidly:
 
 *Poznámka: Pravidla DNNT Flag umožňuje přistupovat ke všem DNNT dokumentům bez ohledu na přidělenou značku a ve verzi 5.7 je přítomný pouze z důvodu zpětné kompatibility* 
 
+## Zákaz využití pdf pro konkrétní značku 
+
+Je možno využít původní pravidlo, které omezuje přístup pro všechny díla poskytunty v režimu dnnt (bez ohledu na značku). Viz
+
+![Globální akce READ](dnnt_images/GlobalActions-pdf.PNG)
+![Omezení tisku](dnnt_images/pdf_dnnt.PNG)
+
+Případně pokud chceme pouze výčet jednotlivých značek, slouží k tomu pravidlo "DNNT Značka pro PDF" 
+
+![Omezení tisku pro konkrétní značky](dnnt_images/pdf_dnnt2.PNG)
+
+
 ## Logování
 
 Přístupy ke konkrétním titulům jsou logovány do souboru samostatným loggerem a poté zpracovávány.  Logger má vyhrazené jméno `kramerius.access` a předpokládá se, že hlášky z tohoto loggeru boudou konfiguračně odděleny do samostatného souboru.     Konfigurace pro logování je možno najít [zde](https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/elk/tomcat/conf/logging.properties#L16-L27). 
