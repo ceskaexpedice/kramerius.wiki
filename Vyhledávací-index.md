@@ -3,7 +3,7 @@ Popis aktuální podoby schématu: [Google spreadsheet](https://docs.google.com/
 # Přehled verzí a změn vyhledávacího indexu a Indexeru
 Jde jednak o změny v schématu indexu, ale také o úpravy logiky indexování (konverze dat). Pokud verze zahrnuje změnu schématu, je potřeba vypnout solr, aktualizovat schéma (soubor $SOLR_HOME/server/solr/search/conf/managed-schema) a zase nahodit solr.
 
-## Verze 7 (probíhá) ##
+## Verze 7 ##
  * změna pořadí v polích authors.*: pořadí je převzato z MODS (elementy name), přičemž autoři s _usage='primary'_ předcházejí ostatním autorům
  * oprava špatného zápisu nonSort (chybějící mezera) pro konkrétní vyjmenované hodnoty ("The", "La", "Die", ...). Souvisí se [zavádějícím návodem v specifikaci DMF](https://github.com/NLCR/Standard_NDK/issues/154).
 
