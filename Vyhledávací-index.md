@@ -5,6 +5,7 @@ Jde jednak o změny v schématu indexu, ale také o úpravy logiky indexování 
 
 ## Verze 7 (probíhá) ##
  * změna pořadí v polích authors.*: pořadí je převzato z MODS (elementy name), přičemž autoři s _usage='primary'_ předcházejí ostatním autorům
+ * oprava špatného zápisu nonSort (chybějící mezera) pro konkrétní vyjmenované hodnoty ("The", "La", "Die", ...). Souvisí se [zavádějícím návodem v specifikaci DMF](https://github.com/NLCR/Standard_NDK/issues/154).
 
 ## Verze 6 ##
  * pole _collection.desc_ je nově multiValued (český, anglický popis sbírky)
