@@ -11,10 +11,10 @@ Minimální verze:
 
 ## Testy
 
-1. [Kramerius 5.71](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.7.1), prerelease, full release: 28.6.2021
+1. [Kramerius 5.72](https://github.com/ceskaexpedice/kramerius/releases/tag/), prerelease: 7.6.2021
 
 ## Legacy verze
-
+1. [Kramerius 5.71](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.7.1), prerelease: 28.6.2021, test bez aprobace
 1. [Kramerius 5.6](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.6.0), release: 14.4.2021, test bez aprobace
 1. [Kramerius 5.4.7-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.7-dnnt), release: 29.1.2021, test bez aprobace
 1. [Kramerius 5.4.5-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.5-dnnt), release: 18.1.2019, aprobace 1.4.2019, platnost: 3.11.2020
