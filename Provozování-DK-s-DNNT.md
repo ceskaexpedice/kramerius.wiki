@@ -4,18 +4,20 @@ Popis verzí a historie verzí aprobovaných NK ČR pro provoz vlastní digitál
 
 ## Produkční verze
 
-1. [Kramerius 5.4.8-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.8-dnnt), release: 1.3.2021, aprobace 30.3.2020, dop. klient [Kramerius klient 2.0.5](https://github.com/ceskaexpedice/kramerius-web-client/releases/tag/v2.0.5)
+1. [Kramerius 5.72](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.7.2),release: 18.7.2021, aprobace: 19.7.2021
+[Kramerius klient 2.0.5](https://github.com/ceskaexpedice/kramerius-web-client/releases/tag/v2.0.5)
 
 Minimální verze:
 1. [Kramerius 5.4.6-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.6-dnnt), release: 3.11.2020, aprobace 3.11.2020
 
 ## Testy
 
-1. [Kramerius 5.72](https://github.com/ceskaexpedice/kramerius/releases/tag/), prerelease: 7.6.2021
+1. Netestuje se
 
 ## Legacy verze
 1. [Kramerius 5.71](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.7.1), prerelease: 28.6.2021, test bez aprobace
 1. [Kramerius 5.6](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.6.0), release: 14.4.2021, test bez aprobace
+1. [Kramerius 5.4.8-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.8-dnnt), release: 1.3.2021, aprobace 30.3.2020, dop. klient 
 1. [Kramerius 5.4.7-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.7-dnnt), release: 29.1.2021, test bez aprobace
 1. [Kramerius 5.4.5-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.5-dnnt), release: 18.1.2019, aprobace 1.4.2019, platnost: 3.11.2020
 1. [Kramerius 5.4.3-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.3-dnnt) (beta), release: 18.1.2019, aprobace 1.4.2019
