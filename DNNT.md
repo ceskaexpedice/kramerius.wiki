@@ -124,7 +124,7 @@ Spuštění procesu pomocí curl:
 curl -u user:pass -H "Content-Type: application/json" -d "{\"mapping\":{\"dateFrom\":\"2021.03.18\",\"dateTo\":\"2021.07.19\",\"folder\":\"/C:/Users/happy/eclipse\",\"institution\":\"institution\",\"anonymization\":\"none\",\"visibility\":\"all\"}}" -X POST http://localhost:8080/search/api/v4.6/processes?def=nkplogs
 ```
 
-Poznámka: Vygenerované logy budou v rozsahu `datum_od > x < datum_do` -> Poslední vygenerovaný soubor bude den jeden den před datum_do
+Poznámka: Vygenerované logy budou v rozsahu `datum_od > x < datum_do` -> Poslední vygenerovaný soubor bude den jeden den před `datum_do`
 
 
 ## Příznak dnnt, dnnt-labels a způsob uložení ve fedoře a v indexu 
