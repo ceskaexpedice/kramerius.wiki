@@ -3,6 +3,14 @@ Popis aktuální podoby schématu: [Google spreadsheet](https://docs.google.com/
 # Přehled verzí a změn vyhledávacího indexu a Indexeru
 Jde jednak o změny v schématu indexu, ale také o úpravy logiky indexování (konverze dat). Pokud verze zahrnuje změnu schématu, je potřeba vypnout solr, aktualizovat schéma (soubor $SOLR_HOME/server/solr/search/conf/managed-schema) a zase nahodit solr.
 
+## Verze 8 (probíhá) ##
+ * změna zpracování nonSort na základě realných (velmi chybových) [dat z MZK](https://docs.google.com/spreadsheets/d/1xkAhIgjN-DSSpYauMNkVUddo3y-mzT3qR_TEKOd9-2c/edit#gid=1128581108)
+   * pro další zpracování jsou z hodnoty nonSort odebrání všechny začáteční a koncové mezery (proměnná _trimmed_nonsort_)
+   * pro solr pole _title.search_ a _titles.search_ se spojí hodnoty _trimmed_nonsort_ a _title_ následovně:
+      * pokud je _trimmed_nonsort_ prázdný: _title_
+      * pokud _trimmed_nonsort_ končí na některý ze znaků **'[&quot;**: _trimmed_nonsort + " " + title_
+      * jinak: _trimmed_nonsort + title_
+
 ## Verze 7 ##
  * změna pořadí v polích authors.*: pořadí je převzato z MODS (elementy name), přičemž autoři s _usage='primary'_ předcházejí ostatním autorům
  * oprava špatného zápisu nonSort (chybějící mezera) pro konkrétní vyjmenované hodnoty ("The", "La", "Die", ...). Souvisí se [zavádějícím návodem v specifikaci DMF](https://github.com/NLCR/Standard_NDK/issues/154).
