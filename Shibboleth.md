@@ -111,9 +111,5 @@ cz.incad.kramerius.auth.thirdparty.shibb.level=FINE
 cz.incad.kramerius.auth.thirdparty.shibb.rules.objects.level=FINE
 ````
 
-#### Ladící endpoint
 
-Pro ladění mapování hlaviček na hodnoty pomocí mapovácího souboru může sloužit endpoint: 
-
-`https://<kramerius_host>/search/api/v5.0/debug/headers`
 
