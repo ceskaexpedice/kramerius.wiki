@@ -63,7 +63,7 @@ match(header("AJP_affilation"),"knav") {
 
 ```
 
-/**  Aplikuje se, pokud ma v hlavičce definován atribut AJP_affiliation  a vyhovuje regulárnímu výrazu *.staff.* */
+/**  Aplikuje se pokud ma v hlavičce definován atribut AJP_affiliation  a vyhovuje regulárnímu výrazu *.staff.* */
 match(header("AJP_affiliation "),/.*staff.*/) { 
        user("firstname",header("AJP_cn"))  // jméno uživatele přiřadí z hodnoty atributu cn
        user("surname", header("AJP_surname"))  // příjmení uživatele přiřadí z hodnoty atributu surname
