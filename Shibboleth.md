@@ -34,12 +34,11 @@ Mapování je definováno souborem `~/.kramerius4/shibrules.txt`. Struktura soub
 	command= userassoc | roleassoc
 
 	userassoc = 'user' '(' userattr ',' value ')'  // asociuje vlastnost
-        userattr = '"' userattrval '"'  
-        userattrval = firstname|surname //vycet vlastnosti - jmeno, prijmeni
+        userattr =  STRING  // vlastnost asociovana s uzivatelem, standardne jmeno, prijmeni, email, atd..
 
 	roleassoc = 'role' '(' STRING ')' // asociuje roli
 	
-	value = STRING | funcvalue // reprezentuje hodnotu, buď string nebo funkci
+	value = STRING | REGEXP | funcvalue // reprezentuje hodnotu, buď string, regpex nebo funkci - String je uvozen znaky ", regularni vyraz / 
 
 	funcvalue = 'header' '(' STRING ')' | 'principal' '(' ')'  // buď vrátí přihlášeného uživatele nebo hodnotu z hlavičky.
 
@@ -57,6 +56,21 @@ match(header("AJP_affilation"),"knav") {
 
        role("k4_admins")  // přiřazení rolí
        role("knav_users")
+       role("shib_users")
+}
+
+```
+
+```
+
+/**  Aplikuje se, pokud ma v hlavičce definován atribut AJP_affiliation  a vyhovuje regulárnímu výrazu *.staff.* */
+match(header("AJP_affiliation "),/.*staff.*/) { 
+       user("firstname",header("AJP_cn"))  // jméno uživatele přiřadí z hodnoty atributu cn
+       user("surname", header("AJP_surname"))  // příjmení uživatele přiřadí z hodnoty atributu surname
+       user("staff", header("AJP_affiliation ")) // vyplni attribut staff hodnotou z atributu AJP_affilation
+
+       user("note_one", "All staff")  // vyplni atribut note_one textovou poznamkou
+
        role("shib_users")
 }
 
