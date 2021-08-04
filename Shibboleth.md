@@ -95,7 +95,7 @@ match((principal(),"happy") {
 
 #### Přiřazení vlastnosti uživateli (příkaz user)
 
-Umožňuje přiřadit vlastnost uživateli. Momentálně systém umožňuje přiřadit jméno a příjmení:  
+Umožňuje přiřadit vlastnost uživateli.  
 ```
        user("firstname",...
        user("surname", ....
