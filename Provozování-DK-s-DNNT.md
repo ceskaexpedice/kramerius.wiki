@@ -5,16 +5,19 @@ Popis verzí a historie verzí aprobovaných NK ČR pro provoz vlastní digitál
 ## Produkční verze
 
 1. [Kramerius 5.72](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.7.2),release: 18.7.2021, aprobace: 19.7.2021
-[Kramerius klient 2.0.5](https://github.com/ceskaexpedice/kramerius-web-client/releases/tag/v2.0.5)
+[Kramerius klient 2.1.2](https://github.com/ceskaexpedice/kramerius-web-client/releases/tag/v2.1.2)
+
 
 Minimální verze:
-1. [Kramerius 5.72](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.7.2),release: 18.7.2021, aprobace: 19.7.2021
+1. [Kramerius 5.72](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.7.2),release: 18.7.2021, aprobace: 19.7.2021, [Kramerius klient 2.1.2](https://github.com/ceskaexpedice/kramerius-web-client/releases/tag/v2.1.2)
 
 ## Testy
 
 1. Netestuje se
 
 ## Legacy verze
+
+### Jadro
 1. [Kramerius 5.71](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.7.1), prerelease: 28.6.2021, test bez aprobace
 1. [Kramerius 5.6](https://github.com/ceskaexpedice/kramerius/releases/tag/v5.6.0), release: 14.4.2021, test bez aprobace
 1. [Kramerius 5.4.8-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.8-dnnt), release: 1.3.2021, aprobace 30.3.2020, dop. klient 
@@ -22,6 +25,9 @@ Minimální verze:
 1. [Kramerius 5.4.6-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.6-dnnt), release: 3.11.2020, aprobace 3.11.2020
 1. [Kramerius 5.4.5-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.5-dnnt), release: 18.1.2019, aprobace 1.4.2019, platnost: 3.11.2020
 1. [Kramerius 5.4.3-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.3-dnnt) (beta), release: 18.1.2019, aprobace 1.4.2019
+### Klient
+
+[Kramerius klient 2.0.5](https://github.com/ceskaexpedice/kramerius-web-client/releases/tag/v2.0.5)
 
 ## Informace a podmínky provozu
 
@@ -84,8 +90,8 @@ Alternativni log:
 ```
 
 
-### Nepovinné - Označování licence děl
-_Zatím dobrovolné_ pro označování **licencí - značek**-> povinnost nastane od připravované aprobované verze 5.6 merge
+### Povinné - Označování licence děl
+Všechna díla je nutné označit  **licencí - značek**-> viz níže.
 _Všechna díla, mimořádně zpřístupňovaná na základě kolektivních licencí budou muset být označena tzv. licenčním labelem, resp. značkou_
 
 
@@ -96,6 +102,8 @@ _Všechna díla, mimořádně zpřístupňovaná na základě kolektivních lice
 1. Povinná nomeklatura značek pro kolektivní licence:
  - `dnntt` - pro díla dostupné na terminálu
  - `dnnto` - pro díla dostupné online a na terminálu
+
+### Historické označení
  - `covid` - pro díla jinak nedostupná, dočasné nastavení pro specifickou licenci do 30.6.2021 NDK 
 
 
