@@ -69,8 +69,8 @@ _Všechna díla, mimořádně zpřístupňovaná na základě kolektivních lice
 
 ### Povinné - generování statistik 
 
-1. Od verze 5.72 jde [statistiky generovat](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#zp%C4%9Btn%C3%A9-generov%C3%A1n%C3%AD-log%C5%AF-a-statisky) z přímo z administrátorského rozhraní a via API endpoint v doporučeném formátu. _Zpřístupňovaní děl je podmíněno jejich [označením správnou licencí](https://github.com/ceskaexpedice/kramerius/wiki/Provozov%C3%A1n%C3%AD-DK-s-DNNT/_edit#povinn%C3%A9---ozna%C4%8Dov%C3%A1n%C3%AD-licence-d%C4%9Bl)_
-1. 
+1. Od verze 5.72 jde [statistiky generovat](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#zp%C4%9Btn%C3%A9-generov%C3%A1n%C3%AD-log%C5%AF-a-statisky) z přímo z administrátorského rozhraní a via API endpoint v doporučeném formátu. 
+   1. _Zpřístupňovaní děl je podmíněno jejich [označením správnou licencí](https://github.com/ceskaexpedice/kramerius/wiki/Provozov%C3%A1n%C3%AD-DK-s-DNNT/_edit#povinn%C3%A9---ozna%C4%8Dov%C3%A1n%C3%AD-licence-d%C4%9Bl)_
 
 ### Interní provoz
 
@@ -85,9 +85,9 @@ _Všechna díla, mimořádně zpřístupňovaná na základě kolektivních lice
     1. [DNNT](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#roz%C5%A1%C3%AD%C5%99en%C3%AD-logov%C3%A1n%C3%AD)
 
 
-_Poznámka_: Bez zavedení příznaku pro licence v rámci setu děl (viz níže) se nedají cíleně specificky zpřístupňovat díla a nejsou odlišené v statistikách jinak než na základě příznaku private
+_Poznámka_: Bez zavedení příznaku pro licence v rámci setu děl (viz níže) se nedají cíleně specificky zpřístupňovat díla a nejsou odlišené v statistikách jinak než na základě příznaku `private`
 
-#### Povolené formáty:
+#### Formáty:
 
 Primární log:
 ```
