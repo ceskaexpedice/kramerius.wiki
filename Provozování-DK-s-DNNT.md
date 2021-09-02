@@ -29,15 +29,16 @@ Minimální verze:
 
 1. [Kramerius klient 2.0.5](https://github.com/ceskaexpedice/kramerius-web-client/releases/tag/v2.0.5)
 
-## Informace a podmínky provozu
+## Informace a podmínky provozu DK s DNNT
 
-### Administrativní registrace partnerské smlouvy s NK
+### 1. Administrativní podmínky: Registrace partnerské smlouvy s NK
 
 - revize technického checklistu ([viz níže](https://github.com/ceskaexpedice/kramerius/wiki/Provozov%C3%A1n%C3%AD-DK-s-DNNT/_edit#technick%C3%BD-checklist-p%C5%99ipravenosti-dk))
 - nahlášení provozních kontaktů (Jméno,  Příjmení, mail, telefon) na adresu dnnt-registrace@nkp.cz
   - Administrativní kontakt
   - Technický správce 1 a 2 (Kramerius + Service Provider)
   - Hlavní obsahový správce
+- schválení podkladů ze strany NK
 - uzavření smlouvy s NK
 
 #### Technický Checklist připravenosti DK
@@ -51,7 +52,8 @@ Tyto technické parametry je nutné splnit a připřavit si interně informace p
 - mít připraveného registrovaného Service Providera u federace EduID.cz pro účely poskytování služby. Viz [implementace řešení](https://www.eduid.cz/cs/tech/sp/shibboleth)
    - Ověřit nastavení rozsahu požadovaných metadat (`eduPersonUniqueId`, `eduPersonAffiliation`, `eduPersonEntitlement`)
 - být v instituci kapacitně připřaven denně přebírat konfigurace a rekonfigurace pro systém DK a sledovat aktivitu uživatelů
-### Povinné - Označování licence děl
+
+### 2. Označování licence děl v DK
 Všechna díla je nutné označit  **licencí - značek**-> viz níže.
 _Všechna díla, mimořádně zpřístupňovaná na základě kolektivních licencí budou muset být označena tzv. licenčním labelem, resp. značkou_
 
@@ -64,15 +66,20 @@ _Všechna díla, mimořádně zpřístupňovaná na základě kolektivních lice
  - `dnntt` - pro díla dostupné na terminálu
  - `dnnto` - pro díla dostupné online a na terminálu
 
-### Historické označení
+#### Historické označení
  - `covid` - pro díla jinak nedostupná, dočasné nastavení pro specifickou licenci do 30.6.2021 NDK 
 
-### Povinné - generování statistik 
+### 3. Konfigurace klienta pro licenční režimy a hlášky
+1. Konfigurace v assets
+
+
+### 3. Generování statistik 
 
 1. Od verze 5.72 jde [statistiky generovat](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#zp%C4%9Btn%C3%A9-generov%C3%A1n%C3%AD-log%C5%AF-a-statisky) z přímo z administrátorského rozhraní a via API endpoint v doporučeném formátu. 
    1. _Zpřístupňovaní děl je podmíněno jejich [označením správnou licencí](https://github.com/ceskaexpedice/kramerius/wiki/Provozov%C3%A1n%C3%AD-DK-s-DNNT/_edit#povinn%C3%A9---ozna%C4%8Dov%C3%A1n%C3%AD-licence-d%C4%9Bl)_
+1. Měsíčně je dodávat specifikovaným spůsobem NK
 
-### Interní provoz
+#### Interní provoz
 
 1. V souvislosti s provozováním DK s DNNT nebo COVID **je nutné** z **aprobované verze** generovat interní statistiky počtu užití jednotlivých stránek jednotlivými přihlášenými uživateli
 1. V tomcatu je to podmíněno nastavením rozšíření loggera v conf/logging.properties s názvem [kramerius.access](https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/elk/tomcat/conf/logging.properties#L16-L31)
