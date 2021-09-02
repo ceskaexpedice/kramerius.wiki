@@ -27,7 +27,7 @@ Minimální verze:
 1. [Kramerius 5.4.3-dnnt](https://github.com/ceskaexpedice/kramerius/releases/tag/5.4.3-dnnt) (beta), release: 18.1.2019, aprobace 1.4.2019
 ### Klient
 
-[Kramerius klient 2.0.5](https://github.com/ceskaexpedice/kramerius-web-client/releases/tag/v2.0.5)
+1. [Kramerius klient 2.0.5](https://github.com/ceskaexpedice/kramerius-web-client/releases/tag/v2.0.5)
 
 ## Informace a podmínky provozu
 
@@ -51,8 +51,28 @@ Tyto technické parametry je nutné splnit a připřavit si interně informace p
 - mít připraveného registrovaného Service Providera u federace EduID.cz pro účely poskytování služby. Viz [implementace řešení](https://www.eduid.cz/cs/tech/sp/shibboleth)
    - Ověřit nastavení rozsahu požadovaných metadat (`eduPersonUniqueId`, `eduPersonAffiliation`, `eduPersonEntitlement`)
 - být v instituci kapacitně připřaven denně přebírat konfigurace a rekonfigurace pro systém DK a sledovat aktivitu uživatelů
+### Povinné - Označování licence děl
+Všechna díla je nutné označit  **licencí - značek**-> viz níže.
+_Všechna díla, mimořádně zpřístupňovaná na základě kolektivních licencí budou muset být označena tzv. licenčním labelem, resp. značkou_
 
-### Povinné - vedení Statistics.log
+
+1. Díla pro takovéto označení jsou vybrána do seznamu UUID (co řádek to kořenové UUID nebo jenom UUID nejvyššího uzlu)
+1. Předpokladem je [zavést rozšírené schéma SOLR](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#%C3%9Aprava-solr-sch%C3%A9matu) 
+1. Spuštění procesu přidělování značky, resp. licence nad tituly je řízeno v rámci [Administrátorského rozhraní](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#p%C5%99id%C4%9Blov%C3%A1n%C3%AD-dnnt-p%C5%99%C3%ADznak%C5%AF-a-zna%C4%8Dek) nebo [API jádra](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#procesy-ozna%C4%8Dov%C3%A1n%C3%AD-p%C5%99es-api-z-p%C5%99%C3%ADkazov%C3%A9-%C5%99%C3%A1dky)
+   1. Proces je možno spustit i [via API, napr. z příkazové řádky](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#procesy-označován%C3%AD-přes-api-z-př%C3%ADkazové-řádky)
+1. Povinná nomeklatura značek pro kolektivní licence:
+ - `dnntt` - pro díla dostupné na terminálu
+ - `dnnto` - pro díla dostupné online a na terminálu
+
+### Historické označení
+ - `covid` - pro díla jinak nedostupná, dočasné nastavení pro specifickou licenci do 30.6.2021 NDK 
+
+### Povinné - generování statistik 
+
+1. Od verze 5.72 jde [statistiky generovat](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#zp%C4%9Btn%C3%A9-generov%C3%A1n%C3%AD-log%C5%AF-a-statisky) z přímo z administrátorského rozhraní a via API endpoint v doporučeném formátu. _Zpřístupňovaní děl je podmíněno jejich [označením správnou licencí](https://github.com/ceskaexpedice/kramerius/wiki/Provozov%C3%A1n%C3%AD-DK-s-DNNT/_edit#povinn%C3%A9---ozna%C4%8Dov%C3%A1n%C3%AD-licence-d%C4%9Bl)_
+1. 
+
+### Interní provoz
 
 1. V souvislosti s provozováním DK s DNNT nebo COVID **je nutné** z **aprobované verze** generovat interní statistiky počtu užití jednotlivých stránek jednotlivými přihlášenými uživateli
 1. V tomcatu je to podmíněno nastavením rozšíření loggera v conf/logging.properties s názvem [kramerius.access](https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/elk/tomcat/conf/logging.properties#L16-L31)
@@ -64,7 +84,6 @@ Tyto technické parametry je nutné splnit a připřavit si interně informace p
     1. [Logování](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#logov%C3%A1n%C3%AD)
     1. [DNNT](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#roz%C5%A1%C3%AD%C5%99en%C3%AD-logov%C3%A1n%C3%AD)
 
-1. Od verze 5.6 jde [statistiky generovat](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#dnnt-ve-verzi-56) z přímo z administrátorského rozhraní a via API endpoint v omezeném formátu 
 
 _Poznámka_: Bez zavedení příznaku pro licence v rámci setu děl (viz níže) se nedají cíleně specificky zpřístupňovat díla a nejsou odlišené v statistikách jinak než na základě příznaku private
 
@@ -89,22 +108,6 @@ Alternativni log:
 "remoteAddr":"IP","username":"xy@provider","policy":"private"}
 ```
 
-
-### Povinné - Označování licence děl
-Všechna díla je nutné označit  **licencí - značek**-> viz níže.
-_Všechna díla, mimořádně zpřístupňovaná na základě kolektivních licencí budou muset být označena tzv. licenčním labelem, resp. značkou_
-
-
-1. Díla pro takovéto označení jsou vybrána do seznamu UUID (co řádek to kořenové UUID nebo jenom UUID nejvyššího uzlu)
-1. Předpokladem je [zavést rozšírené schéma SOLR](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#%C3%9Aprava-solr-sch%C3%A9matu) 
-1. Spuštění procesu přidělování značky, resp. licence nad tituly je řízeno v rámci [Administrátorského rozhraní](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#p%C5%99id%C4%9Blov%C3%A1n%C3%AD-dnnt-p%C5%99%C3%ADznak%C5%AF-a-zna%C4%8Dek) nebo [API jádra](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#procesy-ozna%C4%8Dov%C3%A1n%C3%AD-p%C5%99es-api-z-p%C5%99%C3%ADkazov%C3%A9-%C5%99%C3%A1dky)
-   1. Proces je možno spustit i [via API, napr. z příkazové řádky](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#procesy-označován%C3%AD-přes-api-z-př%C3%ADkazové-řádky)
-1. Povinná nomeklatura značek pro kolektivní licence:
- - `dnntt` - pro díla dostupné na terminálu
- - `dnnto` - pro díla dostupné online a na terminálu
-
-### Historické označení
- - `covid` - pro díla jinak nedostupná, dočasné nastavení pro specifickou licenci do 30.6.2021 NDK 
 
 
 
