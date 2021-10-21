@@ -3,6 +3,9 @@ Popis aktuální podoby schématu: [Google spreadsheet](https://docs.google.com/
 # Přehled verzí a změn vyhledávacího indexu a Indexeru
 Jde jednak o změny v schématu indexu, ale také o úpravy logiky indexování (konverze dat). Pokud verze zahrnuje změnu schématu, je potřeba vypnout solr, aktualizovat schéma (soubor $SOLR_HOME/server/solr/search/conf/managed-schema) a zase nahodit solr.
 
+## Verze 9 ##
+ * podpora licencí (pole _licenses_, _contains_licenses_)
+
 ## Verze 8 ##
  * změna zpracování nonSort na základě realných (velmi chybových) [dat z MZK](https://docs.google.com/spreadsheets/d/1xkAhIgjN-DSSpYauMNkVUddo3y-mzT3qR_TEKOd9-2c/edit#gid=1128581108)
    * pro další zpracování jsou z hodnoty nonSort odebrání všechny začáteční a koncové mezery (proměnná _trimmed_nonsort_)
