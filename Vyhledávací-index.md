@@ -24,6 +24,10 @@ Vždy je ale potřeba aktualizovat jádro (search.war). Informace o aktuální v
 V kombinaci s informací o tom, v jaké verzi Indexeru byl objekt naposledy indexován (pole _indexer_version_), tak Admin rozhraní i klient Digitální knihovny poznají, který objekt je indexován zastarale.
 
 
+## Verze 11 (probíhá) ##
+ * oprava hodnotách v poli _pid_paths_ (týká se jen sbírek)
+
+
 ## Verze 10 ##
  * neindexování původních jazyků překladů [#236](https://github.com/ceskaexpedice/kramerius/issues/236)
  * oprava pořadí (pole rels_ext_index.sort)
