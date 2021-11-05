@@ -1,7 +1,27 @@
 Popis aktuální podoby schématu: [Google spreadsheet](https://docs.google.com/spreadsheets/d/1DoDnSIGPqPnYbb0U2RSNLKm9eAY2FQNimJyTPeQsC2A/edit#gid=0)
 
-# Přehled verzí a změn vyhledávacího indexu a Indexeru
-Jde jednak o změny v schématu indexu, ale také o úpravy logiky indexování (konverze dat). Pokud verze zahrnuje změnu schématu, je potřeba vypnout solr, aktualizovat schéma (soubor $SOLR_HOME/server/solr/search/conf/managed-schema) a zase nahodit solr.
+# Přehled verzí Indexeru #
+Pokud nastane změna v indexování (konverze dat Repozitář -> Index), je navýšena verze Indexeru.
+Objekty indexované předchozími verzemi Indexeru jsou poté považovány za zastaralé a je vhodné je přeindexovat.
+
+Není to ale nutné. Pokud je změna v Indexeru irelevantní pro daný objekt, vše bude stejně fungovat i bez reindexace. 
+Např. máme-li monografii bez souřadnice zaindexovanou ve verzi 2, a nasadíme jádro (search.war) s Indexerem ve verzi 3, reindexace této monografie fakticky nic nezmění, jen pole _indexer_version_ bude nově obsahovat hodnotu _3_, namísto původní _2_.
+
+Pokud je změna v indexaci relevantní pro data daného objektu, nepřeindexování způsobí omezenou funkčnost pro tento objekt. Např. nevhodné řazení podle datumů (verze 3,4) a omezené filtrování na mapě (verze 1,2,3).
+
+Protože reindexace celého obsah (resp. modelu) trvají dlouho a stojí nějaké hardwarové zdroje, může dávat smysl provádět reindexace až po nakupení více změn. A ne nutně po každém navýšení verze, speciálně pokud se změny netýkají dat v konkrétním Repozitáři.
+
+
+## Navýšení verze Indexeru ##
+Verze Indexeru je navýšena, pokud se změní logika indexace/konverze dat.
+
+Někdy může být součástí změny také aktualizace solr schématu. Změna je vždy zpětně kompatibilní, typicky přidání nového pole, není tak nutné reindexovat celý obsah Repozitáře. Je ale potřeba v takové situaci aktualizovat schéma (soubor managed_schema) následovně:
+1. vypnout solr
+2. nahradit soubor schématu novou verzí (soubor $SOLR_HOME/server/solr/search/conf/managed-schema)
+3. zapnout solr  
+
+Vždy je ale potřeba aktualizovat jádro (search.war). Informace o aktuální verzi Indexeru je dostupná přes API jádra. 
+V kombinaci s informací o tom, v jaké verzi Indexeru byl objekt naposledy indexován (pole _indexer_version_), tak Admin rozhraní i klient Digitální knihovny poznají, který objekt je indexován zastarale.
 
 
 ## Verze 10 ##
