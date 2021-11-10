@@ -24,7 +24,7 @@ Vždy je ale potřeba aktualizovat jádro (search.war). Informace o aktuální v
 V kombinaci s informací o tom, v jaké verzi Indexeru byl objekt naposledy indexován (pole _indexer_version_), tak Admin rozhraní i klient Digitální knihovny poznají, který objekt je indexován zastarale.
 
 
-## Verze 11 (probíhá) ##
+## Verze 11 ##
  * oprava hodnotách v poli _pid_paths_ (týká se jen sbírek)
  * přidáno pole _track.length_ (délka audio v sekundách)
  * **vyžaduje aktualizaci schématu!**
