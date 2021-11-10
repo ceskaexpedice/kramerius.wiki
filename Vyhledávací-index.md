@@ -26,7 +26,8 @@ V kombinaci s informací o tom, v jaké verzi Indexeru byl objekt naposledy inde
 
 ## Verze 11 (probíhá) ##
  * oprava hodnotách v poli _pid_paths_ (týká se jen sbírek)
-
+ * přidáno pole _track.length_ (délka audio v sekundách)
+ * **vyžaduje aktualizaci schématu!**
 
 ## Verze 10 ##
  * neindexování původních jazyků překladů [#236](https://github.com/ceskaexpedice/kramerius/issues/236)
@@ -34,6 +35,7 @@ V kombinaci s informací o tom, v jaké verzi Indexeru byl objekt naposledy inde
 
 ## Verze 9 ##
  * podpora licencí (pole _licenses_, _contains_licenses_)
+ * **vyžaduje aktualizaci schématu!**
 
 ## Verze 8 ##
  * změna zpracování nonSort na základě realných (velmi chybových) [dat z MZK](https://docs.google.com/spreadsheets/d/1xkAhIgjN-DSSpYauMNkVUddo3y-mzT3qR_TEKOd9-2c/edit#gid=1128581108)
@@ -50,6 +52,7 @@ V kombinaci s informací o tom, v jaké verzi Indexeru byl objekt naposledy inde
 
 ## Verze 6 ##
  * pole _collection.desc_ je nově multiValued (český, anglický popis sbírky)
+ * **vyžaduje aktualizaci schématu!**
 
 ## Verze 5 ##
  * odstraněno duplikování hodnot obecně pro všechna pole
@@ -81,6 +84,7 @@ V kombinaci s informací o tom, v jaké verzi Indexeru byl objekt naposledy inde
    * a k detekci dokumentů, u kterých úplná indexace nebyla dokončena kvůli chybám v datech některého potomka
  * typ bbox je stored, v opačném případě nefunguje atomic update 
  * při neplatných souřadnicích (zeměpisná šířka mimo interval <-90°,90°>, nebo zeměpisná výška mimo interval <-180°,180°>) Indexer souřadnice zahazuje (a zaloguje chybu v datech), doposud to způsobovalo nedokončenou indexaci v důsledku chyby od SOLR.
+ * **vyžaduje aktualizaci schématu!**
 
 ## Verze 0 ##
 Nultá verze, ještě neobsahuje informaci o verzi indexu.
