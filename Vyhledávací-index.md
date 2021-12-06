@@ -23,6 +23,10 @@ Někdy může být součástí změny také aktualizace solr schématu. Změna j
 Vždy je ale potřeba aktualizovat jádro (search.war). Informace o aktuální verzi Indexeru je dostupná přes API jádra. 
 V kombinaci s informací o tom, v jaké verzi Indexeru byl objekt naposledy indexován (pole _indexer_version_), tak Admin rozhraní i klient Digitální knihovny poznají, který objekt je indexován zastarale.
 
+## Verze 12 ##
+ * přidáno pole _licenses_of_ancestors_ (týká se licencí)
+ * upravena logika indexace lincencí: pro objekty, které jsou (vlastními) potomky objektu s licencí, se licence ukládá do pole _licenses_of_ancestors_, už ne _licenses_
+ * **vyžaduje aktualizaci schématu!**
 
 ## Verze 11 ##
  * oprava hodnotách v poli _pid_paths_ (týká se jen sbírek)
