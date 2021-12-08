@@ -25,6 +25,7 @@ V kombinaci s informací o tom, v jaké verzi Indexeru byl objekt naposledy inde
 
 ## Verze 13 ##
  * oprava hodnot ukládaných do pole _pid_paths_. Doposud se pole používalo minimálně, ve většině případů ho nahradilo pole _own_pid_path_. Nově se používá v souvislosti s licencemi.
+ * úprava logiky pro naplňování pole _licenses_of_ancestors_ v souvislosti s licencemi od nevlastních předků (sbírky, obrázky, některé články)
 
 ## Verze 12 ##
  * přidáno pole _licenses_of_ancestors_ (týká se licencí)
