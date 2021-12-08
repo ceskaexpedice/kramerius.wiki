@@ -24,7 +24,7 @@ Vždy je ale potřeba aktualizovat jádro (search.war). Informace o aktuální v
 V kombinaci s informací o tom, v jaké verzi Indexeru byl objekt naposledy indexován (pole _indexer_version_), tak Admin rozhraní i klient Digitální knihovny poznají, který objekt je indexován zastarale.
 
 ## Verze 13 ##
- * oprava hodnot ukládaných do polí _pid_paths_. Doposud se pole používalo minimálně, ve většině případů ho nahradilo pole _own_pid_path_
+ * oprava hodnot ukládaných do pole _pid_paths_. Doposud se pole používalo minimálně, ve většině případů ho nahradilo pole _own_pid_path_
 
 ## Verze 12 ##
  * přidáno pole _licenses_of_ancestors_ (týká se licencí)
