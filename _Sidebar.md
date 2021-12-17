@@ -53,8 +53,6 @@
 
   * [[Optimalizace relací|OptimalizaceRelaci]]
 
-  * [[Přehled změn|Changelog]]
-
   * [[Podpora systému Kramerius 5|Podpora]] 
 
   * [[Zapojeni do vyvoje|Zapojeni]] 
