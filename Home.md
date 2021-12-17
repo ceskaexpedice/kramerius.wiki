@@ -1,3 +1,6 @@
+###  Dokumentace k projektu Kramerius je aktualizována s ohledem na vydávanou verzi K7 (12/2021)
+
+
 # Kramerius
 Kramerius je open source sw řešení pro zpřístupnění digitálních dokumentů. 
 Primárně je určen pro digitalizované knihovní sbírky, monografie a periodika. Využit může být ke zpřístupnění dalších typů dokumentů např. map, hudebnin a starých tisků, kronik, případně částí dokumentů jako jsou články a kapitoly. 
