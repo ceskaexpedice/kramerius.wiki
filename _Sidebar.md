@@ -1,5 +1,21 @@
 * [[Úvod|Home]]
 
+* [[Financování|Financovani]] 
+
+* [[Vývojový tým|Tym]] 
+
+* [[Mobilní aplikace|Mobilni-aplikace]]
+
+* [[Plánovaný rozvoj|PlanovanyRozvoj]]
+
+* [[Publicita|Publicita]]
+
+* [[Kontakty a emailová konference|Kontakty]]
+
+* [[Kramerius v knihovnách|Knihovny]]
+
+* [[Zápisy z porad|https://drive.google.com/open?id=0B3h-WdvT09AdRklmdDhpYkQxSnM]] 
+
 * K7
   * [[Instalace a konfigurace, aktualizace|Instalace]]
   * [[Vyhledávací index a Indexer|Vyhledávací-index]]
@@ -39,26 +55,10 @@
 
   * [[Přehled změn|Changelog]]
 
-  * [[Plánovaný rozvoj|PlanovanyRozvoj]]
-
-  * [[Zápisy z porad|https://drive.google.com/open?id=0B3h-WdvT09AdRklmdDhpYkQxSnM]] 
-
   * [[Podpora systému Kramerius 5|Podpora]] 
 
   * [[Zapojeni do vyvoje|Zapojeni]] 
 
-  * [[Kontakty a emailová konference|Kontakty]]
-
-  * [[Kramerius v knihovnách|Knihovny]]
-
-  * [[Mobilní aplikace|Mobilni-aplikace]]
-
-  * [[Publicita|Publicita]]
-
   * [[Statistiky Krameria|Statistiky]]
 
 
-* Ostatní
-  * [[Financování|Financovani]] 
-
-  * [[Vývojový tým|Tym]] 
