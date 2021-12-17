@@ -1,8 +1,6 @@
 * [[Úvod|Home]]
-* * [[Uživatelské rozhraní|UI]]
-* [[Uživatelské rozhraní|UI]]
 
-* [Uživatelská dokumentace](Manual)
+* [[Uživatelské rozhraní|UI]]
 
 * [[Kramerius 7 - instalace a konfigurace, aktualizace|Instalace]]
 
