@@ -2,6 +2,7 @@
 
 * K7
   * [[Kramerius 7 - instalace a konfigurace, aktualizace|Instalace]]
+  * [[Vyhledávací index a Indexer|Vyhledávací-index]]
 
 * K5
   * [[Uživatelské rozhraní|UI]]
