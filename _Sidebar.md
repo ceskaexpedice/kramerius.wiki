@@ -18,7 +18,18 @@
 
 * K7
   * [[Instalace a konfigurace, aktualizace|Instalace]]
+
   * [[Vyhledávací index a Indexer|Vyhledávací-index]]
+
+  * Sbírky
+
+  * Licence
+
+  * Datový model
+
+  * Administrátorské rozhraní
+
+  * Keycloak
 
 * K5
   * [[Uživatelské rozhraní|UI]]
