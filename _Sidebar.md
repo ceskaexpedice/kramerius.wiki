@@ -1,61 +1,63 @@
 * [[Úvod|Home]]
 
-* [[Uživatelské rozhraní|UI]]
+* K7
+  * [[Kramerius 7 - instalace a konfigurace, aktualizace|Instalace]]
 
-* [[Kramerius 7 - instalace a konfigurace, aktualizace|Instalace]]
+* K5
+  * [[Uživatelské rozhraní|UI]]
 
-* [[Instalace verze K5|Instalace verze K5]]
+  * [[Instalace verze K5|Instalace verze K5]]
 
-* [[Administrace|MenuAdministrace]]
+  * [[Administrace|MenuAdministrace]]
 
-* [[Provozování DK s DNNT|Provozování-DK-s-DNNT]]
+  * [[Provozování DK s DNNT|Provozování-DK-s-DNNT]]
 
-* [[Remote API - v4.6|RemoteAPI]]
+  * [[Remote API - v4.6|RemoteAPI]]
 
-* [[Client Remote API - v5.0|ClientAPIDev]]
+  * [[Client Remote API - v5.0|ClientAPIDev]]
 
-* [[Práva|Prava]]
+  * [[Práva|Prava]]
 
-* [[Práva nad datastreamy|PravaStreams]]
+  * [[Práva nad datastreamy|PravaStreams]]
 
-* [[Shibboleth|Shibboleth]]
+  * [[Shibboleth|Shibboleth]]
 
-* [[VuFind|VuFind]]
+  * [[VuFind|VuFind]]
 
-* [[Datový model|Data]]
+  * [[Datový model|Data]]
 
-* [[Přehled servletů|Servlety]]
+  * [[Přehled servletů|Servlety]]
 
-* [[Šablonovací systém|Sablony]]
+  * [[Šablonovací systém|Sablony]]
 
-* [[Struktura aplikace (pro vývojáře)|StrukturaAplikace]]
+  * [[Struktura aplikace (pro vývojáře)|StrukturaAplikace]]
 
-* [[Zátěžové testy úložiště Fedora|fedora]]
+  * [[Zátěžové testy úložiště Fedora|fedora]]
 
-* [[Optimalizace relací|OptimalizaceRelaci]]
+  * [[Optimalizace relací|OptimalizaceRelaci]]
 
-* [[Přehled změn|Changelog]]
+  * [[Přehled změn|Changelog]]
 
-* [[Plánovaný rozvoj|PlanovanyRozvoj]]
+  * [[Plánovaný rozvoj|PlanovanyRozvoj]]
 
-* [[Zápisy z porad|https://drive.google.com/open?id=0B3h-WdvT09AdRklmdDhpYkQxSnM]] 
+  * [[Zápisy z porad|https://drive.google.com/open?id=0B3h-WdvT09AdRklmdDhpYkQxSnM]] 
 
-* [[Podpora systému Kramerius 5|Podpora]] 
+  * [[Podpora systému Kramerius 5|Podpora]] 
 
-* [[Financování|Financovani]] 
+  * [[Zapojeni do vyvoje|Zapojeni]] 
 
-* [[Vývojový tým|Tym]] 
+  * [[Kontakty a emailová konference|Kontakty]]
 
-* [[Zapojeni do vyvoje|Zapojeni]] 
+  * [[Kramerius v knihovnách|Knihovny]]
 
-* [[Kontakty a emailová konference|Kontakty]]
+  * [[Mobilní aplikace|Mobilni-aplikace]]
 
-* [[Kramerius v knihovnách|Knihovny]]
+  * [[Publicita|Publicita]]
 
-* [[Mobilní aplikace|Mobilni-aplikace]]
-
-* [[Publicita|Publicita]]
-
-* [[Statistiky Krameria|Statistiky]]
+  * [[Statistiky Krameria|Statistiky]]
 
 
+* Ostatní
+  * [[Financování|Financovani]] 
+
+  * [[Vývojový tým|Tym]] 
