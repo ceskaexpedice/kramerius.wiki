@@ -55,8 +55,6 @@
 
   * [[Podpora systému Kramerius 5|Podpora]] 
 
-  * [[Zapojeni do vyvoje|Zapojeni]] 
-
   * [[Statistiky Krameria|Statistiky]]
 
 
