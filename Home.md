@@ -6,6 +6,6 @@ Systém poskytuje rozhraní pro přístup koncových uživatelů, zajišťujíc�
 
 Další informace o systému Kramerius najdete na webových stránkách: [https://system-kramerius.cz/](https://system-kramerius.cz/).
 
-Aktuální verze systému Kramerius se skládá z jádra systému a webového klienta.  Při vývoji jsou využívány další volně dostupné technologie třetích stran - Apache, Apache Tomcat, Apache Solr, Postgres SQL. Systém je založen na technologii Java a lze ho provozovat jako samostatnou webovou aplikaci v libovolném J2EE kontejneru (např. Apache Tomcat).
+Aktuální verze systému Kramerius  se skládá z jádra systému a webového klienta.  Při vývoji jsou využívány další volně dostupné technologie třetích stran - Apache, Apache Tomcat, Apache Solr, Postgres SQL. Systém je založen na technologii Java a lze ho provozovat jako samostatnou webovou aplikaci v libovolném J2EE kontejneru.
 
-Verze označená Kramerius 7 je připravována na vydání na konci roku 2021.
+Verze Kramerius 7 byla uvolněna po testování v prosinci 2021.
