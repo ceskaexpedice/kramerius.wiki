@@ -29,7 +29,7 @@
 
   * Administrátorské rozhraní
 
-  * Keycloak
+  * [[Keycloak|Keycloak]]
 
   * API
 
