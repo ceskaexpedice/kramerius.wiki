@@ -45,3 +45,17 @@ Proces _přidání licence_ zajistí výslednou konzistenci dat vždy.
 
 #### Přidání/odebrání objektu do sbírky, která má licenci
 Pokud odebíráme objekt ze sbírky, která má licenci, nastane podobná situace, jako při odebírání licence sbírce. Je nutné synchronizovat (záznam v indexu) pro strom objektu, který ze sbírky odebíráme. To zajistí proces _reindexace stromu_, jehož naplánování je součástí operace _odebrání objektu ze sbírky_. I zde tedy může nastat dočasná nekonzistence, dokud není dokončeno provádění procesu.
+
+### Problémy při zásazích do repozitáře
+Zásahy do dat repozitáře mimo nástroje Krameria, tedy přímé editace FOXML souborů, mohou způsobit nekonzistence, které neopraví ani plná reindexace. A také nedefinované chování jádra/API a v důsledku Admin rozhraní a Klienta digitální knihovny.
+Například:
+* Periodikum P má ročníky R1, R2, R3 a každý ročník má několik čísel, každé z čísel má několik stránek
+* ručně přidám licenci objektu R1 editací jeho záznamu RELS-EXT ve FOXML souboru: ```<rel:license>DNNT</rel:license>```
+* už nepřidám příznak "obsahuje něco s licencí" do RELS-EXT záznamu P: ```<rel:containsLicense>DNNT</rel:containsLicense>```
+
+
+
+
+
+
+
