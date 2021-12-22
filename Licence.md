@@ -1,4 +1,4 @@
-Objektům v repozitáři může být přiřazena jedna nebo více licencí. Příkladem licence je _DNNT_, nebo _public domain_.
+Objektům v repozitáři může být přiřazena jedna nebo více licencí. Příkladem licence je _DNNT_ nebo _public domain_.
 Licence, v kombinaci s dalším nastavením, umožňuje vykonávání akcí nad určenými objekty. Typickou akcí je zobrazení plných stránek.
 
 Pokud má objekt přiřazenu licenci, licence platí pro všechny potomky objektu. A všichni případní předci licencovaného objektu mají vlastnost _"obsahuje něco s licencí"_.
@@ -19,13 +19,29 @@ Pokud má objekt přiřazenu licenci, licence platí pro všechny potomky objekt
   * licence X **NEplatí** pro ostatní ročníky P (**R2, R3, ...**)
 
 
-#### Změny v licencování
-TODO
-* Přidání/odebrání licence
-* přidání do, odebrání ze sbírky s licencí
-* odebrání licence tam, kde je i zdroj licence sbírka
-* procesy
-* indexace
+#### Přiřazení a odebrání licence
+Licenci lze objektu přiřadit nebo odebrat přes Admin rozhraní nebo přes Klienta digitální knihovny. Tyto akce mohou provádět jen autorizovaní uživatelé, na základě rolí a dalšího nastavení práv.
+Akce přiřazení/odebrání licence naplánuje proces, který upravuje data v repozitáři a v indexu. To znamená, že se výsledek akce nemusí projevit okamžitě, typicky když je ve frontě více naplánovaných procesů (jakýchkoliv procesů, ne nutně jen těch souvisejících s licencemi).
+#### Proces odebrání licence
+Jeden objekt může mít více zdrojů stejné licence.
+##### Příklad 1 
+* Periodikum P má licenci X
+* Sbírka S má licenci X
+* Sbírka S obsahuje ročník R2, což je druhý ročník periodika P
 
+Pokud odebereme licenci X periodiku P, licence X musí stále platit pro ročník R2, všechny jeho čísla a jejich stránky. Protože R2 má ještě jiný zdroj licence - sbírku S.
 
+##### Příklad 2
+* Periodikum P má licenci X
+* Ročník R1 periodika P má číslo Č1
+* Č1 má licenci X
 
+Pokud odebereme licenci X periodiku P, licence X musí stále platit pro číslo Č1 a jeho stránky. Navíc periodikum P a ročník R1 si musí uchovat vlastnost _obsahuje něco s licencí X_.
+
+Existuje více možných scénářů s několika zdroji licence. Proces _odebrání licence_ zajistí výslednou konzistenci dat u všech z nich s jedinou výjimkou. Tou je právě _příklad 1_. Výsledkem zde bude, že licence neplatí pro R2 (ani jeho čísla a jejich strany). Nastane tedy nekonzistence mezi daty v repozitáři a v indexu.
+Situaci napraví jen plná reindexace R2, včetně jeho podstromu. Obecně platí, že plná reindexace jakéhokoliv objektu dostane objekt deterministicky do konzistentního stavu.
+
+Proces _přidání licence_ zajistí výslednou konzistenci dat vždy.
+
+#### Přidání/odebrání objektu do sbírky, která má licenci
+Pokud odebíráme objekt ze sbírky, která má licenci, nastane podobná situace, jako při odebírání licence sbírce. Je nutné synchronizovat (záznam v indexu) pro strom objektu, který ze sbírky odebíráme. To zajistí proces _reindexace stromu_, jehož naplánování je součástí operace _odebrání objektu ze sbírky_. I zde tedy může nastat dočasná nekonzistence, dokud není dokončeno provádění procesu.
