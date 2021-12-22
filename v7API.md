@@ -52,7 +52,7 @@ _/api/admin/v7.0/collections_
   * odstraní sbírku
 
 ### Objekty v repozitáři
-/api/admin/v7.0/items
+_/api/admin/v7.0/items_
 
 * GET /api/admin/v7.0/items?model={model}
   * seznam všech objektů podle modelu (pid, title)
@@ -68,9 +68,31 @@ _/api/admin/v7.0/collections_
   * pro nastavení reprezentativní strany
 
 ### Konfigurace
-/api/admin/v7.0/config
+_/api/admin/v7.0/config_
 * GET /api/admin/v7.0/{key}
   * získání hodnoty obecné property podle klíče
+
+## Client API
+_/api/client/v7.0_
+
+### Vyhledávání
+_/api/client/v7.0/search_
+* GET /api/client/v7.0/search
+  * vyhledávání
+* GET /api/client/v7.0/search/terms
+  * vrací hodnoty a počty výskytů pro vybrané pole
+
+### Info
+_/api/client/v7.0/info_
+* GET /api/client/v7.0/info[?language={lang}]
+  * informace o verzi, textová zpráva o nedostupnosti, max. počtu stránek pro generování pdf, atd.
+
+
+
+
+
+
+
 
 
 
