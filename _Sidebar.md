@@ -23,7 +23,7 @@
 
   * Sbírky
 
-  * Licence
+  * [[Licence|Licence]]
 
   * Datový model
 
