@@ -3,7 +3,6 @@
 ## Admin API na /api/admin/v7.0
 
 ### Procesy
-
 * GET /api/admin/v7.0/processes/owners
   * vrátí všechny uživatele, kteří spustili nejaký proces
 * GET /api/admin/v7.0/processes/by_process_id/{process_id}
@@ -29,3 +28,25 @@
 * DELETE /api/admin/v7.0/processes/batches/by_first_process_id/{process_id}
   * smaže nejen proces, ale celou dávku, která ho obsahuje
 TODO: mazání procesů, nejen celých dávek
+
+### Sbírky
+* POST /api/admin/v7.0/collections
+  * vytvoří novou sbírku
+  * v těle očekává JSON objekt s property name, description, content, standalone
+* GET /api/admin/v7.0/collections/{pid}
+  * vrátí sbírku podle jejího PID
+* GET /api/admin/v7.0/collections/
+  * vrátí všechny sbírky
+  * query parametr ?withItem={pid} omezí na sbírky přímo obsahující objekt
+* PUT /api/admin/v7.0/collections/{pid}
+  * aktualizuje záznam sbírky (name, description, content, standalone)
+* POST /api/admin/v7.0/collections/{pid}/items
+  * přidá položku do sbírky
+  * tělo obsahuje PID objektu, který je do sbírky přidáván
+* DELETE /api/admin/v7.0/collections/{pid}/items/{item-pid}
+  * odebere položku ze sbírky
+* DELETE /api/admin/v7.0/collections/{pid}
+  * odstraní sbírku
+
+
+
