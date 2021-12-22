@@ -31,7 +31,7 @@
 
   * [[Keycloak|Keycloak]]
 
-  * API
+  * [[API|API-v7]]
 
   * [[Podpora PDF/ePUB|PDFePUB]]
 
