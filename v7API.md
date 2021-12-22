@@ -67,5 +67,10 @@ _/api/admin/v7.0/collections_
   * zkopíruje celý ds IMG_THUMB z foxml objektu {srcPid}. {pid} nesmí být stránka, {srcPid} musí být stránka
   * pro nastavení reprezentativní strany
 
+### Konfigurace
+/api/admin/v7.0/config
+* GET /api/admin/v7.0/{key}
+  * získání hodnoty obecné property podle klíče
+
 
 
