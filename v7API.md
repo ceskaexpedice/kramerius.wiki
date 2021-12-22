@@ -53,7 +53,6 @@ _/api/admin/v7.0/collections_
 
 ### Objekty v repozitáři
 _/api/admin/v7.0/items_
-
 * GET /api/admin/v7.0/items?model={model}
   * seznam všech objektů podle modelu (pid, title)
   * seřazeno podle dc.title, nepovinný parametr &sort=ASC/DESC
@@ -86,6 +85,33 @@ _/api/client/v7.0/search_
 _/api/client/v7.0/info_
 * GET /api/client/v7.0/info[?language={lang}]
   * informace o verzi, textová zpráva o nedostupnosti, max. počtu stránek pro generování pdf, atd.
+
+### Objekty v repozitáři
+_/api/client/v7.0/items_
+
+* info
+  * GET /api/client/v7.0/items/{pid}/info
+  * GET /api/client/v7.0/items/{pid}/info/data
+  * GET /api/client/v7.0/items/{pid}/info/structure
+  * GET /api/client/v7.0/items/{pid}/info/image
+  * GET /api/client/v7.0/items/{pid}/info/providedByLicenses
+* metadata
+  * HEAD/GET /api/client/v7.0/items/{pid}/metadata/mods
+  * HEAD/GET /api/client/v7.0/items/{pid}/metadata/dc
+* ocr
+  * HEAD/GET /api/client/v7.0/items/{pid}/ocr/text
+  * HEAD/GET /api/client/v7.0/items/{pid}/ocr/alto
+* obrázky
+  * HEAD/GET /api/client/v7.0/items/{pid}/image
+    * obsah datastreamu IMG_FULL objektu samotného
+  * GET /api/client/v7.0/items/{pid}/image/thumb
+    * první dostupný obrázek thumbnail - objektu samotného, nebo některého jeho potomka
+  * GET /api/client/v7.0/items/{pid}/image/preview
+    * první dostupný obrázek preview - objektu samotného, nebo některého jeho potomka
+* zvuky
+  * HEAD/GET /api/client/v7.0/items/{pid}/audio/mp3
+  * HEAD/GET /api/client/v7.0/items/{pid}/audio/ogg
+  * HEAD/GET /api/client/v7.0/items/{pid}/audio/wav
 
 
 
