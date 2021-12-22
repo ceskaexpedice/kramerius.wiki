@@ -6,26 +6,26 @@
 
 * GET /api/admin/v7.0/processes/owners
   * vrátí všechny uživatele, kteří spustili nejaký proces
-* GET /api/admin/v1.0/processes/by_process_id/{process_id}
+* GET /api/admin/v7.0/processes/by_process_id/{process_id}
   * vrátí informace o procesu a dávce, která jej obsahuje
-* GET /api/admin/v6.0/processes/batches
+* GET /api/admin/v7.0/processes/batches
   * vrátí všechny dávky procesů, včetně těch, které obsahují jediný proces
   * dávky lze filtrovat podle vlastníka, timestampu (od-do), stavu dávky
-* GET /api/admin/v6.0/processes/by_process_uuid/{process_uuid}/logs/out
+* GET /api/admin/v7.0/processes/by_process_uuid/{process_uuid}/logs/out
   * vrátí celý standardní log procesu
-* GET /api/admin/v6.0/processes/by_process_uuid/{process_uuid}/logs/err
+* GET /api/admin/v7.0/processes/by_process_uuid/{process_uuid}/logs/err
   * vrátí celý chybový log procesu
-* GET /api/admin/v6.0/processes/by_process_uuid/{process_uuid}/logs/out/lines
+* GET /api/admin/v7.0/processes/by_process_uuid/{process_uuid}/logs/out/lines
   * vrátí vybrané řádky standardního logu procesu v JSON
   * ?offset=0&limit=100
-* GET /api/admin/v6.0/processes/by_process_uuid/{process_uuid}/logs/err/lines
+* GET /api/admin/v7.0/processes/by_process_uuid/{process_uuid}/logs/err/lines
   * vrátí vybrané řádky chybového logu procesu v JSON
   * ?offset=0&limit=100
-* POST /api/admin/v1.0/processes
+* POST /api/admin/v7.0/processes
   * naplánuje nový proces
   * v těle očekává JSON definující proces (typ, parametry)
   * nepovinný query parametr batch_token
     * pokud je přítomen, nový proces se zařadí do dávky procesů definované tokenem
-* DELETE /api/admin/v1.0/processes/batches/by_first_process_id/{process_id}
+* DELETE /api/admin/v7.0/processes/batches/by_first_process_id/{process_id}
   * smaže nejen proces, ale celou dávku, která ho obsahuje
 TODO: mazání procesů, nejen celých dávek
