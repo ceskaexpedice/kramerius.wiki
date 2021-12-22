@@ -28,3 +28,4 @@
     * pokud je přítomen, nový proces se zařadí do dávky procesů definované tokenem
 * DELETE /api/admin/v1.0/processes/batches/by_first_process_id/{process_id}
   * smaže nejen proces, ale celou dávku, která ho obsahuje
+TODO: mazání procesů, nejen celých dávek
