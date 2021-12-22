@@ -5,13 +5,12 @@
 ### Procesy
 
 * GET /api/admin/v7.0/processes/owners
-  * vrati vsechny uživatele, kteri spustili nejaky proces (davku)
-  * urceno k naslednemu filtrovani davek
+  * vrátí všechny uživatele, kteří spustili nejaký proces
 * GET /api/admin/v1.0/processes/by_process_id/{process_id}
-  * vrati proces vcetne informaci o davce
+  * vrátí informace o procesu a dávce, která jej obsahuje
 * GET /api/admin/v6.0/processes/batches
-  * vrati davky procesu
-  * mozno filtrovat podle vlastnika, timestampu (od-do), stavu davky
+  * vrátí všechny dávky procesů, včetně těch, které obsahují jediný proces
+  * dávky lze filtrovat podle vlastníka, timestampu (od-do), stavu dávky
 * GET /api/admin/v6.0/processes/by_process_uuid/{process_uuid}/logs/out
   * vrátí celý standardní log procesu
 * GET /api/admin/v6.0/processes/by_process_uuid/{process_uuid}/logs/err
@@ -23,8 +22,9 @@
   * vrátí vybrané řádky chybového logu procesu v JSON
   * ?offset=0&limit=100
 * POST /api/admin/v1.0/processes
-  * v tele json definujici proces (id, parametry)
-  * nepovinny query parametr batch_token
-    * pokud pritomen, novy proces se priradi do davky definovane batch_token
+  * naplánuje nový proces
+  * v těle očekává JSON definující proces (typ, parametry)
+  * nepovinný query parametr batch_token
+    * pokud je přítomen, nový proces se zařadí do dávky procesů definované tokenem
 * DELETE /api/admin/v1.0/processes/batches/by_first_process_id/{process_id}
   * smaže nejen proces, ale celou dávku, která ho obsahuje
