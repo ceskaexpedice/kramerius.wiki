@@ -54,4 +54,18 @@ _/api/admin/v7.0/collections_
 ### Objekty v repozitáři
 /api/admin/v7.0/items
 
+* GET /api/admin/v7.0/items?model={model}
+  * seznam všech objektů podle modelu (pid, title)
+  * seřazeno podle dc.title, nepovinný parametr &sort=ASC/DESC
+  * nepovinný parametry offset, limit, případně cursor. Pokud je cursor přítomen, ignoruje se offset 
+* GET /api/admin/v7.0/items/{pid}/foxml
+* HEAD/GET /api/admin/v7.0/items/{pid}/streams/{dsid}
+* PUT /api/admin/v7.0/items/{pid}/streams/BIBLIO_MODS
+  * nastaví MODS záznam objektu
+* GET /api/admin/v7.0/items/{pid}/streams/{dsid}/mime
+* PUT /api/admin/v7.0/items/{pid}/streams/IMG_THUMB?srcPid={srcPid}
+  * zkopíruje celý ds IMG_THUMB z foxml objektu {srcPid}. {pid} nesmí být stránka, {srcPid} musí být stránka
+  * pro nastavení reprezentativní strany
+
+
 
