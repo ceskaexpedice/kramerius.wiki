@@ -1,8 +1,10 @@
 
 
-## Admin API na /api/admin/v7.0
+## Admin API
+_/api/admin/v7.0_
 
 ### Procesy
+_/api/admin/v7.0/processes_
 * GET /api/admin/v7.0/processes/owners
   * vrátí všechny uživatele, kteří spustili nejaký proces
 * GET /api/admin/v7.0/processes/by_process_id/{process_id}
@@ -30,6 +32,7 @@
 TODO: mazání procesů, nejen celých dávek
 
 ### Sbírky
+_/api/admin/v7.0/collections_
 * POST /api/admin/v7.0/collections
   * vytvoří novou sbírku
   * v těle očekává JSON objekt s property name, description, content, standalone
@@ -48,5 +51,7 @@ TODO: mazání procesů, nejen celých dávek
 * DELETE /api/admin/v7.0/collections/{pid}
   * odstraní sbírku
 
+### Objekty v repozitáři
+/api/admin/v7.0/items
 
 
