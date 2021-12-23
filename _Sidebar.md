@@ -8,6 +8,8 @@
 
 * [[Plánovaný rozvoj|PlanovanyRozvoj]]
 
+* [[Podpora PDF/ePUB|PDFePUB]]
+
 * [[Publicita|Publicita]]
 
 * [[Kontakty a emailová konference|Kontakty]]
@@ -32,8 +34,6 @@
   * [[Keycloak|Keycloak]]
 
   * [[API|API-v7]]
-
-  * [[Podpora PDF/ePUB|PDFePUB]]
 
 * K5
   * [[Uživatelské rozhraní|UI]]
