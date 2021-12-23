@@ -27,7 +27,7 @@
 
   * Datový model
 
-  * Administrátorské rozhraní
+  * [[Administrátorské rozhraní|https://github.com/ceskaexpedice/kramerius-admin-client/wiki/Instalace-a-konfigurace]]
 
   * [[Keycloak|Keycloak]]
 
