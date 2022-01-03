@@ -30,6 +30,6 @@ Vývojový tým tvoří zaměstnanci:
     Národní lékařské knihovny
     Národní technické knihovny
 
-Technologickým partnerem je na základě výběrového řízení firma INCAD, s. r. o.
+Technologickými partnery jsou na základě výběrového řízení společnosti Galderon a INOVATIKA.
 
 Pro zapojení do vývoje systému Kramerius je třeba se přihlásit do mailové konference, poté je možné kontaktovat vývojový tým na adrese: kramerius4@lib.cas.cz. Registrace do e-mailové konference je možné provést na adrese: https://mailman.lib.cas.cz/mailman/listinfo/kramerius4. Do e-mailové konference se posílají hlášení chyb, návrhy na vylepšení a vývoj, dále pak na přispění ke zdrojovému kódu Krameria.
