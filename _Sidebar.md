@@ -18,16 +18,16 @@
 
 * [[Zápisy z porad|https://drive.google.com/open?id=0B3h-WdvT09AdRklmdDhpYkQxSnM]] 
 
-* K7
+* [[K7|K7]]
   * [[Instalace a konfigurace, aktualizace|Instalace]]
 
   * [[Vyhledávací index a Indexer|Vyhledávací-index]]
 
-  * Sbírky
+  * [[Sbírky|sbirky]]
 
   * [[Licence|Licence]]
 
-  * Datový model
+  * [[Datový model|datovy-model-K7]]
 
   * [[Administrátorské rozhraní|https://github.com/ceskaexpedice/kramerius-admin-client/wiki/Instalace-a-konfigurace]]
 
