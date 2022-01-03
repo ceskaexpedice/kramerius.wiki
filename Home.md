@@ -18,3 +18,4 @@ Aktuální verze systému Kramerius  se skládá z jádra systému a webového k
  
 
 Verze Kramerius 7 byla uvolněna po testování v prosinci 2021.
+[K7 release](https://github.com/ceskaexpedice/kramerius/releases/tag/v7.0)
