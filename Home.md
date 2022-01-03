@@ -12,4 +12,9 @@ Další informace o systému Kramerius najdete na webových stránkách: [https:
 
 Aktuální verze systému Kramerius  se skládá z jádra systému a webového klienta.  Při vývoji jsou využívány další volně dostupné technologie třetích stran - Apache, Apache Tomcat, Apache Solr, Postgres SQL. Systém je založen na technologii Java a lze ho provozovat jako samostatnou webovou aplikaci v libovolném J2EE kontejneru.
 
+### Související moduly
+* [Kramerius Journals](https://github.com/ceskaexpedice/K5Journals) Prostředí pro správu a publikování vědeckých časopisů.
+* [Klient pro zvukové dokumenty](https://github.com/ceskaexpedice/kramerius-music-frontend) Univerzální přehrávací modul, který prostřednictvím API systému Kramerius.
+ 
+
 Verze Kramerius 7 byla uvolněna po testování v prosinci 2021.
