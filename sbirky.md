@@ -6,4 +6,6 @@ Virtuální sbírka reprezentuje model dokumentu, což umožňuje využít stáv
 “Dokument” může být zařazen ve více “Sbírkách”. A “Sbírka” může být zařazena ve “Sbírce”
 
 Sbírka je také nově vyhledatelná (jako TypDokumentu). 
+Popis sbírky je uložen v MODS a je indexován SOLRem.
+
 
