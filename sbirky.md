@@ -26,6 +26,7 @@ Texty lze následně editovat a doplňovat.
 
 ## Zařazení dokumentu do virtuální sbírky
 Dokumenty zařazuje uživatel s oprávněním z prostředí Klienta výběrem (označením) objektů.
+<img alt="vyberSbirka" src="https://user-images.githubusercontent.com/6432774/148062610-3847189a-7dc1-475f-9f67-e4c4ff6cefb2.png" width=50% height=50%>
 
 V rámci dialogu lze také označit Reprezentativní stranu.
 
