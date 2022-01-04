@@ -1,6 +1,6 @@
 ###  Za vývojový tým přejeme do nového roku  hodně zdraví, spokojenosti a úspěchů. Těšíme se na další spolupráci.
 
-###  Dokumentace k projektu Kramerius je rozšířena o kapitoly k vydané verzi K7 a k Mobilním klientům pro iOS a Android.
+###  Dokumentace k projektu Kramerius je rozšířena o kapitoly k vydané verzi K7 a k Mobilním klientům pro iOS a Android (12/2021).
 
 # Kramerius
 Kramerius je open source sw řešení pro zpřístupnění digitálních dokumentů. 
