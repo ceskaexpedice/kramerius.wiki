@@ -74,7 +74,7 @@
 
 * [[Mobilní aplikace pro iOS|Mobilní aplikace pro iOS]]
 
-* [[Mobilní aplikace pro Android|https://docs.google.com/document/d/1daqbTCW6L47TBGJoRXzfDKKM4Gwo5Yf4avaEPuy18xU]]
+* [[Mobilní aplikace pro Android|Mobilní aplikace pro Android]]
 
 
 
