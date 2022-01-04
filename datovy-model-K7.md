@@ -100,7 +100,7 @@ Například pokud Monografie uuid:0eaa6730-9068-11dd-97de-000d606f5dc6 obsahuje 
 hasModel | cokoliv (povinné) | rdf:resource="info:fedora/model:*" | např. info:fedora/model:monograph, info:fedora/model:page
 hasDonator | cokoliv | rdf:resource="info:fedora/donator:*" | např. info:fedora/donator:norway
 contract | cokoliv | cokoliv (v těle elementu) | identifikátor čísla zakázky, např: <rel:contract>20740</rel:contract>
-policy | cokoliv | policy:public, nebo policy:private v těle elementu | např. <rel:policy>policy:private</rel:policy>
+policy | cokoliv | "policy:public", nebo "policy:private" (v těle elementu) | např. <rel:policy>policy:private</rel:policy>
 itemId | cokoliv | PID | identifikátor, pod kterým bude objekt zveřejněn v protokolu OAI-PMH, obvykle identický s PID objektu
 handle | cokoliv | identifikátor handle | persistentní URL (identifikátor typu handle)
 
