@@ -1,0 +1,1 @@
+[Dokumentace/manuál](https://docs.google.com/document/d/1daqbTCW6L47TBGJoRXzfDKKM4Gwo5Yf4avaEPuy18xU)
