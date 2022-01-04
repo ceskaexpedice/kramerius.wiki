@@ -22,7 +22,9 @@ Obsah sbírek a reprezentativní stránky se spravují z uživatelského klienta
 Virtuální sbírka je vytvářena v rámci Sbírek (volba v menu) a formuláře se základními metedaty  + popisem v jednoduchém html editoru. 
 Texty lze následně editovat a doplňovat.
 
-<img alt="editorSbirek" src="https://user-images.githubusercontent.com/6432774/148060460-23bb0f52-f433-470e-acb3-734053fbdbef.png" width=50% height=50%>
+<img alt="editorSbirek" src="https://user-images.githubusercontent.com/6432774/148060460-23bb0f52-f433-470e-acb3-734053fbdbef.png" 
+
+<img alt="detailSbirka" src="https://user-images.githubusercontent.com/6432774/148064901-7c3a9ab2-3002-45fa-823c-0f94ee7a11f3.png" width=50% height=50%>
 
 ## Zařazení dokumentu do virtuální sbírky
 Dokumenty zařazuje uživatel s oprávněním z prostředí Klienta výběrem (označením) objektů.
