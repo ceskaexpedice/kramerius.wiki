@@ -4,8 +4,6 @@
 
 * [[Vývojový tým|Tym]] 
 
-* [[Mobilní aplikace|Mobilni-aplikace]]
-
 * [[Plánovaný rozvoj|PlanovanyRozvoj]]
 
 * [[Podpora PDF/ePUB|PDFePUB]]
