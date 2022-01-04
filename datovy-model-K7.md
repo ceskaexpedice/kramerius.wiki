@@ -108,14 +108,14 @@ handle | cokoliv | identifikátor handle | persistentní URL (identifikátor typ
 ### Druhy RDF vazeb se odkazující se na jiné objekty
  *název vazby* | *relevantní modely* | *platné cílové modely*| *poznámka*
  --------------|-------------|----------------|-----------
-hasPage | monograph, periodicalItem, monographUnit, article, graphic | page | něco obsahuje stránku (pozor na článek a rozdíl mezi _article -> hasPage -> page_ a _article -> isOnPage -> page_)
-hasUnit | monograph |  monographUnit | monografie obsahuje část monografie
-hasVolume | periodical | periodicalVolume | periodikum obsahuje ročník periodika
-hasItem | periodical, periodicalVolume | periodicalItem, supplement | periodikum/ročník periodika obsahuje číslo periodika
-hasIntCompPart | periodicalItem | internalPart, article | číslo periodika obsahuje vnitřní část/článek
-hasSoundUnit | soundRecording |  soundUnit | zvukový dokument obsahuje část/jednotku
-hasTrack | soundRecording, soundUnit |  track | zvukový dokument/část zvukového dokumentu obsahuje zvukovou stopu
-isOnPage | article, internalPart | page | článek/vnitřní část se nachází na stránce. **Pozor, jde o nevlastní vazbu, musí existovat objekt, který stránku obsahuje (typicky monografie, nebo číslo periodika).** 
+hasPage | monograph, map, sheetmusic, graphic, archive, manuscript, periodicalitem, monographunit, article | page | něco obsahuje stránku (pozor na článek a rozdíl mezi _article -> hasPage -> page_ a _article -> isOnPage -> page_)
+hasUnit | monograph |  monographunit | monografie obsahuje část monografie
+hasVolume | periodical | periodicalvolume | periodikum obsahuje ročník periodika
+hasItem | periodical, periodicalvolume | periodicalitem, supplement | periodikum/ročník periodika obsahuje číslo periodika
+hasIntCompPart | periodicalitem | internalpart, article | číslo periodika obsahuje vnitřní část/článek
+hasSoundUnit | soundrecording |  soundunit | zvukový dokument obsahuje část/jednotku
+hasTrack | soundrecording, soundunit |  track | zvukový dokument/část zvukového dokumentu obsahuje zvukovou stopu
+isOnPage | article, internalpart | page | článek/vnitřní část se nachází na stránce. **Pozor, jde o nevlastní vazbu, musí existovat objekt, který stránku obsahuje (typicky monografie, nebo číslo periodika).** 
 contains | collection | cokoliv | sbírka zahrnuje nějaký objekt. **Opět jde o nevlastní vazbu, zahrnutý objekt tedy musí mít vlastního rodiče, pokud sám není objektem nevyžadující rodiče (monografie, periodikum).** Sbírky nesmí vytvářet cyklus přes vazby contains, např. _s1 -contains-> s2 -contains-> s1_ nesmí nastat. 
 
 ### Jmenné prostory elementů RDF vazeb
