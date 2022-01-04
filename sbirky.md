@@ -11,7 +11,7 @@ Popis sbírky je uložen v MODS a je indexován SOLRem.
 
 <img alt="sbirka" src="https://user-images.githubusercontent.com/6432774/148043908-1b3abc52-1130-4ccb-9f48-b7fa6d64d95d.png" width=50% height=50%>
 
-<img  alt="Snímek obrazovky 2022-01-03 v 21 25 40" src="https://user-images.githubusercontent.com/6432774/148060820-2f96d6c1-4fdd-4c9d-a85b-8bc014dbe8d1.png" width=50% height=50%>
+<img alt="Snímek obrazovky 2022-01-03 v 21 25 40" src="https://user-images.githubusercontent.com/6432774/148060820-2f96d6c1-4fdd-4c9d-a85b-8bc014dbe8d1.png" width=50% height=50%>
 
 Při přechodu z K5 na K7 je nutné stávající sbírky vytvořit znovu včetně popisů nebo zmigrovat a doplnit.
 Vytváření sbírek, jejich popis a základní správa se provádí prostřednictvím nového administračního klienta.
@@ -22,7 +22,7 @@ Obsah sbírek a reprezentativní stránky se spravují z uživatelského klienta
 Virtuální sbírka je vytvářena v rámci Sbírek (volba v menu) a formuláře se základními metedaty  + popisem v jednoduchém html editoru. 
 Texty lze následně editovat a doplňovat.
 
-<img alt="editorSbirek" src="https://user-images.githubusercontent.com/6432774/148060460-23bb0f52-f433-470e-acb3-734053fbdbef.png" 
+<img alt="editorSbirek" src="https://user-images.githubusercontent.com/6432774/148060460-23bb0f52-f433-470e-acb3-734053fbdbef.png" width=50% height=50%>
 
 <img alt="detailSbirka" src="https://user-images.githubusercontent.com/6432774/148064901-7c3a9ab2-3002-45fa-823c-0f94ee7a11f3.png" width=50% height=50%>
 
