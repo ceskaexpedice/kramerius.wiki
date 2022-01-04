@@ -72,9 +72,9 @@
 
   * [[Statistiky Krameria|Statistiky]]
 
-* [[Mobilní aplikace pro iOS|Mobilní aplikace pro iOS]]
+* [[Aplikace pro iOS|Aplikace pro iOS]]
 
-* [[Mobilní aplikace pro Android|Mobilní aplikace pro Android]]
+* [[Aplikace pro Android|Aplikace pro Android]]
 
 
 
