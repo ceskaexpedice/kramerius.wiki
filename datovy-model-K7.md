@@ -56,18 +56,38 @@ Pořadí vazeb je možno setřídit stejným algoritmem jako při importu přík
  
 ## Content modely
 
-Datová struktura, vycházející z formátu dat Kramerius 3, předpokládá následující content modely:
+Kramerius 7 pracuje s následujícími modely:
+  * page 
+
+  * graphic
+  * map
+  * sheetmusic
+  * archive
+  * manuscript
 
   * monograph
   * monographunit
-  * page
-  * internalpart
+
   * periodical
   * periodicalvolume
   * periodicalitem
 
-Definiční soubory těchto modelů jsou součástí  [[POC|http://digit.lib.cas.cz/index.php?cat=fedora]], aktuální verze jsou v souboru [installation-x.x.x.zip](https://github.com/ceskaexpedice/kramerius/tree/kramerius5/installation) v adresáři fedora.
+  * soundrecording
+  * soundunit
+  * track
 
+  * internalpart
+  * article
+  * collection
+
+Oproti K5 již není potřeba, aby v Repozitáři (dříve Fedora) existovaly FOXML objekty definující používané modely. 
+V K7 nelze přidávat vlastní modely. Je tomu tak proto, že objekty různých modelů mají odlišné vlastnosti - např. vzhledem k povoleným vazbám, nebo indexaci. 
+
+
+## Stromové struktury
+Každý validní objekt v repozitáři je součástí stromové struktury, ta je definovaná vlastními vazbami. Např. monografie mající x stránek je dvouúrovňový strom s x listy. 
+
+TODO: zastaralé, přepsat
 Modely monograph a periodical jsou přiřazeny digitálním objektům, které tvoří kořen stromové struktury jednotlivých dokumentů. Při případném rozšiřování datové struktury Kramerius 5 o nové typy objektů je třeba pro každý nový typ definovat odpovídající content model a nový kořenový model přidat do seznamu kořenových modelů, definovaných konfiguračním parametrem fedora.topLevelModels (viz [[Instalace]])
 
 
