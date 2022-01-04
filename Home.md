@@ -15,8 +15,9 @@ Aktuální verze systému Kramerius  se skládá z jádra systému a webového k
 ### Související moduly
 * [Kramerius Journals](https://github.com/ceskaexpedice/K5Journals) Prostředí pro správu a publikování vědeckých časopisů.
 * [Klient pro zvukové dokumenty](https://github.com/ceskaexpedice/kramerius-music-frontend) Univerzální přehrávací modul, který prostřednictvím API systému Kramerius.
-* [Kramerius Journals](https://github.com/ceskaexpedice/K5Journals) Prostředí pro správu a publikování vědeckých časopisů.
-* [Klient pro zvukové dokumenty](https://github.com/ceskaexpedice/kramerius-music-frontend) Univerzální přehrávací modul, který prostřednictvím API systému Kramerius.
+* [Mobilní klient pro iOS](https://docs.google.com/document/d/1iQ30Ctn1cw1vmYZ3_1t7YjSjCWQMfNqq2GrfYZyCX9c) Klient pro mobilní zařízení s iOS, který zpřístupňuje obsah digitálních knihoven prostřednictvím portálu Digitalniknihovna.cz.
+* [Mobilní klient pro Android](https://docs.google.com/document/d/1daqbTCW6L47TBGJoRXzfDKKM4Gwo5Yf4avaEPuy18xU) Klient pro mobilní zařízení s OS Android, který zpřístupňuje obsah digitálních knihoven prostřednictvím portálu Digitalniknihovna.cz.
+
  
 
 Verze Kramerius 7 byla uvolněna po testování v prosinci 2021.
