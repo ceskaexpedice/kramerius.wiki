@@ -72,8 +72,29 @@ Modely monograph a periodical jsou přiřazeny digitálním objektům, které tv
 
 
 ## RDF vazby
+RDF vazby definují vztah mezi objekty, typ vztahu je určen názvem vazby. Vazba je vždy vyjádřena ve zdrojovém dokumentu, v jeho datastreamu RELS-EXT.
 
- *název vazby* | *namespace* | *RDF:resource* | *poznámka* 
+Například pokud Monografie uuid:0eaa6730-9068-11dd-97de-000d606f5dc6 obsahuje tři stránky (uuid:4308eb80-b03b-11dd-a0f6-000d606f5dc6, uuid:4a79bd50-af36-11dd-a60c-000d606f5dc6, uuid:430d7f60-b03b-11dd-82fa-000d606f5dc6), může RDF záznam monografie vypadat takto:
+```
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:model="info:fedora/fedora-system:def/model#"
+         xmlns:rel="http://www.nsdl.org/ontologies/relationships#"
+         xmlns:oai="http://www.openarchives.org/OAI/2.0/"
+>
+    <rdf:Description rdf:about="info:fedora/uuid:0eaa6730-9068-11dd-97de-000d606f5dc6">
+        <model:hasModel rdf:resource="info:fedora/model:monograph"/>
+        <rel:policy>policy:public</rel:policy>
+        <rel:hasDonator rdf:resource="info:fedora/donator:norway"/>
+        <rel:hasPage rdf:resource="info:fedora/uuid:4308eb80-b03b-11dd-a0f6-000d606f5dc6"/>
+        <rel:hasPage rdf:resource="info:fedora/uuid:4a79bd50-af36-11dd-a60c-000d606f5dc6"/>
+        <rel:hasPage rdf:resource="info:fedora/uuid:430d7f60-b03b-11dd-82fa-000d606f5dc6"/>
+        <oai:itemID>uuid:0eaa6730-9068-11dd-97de-000d606f5dc6</oai:itemID>
+    </rdf:Description>
+</rdf:RDF>
+```
+
+### Druhy vazeb
+ *název vazby* | *namespace* | *RDF:resource* | *poznámka*
  --------------|-------------|----------------|-----------
 hasModel | xmlns:fedora-model="info:fedora/fedora-system:def/model#" | content model | standardní vazba Fedory přiřazující content model
 hasUnit | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" |  monographunit | vazba Krameria přiřazující část monografie
@@ -87,6 +108,11 @@ contract | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | lit
 handle | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | literal | persistentní URL (identifikátor typu handle)
 policy | xmlns:kramerius="http://www.nsdl.org/ontologies/relationships#" | literal | hodnota "public" nebo "private"
 itemId | xmlns:oai="http://www.openarchives.org/OAI/2.0/" | literal | identifikátor, pod kterým bude objekt zveřejněn v protokolu OAI-PMH, obvykle identický s PID objektu
+
+### Jmenné prostory elementů RDF vazeb
+Pokud není uvedeno jinak, jmenný prostor zmíněných vazeb je http://www.nsdl.org/ontologies/relationships#. Výjimky:
+* element _hasModel_ je ve jmenném prostoru _info:fedora/fedora-system:def/model#_
+* element _itemId_ je ve jmenném prostoru _http://www.openarchives.org/OAI/2.0/_
 
 
 ## Rozšiřování modelu o nové typy dokumentů
