@@ -33,11 +33,11 @@ Zařazení jednotlivého dokumentu.
 
 <img src="https://user-images.githubusercontent.com/6432774/148075743-d7e99b9e-537a-41fb-9820-cb1f9181d21e.png" width=50% height=50%>
 
-Hromadné zařazení.
+Hromadné zařazení umožňuje výběr více dokumentů dos sbírky na základě parametrů vyhledávání.
 
 <img alt="vyberSbirka" src="https://user-images.githubusercontent.com/6432774/148062610-3847189a-7dc1-475f-9f67-e4c4ff6cefb2.png" width=50% height=50%>
 
-V rámci dialogu lze také označit Reprezentativní stranu.
+V rámci dialogu lze také označit Reprezentativní stranu. Označení je závislé na typu dokumentu.
 
 <img alt="repreStrana" src="https://user-images.githubusercontent.com/6432774/148076478-be439a0a-6593-499b-aa28-580f12726aa2.png" width=50% height=50%>>
 
