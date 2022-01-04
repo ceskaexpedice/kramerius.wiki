@@ -85,11 +85,37 @@ V K7 nelze přidávat vlastní modely. Je tomu tak proto, že objekty různých 
 
 
 ## Stromové struktury
-Každý validní objekt v repozitáři je součástí stromové struktury, ta je definovaná vlastními vazbami. Např. monografie mající x stránek je dvouúrovňový strom s x listy. 
+Každý validní objekt v repozitáři je součástí datové struktury strom, která je definována vlastními vazbami. Např. monografie mající X stránek (přes vazby hasPage) tvoří dvouúrovňový strom s kořenem (monografie) a X listy. 
+Anebo periodikum mající několik ročníků (hasVolume), každý z ročníků několik čísel (hasItem), každé z čísel několik stránek (hasPage) - celkem Y stránek napříč všemi čísly všech ročníků. Zde jde o strom se 4 úrovněmi (periodikum, ročníky, čísla, stránky) a Y listy.
 
-TODO: zastaralé, přepsat
-Modely monograph a periodical jsou přiřazeny digitálním objektům, které tvoří kořen stromové struktury jednotlivých dokumentů. Při případném rozšiřování datové struktury Kramerius 5 o nové typy objektů je třeba pro každý nový typ definovat odpovídající content model a nový kořenový model přidat do seznamu kořenových modelů, definovaných konfiguračním parametrem fedora.topLevelModels (viz [[Instalace]])
+### Nevlastní vazby
+Vybrané vazby mezi objekty nejsou součástí stromu objektu, ale jde o tzv. nevlastní vazby. Objekty mohou přes tyto vazby ukazovat na jiné objekty, ani by museli splňovat omezení daná stromovou strukturou.
 
+#### isOnPage
+Nevlastní vazba isOnPage se používá pro články a vnitřní části. 
+##### Příklad
+Periodikum P1 má ročník R1, ten má číslo Č1. Č1 má stránky S1, S2, S3 a článek A1, který ukazuje na stránky S2 a S3.
+* P1 _-hasVolume->_ R1
+* R1 _-hasItem->_ Č1
+* Č1 _-hasItem->_ S1, Č1 _-hasItem->_ S2, Č1 _-hasItem->_ S3, Č1 _-hasItem->_ A1,
+* A1 _-isOnPage->_ S2, A1 _-isOnPage->_ S3
+
+A1 tedy není rodičem S2 ve stromě s kořenem P1, nicméně A1 je součástí stejného stromu, jeho vlastním rodičem je Č1. Říkáme, že A1 je nevlastním rodičem S1.
+
+Podporovaná je i situace, kdy články přímo mají/vlastní stránky. Tehdy musí být vazba z článku na stránku přes _hasPage_ a na stránku nesmí vézt jiná vazba hasPage.
+
+#### contains
+Tuto nevlastní vazbu používají sbírky na objekty, které sbírka zahrnuje. Tedy i jiné sbírky. Každá sbírka je tedy samotným stromem o jednom prvku, který je zároveň kořenem i jediným listem. Důvod, proč sbírky mezi sebou nemají vlastní vazby jde vidět z následujícího příkladu.
+##### Příklad
+Sbírka 1 obsahuje monografii M1, periodikum P1, číslo některého jiného periodika Č1. Sbírka 2 obsahuje Sbírku 1. Sbírka 3 také obsahuje sbírku 1. Tedy:
+* S1 _-contains->_ M1
+* S1 _-contains->_ P1
+* S1 _-contains->_ Č1
+* S2 _-contains->_ S1
+* S3 _-contains->_ S1
+* S3 _-contains->_ M1
+
+S3 i S2 jsou nevlastní rodiče S1, nemohly by zde tedy figurovat vlastní vazby, každý objekt ve stromu musí mít nejvýše jednoho rodiče. M1, P1, Č1 jsou (nepřímo) součástí sbírek S2 i S3 a jsou třeba přístupné pod licencemi těchto sbírek. M1 je přímo (ale i nepřímo přes S1) zahrnuta v S3.
 
 ## RDF vazby
 RDF definuje vybrané vlastnosti objektu a zajména vztahy mezi objekty. Typ vztahu je určen názvem vazby. Vazba mezi objekty je vždy vyjádřena ve RDF zdrojového objektu, v jeho datastreamu RELS-EXT. Tedy vztah _objekt1 -vazba-> objekt2_ bude definován v RELS-EXT _objekt1_.
