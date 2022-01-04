@@ -72,7 +72,7 @@
 
   * [[Statistiky Krameria|Statistiky]]
 
-* [[Mobilní aplikace pro iOS|https://docs.google.com/document/d/1iQ30Ctn1cw1vmYZ3_1t7YjSjCWQMfNqq2GrfYZyCX9c]]
+* [[Mobilní aplikace pro iOS|Mobilní aplikace pro iOS]]
 
 * [[Mobilní aplikace pro Android|https://docs.google.com/document/d/1daqbTCW6L47TBGJoRXzfDKKM4Gwo5Yf4avaEPuy18xU]]
 
