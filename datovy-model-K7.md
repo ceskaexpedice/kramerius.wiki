@@ -72,9 +72,9 @@ Modely monograph a periodical jsou přiřazeny digitálním objektům, které tv
 
 
 ## RDF vazby
-RDF vazby definují vztah mezi objekty, typ vztahu je určen názvem vazby. Vazba je vždy vyjádřena ve zdrojovém dokumentu, v jeho datastreamu RELS-EXT.
+RDF definuje vybrané vlastnosti objektu a zajména vztahy mezi objekty. Typ vztahu je určen názvem vazby. Vazba mezi objekty je vždy vyjádřena ve RDF zdrojového objektu, v jeho datastreamu RELS-EXT. Tedy vztah _objekt1 -vazba-> objekt2_ bude definován v RELS-EXT _objekt1_.
 
-Například pokud Monografie uuid:0eaa6730-9068-11dd-97de-000d606f5dc6 obsahuje tři stránky (uuid:4308eb80-b03b-11dd-a0f6-000d606f5dc6, uuid:4a79bd50-af36-11dd-a60c-000d606f5dc6, uuid:430d7f60-b03b-11dd-82fa-000d606f5dc6), může RDF záznam monografie vypadat takto:
+Například pokud monografie uuid:0eaa6730-9068-11dd-97de-000d606f5dc6 obsahuje tři stránky (uuid:4308eb80-b03b-11dd-a0f6-000d606f5dc6, uuid:4a79bd50-af36-11dd-a60c-000d606f5dc6, uuid:430d7f60-b03b-11dd-82fa-000d606f5dc6), může RDF záznam monografie vypadat takto:
 ```
 <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
          xmlns:model="info:fedora/fedora-system:def/model#"
