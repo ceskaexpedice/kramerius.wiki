@@ -9,7 +9,7 @@ Virtuální sbírka reprezentuje model dokumentu, což umožňuje využít stáv
 Sbírka je také nově vyhledatelná (jako TypDokumentu). 
 Popis sbírky je uložen v MODS a je indexován SOLRem.
 
-<img alt="sbirka" src="sssss" width=50% height=50%>
+<img alt="sbirka" src="https://user-images.githubusercontent.com/6432774/148043908-1b3abc52-1130-4ccb-9f48-b7fa6d64d95d.png" width=30% height=30%>
 
 Při přechodu z K5 na K7 je nutné stávající sbírky vytvořit znovu včetně popisů nebo zmigrovat a doplnit.
 Vytváření sbírek, jejich popis a základní správa se provádí prostřednictvím nového administračního klienta.
