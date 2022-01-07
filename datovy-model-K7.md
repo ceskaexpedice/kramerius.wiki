@@ -92,7 +92,7 @@ Anebo periodikum mající několik ročníků (hasVolume), každý z ročníků 
 Vybrané vazby mezi objekty nejsou součástí stromu objektu, ale jde o tzv. nevlastní vazby. Objekty mohou přes tyto vazby ukazovat na jiné objekty, ani by museli splňovat omezení daná stromovou strukturou.
 
 #### isOnPage
-Nevlastní vazba isOnPage se používá pro články a vnitřní části. 
+Nevlastní vazba isOnPage se používá pro články, vnitřní části a obrázky.
 ##### Příklad
 Periodikum P1 má ročník R1, ten má číslo Č1. Č1 má stránky S1, S2, S3 a článek A1, který ukazuje na stránky S2 a S3.
 * P1 _-hasVolume->_ R1
@@ -161,7 +161,7 @@ hasItem | periodical, periodicalvolume | periodicalitem, supplement | periodikum
 hasIntCompPart | periodicalitem | internalpart, article | číslo periodika obsahuje vnitřní část/článek
 hasSoundUnit | soundrecording |  soundunit | zvukový dokument obsahuje část/jednotku
 hasTrack | soundrecording, soundunit |  track | zvukový dokument/část zvukového dokumentu obsahuje zvukovou stopu
-isOnPage | article, internalpart | page | článek/vnitřní část se nachází na stránce. **Pozor, jde o nevlastní vazbu, musí existovat objekt, který stránku obsahuje (typicky monografie, nebo číslo periodika).** 
+isOnPage | article, internalpart, picture | page | článek/vnitřní část se nachází na stránce. **Pozor, jde o nevlastní vazbu, musí existovat objekt, který stránku obsahuje (typicky monografie, nebo číslo periodika).** 
 contains | collection | cokoliv | sbírka zahrnuje nějaký objekt. **Opět jde o nevlastní vazbu, zahrnutý objekt tedy musí mít vlastního rodiče, pokud sám není objektem nevyžadující rodiče (monografie, periodikum).** Sbírky nesmí vytvářet cyklus přes vazby contains, např. _s1 -contains-> s2 -contains-> s1_ nesmí nastat. 
 
 ### Jmenné prostory elementů RDF vazeb
