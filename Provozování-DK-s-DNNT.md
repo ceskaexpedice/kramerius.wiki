@@ -72,8 +72,10 @@ _Všechna díla, mimořádně zpřístupňovaná na základě kolektivních lice
 ### 3. Konfigurace klienta pro licenční režimy a hlášky
 1. Konfigurace v assets
 
+### 4. Konfigurace jádra pro poskytování DNNTT
+1. Nutné nakonfigurovat IP pravidlo pro DNNTT + s ověřovaním přihlašovacích údajů čtenáře
 
-### 4. Generování statistik 
+### 5. Generování statistik 
 
 1. Od verze 5.72 jde [statistiky generovat](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#zp%C4%9Btn%C3%A9-generov%C3%A1n%C3%AD-log%C5%AF-a-statisky) z přímo z administrátorského rozhraní a via API endpoint v doporučeném formátu. 
    1. _Zpřístupňovaní děl je podmíněno jejich [označením správnou licencí](https://github.com/ceskaexpedice/kramerius/wiki/Provozov%C3%A1n%C3%AD-DK-s-DNNT/_edit#povinn%C3%A9---ozna%C4%8Dov%C3%A1n%C3%AD-licence-d%C4%9Bl)_
