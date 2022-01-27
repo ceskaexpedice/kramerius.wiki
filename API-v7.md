@@ -1,3 +1,5 @@
+## Autentizace
+* POST /api/auth/token
 
 
 ## Admin API
