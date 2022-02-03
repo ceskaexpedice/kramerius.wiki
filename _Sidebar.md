@@ -64,6 +64,8 @@
 
   * [[Struktura aplikace (pro vývojáře)|StrukturaAplikace]]
 
+  * [[Kramerius Docker img (odkaz na Českou expedici) |https://github.com/ceskaexpedice/s2i-kramerius]]
+
   * [[Zátěžové testy úložiště Fedora|fedora]]
 
   * [[Optimalizace relací|OptimalizaceRelaci]]
