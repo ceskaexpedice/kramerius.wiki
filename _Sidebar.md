@@ -8,7 +8,7 @@
 
 * [[Podpora PDF/ePUB|PDFePUB]]
 
-* [[DNNT|Provozování-DK-s-DNNT]]
+* [[Provozování s DNNT|Provozování-DK-s-DNNT]]
 
 * [[Publicita|Publicita]]
 
