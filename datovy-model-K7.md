@@ -79,6 +79,7 @@ Kramerius 7 pracuje s následujícími modely:
   * internalpart
   * article
   * collection
+  * convolute
 
 Oproti K5 již není potřeba, aby v Repozitáři (dříve Fedora) existovaly FOXML objekty definující používané modely. 
 V K7 nelze přidávat vlastní modely. Je tomu tak proto, že objekty různých modelů mají odlišné vlastnosti - např. vzhledem k povoleným vazbám, nebo indexaci. 
@@ -155,7 +156,7 @@ handle | cokoliv | identifikátor handle | persistentní URL (identifikátor typ
  *název vazby* | *relevantní modely* | *platné cílové modely*| *poznámka*
  --------------|-------------|----------------|-----------
 hasPage | monograph, map, sheetmusic, graphic, archive, manuscript, periodicalitem, monographunit, article | page | něco obsahuje stránku (pozor na článek a rozdíl mezi _article -> hasPage -> page_ a _article -> isOnPage -> page_)
-hasUnit | monograph |  monographunit | monografie obsahuje část monografie
+hasUnit | monograph, convolute |  monographunit (pro monografie), top-level objekty kromě sbírek (pro konvoluty) | monografie obsahuje část monografie, nebo konvolut obsahuje top-level dokument, který není sbírka (monografie, grafika, periodikum, ...)
 hasVolume | periodical | periodicalvolume | periodikum obsahuje ročník periodika
 hasItem | periodical, periodicalvolume | periodicalitem, supplement | periodikum/ročník periodika obsahuje číslo periodika
 hasIntCompPart | periodicalitem | internalpart, article | číslo periodika obsahuje vnitřní část/článek
