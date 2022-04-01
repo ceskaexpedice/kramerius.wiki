@@ -133,10 +133,6 @@ Do souboru `$CATALINA_HOME/conf/context.xml` přidat definici datasource:
 V aplikačním serveru nastavte kódování URI na UTF-8  ([[příklad pro Tomcat|PrikladKonfigurace#URIEncoding]])
 
 
-## Instalace editoru uživatelů 
-Soubor `kramerius-7.x.y.zip/rightseditor.war` zkopírujte do adresáře `<catalina_home>/webapps`.
-
-
 # Import a  migrace dat
 
 Pro import dat lze využít standardních importních procesů. 
@@ -215,11 +211,11 @@ Pokud nestačí defaultní konfigurace clusteru Hazelcast, je možné jak server
 
 # Konvertor formátu úložiště
 
-Součástí distribuce Krameria 7 je samostatný nástroj pro konverzi formátu úložiště z legacy-fs do formátu Akubra, případně z existujícího formátu Akubra do formátu AKubra s jinou strukturou (s jinou úrovní vnořených adresářů). V obou variantách je konverze prováděna přesouváním (přejmenováváním) souborů mezi kořenovými adresáři původního a nového úložiště v rámci jednoho disku. Soubory tedy nejsou kopírovány a obsah původního úložiště je nevratně odstraněn. 
+Součástí distribuce Krameria 7 je samostatný nástroj pro konverzi formátu úložiště z legacy-fs do formátu Akubra, případně z existujícího formátu Akubra do formátu Akubra s jinou strukturou (s jinou úrovní vnořených adresářů). V obou variantách je konverze prováděna přesouváním (přejmenováváním) souborů mezi kořenovými adresáři původního a nového úložiště v rámci jednoho disku. Soubory tedy nejsou kopírovány a obsah původního úložiště je nevratně odstraněn. 
 
 **Před použitím konvertoru je tedy vhodné původní úložiště zálohovat.**
 
-Konverzní nástroj je součást distribuce Krameria 7 v souboru `migration-7.0.0-beta1.zip`. Jeho obsah rozbalte do libovolného adresáře na serveru Krameria, konvertor se spouští příkazem `migration` v podadresáři `bin`. Parametry a nastavení procesu jsou popsány v následujících odstavcích 
+Konverzní nástroj je součást distribuce Krameria 7 v souboru `migration-x.x.x.zip`. Jeho obsah rozbalte do libovolného adresáře na serveru Krameria, konvertor se spouští příkazem `migration` v podadresáři `bin`. Parametry a nastavení procesu jsou popsány v následujících odstavcích 
 
 ## Konverze legacy-fs -> akubra
 
