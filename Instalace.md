@@ -65,16 +65,16 @@ Alternativní možnost je konvertovat úložiště z formátu Legacy-fs do form�
 Jádro je určeno pro vyhledávání v aplikaci search a v klientech. Popis instalace:
 
 1. V [administračním rozhraní](http://localhost:8983/) spuštěné instance vyhledávacího enginu solr vytvořte nové vyhledávací jádro pro vyhledávání v aplikacích. 
-    - Standardní název je `kramerius`. Pokud je potřeba zvolit jiný název nebo je nutno provozovat solr na jiném portu, je nutno  změnit defaultní [konfiguraci](https://github.com/ceskaexpedice/kramerius/blob/akubra/shared/common/src/main/java/res/configuration.properties#L9). 
+    - Standardní název je `kramerius`. Pokud je potřeba zvolit jiný název nebo je nutno provozovat solr na jiném portu, je nutno  změnit defaultní [konfiguraci](https://github.com/ceskaexpedice/kramerius/blob/master/shared/common/src/main/java/res/configuration.properties#L9). 
 2. Postup pro vytvoření jádra je analogický k tomu, co je uvedeno [zde](https://github.com/ceskaexpedice/kramerius/wiki/P%C5%99echod-na-novou-verzi-SOLR). 
-    - Nejdříve je nutno zkopírovat vše z instalačního adresáře [kramerius-7.x.y.zip/installation-7.x.y/solr-7.x/kramerius](https://github.com/ceskaexpedice/kramerius/tree/akubra/installation/solr-7.x/kramerius) do 
+    - Nejdříve je nutno zkopírovat vše z instalačního adresáře [kramerius-7.x.y.zip/installation-7.x.y/solr-7.x/kramerius](https://github.com/ceskaexpedice/kramerius/tree/master/installation/solr-7.x/kramerius) do 
 adresáře `<solr_home>/server/solr/kramerius` a poté v administračním rozhraní přidat jádro se jménem `kramerius` a instalačním adresářem `kramerius`.
 
 ### Processing - core
 Vyhledávací jádro nahrazuje funkcionalitu resource indexu. Každý nově importovaný objekt je nyní popsán v tomto indexu spolu se svými vazbami.  Postup instalace je následující: 
 1. V [administračním rozhraní](http://localhost:8983/) spuštěné instance vytvořte jádro `processing` obdobným způsobem, jako bylo vytvořeno jádro `kramerius`.  
-    - Změna portu nebo názvu jádra je opět možná pomocí  možná pomocí [konf. souboru](https://github.com/ceskaexpedice/kramerius/blob/akubra/shared/common/src/main/java/res/configuration.properties#L12).
-2. Konf soubory pro jádro processing jsou v instalačním adresáři [kramerius-7.x.y.zip/installation-7.x.y/solr-7.x/processing](https://github.com/ceskaexpedice/kramerius/tree/akubra/installation/solr-7.x/processing/). 
+    - Změna portu nebo názvu jádra je opět možná pomocí  možná pomocí [konf. souboru](https://github.com/ceskaexpedice/kramerius/blob/master/shared/common/src/main/java/res/configuration.properties#L12).
+2. Konf soubory pro jádro processing jsou v instalačním adresáři [kramerius-7.x.y.zip/installation-7.x.y/solr-7.x/processing](https://github.com/ceskaexpedice/kramerius/tree/master/installation/solr-7.x/processing/). 
 
 U některých verzí se může objevit poznámka o změně schématu. V tom případě je nutno změnit soubory přímo v solru. (Zejména schéma).  Postup je následující: 
 
@@ -132,8 +132,6 @@ Do souboru `$CATALINA_HOME/conf/context.xml` přidat definici datasource:
 
 V aplikačním serveru nastavte kódování URI na UTF-8  ([[příklad pro Tomcat|PrikladKonfigurace#URIEncoding]])
 
-## Nastavení single sign-on 
-Postupujte podle návodu [zde](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#autentizace-a-single-sign-on)
 
 ## Instalace editoru uživatelů 
 Soubor `kramerius-7.x.y.zip/rightseditor.war` zkopírujte do adresáře `<catalina_home>/webapps`.
