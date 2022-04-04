@@ -77,14 +77,13 @@ Každý nově importovaný objekt je nyní popsán v tomto indexu spolu se svým
     - Změna portu nebo názvu jádra je opět možná pomocí  možná pomocí [konf. souboru](https://github.com/ceskaexpedice/kramerius/blob/master/shared/common/src/main/java/res/configuration.properties#L12).
 2. Konf soubory pro jádro processing jsou v instalačním adresáři [kramerius-7.x.y.zip/installation-7.x.y/solr-7.x/processing](https://github.com/ceskaexpedice/kramerius/tree/master/installation/solr-7.x/processing/). 
 
-U některých verzí se může objevit poznámka o změně schématu. V tom případě je nutno změnit soubory přímo v solru. (Zejména schéma).  Postup je následující: 
+#### Aktualizace schématu (jádro search)
+Při přechodu na některou vyšší verzi K7 může nastat potřeba aktualizovat schéma (zejména soubor managed-schema) Postup je následující: 
 
-- Stáhněte si konfigurační soubory a slovníky buď z instalačního balíčku nebo přímo z git [repozitáře](https://github.com/ceskaexpedice/kramerius/tree/master/installation/solr-6.x/kramerius).
-- Stáhnuté soubory umístěte do adresáře `<solr_home>/server/solr/kramerius`. 
+- Stáhněte si konfigurační soubory a slovníky buď z instalačního balíčku nebo přímo z git [repozitáře](https://github.com/ceskaexpedice/kramerius/tree/master/installation/solr-7.x/search/conf).
+- Stáhnuté soubory umístěte do adresáře `<solr_home>/server/solr/search`. 
 - Otevřte administrační prostředí solru `http://localhost:8983/`. 
-- V záložce core-admin vyberte odpovídající jádro a zmáčkněte tlačítko `reload`.
-
-
+- V záložce core-admin vyberte jádro `search` a zmáčkněte tlačítko `reload`.
 
 # Instalace Tomcatu a aplikací 
 
