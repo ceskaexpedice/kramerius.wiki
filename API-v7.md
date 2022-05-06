@@ -60,6 +60,9 @@ _/api/admin/v7.0/items_
   * seřazeno podle dc.title, nepovinný parametr &sort=ASC/DESC
   * nepovinný parametry offset, limit, případně cursor. Pokud je cursor přítomen, ignoruje se offset 
 * GET /api/admin/v7.0/items/{pid}/foxml
+* DELETE /api/admin/v7.0/items/{pid}
+  * smaže objekt z Repozitáře a Vyhledávacího indexu
+  * nízkoúrovňové mazání, může dostat data v Repozitáři do nekonzistentního stavu z pohledu Krameria
 * HEAD/GET /api/admin/v7.0/items/{pid}/streams/{dsid}
 * PUT /api/admin/v7.0/items/{pid}/streams/BIBLIO_MODS
   * nastaví MODS záznam objektu
