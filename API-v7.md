@@ -70,6 +70,10 @@ _/api/admin/v7.0/items_
 * PUT /api/admin/v7.0/items/{pid}/streams/IMG_THUMB?srcPid={srcPid}
   * zkopíruje celý ds IMG_THUMB z foxml objektu {srcPid}. {pid} nesmí být stránka, {srcPid} musí být stránka
   * pro nastavení reprezentativní strany
+* GET /api/admin/v7.0/items/{pid}/licenses
+  * vrátí seznam licencí objektu z dat repozitáře (tj. nezávisle na stavu vyhledávacího indexu)
+  * jen licence přímo objektu, tedy ne licence předků, přesto že je pod nimi tento objekt dostupný
+
 
 ### Konfigurace
 _/api/admin/v7.0/config_
