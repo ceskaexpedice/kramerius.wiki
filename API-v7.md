@@ -72,6 +72,7 @@ _/api/admin/v7.0/items_
   * pro nastavení reprezentativní strany
 * GET /api/admin/v7.0/items/{pid}/licenses
   * vrátí seznam licencí objektu z dat repozitáře (tj. nezávisle na stavu vyhledávacího indexu)
+  * včetně starého licencování (příznak policy)
   * jen licence přímo objektu, tedy ne licence předků, přesto že je pod nimi tento objekt dostupný
 
 
