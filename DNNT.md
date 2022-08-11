@@ -218,7 +218,7 @@ curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"fal
 
 ## Synchronizace s aplikací SDNNT 
 
-**Upozornění: _Sychronizace funguje od buildu číslo: 1f5ee50.  Ten je zatím nasazhený pouze na testovacím prostředí sdnnt-test.nkp.cz. Na produkčním protředí bude nasazen po překlopení děl ze stavu návrhu [PA](https://sdnnt.nkp.cz/sdnnt/search?dntstav=PA) do stavu zařazeno na seznamu A_**
+**Upozornění: _Sychronizace funguje od buildu číslo: 1f5ee50.  Ten je zatím nasazhený pouze na testovacím prostředí sdnnt-test.nkp.cz. Na produkčním protředí bude nasazen po překlopení děl ze stavu návrhu [PA](https://sdnnt.nkp.cz/sdnnt/search?dntstav=PA) do stavu zařazeno na seznamu [A](https://sdnnt.nkp.cz/sdnnt/search?dntstav=A)_**
 
 
 Pro synchronizaci byl připraven proces, který se připojí na seznam proiteruje všechny díla zařazená na seznamu, zjistí rozdlíly oproti lokální instanci  a vytvoří rozdílové CVS soubory.  Defaultní uložení souborů je `~/.kramerius4/import-dnnt`. Soubory mají jmenou konvenci, pro přidání licence slouží soubory s prefixem `added` následovaný formátem a pak přidávanou licencí (`added_SE_dnnto`, `added_BK_dnnto`,`removed_SE_dnnto`,`removed_BK_dnnto`, atd...) 
