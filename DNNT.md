@@ -223,7 +223,7 @@ curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"fal
 
 Pro synchronizaci byl připraven proces, který se připojí na seznam proiteruje všechny díla zařazená na seznamu, zjistí rozdlíly oproti lokální instanci  a vytvoří rozdílové CVS soubory.  Defaultní uložení souborů je `~/.kramerius4/import-dnnt`. Soubory mají jmenou konvenci, pro přidání licence slouží soubory s prefixem `added` následovaný formátem a pak přidávanou licencí (added_SE_dnnto, added_BK_dnnto, atd...) 
 
-![Přiřazení dnnt příznaku](dnnt_images/dnnt-process.PNG)
+![Přiřazení dnnt příznaku](dnnt_images/SDNNT-sync-process.PNG)
 
 Proces může rovnou spustit přidávání nebo odebírání licencí.  Doporučeno je nejdříve vygenerované soubory ručně zkontrolovat. 
 
