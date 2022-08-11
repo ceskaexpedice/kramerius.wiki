@@ -216,6 +216,14 @@ curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"tru
 curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"false\","label-1",\"absolute_path_to_cvs_file\" ]}" -X POST http://localhost:8080/search/api/v4.6/processes?def=dnntcsvlabeledflag
 ```
 
+## Synchronizace s aplikací SDNNT 
+
+Upozornění: Sychronizace funguje od buildu číslo: 1f5ee50.  Ten je zatím nasazhený pouze na testovacím prostředí sdnnt-test.nkp.cz. Na produkčním protředí bude nasazen po překlopení děl ze stavu návrhu [PA](https://sdnnt.nkp.cz/sdnnt/search?dntstav=PA) do stavu zařazeno na seznamu A
+
+Pro synchronizaci byl  připraven proces, který se připojí na seznam proiteruje všechny díla zařazená na sezanmu a vytvoří rozdílové CVS soubory. 
+
+
+
 
 
 
