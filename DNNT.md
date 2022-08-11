@@ -218,9 +218,23 @@ curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"fal
 
 ## Synchronizace s aplikací SDNNT 
 
-Upozornění: Sychronizace funguje od buildu číslo: 1f5ee50.  Ten je zatím nasazhený pouze na testovacím prostředí sdnnt-test.nkp.cz. Na produkčním protředí bude nasazen po překlopení děl ze stavu návrhu [PA](https://sdnnt.nkp.cz/sdnnt/search?dntstav=PA) do stavu zařazeno na seznamu A
+**Upozornění: _Sychronizace funguje od buildu číslo: 1f5ee50.  Ten je zatím nasazhený pouze na testovacím prostředí sdnnt-test.nkp.cz. Na produkčním protředí bude nasazen po překlopení děl ze stavu návrhu [PA](https://sdnnt.nkp.cz/sdnnt/search?dntstav=PA) do stavu zařazeno na seznamu A_**
 
-Pro synchronizaci byl  připraven proces, který se připojí na seznam proiteruje všechny díla zařazená na sezanmu a vytvoří rozdílové CVS soubory. 
+
+Pro synchronizaci byl připraven proces, který se připojí na seznam proiteruje všechny díla zařazená na seznamu, zjistí rozdlíly oproti lokální instanci  a vytvoří rozdílové CVS soubory.  Defaultní uložení souborů je `~/.kramerius4/import-dnnt`. Soubory mají jmenou konvenci, pro přidání licence slouží soubory s prefixem `added` následovaný formátem a pak přidávanou licencí (added_SE_dnnto, added_BK_dnnto, atd...) 
+
+![Přiřazení dnnt příznaku](dnnt_images/dnnt-process.PNG)
+
+Proces může rovnou spustit přidávání nebo odebírání licencí.  Doporučeno je nejdříve vygenerované soubory ručně zkontrolovat. 
+
+
+Poznámky: 
+
+- Přidávání licencí/labelů:  
+   - Proces prochází všechna díla na seznamu, zkoumá granularitu (jednotlivé části periodika nebo monografie) na straně SDNNT. Pokud má granularitu v  CSV souboru se objeví pouze PID identikátory ročníků, pokud nemá csv soubor obsahuje PID celého objektu.    
+
+- Odebírání licencí/labelů:  
+   - Pokud je celé dílo vyřazené, odebírá se licence všem ročníkům bez ohledu na granularitu. 
 
 
 
