@@ -74,6 +74,11 @@ _/api/admin/v7.0/items_
   * vrátí seznam licencí objektu z dat repozitáře (tj. nezávisle na stavu vyhledávacího indexu)
   * včetně starého licencování (příznak policy)
   * jen licence přímo objektu, tedy ne licence předků, přesto že je pod nimi tento objekt dostupný
+* PUT /api/admin/v7.0/items/{pid}/children_order
+  * změní pořadí přímých potomků objektu v RELS-EXT
+  * v těle dotazu je seznam PIDů v novém pořadí
+
+
 
 
 ### Konfigurace
