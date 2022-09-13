@@ -24,7 +24,7 @@ Pokud je zde ještě vazba na dodatečnou podmínku, lze to interpretovat jako:
 Dále popíšu jednotlivé aktéry vazby.
 
 
-# Akce
+# Akce  (Systém K5)
 
 Akce zde reprezentuje formálně zapsanou opraci, kterou uživatel provadí. Krameriem definované akce jsou následující: 
 
