@@ -48,7 +48,7 @@
 
   * [[Client Remote API - v5.0|ClientAPIDev]]
 
-  * [[Práva|Prava]]
+  * [[Práva pro K5|PravaK5]]
 
   * [[Práva nad datastreamy|PravaStreams]]
 
