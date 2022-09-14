@@ -35,6 +35,8 @@
 
   * [[API|API-v7]]
 
+  * [[Práva pro K7|PravaK7]]
+
 * K5
   * [[Uživatelské rozhraní|UI]]
 
@@ -48,7 +50,7 @@
 
   * [[Client Remote API - v5.0|ClientAPIDev]]
 
-  * [[Práva|Prava]]
+  * [[Práva pro K5|PravaK5]]
 
   * [[Práva nad datastreamy|PravaStreams]]
 
