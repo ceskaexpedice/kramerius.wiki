@@ -14,7 +14,7 @@ Systém práv pro systém vychází ze [[systému práv v K5|PravaK5]]. Na stran
 Reprezentuje opraci v systému K7: 
 
 
-- *a_read* - Akce čti definuje operaci číst data (obrázky). _Pokud má uživatel práva tuto akci provádět, objeví se mu  velký náhled, vygeneruje PDF nebo zobrazí deepZoom prohlížečka._
+- *a_read/Číst* - Akce čti definuje operaci číst data (obrázky). _Pokud má uživatel práva tuto akci provádět, objeví se mu  velký náhled, vygeneruje PDF nebo zobrazí deepZoom prohlížečka._
 - *a_pdf_read* - Definuje použití endpointu pro generování pdf dokumentů případně tisku
 - *a_delete* - Smazání objektu, resp. spuštění procesu mazání nad objektem. 
 - *a_process_read* - Možnost si číst procesy (v admin rozhraní zobrazit tabulku spuštěných procesů) 
