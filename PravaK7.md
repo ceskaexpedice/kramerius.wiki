@@ -6,48 +6,45 @@
 Systém práv pro systém vychází ze [[systému práv v K5|PravaK5]]. Na straně K7 došlo k úpravám:
 
  - byla vytvořena role kramerius_admin která nahrazuje dřívější roli k4_admins (k4_admins zůstává pouze z důvodu zpětné kompatibility, v pozdějších verzích bude jádrem aktivně mazána)
- - došlo ke zrušení nepoužívaných akcí a přejmenování stávajících aby 
+ - došlo ke zrušení nepoužívaných akcí a přejmenování stávajících, případně byly některé akce sloučeny do jedné 
 
 
 # Akce
 
-Reprezentuje opraci v systému K7: 
-
+Reprezentované akce v K7:  
 
 - *a_read/Číst* - Akce čti definuje operaci číst data (obrázky). _Pokud má uživatel práva tuto akci provádět, objeví se mu  velký náhled, vygeneruje PDF nebo zobrazí deepZoom prohlížečka._
-- *a_pdf_read* - Definuje použití endpointu pro generování pdf dokumentů případně tisku
-- *a_delete* - Smazání objektu, resp. spuštění procesu mazání nad objektem. 
-- *a_process_read* - Možnost si číst procesy (v admin rozhraní zobrazit tabulku spuštěných procesů) 
-- *a_process_edit* - Možnost číst a spravovat procesy (v admin rozhraní zobrazit tabulku spuštěných procesů s 
+- *a_pdf_read/Pdf a tisk* - Definuje použití endpointu pro generování pdf dokumentů případně tisku
+- *a_delete/Mazání* - Smazání objektu, resp. spuštění procesu mazání nad objektem. 
+- *a_process_read/Ćtení procesů* - Možnost si číst procesy (v admin rozhraní zobrazit tabulku spuštěných procesů) 
+- *a_process_edit/Správa procesů* - Možnost číst a spravovat procesy (v admin rozhraní zobrazit tabulku spuštěných procesů s 
 možností spravovat proces = zastavit proces, smazat proces, vstoupit do detailu a prohlížet logy). Pokud má uživatel nadefinovanou tuto akci, nemusí mít již definovanou akci _a_process_read_
-- *a_owner_process_edit*  - Možnost číst a spravovat _svoje_ procesy, tedy procesy spuštěné konkrétním uživatelem.  
-- *a_index*  - Možnost spustit indexaci na konkrétním objektu.
-- *a_rebuild_processing_index*  - Možnost spuštění procesu pro rebuild processing indexu. 
-- *a_import* - Možnost spuštění importního procesu. Pokrývá operace import FOXML a NDK-METS balíčku.    
-- *a_set_accessibility* - Možnost spuštění procesu nastavení nastavení přístupnosti objetů, 
+- *a_owner_process_edit/Správa vlastních procesů*  - Možnost číst a spravovat _svoje_ procesy, tedy procesy spuštěné konkrétním uživatelem.  
+- *a_index/Indexace*  - Možnost spustit indexaci na konkrétním objektu.
+- *a_rebuild_processing_index/Rebuild procssing indexu*  - Možnost spuštění procesu pro rebuild processing indexu. 
+- *a_import/Import* - Možnost spuštění importního procesu. Pokrývá operace import FOXML a NDK-METS balíčku.    
+- *a_set_accessibility/Přístupnost* - Možnost spuštění procesu nastavení nastavení přístupnosti objetů, 
 pokrývá operace nastavení příznaku i nastavování a rušení licencí 
+- *a_set_accessibility/Přístupnost* - Možnost spustit nastavení přístupnosti případně licence 
+- *a_export_cdk/Export do ČDK* - Přístup pro ČDK
+- *a_statistics/Statistiky* - Možnost číst statistky
+- *a_statistics_edit/Editace statistik* - Možnost mazání statistik
+- *a_export_replications/Export replikace* - Umožnění replikace titulu 
+- *a_import_replications/Import replikace* - Umožnění spuštění procesu replikace
+- *a_rights_edit/Editace práv* - Umožnění editace práv
+- *a_criteria_read/Kritéria* - Umožnění čtení kritérií.
+- *a_collections_read/Čtení sbírek* - Umožní číst/zobrazit seznam sbírek
+- *a_collections_edit/Editace sbírek* - Umožní upravovat sbírky případně vybranou sbírku 
+- *a_able_tobe_part_of_collections* - Právo umožní uživatelům přidávat vybrané díla do sbírek. 
+V případě, že je právo nastaveno na úrovni repositáře, pak má uživatel právo přidávat všechny objekty. 
+- *a_generate_nkplogs/Generování NKP logů* - Akce pro spuštění generování NKP logů 
+- *a_roles_edit/Editace rolí* - Akce přidávání/mazaní/editace rolí 
+- *a_roles_read/Čtení rolí* - Akce čtení rolí
+- *a_admin_read/Admin čtení* - Přístup do administračního rozhraní
 
+# Dědičnost objektů
 
-
-
-# Uživatelské role
-
-Každý přihlášený uživatel figuruje v jedné nebo více rolích. Vazby uživatele a role jsou definovány buď v [[editoru uživatelů|PravaUsers]] a nebo mapujícím [[souborem|Shibboleth#nastavení-aplikace]]. V případě uživatelů autentizujicích pomocí protokolu shibboleth.
-
-Standardně K4 definuje následující role:
-
-- *k4_admins* - Administrátorská role.  Standardně opravňuje ke všem administrátorským úkonům. 
-- *common_users* - Reprezentuje všechny uživatele. 
- 
-
-
-# Chráněný objekt
-
-Chráněný objekt reprezentuje entitu, na kterou je akce aplikována. Většinou se jedná o součást repositáře 
-fedory (Monografie, Periodikum, Ročník, Výtisk, Stránka...) případně se může jednat o celý repositář (objekt REPOSITORY). 
-
-### Dědičnost objektů
-
+Práva jsou postavena na dědičnosti práv napříč strukturou (od kořene stromu směrem dolů), tedy pokud je něco nadefinovýno 
 Jednotlivé objekty jsou spolu spojeny vazbami a vytváří strom. Systém práv respektuje dědičnost mezi objekty a právo, které je definované na vyšší úrovni, je platné i pro úrovně nižší. Interpretace jde vždy odspodu (od listů) až po vrchní objekt REPOSITORY. 
 
 Příklad hierarchie: 
@@ -57,7 +54,8 @@ Příklad hierarchie:
 
 Tedy pro příklad, pokud má systém zkoumat zda má uživatel právo na čtení dat pro určitou stránku periodika, nejdřív zkoumá zda není právo nadefinováno přímo na stránce, pokud není (nebo je ale nemohlo rozhodnout), pak se přejde o úroveň výš a to opakuje dokud systém nerozhodne nebo neskončí na nejvyšším objektu.
 
-## Virtuální sbírky
+# Sbírky
+
 Od verze 5.3.5 je podporováno přidávání práv na úrovni virtuálních sbírek. V případě, že titul patří do virtuální sbírky (případně do více sbírek) je jeho strom obohacen o  patřičnou virtuální sbírku (či sbírky). Strom pak může vypdat následovně.
  
 
