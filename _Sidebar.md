@@ -35,6 +35,8 @@
 
   * [[API|API-v7]]
 
+  * [[Práva pro K7|PravaK7]]
+
 * K5
   * [[Uživatelské rozhraní|UI]]
 
