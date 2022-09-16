@@ -46,5 +46,5 @@ V případě, že je právo nastaveno na úrovni repositáře, pak má uživatel
 
 Dědičnost zůstala zachována, tedy pokud je má definované právo nadřazeý objekt, má právo i jeho potomek.  Blíže je to specifikované zde: [[systému práv v K5|PravaK5#Dedicnost]].
 
-U sbírek je tento fakt důležitý: Pokud má uživatel práva na vrchní úroveň sbírky, pak má stejná práva i na podsbírky. Z toho důvodu vznikla akce  a_able_tobe_part_of_collections která kontroluje objekty, které si můžete do sbírky přiřadit. (Aby se zabránilo situaci, kdy uživatel má právo pouze na svou vlastní sbírku a přidáním cizích sbírek/objektů získá právo s nimi manipulovat)  
+U sbírek je tento fakt důležitý: Pokud má uživatel práva na vrchní úroveň sbírky, pak má stejná práva i na podsbírky. Z toho důvodu vznikla akce  `a_able_tobe_part_of_collections`, která kontroluje objekty, které si můžete do sbírky přiřadit. (Aby se zabránilo situaci, kdy uživatel má právo pouze na svou vlastní sbírku a přidáním cizích sbírek/objektů získá právo s nimi manipulovat)  
 
