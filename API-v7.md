@@ -53,6 +53,7 @@ _/api/admin/v7.0/collections_
 * DELETE /api/admin/v7.0/collections/{pid}
   * odstraní sbírku
 
+
 ### Objekty v repozitáři
 _/api/admin/v7.0/items_
 * GET /api/admin/v7.0/items?model={model}
@@ -132,6 +133,9 @@ _/api/client/v7.0/items_
   * GET /api/client/v7.0/user?sessionAttributes=true|false
     * Informace o užiateli, zda je autentizován, jaké má role a jaké lincence si může prohlížet
     * Parametr sessionAttributes umožňuje získat atributy které jsou platné pouze v nynější session (expirace tokenu, čas přihlášení, attributy z IDP)
+  * GET /api/client/v7.0/user/actions?pid={pid}
+    * Vrací informace o povolených akcích pro konkrétního uživatele a konkrétní pid. Repozitář je reprezentován uuid:1
+
 
 ### Generování pdf 
 
