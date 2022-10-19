@@ -79,6 +79,27 @@ _/api/admin/v7.0/items_
   * změní pořadí přímých potomků objektu v RELS-EXT
   * v těle dotazu je seznam PIDů v novém pořadí
 
+### Práva
+_/admin/v7.0/rights_
+
+* GET /api/admin/v7.0/rights?pids={pids}&action={action}
+  * Získání všech práv pro konkrétní pid. Repozitář je reprezentován pidem uuid:1
+* GET /api/admin/v7.0/params
+  * Vrací seznam všech parametrů práv
+* GET /api/admin/v7.0/rights/criteria
+  * Vrací seznam všech kritérií
+* GET /api/admin/v7.0/rights/actions
+  * Vrací všechny akce 
+* GET /api/admin/v7.0/rights/licenses
+  * Vrací všechny licence
+* GET/PUT/POST/DELETE /api/admin/v7.0/rights/{id}
+  * CRUD operace nad konkrétním právem 
+* GET/PUT/POST/DELETE /api/admin/v7.0/rights/params/{id}
+  * CRUD operace nad parametrama pro práva 
+
+### Role
+_/admin/v7.0/roles_
+
 
 
 
