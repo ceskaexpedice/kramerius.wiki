@@ -130,6 +130,7 @@ _/api/client/v7.0/items_
   * HEAD/GET /api/client/v7.0/items/{pid}/audio/wav
 
 ### Uživatelé info
+_/api/client/v7.0/user_
   * GET /api/client/v7.0/user?sessionAttributes=true|false
     * Informace o užiateli, zda je autentizován, jaké má role a jaké lincence si může prohlížet
     * Parametr sessionAttributes umožňuje získat atributy které jsou platné pouze v nynější session (expirace tokenu, čas přihlášení, attributy z IDP)
@@ -138,6 +139,7 @@ _/api/client/v7.0/items_
 
 
 ### Generování pdf 
+_/api/client/v7.0/pdf_
 
 #### Výběr 
   * GET /api/client/v7.0/pdf/selection?pids={pids}&format=A0|A1|A2|A3|A4|A5|A6|B0|B1|B2|B3|B4|B5|B6
