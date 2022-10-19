@@ -128,6 +128,22 @@ _/api/client/v7.0/items_
   * HEAD/GET /api/client/v7.0/items/{pid}/audio/ogg
   * HEAD/GET /api/client/v7.0/items/{pid}/audio/wav
 
+### Uživatelé info
+  * GET /api/client/v7.0/user?sessionAttributes=true|false
+    * Informace o užiateli, zda je autentizován, jaké má role a jaké lincence si může prohlížet
+    * Parametr sessionAttributes umožňuje získat atributy které jsou platné pouze v nynější session (expirace tokenu, čas přihlášení, attributy z IDP)
+
+### Generování pdf 
+
+#### Výběr 
+  * GET /api/client/v7.0/pdf/selection?pids={pids}&format=A0|A1|A2|A3|A4|A5|A6|B0|B1|B2|B3|B4|B5|B6
+    * Generuje PDF z vybraných stránek
+
+#### Rodič 
+  * GET /api/client/v7.0/pdf/parent?pid={pid}&format=A0|A1|A2|A3|A4|A5|A6|B0|B1|B2|B3|B4|B5|B6&numberOfPages={number}
+    * Generuje PDF z rodiče - bere prvních x stran 
+
+
 
 
 
