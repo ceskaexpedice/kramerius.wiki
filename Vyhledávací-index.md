@@ -23,6 +23,10 @@ Někdy může být součástí změny také aktualizace solr schématu. Změna j
 Vždy je ale potřeba aktualizovat jádro (search.war). Informace o aktuální verzi Indexeru je dostupná přes API jádra. 
 V kombinaci s informací o tom, v jaké verzi Indexeru byl objekt naposledy indexován (pole _indexer_version_), tak Admin rozhraní i klient Digitální knihovny poznají, který objekt je indexován zastarale.
 
+## Verze 14 ##
+ * oprava nekorektně zamítaných souřadnic, pokud bounding box proniká 180. poledníkem, např: _Tichý oceán_, _Čukotský autonomní okruh_
+, nebo _Nový Zéland (včetně východních ostrůvků)_ 
+
 ## Verze 13 ##
  * oprava hodnot ukládaných do pole _pid_paths_. Doposud se pole používalo minimálně, ve většině případů ho nahradilo pole _own_pid_path_. Nově se používá v souvislosti s licencemi.
  * úprava logiky pro naplňování pole _licenses_of_ancestors_ v souvislosti s licencemi od nevlastních předků (sbírky, obrázky, některé články)
