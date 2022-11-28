@@ -2,7 +2,7 @@
 
 Vývojový tým tvoří zaměstnanci Knihovny AV ČR, Národní knihovny ČR, Moravské zemské knihovny v Brně, Národní technické knihovny, Národní lékařské knihovny, Městské knihovny v Praze a Severočeské vědecké knihovny v Ústí nad Labem. Technologickým partnerem jsou společnosti Galderon a INOVATIKA.
 
-Členové vývojového týmu: KNAV - M. Lhoták, M. Duda, J. Křížová; NK ČR – P. Kukač, J. Hrzinová, V. Jiroušek, K. Košťálová; MZK – M. Smetánková, P. Žabička, M. Krčál; NTK – J. Kolátor, J. Dobiášovský; NLK – F. Kříž; SVKUL - A. Brožek; MKP - M. Světlý;
+Členové vývojového týmu: KNAV - M. Lhoták, M. Duda, F. Kersch; NK ČR – P. Kukač, J. Hrzinová, V. Jiroušek, K. Košťálová; MZK – M. Smetánková, P. Žabička, M. Krčál; NTK – J. Kolátor, J. Dobiášovský; NLK – F. Kříž; SVKUL - A. Brožek; MKP - M. Světlý;
 
 Zástupci programátorského týmu – P. Kocourek, P. Šťastný, V. Lahoda; 
 
