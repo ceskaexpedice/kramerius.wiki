@@ -394,5 +394,22 @@ Kramerius klient je samostatná aplikace napsaná ve frameworku angular. Její p
 
 Administrace jádra je nyní možná ze samostatného klienta. Popis instalace je vidět [zde](https://github.com/ceskaexpedice/kramerius-admin-client/wiki/Instalace-a-konfigurace#instalace-a-konfigurace)
 
+# Přechod z verze K5
+
+Pro přechod ze starěí verze systému K5 je nutné provést následující kroky: 
+
+Pokud jsou data uložena ve Fedoře ve formátu AKUBRA: 
+
+1. Doinstalovat příslušené komponenty případně nainstalovat v novější verzi (Keycloak, Solr, Postgresql).
+2. Vytvořit nové jádra v systému [solr (search, processing, logs)](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#instalace-indexu-solr)
+3. Zprovoznit autentizaci přes keycloak 
+4. Nastavit konfigurační proměnnout tak, aby ukazovala na data uložené v adresáři pro akubru.
+5. Spustit administrační rozhraní a v něm spustit: 
+  1.  Vybudovat processing index - Záložka "Repozitář", tlačítko "Vybudovat processing index"
+  2.  Reindexovat data - Záložka "Indexace" podzáložka "Model" a tlačítko "Indexovat" 
+
+
+
+
 
  
