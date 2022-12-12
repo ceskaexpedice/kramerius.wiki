@@ -13,12 +13,12 @@ Před instalací aplikace Kramerius je třeba nainstalovat následující systé
 * Vyhledávací engine verze 8.0 a vyšší
     * Pro instalaci je možno využít samostatného balíku dostupného [zde](https://solr.apache.org/downloads.html). 
     * V případě provozování v Dockeru nebo Kubernetes doporučujeme využít již předpřipravené image z projektu [bintami](https://bitnami.com/stack/solr) nebo [solr operator](https://solr.apache.org/operator/).  
- 
-  * Autentizační server keycloak jakoukoliv dostupnou verzi
+* Autentizační server keycloak jakoukoliv dostupnou verzi
     * Server je možno stáhnout [zde](https://www.keycloak.org/downloads). Verze může být jakákoliv z volně dostupných. 
+* Webový server Apache httpd nebo Nginx
+    * Verze může být jakákoliv z volně dostupných. 
 
 U komponent u kterých není uvedené specifické jméno revize je rozumné používat jejich aktualizace. Popis instalace a administrace těchto systémových komponent není součástí této dokumentace, předpokládáme, že administrátor aplikace Kramerius 7 ovládá instalaci a administraci výše uvedených komponent.
-
 ---
 
 Operační systém může být libovolný, na kterém je možno tyto komponenty provozovat, vlastní aplikace Kramerius 7 žádné speciální požadavky na systém nemá. Systém je vyvíjen a testován na běžných distribucích Linuxu. Hardware serveru musí být dimenzován na uvažované množství dat, doporučujeme minimálně dvojnásobnou velikost pevného disku, než je plánovaná velikost obrazových dat. Vzhledem k velké paměťové náročnosti práce s grafickými daty (náhledy stránek, zoomování) je třeba i při minimálním provozu aplikace alespoň 8GB RAM. 
