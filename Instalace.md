@@ -4,10 +4,13 @@ Popis instalace a konfigurace systému Kramerius 7 s integrovaným úložištěm
 
 Před instalací aplikace Kramerius je třeba nainstalovat následující systémové komponenty:
 
-  * Java: JDK 1.8
-  * Aplikační server: Tomcat 8.x nebo 9.x
+  * Java: JDK 11, je možno využít javu z balíčku OpenJDK případně Oracle JDK. 
+      * Instalační balíčky naleznete zde [OpenJDK](https://openjdk.org/), [Oracle JDK](https://www.oracle.com/java/technologies/downloads/) 
+  * Aplikační server: Tomcat 9.x
   * Databáze: Postgres 8.4 nebo novější
-  * SMTP server: libovolný
+  * Vyhledávací engine verze 8.0 a vyšší
+  * Autentizační server keycloak verze 18 a vyšší
+
 
 Kramerius 7 nevyžaduje žádné specifické revize uvedených komponent, obecně je rozumné používat jejich pokud možno nejnovější aktualizace. Popis instalace a administrace těchto systémových komponent není součástí této dokumentace, předpokládáme, že administrátor aplikace Kramerius 7 ovládá instalaci a administraci výše uvedených komponent.
 
