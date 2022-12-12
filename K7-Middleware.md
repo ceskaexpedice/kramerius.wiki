@@ -1,6 +1,7 @@
 ## Seznam komponent využitý v systému kramerius
 
 **1. Vyhledávací engine [SOLR](https://solr.apache.org/) verze 8.0 a vyšší**
+
     * Pro instalaci je možno využít samostatného balíku dostupného [zde](https://solr.apache.org/downloads.html). 
     * V případě provozování v Dockeru nebo Kubernetes doporučujeme využít již předpřipravené image z projektu [bintami](https://bitnami.com/stack/solr) nebo [solr operator](https://solr.apache.org/operator/).  
  
