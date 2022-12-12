@@ -390,5 +390,9 @@ Kramerius klient je samostatná aplikace napsaná ve frameworku angular. Její p
 [zde](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta) 
 
 
+# Instalace administrační aplikace
+
+Administrace jádra je nyní možná ze samostatného klienta. Popis instalace je vidět [zde](https://github.com/ceskaexpedice/kramerius-admin-client/wiki/Instalace-a-konfigurace#instalace-a-konfigurace)
+
 
  
