@@ -15,7 +15,8 @@
 **3. Databáze PostgreSQL 12.X a vyšší**
   * Stáhnout databázi je možno [zde](https://www.postgresql.org/download/), případně je možno využít [docker image](https://hub.docker.com/_/postgres) nebo předpřipravené image z projektu [bitnami](https://bitnami.com/stack/postgresql/containers)   
 
-**4. Autentizační server keycloak **
+**4. Autentizační server keycloak**
+
  * Server je možno stáhnout [zde](https://www.keycloak.org/downloads). Verze může být jakákoliv z volně dostupných. 
 
 
