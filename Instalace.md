@@ -121,29 +121,23 @@ Autentizace je řešena pomocí autentizačního serveru keycloak. Je nutno prov
 2. Vytvořit nový realm s názvem **kramerius**
 3. Vytvořit roli s názvem **kramerius_admin**
 4. V seznamu uživatelů vytvořit uživatele/administrátora a přiřadit výše zmíněnou roli 
-5. V seznamu "clients" vytvořit nového klienta s názvem "krameriusClient", který má povolené následující možnosti: 
-   * Valid redirect URIs: \*
- 
-Autentizace aplikace je realizována pomocí [JAAS] (http://docs.oracle.com/javase/7/docs/technotes/guides/security/jaas/JAASRefGuide.html).  Vytvořte soubor `jaas.conf`s tímto obsahem
-```
-search {
- cz.incad.kramerius.security.jaas.K4LoginModule required debug=true;
-};
-```
-Před spouštěním tomcatu je nutno nastavit systémovou proměnnou, která ukazuje na na tento soubor:
+5. V seznamu "clients" vytvořit nového klienta s názvem "krameriusClient", který má nastavené/povolené následující možnosti: 
+   * Valid redirect URIs: ```*```
+   * Web origins: ```*```
+   * Web origins: ```*```
+   * Client authentication: **ON**  
+   * Authorization: **ON**  
+   * Standard flow: **ON**  
+   * Direct access grants: **ON**  
+   * Implicit flow: **ON**  
+   * OAuth 2.0 Device Authorization Grant: **ON**  
+   * Front channel logout: **ON**
+   * Backchannel logout session required: **ON**
 
-Linux:
-```
-export JAVA_OPTS="-Djava.security.auth.login.config=<path_to_jaas>/jaas.conf"
-```
+Takto nakonfiguraovaný realm je nutno exportovat ve formátu JSON a uložit do konfiguračního adresáře: 
+```~/.kramerius4/keycloak.json````
 
-Windows:
-```
-set JAVA_OPTS="-Djava.security.auth.login.config=<path_to_jaas>\jaas.conf"
-```
-
-_Poznámka: V Tomcatu verze 9 se tato property nastavuje v souboru setenv.sh do systémové proměnné CATALINA_OPTS._
-
+Položky **resource** a **credentials.secret** je nutno použít v konfiguraci web klienta případně admina.  
 
 ## Konfigurace datasource
 
