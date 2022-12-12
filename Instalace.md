@@ -4,18 +4,18 @@ Popis instalace a konfigurace systému Kramerius 7 s integrovaným úložištěm
 
 Před instalací aplikace Kramerius je třeba nainstalovat následující systémové komponenty:
 ---
-* Java: JDK 11, je možno využít javu z balíčku OpenJDK případně Oracle JDK. 
+* **Java: JDK 11**, je možno využít javu z balíčku OpenJDK případně Oracle JDK. 
     * Instalační balíčky naleznete zde [OpenJDK](https://openjdk.org/), [Oracle JDK](https://www.oracle.com/java/technologies/downloads/) 
-* Aplikační server: Tomcat 9.x
+* **Aplikační server: Tomcat 9.x**
     *  Stáhnout Apache Tomcat je možno [zde](https://tomcat.apache.org/download-90.cgi)
-* Databáze: Postgres 8.4 nebo novější
+* Databáze: **Postgres 8.4 nebo novější**
     * Stáhnout databázi je možno [zde](https://www.postgresql.org/download/), případně je možno využít [docker image](https://hub.docker.com/_/postgres) nebo předpřipravené image z projektu [bitnami](https://bitnami.com/stack/postgresql/containers) 
 * Vyhledávací engine verze 8.0 a vyšší
     * Pro instalaci je možno využít samostatného balíku dostupného [zde](https://solr.apache.org/downloads.html). 
     * V případě provozování v Dockeru nebo Kubernetes doporučujeme využít již předpřipravené image z projektu [bintami](https://bitnami.com/stack/solr) nebo [solr operator](https://solr.apache.org/operator/).  
-* Autentizační server keycloak
+* Autentizační server **Keycloak**
     * Server je možno stáhnout [zde](https://www.keycloak.org/downloads). Verze může být jakákoliv z volně dostupných. 
-* Webový server Apache httpd nebo Nginx
+* Webový server **Apache httpd** nebo **Nginx**
     * Verze může být jakákoliv z volně dostupných. 
 
 ---
