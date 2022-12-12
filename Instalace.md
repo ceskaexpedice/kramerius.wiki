@@ -105,7 +105,7 @@ Při přechodu na některou vyšší verzi K7 může nastat potřeba aktualizova
 - Otevřte administrační prostředí solru `http://localhost:8983/`. 
 - V záložce core-admin vyberte jádro `search` a zmáčkněte tlačítko `reload`.
 
-# Instalace Tomcatu a aplikací 
+# Instalace Tomcatu a aplikace 
 
 ## Administrační aplikace 
 Postup instalace je stejný jako u předchozí verze Kramerius 5. Zkopírujte soubor `search.war` do adresáře `<catalina_home>/webapps`.
@@ -114,7 +114,16 @@ Ve spouštěcím skriptu Tomcatu nastavte dodatečné spouštěcí parametry pro
 ## Instalace sdílených knihoven 
 Do adresáře `<catalina_home>/libs` zkopírujte soubor `kramerius-7.x.y.zip/security-core.jar` a `kramerius-7.x.y.zip/postgresql-42.1.4.jar`
 
-## Instalace autentizace. 
+## Autentizace  
+Autentizace je řešena pomocí autentizačního serveru keycloak. Je nutno provést následující kroky. 
+
+1. Přihlásit se do administračního prostředí keycloaku 
+2. Vytvořit nový realm s názvem **kramerius**
+3. Vytvořit roli s názvem **kramerius_admin**
+4. V seznamu uživatelů vytvořit uživatele/administrátora a přiřadit výše zmíněnou roli 
+5. V seznamu "clients" vytvořit nového klienta s názvem "krameriusClient", který má povolené následující možnosti: 
+   * Valid redirect URIs: \*
+ 
 Autentizace aplikace je realizována pomocí [JAAS] (http://docs.oracle.com/javase/7/docs/technotes/guides/security/jaas/JAASRefGuide.html).  Vytvořte soubor `jaas.conf`s tímto obsahem
 ```
 search {
