@@ -31,7 +31,7 @@ Každou komponentu systému Kramerius (tedy vlastní aplikaci Kramerius (search.
 
 ### Distribuční soubory
 
-Distribuční soubory aplikace Kramerius najdete v sekci [Releases](https://github.com/ceskaexpedice/kramerius/releases)  
+Distribuční soubory jádra aplikace Kramerius najdete v sekci [Releases](https://github.com/ceskaexpedice/kramerius/releases)  
 
 Všechny soubory jsou zabaleny do jednoho archivního souboru kramerius-x.x.x.zip (znaky x.x.x jsou samozřejmě nahrazeny konkrétním číslem verze). 
 
@@ -105,7 +105,7 @@ Při přechodu na některou vyšší verzi K7 může nastat potřeba aktualizova
 - Otevřte administrační prostředí solru `http://localhost:8983/`. 
 - V záložce core-admin vyberte jádro `search` a zmáčkněte tlačítko `reload`.
 
-# Instalace Tomcatu a aplikace 
+# Instalace Tomcatu a jádra aplikace 
 
 ## Administrační aplikace 
 Postup instalace je stejný jako u předchozí verze Kramerius 5. Zkopírujte soubor `search.war` do adresáře `<catalina_home>/webapps`.
@@ -382,3 +382,13 @@ Pokud se liší nasazené a nové schéma solr jádra `search` (soubor `managed-
 
 * Klientské systémy (klientská aplikace a administrační aplikace) by měly být provozovány za systémem apache a propojené pomocí `mod_ajp` případně `mod_jk`.
 * Doporučujeme pro provozování systému Kramerius  použít protokol `https`. 
+
+
+# Instalace klientské aplikace
+
+Kramerius klient je samostatná aplikace napsaná ve frameworku angular. Její popis instalace a nastavení všech parametrů je možno najít 
+[zde](https://github.com/ceskaexpedice/kramerius-web-client/wiki/Nasazen%C3%AD-klienta) 
+
+
+
+ 
