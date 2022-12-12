@@ -406,9 +406,8 @@ Pokud jsou data uložena ve Fedoře ve formátu AKUBRA:
 4. Nastavit konfigurační proměnnout tak, aby ukazovala na data uložené v adresáři pro akubru.
   Jedná se o proměnné: 
 ```
-objectStore.path=path_to_fedora/data/objectStore
-datastreamStore.path=path_to_fedora/data/datastreamStore
-
+objectStore.path=<path_to_fedora>/data/objectStore
+datastreamStore.path=<path_to_fedora>/data/datastreamStore
 ```
 5. Spustit administrační rozhraní a v něm spustit: 
   1.  Vybudovat processing index - Záložka "Repozitář", tlačítko "Vybudovat processing index"
