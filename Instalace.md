@@ -292,14 +292,10 @@ objectStore.pattern - struktura cílového adresáře akubra_fs pro objekty
 
 Kramerius 7 nahrazuje resource index fedory 3 novým jádrem indexu SOLR s identifikátorem `processing`. Pokud Kramerius 7 nasazujete na již existující úložiště ve formátu akubra nebo jste formát úložiště konvertovali utilitou `migration`, je potřeba processing index inicializovat pomocí administrátorského procesu `Rebuild processing indexu`, který můžete  spustit odpovídající položkou v administrátorském menu.  
 
-# Migrace vyhledávacího indexu
-
-Pokud na Kramerius 7 přecházíte z verze starší než 5.3.5, která ještě používá integrovaný index SOLR verze 4, je nutno přejít na samostatný SOLR verze 6 nebo vyšší. Popis instalace a migrace indexu je uveden na stránce [Přechod na novou verzi SOLR](Přechod-na-novou-verzi-SOLR)
 
 # OAI4SOLR
 
 Kramerius 7 podporuje protokal OAI pomocí implementace `oai4solr`, která pracuje přímo nad daty indexu SOLR. Instalační soubory a popis instalace a konfigurace je k dipozici v modulu installation/oai (https://github.com/ceskaexpedice/kramerius/tree/master/installation). Pro verzi SOLR6 použijte knihovnu `oai4solr6`, pro SOLR 7 a vyšší knihovnu `oai4solr7`
-
 
 
 
@@ -347,91 +343,7 @@ V případě rozsáhlejších, víceřádkových textů, systém Kramerius dispo
   * `texts/k5info`  - Obsahuje popisný zobrazovaný v klientské aplikaci.  Implicitně zobrazovaný text [[intro|https://github.com/ceskaexpedice/kramerius/blob/master/shared/common/src/main/java/cz/incad/kramerius/pdf/impl/res/k5info]].
 
 
-Poznámka: V adresáři `~/.kramerius4/texts/` mohou existovat soubory `first_page_xml`, `first_page_html`, `first_page`. Ty od verze 4.6 nejsou potřeba je možno je smazat. 
-
-Nově založenému uživateli je aplikací rightseditor přiděleno heslo a zasláno na email. Pro tuto funkci je třeba mít k dispozici SMTP server a do adresáře `~/.kramerius4` přidat soubor `mail.properties` s obsahem:
-
-```
-# Mail properties bez SSL
-mail.from.user=kramerius@gmail.com
-mail.smtp.user=hudlibudli@gmail.com
-mail.smtp.pass=blablabla
-mail.smtp.host=smtp.gmail.com
-mail.smtp.port=25
-```
-
-nebo 
-
-```
-# Mail properties s podporou SSL
-mail.from.user=kramerius@gmail.com
-mail.smtp.user=hudlibudli@gmail.com
-mail.smtp.pass=blablabla
-mail.smtp.host=smtp.gmail.com
-mail.smtp.port=465
-mail.smtp.starttls.enable=true
-mail.smtp.auth=true
-mail.smtp.socketFactory.port=465
-mail.smtp.socketFactory.class=javax.net.ssl.SSLSocketFactory
-mail.smtp.socketFactory.fallback=false
-```
-
-
-Text emailu je možné konfigurovat pomocí property `mail.message`, předmět pomocí property `mail.subject` v lokalizačním souboru labels_en.properties, resp. labels_cs.properties.  
-Registrační email se konfiguruje obdobně pomocí properties `registeruser.mail.subject` a `registeruser.mail.message`.  
-Pokud se login smtp k serveru liší od adresy odesilatele registračního emailu, je možné adresu odesilatele nastavit pomocí property `mail.from`. Když není definovaná, použije se login k smtp serveru (z property `mail.smtp.user`).
-
-Výchozí hodnoty properties jsou
-
-```
-mail.message=Vážený uživateli systému Kramerius,\n pro Vaše přihlašovací jméno {0} bylo vygenerováno heslo {1}
-mail.subject=Vygenerované heslo
-registeruser.mail.subject=Aktivace uživatele
-registeruser.mail.message=Pro aktivaci uživatele {0} ({1}) je nutné kliknout na následující link {2}
-```
-
-Čísla ve složených závorkách jsou parametry, které budou nahrazeny skutečnými hodnotami proměnných login, heslo , resp login, jméno a potvrzující URL.
-
-# Přizpůsobení vzhledu uživatelského rozhraní
-
-## Pořadí záložek, obsah úvodní stránky
-
-Tyto základní atributy uživatelského rozhraní je možno měnit bez zásahu do aplikace změnou konfiguračních souborů uvedených v předchozí sekci [Konfigurace].
-
-Obsah záložky s vybranými položkami i to, které záložky jsou zobrazeny, se nastavuje v souboru ~/.kramerius4/search.properties
-
-Důležité jsou tyto položky:
-
-```
-# Seznam a poradi zalozek
-search.home.tabs=custom,mostDesirables,newest,facets,browseAuthor,browseTitle,info,collections,favorites
-```
-
-```
-# Seznam pids (oddelene carkou) objektu, zobrazenych na zalozce custom
-search.home.tab.custom.uuids=
-```
-(zde stačí doplnit např. uuid:045b1250-7e47-11e0-add1-000d606f5dc6,uuid:0eaa6730-9068-11dd-97de-000d606f5dc6 …)
-
-Obsah záložky informace je možno nahradit souborem `~/.kramerius4/texts/intro`.
-
-## Styly, grafika, ikony
-
-Šablona stránek administračního rozhraní lze měnit pouze přímo jejich editací v rozbalené aplikaci v adresáři `tomcat/webapps/search`, důležité jsou zejména adresáře css a img (tam je např. soubor `logo.png`). 
-
-Případně můžete upravit celé téma UI jQuery takto:
-
-Na strankach jQuery [[http://jqueryui.com/themeroller/]] vytvořte svoje vlastní grafické téma a uložte si jej do příslušného podadresáře v adresáři css,
-název css souboru musí být `jquery-ui.custom.css` (tj. bez čísla verze).
-
-Mezi tématy můžete přepínat pomocí URL parametru `theme`, jehož hodnotou je název podadresáře s tématem.
-
-Chcete-li např. použít předdefinované téma  jQuery  `sunny`, stáhněte a rozzipujete jeho obsah do adresáře `webapps/search/css/sunny`. Změňte název css souboru na `jquery-ui.custom.css` a vyzkoušejte adresu k4server/search/?theme=sunny
-
-Pokud chcete svoje téma nastavit jako výchozí,  v souboru search/inc/html_header.jsp můžete změnit řádek 76, a misto "smoothness" napsat název svého tématu.
-
-
-# Podpora protokolů deepZoom a zoomify
+# Podpora protokolů deepZoom, zoomify, IIIF
 
 (volitelné nastavení)
 
@@ -452,24 +364,6 @@ Příklady definic v RELS-EXT:
 <kramerius4:tiles-url>http://iipserv.nkp.cz/fcgi-bin/iipsrv.fcgi?Zoomify=/home/k4/iip-data/2619265924.jp2</kramerius4:tiles-url>
 
 ```
-
-
-## Systémem kramerius si vygenerovat soubory do interní cache.
-
-Tato interní cache vlastně nahrazuje funkci externího image serveru. V tomto případě je nutné mít v literálu kramerius4:tiles-url mít uvedenou konstantu 
-`kramerius4://deepZoomCache`. 
-
-Příklad:
-
-```
-<kramerius4:tiles-url>kramerius4://deepZoomCache</kramerius4:tiles-url>
-```
-
-Pozn.: Je samozřejmě nejdříve nutné cache naplnit a to akcí "Generování Deep Zoom Cache..." v administrátorském menu aplikace Kramerius 5.  
-
-Od verze 4.7 je možno volitelně používat buď prohlížečku Seadragon (protokol deepZoom) nebo OpenLayers (protokol zoomify). Výchozí nastavení (OpenLayers) je možno změnit nastavením  property `zoom.viewer=deepzoom` v souboru `search.properties` 
-
-Upozornění: U verze 4.8 a protokolu deepZoom byla opravena chyba při dotazování *dzi* deskriptoru. Deskriptor byl dotazován pomocí postfixu url_to_jp2/deepzoom.dzi na misto url_to_jp2.dzi (viz [[http://iipimage.sourceforge.net/documentation/protocol/]]).  Pokud máte již nastaven mod_url rewriting modul na toto chybné chování, prosím, přenastavte si ho.    
 
 # Aktualizace na novou verzi Krameria
 
