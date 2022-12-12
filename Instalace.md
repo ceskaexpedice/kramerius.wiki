@@ -412,3 +412,6 @@ datastreamStore.path=<path_to_fedora>/data/datastreamStore
 5. Spustit administrační rozhraní a v něm spustit: 
   *  Vybudovat processing index - Záložka **Repozitář**, tlačítko **Vybudovat processing index**
   *  Reindexovat data - Záložka **Indexace** podzáložka **Model** a tlačítko **Indexovat** 
+
+Pokud jsou data uložena ve Fedoře ve formátu LegacyFS pak je nutno ještě data konvertovat do formátu Akubra pomocí utility MigrationUtils. 
+Návod je [zde](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#konverze-legacy-fs---akubra).  
