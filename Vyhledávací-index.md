@@ -35,7 +35,7 @@ V kombinaci s informací o tom, v jaké verzi Indexeru byl objekt naposledy inde
      * '1948, [spr. 1947]', '1952, [v tir. spr. 1953]'
      * '1922 [na ob. 1923]', '1976, [na tit. listu nesprávně] 1975'
      * '1933, [přetisk 1936]', '2009 [soubor distribuován 2011]'
-  * slovní vyjádření období česky
+  * slovní vyjádření ročního období česky; období je chápáno meteorologicky (jaro=březen-květen), nikoliv astronomicky (jaro=19./21.březen-20./22.červen na severní polokouli)
      * 'Jaro 1920', 'jaro 1920'
   * slovní vyjádření měsíce (pozor, závisí na instalovaných LOCALE! tam, kde běží Indexer)
      * 'prosinec, 1999', 'prosinec 2000', 'Prosinec, 2000', 'Prosinec 2000',
