@@ -23,6 +23,29 @@ Někdy může být součástí změny také aktualizace solr schématu. Změna j
 Vždy je ale potřeba aktualizovat jádro (search.war). Informace o aktuální verzi Indexeru je dostupná přes API jádra. 
 V kombinaci s informací o tom, v jaké verzi Indexeru byl objekt naposledy indexován (pole _indexer_version_), tak Admin rozhraní i klient Digitální knihovny poznají, který objekt je indexován zastarale.
 
+## Verze 15 ##
+ * doplněno parsování datumů v dalších formátech používaných v MZK
+   * nejistý rok, zaindexováno jako jistý
+     * '[asi 1690]', 'asi 1690]', '[asi 1690', 'asi 1690'
+   * dva roky, jen jeden z nich se vztahuje k publikaci a je použit
+     * '1933, [přetisk 1936]', '2009 [soubor distribuován 2011]'
+   * dva roky, není jasné, který je správný, zaindexováno jako rozmezí obou let:
+     * '[1897 nebo 1898]', '[1897 nebo 1898?]', '[1897? nebo 1898]', '[1897 nebo 1898', '1897 nebo 1898]'
+     * '1997 [i.e. 1998]', '1997, [i.e. 1998]', '1997, [i.e. c1998]'
+     * '1948, [spr. 1947]', '1952, [v tir. spr. 1953]'
+     * '1922 [na ob. 1923]', '1976, [na tit. listu nesprávně] 1975'
+     * '1933, [přetisk 1936]', '2009 [soubor distribuován 2011]'
+  * slovní vyjádření období česky
+     * 'Jaro 1920', 'jaro 1920'
+  * slovní vyjádření měsíce (pozor, závisí na instalovaných LOCALE! tam, kde běží Indexer)
+     * 'prosinec, 1999', 'prosinec 2000', 'Prosinec, 2000', 'Prosinec 2000',
+     * 'march, 1999', 'march 2000', 'March, 2000', 'March 2000',
+     * 'März, 2000', 'März 2000' (německy měsíc musí být velkým písmenem)
+  * datum se slovním vyjádřením měsíce (pozor, závisí na instalovaných LOCALE! tam, kde běží Indexer)
+     * '1. února 1886', '1. únor 1886', '1. Února 1886', '1. Únor 1886',
+     * '1. March 1886', '1. march 1886'
+     * '1. März 1886'
+
 ## Verze 14 ##
  * oprava nekorektně zamítaných souřadnic, pokud bounding box proniká 180. poledníkem, např: _Tichý oceán_, _Čukotský autonomní okruh_
 , nebo _Nový Zéland (včetně východních ostrůvků)_ 
