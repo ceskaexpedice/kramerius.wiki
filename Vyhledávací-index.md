@@ -42,7 +42,7 @@ V kombinaci s informací o tom, v jaké verzi Indexeru byl objekt naposledy inde
      * 'march, 1999', 'march 2000', 'March, 2000', 'March 2000',
      * 'März, 2000', 'März 2000' (německy měsíc musí být velkým písmenem)
   * datum se slovním vyjádřením měsíce (pozor, závisí na instalovaných LOCALE! tam, kde běží Indexer)
-     * '1. února 1886', '1. únor 1886', '1. Února 1886', '1. Únor 1886',
+     * '1. února 1886', '1. Února 1886'
      * '1. March 1886', '1. march 1886'
      * '1. März 1886'
 
