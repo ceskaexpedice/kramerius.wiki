@@ -46,8 +46,9 @@ _/api/admin/v7.0/collections_
 * PUT /api/admin/v7.0/collections/{pid}
   * aktualizuje záznam sbírky (name, description, content, standalone)
 * POST /api/admin/v7.0/collections/{pid}/items
-  * přidá položku do sbírky
-  * tělo obsahuje PID objektu, který je do sbírky přidáván
+  * přidá položku/seznam položek do sbírky
+  * přidání jedné položky: tělo obsahuje PID objektu, který je do sbírky přidáván, Content-Type: text/plain
+  * přidání více položek: tělo obsahuje pole PIDů objektů, které jsou přidávány, Content-Type: application/json
 * DELETE /api/admin/v7.0/collections/{pid}/items/{item-pid}
   * odebere položku ze sbírky
 * DELETE /api/admin/v7.0/collections/{pid}
