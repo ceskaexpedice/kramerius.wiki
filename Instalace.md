@@ -114,9 +114,6 @@ Při přechodu na některou vyšší verzi K7 může nastat potřeba aktualizova
 Postup instalace je stejný jako u předchozí verze Kramerius 5. Zkopírujte soubor `search.war` do adresáře `<catalina_home>/webapps`.
 Ve spouštěcím skriptu Tomcatu nastavte dodatečné spouštěcí parametry pro aplikační server : `-Djava.awt.headless=true  -XX:MaxPermSize=128m -Xms512m -Xmx1024m` 
 
-## Instalace sdílených knihoven 
-Do adresáře `<catalina_home>/libs` zkopírujte soubor `kramerius-7.x.y.zip/security-core.jar` a `kramerius-7.x.y.zip/postgresql-42.1.4.jar`
-
 ## Autentizace  
 Autentizace je řešena pomocí autentizačního serveru keycloak. Je nutno provést následující kroky. 
 
