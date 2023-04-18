@@ -85,7 +85,7 @@ _/admin/v7.0/rights_
 
 * GET /api/admin/v7.0/rights?pids={pids}&action={action}
   * Získání všech práv pro konkrétní pid. Repozitář je reprezentován pidem uuid:1
-* GET /api/admin/v7.0/params
+* GET /api/admin/v7.0/rights/params
   * Vrací seznam všech parametrů práv
 * GET /api/admin/v7.0/rights/criteria
   * Vrací seznam všech kritérií
