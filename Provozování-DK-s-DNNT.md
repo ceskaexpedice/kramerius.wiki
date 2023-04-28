@@ -50,7 +50,10 @@ Tyto technické parametry je nutné splnit a připřavit si interně informace p
    - mít postavenou automatickou synchronizaci se Seznamem SDNNT pro [označování děl DNNT](https://github.com/ceskaexpedice/kramerius/wiki/Provozov%C3%A1n%C3%AD-DK-s-DNNT#nepovinn%C3%A9---ozna%C4%8Dov%C3%A1n%C3%AD-licence-d%C4%9Bl) licenčními příznaky. 
    - ověření aktuální [tvorby statistik](https://github.com/ceskaexpedice/kramerius/wiki/Provozov%C3%A1n%C3%AD-DK-s-DNNT#povinn%C3%A9---veden%C3%AD-statisticslog) na testovací verzi DK
 - mít připraveného registrovaného Service Providera u federace EduID.cz pro účely poskytování služby. Viz [implementace řešení](https://www.eduid.cz/cs/tech/sp/shibboleth)
-   - Ověřit nastavení rozsahu požadovaných metadat (`eduPersonUniqueId`, `eduPersonAffiliation`, `eduPersonEntitlement`)
+   - Ověřit nastavení rozsahu požadovaných metadat - musí obsahovat požadované hodnoty:
+     * `eduPersonUniqueId` - unikátní ID uživatele
+     * `eduPersonAffiliation` - musí obsahovat: _member@vasedomenaDK.cz_
+     * `eduPersonEntitlement` - u aktivního uživatele (uživatel bez prohřešků)  musí obsahovat řetězec: _urn:mace:dir:entitlement:common-lib-terms_
 - být v instituci kapacitně připřaven denně přebírat konfigurace a rekonfigurace pro systém DK a sledovat aktivitu uživatelů
 
 ### 2. Označování licence děl v DK
