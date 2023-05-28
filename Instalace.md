@@ -134,7 +134,7 @@ Autentizace je řešena pomocí autentizačního serveru keycloak. Je nutno prov
    * Front channel logout: **ON**
    * Backchannel logout session required: **ON**
 
-Konfiguraci klienta je nutno exportovat ve formátu JSON (kontextové menu Action -> Export) a uložit do konfiguračního adresáře: 
+Konfiguraci klienta je nutno exportovat ve formátu Keycloak OIDC JSON (kontextové menu Action -> Download adaptor configs) a uložit do konfiguračního adresáře: 
 ```~/.kramerius4/keycloak.json````
  
 
