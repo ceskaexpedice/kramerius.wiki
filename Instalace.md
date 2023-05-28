@@ -134,10 +134,9 @@ Autentizace je řešena pomocí autentizačního serveru keycloak. Je nutno prov
    * Front channel logout: **ON**
    * Backchannel logout session required: **ON**
 
-Takto nakonfiguraovaný realm je nutno exportovat ve formátu JSON a uložit do konfiguračního adresáře: 
+Konfiguraci klienta je nutno exportovat ve formátu JSON (kontextové menu Action -> Export) a uložit do konfiguračního adresáře: 
 ```~/.kramerius4/keycloak.json````
-
-Položky **resource** a **credentials.secret** je nutno použít v konfiguraci web klienta případně admina.  
+ 
 
 ## Konfigurace datasource
 
