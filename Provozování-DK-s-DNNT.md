@@ -95,6 +95,7 @@ _Všechna díla, mimořádně zpřístupňovaná na základě kolektivních lice
 1. Obecní informace k statistikám a způsobu jejich nastavení:
     1. [Logování](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#logov%C3%A1n%C3%AD)
     1. [DNNT](https://github.com/ceskaexpedice/kramerius/wiki/DNNT#roz%C5%A1%C3%AD%C5%99en%C3%AD-logov%C3%A1n%C3%AD)
+1. Monitorovat uživatele a mít možnost banovat "zneužívající uživatele" + pravidelně aktualizovat seznam zabanovaných uživatelů na [sdíleném repozitáři](https://github.com/NLCR/NDK-conf/tree/main/tools)
 
 
 _Poznámka_: Bez zavedení příznaku pro licence v rámci setu děl (viz níže) se nedají cíleně specificky zpřístupňovat díla a nejsou odlišené v statistikách jinak než na základě příznaku `private`
