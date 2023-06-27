@@ -27,7 +27,7 @@
 
   * [[Licence|Licence]]
 
-    * [[mplementační poznámky|Implementační poznámky licencí]]
+    * [[Implementační poznámky|Implementační poznámky licencí]]
 
   * [[Datový model|datovy-model-K7]]
 
