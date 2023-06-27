@@ -27,6 +27,8 @@
 
   * [[Licence|Licence]]
 
+    * [[Implementace|Licence]]
+
   * [[Datový model|datovy-model-K7]]
 
   * [[Administrátorské rozhraní|https://github.com/ceskaexpedice/kramerius-admin-client/wiki/Instalace-a-konfigurace]]
