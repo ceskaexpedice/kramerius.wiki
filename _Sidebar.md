@@ -39,6 +39,8 @@
 
     * [[Implementační poznámky|Implementační poznámky licencí]]
 
+    * [[Proces převodu příznaku policy|Proces převodu příznaku policy]]
+
   * [[Datový model|datovy-model-K7]]
 
   * [[Administrátorské rozhraní|https://github.com/ceskaexpedice/kramerius-admin-client/wiki/Instalace-a-konfigurace]]
