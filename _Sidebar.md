@@ -27,6 +27,16 @@
 
   * [[Licence|Licence]]
 
+    * [[dnnto|DNNT online licence ]]
+
+    * [[dnntt|DNNT terminálová licence]]
+
+    * [[public|Licence pro díla veřejná dle autorského zákona]]
+    
+    * [[onsite|Licence pro díla dosutpná pouze v prostorách knihovny]]
+
+    * [[onsite|Licence pro díla dosutpná pouze v prostorách knihovny]]
+
     * [[Implementační poznámky|Implementační poznámky licencí]]
 
   * [[Datový model|datovy-model-K7]]
