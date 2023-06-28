@@ -10,6 +10,14 @@ Globální licence jsou následující:
 * [**dnntt** -  Díla nedostupná na trhu – studovna](DNNT-terminálová-licence)    
 * [**public** -  Díla volně dostupná dle autorského zákona](Licence-pro-díla-veřejná-dle-autorského-zákona)
 * [**onsite** -  Díla dostupná v prostorách knihovny](Licence-pro-díla-dosutpná-pouze-v-prostorách-knihovny)
+* [**onsite-sheetmusic** -  Hudebniny dostupné v prostorách knihovny  ](Licence-pro-díla-dosutpná-pouze-v-prostorách-knihovny-hudebniny)
+
+### Lokální licence 
+
+Lokální licence mají platnost jenom v rámce dané instituce a vyznačují se tím, že mají prefix organizace. Například u knihovny akademie věd by taková licence byla `knav_pracovisteAV`.  Zkratka instituce by měla korespondovat s [registrem kramériů](https://registr.digitalniknihovna.cz/).  Zkratku je nutno nastavit v konfigurační proměnné `acronym=<zkrakta instituce>` v souboru `configuration.properties`.
+
+Upozornění: V administračním rozhraní lze nyní zakládat pouze **lokální** licence a prefix je automaticky dodávan admin rozhraním. 
+ 
 
 
     
