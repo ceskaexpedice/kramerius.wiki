@@ -23,6 +23,9 @@ Někdy může být součástí změny také aktualizace solr schématu. Změna j
 Vždy je ale potřeba aktualizovat jádro (search.war). Informace o aktuální verzi Indexeru je dostupná přes API jádra. 
 V kombinaci s informací o tom, v jaké verzi Indexeru byl objekt naposledy indexován (pole _indexer_version_), tak Admin rozhraní i klient Digitální knihovny poznají, který objekt je indexován zastarale.
 
+## Verze 17 ##
+ * doplněna podpora extrakce datumů ve formátu **[dd. mm. yyyy]** (hranaté závorky)
+
 ## Verze 16 ##
  * přidáno pole **licenses.facet**, které obsahuje sjednocení hodnot z polí _licenses_of_ancestors_, _contains_licenses_ a _licenses_
  * umožněna indexace nekorektních OCR textů
