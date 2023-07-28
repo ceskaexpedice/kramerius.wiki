@@ -29,6 +29,7 @@ V kombinaci s informací o tom, v jaké verzi Indexeru byl objekt naposledy inde
 ## Verze 16 ##
  * přidáno pole **licenses.facet**, které obsahuje sjednocení hodnot z polí _licenses_of_ancestors_, _contains_licenses_ a _licenses_
  * umožněna indexace nekorektních OCR textů
+ * **vyžaduje aktualizaci schématu!**
 
 ## Verze 15 ##
  * doplněno parsování datumů v dalších formátech používaných v MZK
