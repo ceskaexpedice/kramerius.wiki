@@ -1,1 +1,1 @@
-Jedná se o licenci, kdy je dílo zveřejněno v souladu s autorským zákonem. 
+Jedná se o licenci, kdy je dílo zveřejněno v souladu s [autorským zákonem](https://www.zakonyprolidi.cz/cs/2000-121). 
