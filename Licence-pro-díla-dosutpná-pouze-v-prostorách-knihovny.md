@@ -1,7 +1,7 @@
 ### Text pro neveřejné dokumenty pro použití v Krameriovi:
 `takto` označené pasáže je třeba upravit podle potřeb konkrétní knihovny
 ***
-## Dokument není veřejně přístupný
+# Dokument není veřejně přístupný
 Tento dokument je přístupný pouze `v prostorách Národní knihovny ČR. Počítače s plným přístupem k Digitální knihovně Kramerius najdete v Hale služeb a jednotlivých studovnách NK ČR.`
 
 [Autorský zákon](https://www.zakonyprolidi.cz/cs/2000-121) připouští online zpřístupnění děl 70 let po smrti všech autorů (včetně překladatele, ilustrátora apod.) a 50 let od vydání díla, a to až k 1. lednu následujícího roku po rozhodující události. Dokument, u kterého dosud neuplynula doba trvání majetkových autorských práv, nebo na který se nevztahují speciální licence, není možné volně prohlížet. 
@@ -16,7 +16,7 @@ Pokud máte další otázky a nebo se Vám zdá, že by dokument měl být pří
 
 ***
 
-## The document is not publicly accessible
+# The document is not publicly accessible
 
 The document you requested may not be freely viewed in accordance with the Czech Copyright Law (no. 121/2000 Col.) and is only accessible onsite in the premises of the library owning the printed copy, on dedicated computers (terminals).
 
