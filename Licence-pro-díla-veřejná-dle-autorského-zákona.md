@@ -1,1 +1,1 @@
-Popis licence
+Jedná se o licenci, kdy je dílo zveřejněno v souladu s autorským zákonem. 
