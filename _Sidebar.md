@@ -35,8 +35,6 @@
     
     * [[onsite|Licence pro díla dosutpná pouze v prostorách knihovny]]
 
-    * [[onsite|Licence pro díla dosutpná pouze v prostorách knihovny]]
-
     * [[Implementační poznámky|Implementační poznámky licencí]]
 
     * [[Proces převodu příznaku policy|Proces převodu příznaku policy]]
