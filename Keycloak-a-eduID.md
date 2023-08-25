@@ -61,4 +61,4 @@ nebo přes POST na API endpoint `/admin/realms/kramerius/saml-federations/instan
     }
 ```
 3. Přidat potřebné mappery atributů ve federaci `SAML federation` -> `eduid` -> `mappers`
-
+4. Povolit duplikátní maily uživatelů `Realm settings` -> `Login` -> `Duplicate emails`
