@@ -44,6 +44,8 @@
   * [[Administrátorské rozhraní|https://github.com/ceskaexpedice/kramerius-admin-client/wiki/Instalace-a-konfigurace]]
 
   * [[Keycloak|Keycloak]]
+  
+  * [[Keycloak a eduID|Keycloak-a-eduID]]
 
   * [[API|API-v7]]
 
