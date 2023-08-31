@@ -1,7 +1,7 @@
 K rozjetí eduID federace je potřeba použít [fork Keycloaku](https://github.com/eosc-kc/keycloak) verze 18 vývíjeným EOSC.
 
 Jak rozjet:
-1. Nainstalovat nejnovější [release](https://github.com/eosc-kc/keycloak/releases)
+1. Nainstalovat nejnovější [release](https://github.com/eosc-kc/keycloak/releases) s přihlašovacím motivem poskytovaným od MZK
 2. Rozjet Keycloak příkazem `/opt/keycloak/bin/kc.sh --verbose start`. Další přidatné konfigurace Keycloaku jsou popsány [zde](https://www.keycloak.org/server/configuration). Keycloak běží na výchozím portu 8080.
 
 Jak nakonfigurovat s eduID:
@@ -62,3 +62,4 @@ nebo přes POST na API endpoint `/admin/realms/kramerius/saml-federations/instan
 ```
 3. Přidat potřebné mappery atributů ve federaci `SAML federation` -> `eduid` -> `mappers`
 4. Povolit duplikátní maily uživatelů `Realm settings` -> `Login` -> `Duplicate emails`
+5. Připravit validní SAML metadata skriptem poskytnutým od MZK a přidat metadata do vaší entity v [MetaMan](https://metaman.eduid.cz/)
