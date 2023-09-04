@@ -175,9 +175,30 @@ Pokud není uvedeno jinak, jmenný prostor zmíněných vazeb je http://www.nsdl
 Digitální objekty v systému Kramerius tvoří obecnou stromovou strukturu s vazbami definovanými  pomocí RDF vazeb, které jsou potomky vazeb fedora:hasPart a fedora:isPartOf. 
 
 Systém lze libovolně rozšiřovat o nové typy objektů přidáním příslušného objektu cmodel s povinnými datovými streamy DC, BIBLIO_MODS a RELS_EXT.  
+
+# Uložení obrázkových dat 
+
+Pro ukládání obrázkových nebo zdrojových dat slouží stream IMG_FULL. V nejjednosušším případě obsahuje přímo zdrojový obrázek a to buď jako **managed**  nebo referencovaný stream (Externally Referenced Content nebo Redirect Referenced Content). 
+
+## Uložení obrázkových dat v případě IIP serveru 
+
+V tomto případě stream IMG_FULL obsahuje referenci na obrázek generovaný IIP serverem ve vhodném rozlišení a ve vazbách RELS-EXT je uvedena cesta k IIP serveru ve formě: 
+
+`<tiles-url xmlns="http://www.nsdl.org/ontologies/relationships#">iip_server_poskytujici_dlazdice</tiles>`
+
+ 
+## Uložení zdrojových dat v případě eBorn dokumentů - PDF 
+
+IMG_FULL obsahuje přímo zdrojový PDF dokument. PDF v sobě obsahuje textovou vrstvu a tedy není potřeba mít další datové streamy **TEXT_OCR** a **ALTO**. 
+
+_Poznámka: Při indexaci se pro každou stránku PDF vytváří samostatný objekt v indexu._
+ 
+## Uložení zdrojových dat v případě eBorn dokumentů - ePub
+
+IMG_FULL obsahuje přímo zdrojový ePub dokument. U tohoto formátu se rovněž nepředpokládá přítomnost streamů **TEXT_OCR** a **ALTO**.
  
 
-# Budoucí definice datových formátů
+# Definice NDK datových formátů
 
 Od roku 2012 jsou v platnosti nové standardy datových formátů pro digitalizaci, vyvíjené v NK. K dispozici jsou na této adrese: http://www.ndk.cz/standardy-digitalizace
 
