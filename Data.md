@@ -434,7 +434,7 @@ DC:
 IMG_FULL, IMG_THUMB, IMG_FULL_ADM, TEXT_OCR, TEXT_OCR_ADM
  
 
-# Budoucí definice datových formátů
+# Definice NDK datových formátů
 
 Od roku 2012 jsou v platnosti nové standardy datových formátů pro digitalizaci, vyvíjené v NK. K dispozici jsou na této adrese: http://www.ndk.cz/standardy-digitalizace
 
@@ -452,6 +452,6 @@ PICTURE | picture | hasIntCompPart
 VOLUME | monograph | -
 CHAPTER | internalpart | hasIntCompPart 
 
-# Optimalizace relací
 
-V rámci dalšího vývoje K4 vznikl dokument [[Optimalizace relací v Kramerius 5|OptimalizaceRelaci]]  
+
+
