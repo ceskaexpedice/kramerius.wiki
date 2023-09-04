@@ -432,7 +432,24 @@ DC:
   rights
 
 IMG_FULL, IMG_THUMB, IMG_FULL_ADM, TEXT_OCR, TEXT_OCR_ADM
+
+# Uložení obrázkových dat 
+
+Pro ukládání obrázkových nebo zdrojových dat slouží stream IMG_FULL. V nejjednosušším případě obsahuje přímo zdrojový obrázek a to buď jako **managed**  nebo referencovaný stream (Externally Referenced Content nebo Redirect Referenced Content). 
+
+## Uložení obrázkových dat v případě IIP serveru 
+
+V tomto případě stream IMG_FULL obsahuje referenci na obrázek generovaný IIP serverem ve vhodném rozlišení a ve vazbách RELS-EXT je uvedena cesta k IIP serveru ve formě: 
+
+`<tiles-url xmlns="http://www.nsdl.org/ontologies/relationships#">iip_server_poskytujici_dlazdice</tiles>`
+
  
+## Uložení zdrojových dat v případě eBorn dokumentů - PDF 
+
+IMG_FULL obsahuje přímo zdrojový PDF dokument. PDF v sobě obsahuje textovou vrstvu a tedy není potřeba mít další datové streamy **TEXT_OCR** a **ALTO**. 
+
+_Poznámka: Při indexaci se pro každou stránku PDF vytváří samostatný objekt v indexu._
+   
 
 # Definice NDK datových formátů
 
