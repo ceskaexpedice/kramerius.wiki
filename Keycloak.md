@@ -12,7 +12,7 @@ V podstatě to jsou 4 kroky:
 
 3. přihlásit se na http://localhost:8083 a vytvořit si administrátorský účet s libovolným jménem a heslem, třeba `keycloakAdmin` a s ním se pak přihlásit do admin konzole keycloaku
 
-4. Podle administrátorské dokumentace Keycloaku založte realm `kramerius`,  klient `krameriusClient`, v uživatelích `krameriusAdmin` a v rolích `common_users`, `public_users`, `kramerius_admin` a `k4_admins`. Můžete také přidat externí identity providery, například Shibboleth, Facebook, Twitter apod.
+4. Podle administrátorské dokumentace Keycloaku založte realm `kramerius`,  klient `krameriusClient` (preferovany typ klienta je public , tedy volba client authentication off), v uživatelích `krameriusAdmin` a v rolích `common_users`, `public_users`, `kramerius_admin` a `k4_admins`. Můžete také přidat externí identity providery, například Shibboleth, Facebook, Twitter apod.
 
 Pro zjednodušení komunikace mezi klientem a serverem je součástí API Krameria endpoint pro získání access tokenu, který slouží jako fasáda/proxy k volání autentizačního API keycloaku.
  
@@ -20,17 +20,17 @@ Endpoint je na URL search/api/auth/token, metoda POST.
 
 V těle requestu je uvedeno jméno a heslo, např. takto: `username=krameriusAdmin&password=krameriusAdmin`
 
-Kramerius request konvertuje na původní volání keycloaku na URL http://localhost:8083/auth/realms/kramerius/protocol/openid-connect/token a do body přidá zbývající parametry &client_id=krameriusClient&client_secret=kyPtgyMN7rFfPiJzgaaE90cpBryAQ4nG&grant_type=password
+Kramerius request konvertuje na původní volání keycloaku na URL http://localhost:8083/auth/realms/kramerius/protocol/openid-connect/token a do body přidá zbývající parametry &client_id=krameriusClient&grant_type=password, případně client_secret
 
 Parametry URL, client_id a client_secret se dají předefinovat pomocí configuration.properties, defaultní hodnoty odpovídají definici realmu kramerius-realm.json a vypadají takto:
 
 ```
 keycloak.tokenurl=http://localhost:8083/auth/realms/kramerius/protocol/openid-connect/token
 keycloak.clientId=krameriusClient
-keycloak.secret=kyPtgyMN7rFfPiJzgaaE90cpBryAQ4nG
+keycloak.secret=kyPtgyMN7rFfPiJzgaaE90cpBryAQ4nG  #pouziva se pouze pokud je aktivni client authentication
 ```
 
-Komunikace mezi Krameriem a Keycloakem je konfigurována v souboru `keycloak.json`, který je umístěn v deployment adresáři Krameria na serveru Tomcat (`webapps/search/WEB-INF`). Jeho defaultní obsah odpovídá nastavení defaultního realmu kramerius-realm.json:
+Komunikace mezi Krameriem a Keycloakem je konfigurována v souboru `keycloak.json`, který je umístěn v pracovním adresáři Krameria (~\.kramerius4). Jeho defaultní obsah odpovídá nastavení defaultního realmu kramerius-realm.json:
 
 ```
 {
@@ -39,9 +39,6 @@ Komunikace mezi Krameriem a Keycloakem je konfigurována v souboru `keycloak.jso
   "ssl-required": "external",
   "resource": "krameriusClient",
   "verify-token-audience": false,
-  "credentials": {
-    "secret": "kyPtgyMN7rFfPiJzgaaE90cpBryAQ4nG"
-  },
   "confidential-port": 0,
   "policy-enforcer": {}
 }
