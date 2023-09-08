@@ -20,6 +20,7 @@
 
 * [[K7|K7]]
   * [[Instalace a konfigurace, aktualizace|Instalace]]
+     * [[Solr vs Solr cloud|SolrCloud]]
 
   * [[Vyhledávací index a Indexer|Vyhledávací-index]]
 
