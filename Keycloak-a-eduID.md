@@ -1,7 +1,7 @@
 K rozjetí eduID federace je potřeba použít [fork Keycloaku](https://github.com/eosc-kc/keycloak) verze 18 vývíjeným EOSC.
 
 Jak rozjet:
-1. Nainstalovat nejnovější [release](https://github.com/eosc-kc/keycloak/releases) s přihlašovacím motivem poskytovaným od MZK
+1. Nainstalovat nejnovější [release](https://github.com/eosc-kc/keycloak/releases) s [přihlašovacím motivem poskytovaným od MZK](https://github.com/moravianlibrary/keycloak-kramerius-theme)
 2. Rozjet Keycloak příkazem `/opt/keycloak/bin/kc.sh --verbose start`. Další přidatné konfigurace Keycloaku jsou popsány [zde](https://www.keycloak.org/server/configuration). Keycloak běží na výchozím portu 8080.
 
 Jak nakonfigurovat s eduID:
