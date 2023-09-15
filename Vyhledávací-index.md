@@ -25,6 +25,7 @@ V kombinaci s informací o tom, v jaké verzi Indexeru byl objekt naposledy inde
 
 ## Verze 18 ##
  * doplněna pole pro lokalizovaný název a popis sbírky do obecného jazyka (_title.search_KOD-JAZYKA_, _collection.desc_KOD-JAZYKA_)
+ * doplněno pole pro sjednocení licencí  (licenses.facet)
  * **vyžaduje aktualizaci schématu!**
 
 ## Verze 17 ##
