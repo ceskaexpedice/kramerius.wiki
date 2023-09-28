@@ -172,6 +172,35 @@ _/api/client/v7.0/pdf_
     * Generuje PDF z rodiče - bere prvních x stran 
 
 
+### Uživatelské seznamy
+_/api/client/v7.0/folders_
+
+#### Správa seznamu 
+
+  * POST /api/client/v7.0/folders
+    * Vytvoří nový seznam (vlastníkem je aktuální uživatel)
+    * Definice seznamu je v těle dotazu, např.: `{"name": "Hrady a zámky Jižních Čech"}` 
+  * GET /api/client/v7.0/folders
+    * Vrátí seznamy relevantní pro uživatele, tedy. seznamy, které uživatel vlastní, nebo sleduje
+  * GET /api/client/v7.0/folders/{folder_uuid}
+    * Vrátí seznam podle uuid
+  * PUT /api/client/v7.0/folders/{folder_uuid}
+    * Aktualizuje metadata seznamu
+    * Nový metadatový záznam seznamu je v těle dotazu, např.: `{"name": "Hrady a zámky Jižních a Středních Čech"}`
+  * PUT /api/client/v7.0/folders/{folder_uuid}/items
+    * Přidá nové položky do seznamu
+    * Seznam PIDů nových položek je v těle dotazu, např.: `{"items": ["uuid:1960ab18-d326-4d09-9635-01eeed2e0a0a", "uuid:1960ab18-d326-4d09-9635-01eeed2e0a0b", "uuid:1960ab18-d326-4d09-9635-01eeed2e0a0c"]}`
+  * DELETE /api/client/v7.0/folders/{folder_uuid}/items
+    * Odebere vybrané položky ze seznamu
+    * Seznam PIDů odebíraných položek je v těle dotazu, např.: `{"items": ["uuid:1960ab18-d326-4d09-9635-01eeed2e0a0a", "uuid:1960ab18-d326-4d09-9635-01eeed2e0a0b", "uuid:1960ab18-d326-4d09-9635-01eeed2e0a0c"]}`
+  * DELETE /api/client/v7.0/folders/{folder_uuid}
+    * Smaže seznam
+ 
+#### Sledování seznamu 
+  * POST /api/client/v7.0/folders/{folder_uuid}/follow
+    * Zapne sledování seznamu aktuálním uživatelem
+  * POST /api/client/v7.0/folders/{folder_uuid}/follow
+    * Vypne sledování seznamu aktuálním uživatelem
 
 
 
