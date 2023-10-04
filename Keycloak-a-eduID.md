@@ -63,3 +63,13 @@ nebo přes POST na API endpoint `/admin/realms/kramerius/saml-federations/instan
 3. Přidat potřebné mappery atributů ve federaci `SAML federation` -> `eduid` -> `mappers`
 4. Povolit duplikátní maily uživatelů `Realm settings` -> `Login` -> `Duplicate emails`
 5. Vygenerovat validní SAML metadata [skriptem](https://github.com/moravianlibrary/keycloak-metadata-helper) a přidat metadata do vaší entity v [MetaMan](https://metaman.eduid.cz/)
+
+## DNNT
+Seznam institucí zapojených do DNNT je k nalezení v repozitáří [NLCR/KramVS](https://github.com/NLCR/KramVS).
+
+Obsahuje:
+- Metadata ID NDK 
+- Seznam institucí zapojených do DNNT přes eduID
+
+
+
