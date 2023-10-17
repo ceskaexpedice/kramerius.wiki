@@ -6,9 +6,9 @@ Jak rozjet:
 
 Jak nakonfigurovat s eduID:
 1. Udělat potřebné kroky 3 a 4 dle návodu popsány na této [stránce](https://github.com/ceskaexpedice/kramerius/wiki/Keycloak).
-2. Přidat `cs` a `en` locale v `Realm settings` -> `Themes` -> `Supported Locales`
-3. Povolit duplikátní maily uživatelů `Realm settings` -> `Login` -> `Duplicate emails`
-4. V Keycloak konzoli do realmu `kramerius` přidat novou federaci v modulu `SAML federation` -> `Add federation` -> `SAML v2.0 federation`
+2. Přidat v realmu `kramerius` `cs` a `en` locale v `Realm settings` -> `Themes` -> `Supported Locales`
+3. Povolit v realmu `kramerius` duplikátní maily uživatelů `Realm settings` -> `Login` -> `Duplicate emails`
+4. V Keycloak konzoli v realmu `kramerius` přidat novou federaci v modulu `SAML federation` -> `Add federation` -> `SAML v2.0 federation`
 
 | SAML federation   ||
 |---|---|
