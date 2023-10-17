@@ -6,7 +6,9 @@ Jak rozjet:
 
 Jak nakonfigurovat s eduID:
 1. Udělat potřebné kroky 3 a 4 dle návodu popsány na této [stránce](https://github.com/ceskaexpedice/kramerius/wiki/Keycloak).
-2. V Keycloak konzoli do realmu `kramerius` přidat novou federaci v modulu `SAML federation` -> `Add federation` -> `SAML v2.0 federation`
+2. Přidat `cs` a `en` locale v `Realm settings` -> `Themes` -> `Supported Locales`
+3. Povolit duplikátní maily uživatelů `Realm settings` -> `Login` -> `Duplicate emails`
+4. V Keycloak konzoli do realmu `kramerius` přidat novou federaci v modulu `SAML federation` -> `Add federation` -> `SAML v2.0 federation`
 
 | SAML federation   ||
 |---|---|
@@ -60,9 +62,8 @@ nebo přes POST na API endpoint `/admin/realms/kramerius/saml-federations/instan
         'updateFrequencyInMins': 720,
     }
 ```
-3. Přidat potřebné mappery atributů ve federaci `SAML federation` -> `eduid` -> `mappers`
-4. Povolit duplikátní maily uživatelů `Realm settings` -> `Login` -> `Duplicate emails`
-5. Vygenerovat validní SAML metadata [skriptem](https://github.com/moravianlibrary/keycloak-metadata-helper) a přidat metadata do vaší entity v [MetaMan](https://metaman.eduid.cz/)
+5. Přidat potřebné mappery atributů ve federaci `SAML federation` -> `eduid` -> `mappers`
+6. Vygenerovat validní SAML metadata [skriptem](https://github.com/moravianlibrary/keycloak-metadata-helper) a přidat metadata do vaší entity v [MetaMan](https://metaman.eduid.cz/)
 
 ## DNNT
 Seznam institucí zapojených do DNNT je k nalezení v repozitáří [NLCR/KramVS](https://github.com/NLCR/KramVS).
