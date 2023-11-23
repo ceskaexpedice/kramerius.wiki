@@ -23,6 +23,10 @@ Někdy může být součástí změny také aktualizace solr schématu. Změna j
 Vždy je ale potřeba aktualizovat jádro (search.war). Informace o aktuální verzi Indexeru je dostupná přes API jádra. 
 V kombinaci s informací o tom, v jaké verzi Indexeru byl objekt naposledy indexován (pole _indexer_version_), tak Admin rozhraní i klient Digitální knihovny poznají, který objekt je indexován zastarale.
 
+## Verze 19 ##
+ * oprava schématu kvůli bugu u indexace dokumentů obsahujících geografické souřadnice
+ * **vyžaduje aktualizaci schématu!**
+
 ## Verze 18 ##
  * doplněna pole pro lokalizovaný název a popis sbírky do obecného jazyka (_title.search_KOD-JAZYKA_, _collection.desc_KOD-JAZYKA_)
  * **vyžaduje aktualizaci schématu!**
