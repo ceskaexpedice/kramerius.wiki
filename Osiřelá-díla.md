@@ -1,3 +1,9 @@
+### Text k licenci pro osiřelá díla pro použití v Krameriovi:
+
+V textu je potřeba změnit kontaktní email.
+
+***
+
 <p><strong>Vzdálený přístup k osiřelým dílům mají všichni uživatelé digitální knihovny.</strong></p>
 
 <p>Digitální knihovna obsahuje plné texty dokumentů (knih, časopisů, novin atd.), které lze z hlediska autorského práva považovat za tzv. osiřelá díla. Jedná se o dokumenty, u kterých není možné dohledat autora nebo autor není znám, stále u něj ale mohou trvat majetková autorská práva.</p>
@@ -10,4 +16,5 @@
 
 
 ***
+
 Podrobnější informace určené pro knihovny [zde](https://docs.google.com/document/d/11wnBl3YGuPrvozB_a-lTkBewvLlfDMp3/edit?usp=sharing&ouid=112136918223467086005&rtpof=true&sd=true).
