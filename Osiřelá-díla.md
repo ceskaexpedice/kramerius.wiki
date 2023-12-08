@@ -7,3 +7,7 @@
 <p>V souladu s podmínkami definovanými <a href="https://www.zakonyprolidi.cz/cs/2000-121" target="_blank">autorským zákonem</a> došlo u těchto dokumentů k důslednému vyhledávání autorů a záznam každého dokumentu byl zveřejněn v <a href="https://euipo.europa.eu/orphanworks/" target="blank">Portálu Úřadu Evropské unie pro duševní vlastnictví</a>.</p>
 
 <p><i>Pokud máte nějaké otázky anebo se Vám zdá, že by některý dokument neměl být veřejně přístupný, napište nám na mail dlib@knav.cz</i></p>
+
+
+***
+Podrobnější informace určené pro knihovny [zde](https://docs.google.com/document/d/11wnBl3YGuPrvozB_a-lTkBewvLlfDMp3/edit?usp=sharing&ouid=112136918223467086005&rtpof=true&sd=true).
