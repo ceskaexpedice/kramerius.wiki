@@ -51,7 +51,7 @@
 
   * [[API|API-v7]]
 
-  * [[Práva pro K7|PravaK7]]
+  * [[Instalace a distribuce|Instalace-a-distribuce]]
 
 * K5
   * [[Uživatelské rozhraní|UI]]
