@@ -7,8 +7,7 @@
 
 ## Přístup ke Statistikám
 * přihlásit se v Krameriovi jako administrátor s právem generovat statistiky
-* zvolit nabídku “Více…”
-* poté zvolit možnost “Statistiky...”
+* zvolit nabídku “Statistiky...”
 
 ## Nastavení Statistik
 * v konfiguračním souboru Krameria (data/kramerius/configuration.properties) lze nastavit filtrování IP adres, které ve statistikách nechceme
