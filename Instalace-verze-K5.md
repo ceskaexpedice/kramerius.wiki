@@ -4,7 +4,7 @@ Stránka popisuje instalaci a nastavení verze 5.5.*.
 
 Před instalací aplikace Kramerius je třeba nainstalovat následující systémové komponenty:
 
-  * Java:  Oracle JDK 1.6 a vyšší
+  * Java:  Oracle JDK 11 a vyšší
   * Aplikační server: podporující specifikace Servlet 2.5 a JSP 2.1 nebo novější (popsaná ukázková instalace předpokládá použití Apache Tomcat 6), nepoužívat Tomcat verze >= 8.0.39 ([#470](https://github.com/ceskaexpedice/kramerius/issues/470))
   * Databáze: Postgres 8.4 nebo novější
   * Úložiště: Fedora Commons 3.4, 3.5, 3.6, 3.7, 3.8 nebo 3.8.1
