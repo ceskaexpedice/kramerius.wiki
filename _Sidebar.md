@@ -19,6 +19,7 @@
 * [[Zápisy z porad|https://drive.google.com/open?id=0B3h-WdvT09AdRklmdDhpYkQxSnM]] 
 
 * [[K7|K7]]
+
   * [[Instalace a konfigurace, aktualizace|Instalace]]
      * [[Solr vs Solr cloud|SolrCloud]]
 
@@ -52,6 +53,8 @@
   * [[API|API-v7]]
 
   * [[Instalace a distribuce|Instalace-a-distribuce]]
+
+  * [[Podpora DNNT|Podpora DNNT]]
 
 * K5
   * [[Uživatelské rozhraní|UI]]
@@ -91,6 +94,9 @@
   * [[Podpora systému Kramerius 5|Podpora]] 
 
   * [[Statistiky Krameria|Statistiky]]
+
+  * [[Podpora DNNT|Podpora DNNT]]
+
 
 * [[Mobilní aplikace|Mobilni aplikace]]
 
