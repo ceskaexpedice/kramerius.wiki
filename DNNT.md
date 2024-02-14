@@ -125,9 +125,11 @@ Spuštění procesu pomocí curl:
 curl -u user:pass -H "Content-Type: application/json" -d "{\"mapping\":{\"dateFrom\":\"2021.03.18\",\"dateTo\":\"2021.07.19\",\"folder\":\"/C:/Users/happy/eclipse\",\"institution\":\"institution\",\"anonymization\":\"none\",\"visibility\":\"all\"}}" -X POST http://localhost:8080/search/api/v4.6/processes?def=nkplogs
 ```
 
-Poznámka: Vygenerované logy budou v rozsahu `datum_od > x < datum_do` -> Poslední vygenerovaný soubor bude den jeden den před `datum_do`
-Poznámka: Pro automatizaci lze využít script dostupný na adrese: https://github.com/NLCR/NDK-conf/blob/main/tools/generateStats.sh
+_** Poznámka: Vygenerované logy budou v rozsahu `datum_od > x < datum_do` -> Poslední vygenerovaný soubor bude den jeden den před `datum_do` **_
+_** Poznámka: Pro automatizaci lze využít script dostupný na adrese: https://github.com/NLCR/NDK-conf/blob/main/tools/generateStats.sh **_
 
+
+The background color is `#ffffff` for light mode and `#000000` for dark mode.
 
 ## Příznak dnnt, dnnt-labels a způsob uložení ve fedoře a v indexu 
 
