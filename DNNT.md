@@ -184,7 +184,7 @@ Příklad:
 }
 ```  
 
-## Přidělování DNNT příznaků a značek 
+## Přidělování DNNT značek 
 
 Administrátorské procesy pro přidělování DNNT příznaků byly obohaceny o možnost přidělovat značky. 
 Viz obrázky:
