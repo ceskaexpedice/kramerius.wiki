@@ -242,6 +242,10 @@ Po spuštění se vám zobrazí dialog, který obsahuje potřebné změny a ty j
 ![image](https://github.com/ceskaexpedice/kramerius/assets/675753/2d9a9d7f-0990-41b8-a73c-f39cb7585fc1)
 
 
+## eduid.cz/Shibboleth
+
+Pro  poskytování děl v režimu SDNNT je nutno mít instanci Krameria nakonfigurovanou jako [Shibboleth service provider](https://www.eduid.cz/cs/tech/sp). 
+
 
 
 
