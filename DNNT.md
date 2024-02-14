@@ -1,6 +1,7 @@
 # Díla nedostupná na trhu 
 
-Článek popisuje zmněny v systému Kramerius, které byly provedeny pro potřeby poskytování děl nedostupných na trhu, zkráceně DNNT. Popisovaná verze: 5.7.x
+Článek popisuje zmněny v systému Kramerius, které byly provedeny pro potřeby poskytování děl nedostupných na trhu, zkráceně DNNT. 
+Popisovaná verze: **5.8.4.4**
  
 ## DNNT značky, Úvod
 
@@ -125,6 +126,7 @@ curl -u user:pass -H "Content-Type: application/json" -d "{\"mapping\":{\"dateFr
 ```
 
 Poznámka: Vygenerované logy budou v rozsahu `datum_od > x < datum_do` -> Poslední vygenerovaný soubor bude den jeden den před `datum_do`
+Poznámka: Pro automatizaci lze využít script dostupný na adrese: https://github.com/NLCR/NDK-conf/blob/main/tools/generateStats.sh
 
 
 ## Příznak dnnt, dnnt-labels a způsob uložení ve fedoře a v indexu 
