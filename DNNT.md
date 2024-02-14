@@ -244,8 +244,14 @@ Po spuštění se vám zobrazí dialog, který obsahuje potřebné změny a ty j
 
 ## eduid.cz/Shibboleth
 
-Pro  poskytování děl v režimu SDNNT je nutno mít instanci Krameria nakonfigurovanou jako [Shibboleth service provider](https://www.eduid.cz/cs/tech/sp). 
+Pro  poskytování děl v režimu SDNNT je nutno mít instanci Krameria nakonfigurovanou jako [Shibboleth service provider](https://www.eduid.cz/cs/tech/sp) a zapojenou do federace. Service provider musí být nakonfigurovaný tak, aby předával do instance Krameria následující  parametry:
 
+
+[eduPersonUniqueId,](https://www.eduid.cz/cs/tech/attributes/edupersonuniqueid) v podrobnostech viz též např. https://www.eduid.cz/cs/tech/attributes#povinne_atributy https://www.eduid.cz/cs/tech/attributes/edupersonuniqueid SAML2: urn:oid:1.3.6.1.4.1.5923.1.1.1.13
+eduPersonAffiliation, v podrobnostech viz též např. https://www.eduid.cz/cs/tech/attributes#povinne_atributy https://www.eduid.cz/cs/tech/attributes/edupersonaffiliation SAML2: urn:oid:1.3.6.1.4.1.5923.1.1.1.1
+[eduPersonEntitlement,](https://www.eduid.cz/cs/tech/attributes/edupersonentitlement) v podrobnostech viz též např. https:/[/www.eduid.cz/cs/tech/attribut](http://www.eduid.cz/cs/tech/attributes#povinne_atributy)e[s#povinne_atributy](http://www.eduid.cz/cs/tech/attributes#povinne_atributy) https://[www.eduid.cz/cs/tech/attributes/edupersonentitlement](http://www.eduid.cz/cs/tech/attributes/edupersonentitlement) SAML 2: urn:oid:1.3.6.1.4.1.5923.1.1.1.7 
+autorizovaný uživatel musí mít v parametru [entitlement](http://www.eduid.cz/cs/tech/attributes/edupersonentitlement) uvedenou hodnotu: urn:mace:dir:entitlement:common-lib-terms
+ 
 
 
 
