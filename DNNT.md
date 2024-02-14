@@ -126,10 +126,10 @@ curl -u user:pass -H "Content-Type: application/json" -d "{\"mapping\":{\"dateFr
 ```
 
 _** Poznámka: Vygenerované logy budou v rozsahu `datum_od > x < datum_do` -> Poslední vygenerovaný soubor bude den jeden den před `datum_do` **_
+
 _** Poznámka: Pro automatizaci lze využít script dostupný na adrese: https://github.com/NLCR/NDK-conf/blob/main/tools/generateStats.sh **_
 
 
-The background color is `#ffffff` for light mode and `#000000` for dark mode.
 
 ## Příznak dnnt, dnnt-labels a způsob uložení ve fedoře a v indexu 
 
@@ -222,23 +222,24 @@ curl -u user:pass -H "Content-Type: application/json" -d "{\"parameters\":[\"fal
 
 ## Synchronizace s aplikací SDNNT 
 
+Pro synchronizaci je v administračním rozhraní dostupný proces: 
 
+![image](https://github.com/ceskaexpedice/kramerius/assets/675753/4a8fb677-ffac-4f37-8ade-115473fe5a45)
 
-Pro synchronizaci byl připraven proces, který se připojí na seznam proiteruje všechny díla zařazená na seznamu, zjistí rozdlíly oproti lokální instanci  a vytvoří rozdílové CVS soubory.  Defaultní uložení souborů je `~/.kramerius4/import-dnnt`. Soubory mají jmenou konvenci, pro přidání licence slouží soubory s prefixem `added` následovaný formátem a pak přidávanou licencí (`added_SE_dnnto`, `added_BK_dnnto`,`removed_SE_dnnto`,`removed_BK_dnnto`, atd...) 
+Před spuštěním je nutno mít nakonfigurované následující konfigurační parametry: 
 
-![Přiřazení dnnt příznaku](dnnt_images/SDNNT-sync-process.PNG)
+```
+sdnnt.check.local.api = https://kramerius.lib.cas.cz/search/api/v5.0   - odkaz na lokální instanci krameria
+sdnnt.check.acronym=knav  - zkratka knihovny, koresponduje s registrem krameriu
+```
 
-Proces může rovnou spustit přidávání nebo odebírání licencí.  Doporučeno je nejdříve vygenerované soubory ručně zkontrolovat. 
+Proces stáhne kompletní seznam, prochází napojenou instanci krameria a vytváří seznam změn. Ten je, po spuštění procesu, přítomen pod administrační volbou: 
 
+![image](https://github.com/ceskaexpedice/kramerius/assets/675753/d4592056-f131-481e-adc6-fb2dd8ba2c71)
 
-Poznámky: 
+Po spuštění se vám zobrazí dialog, který obsahuje potřebné změny a ty je pak možno akceptovat:
 
-- Přidávání licencí/labelů:  
-   - Proces prochází všechna díla na seznamu, zkoumá granularitu (jednotlivé části periodika nebo monografie) na straně SDNNT. Pokud má granularitu v  CSV souboru se objeví pouze PID identikátory ročníků, pokud nemá csv soubor obsahuje PID celého objektu.    
-
-- Odebírání licencí/labelů:  
-   - Pokud je celé dílo vyřazené, odebírá se licence všem ročníkům bez ohledu na granularitu. 
-
+![image](https://github.com/ceskaexpedice/kramerius/assets/675753/2d9a9d7f-0990-41b8-a73c-f39cb7585fc1)
 
 
 
