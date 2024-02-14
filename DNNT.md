@@ -233,7 +233,7 @@ sdnnt.check.local.api = https://kramerius.lib.cas.cz/search/api/v5.0   - odkaz n
 sdnnt.check.acronym=knav  - zkratka knihovny, koresponduje s registrem krameriu
 ```
 
-Proces stáhne kompletní seznam, prochází napojenou instanci krameria a vytváří seznam změn. Ten je, po spuštění procesu, přítomen pod administrační volbou: 
+Proces stáhne kompletní seznam, prochází napojenou instanci krameria a vytváří seznam změn. Ten je, po dokončení procesu, přítomen pod administrační volbou: 
 
 ![image](https://github.com/ceskaexpedice/kramerius/assets/675753/d4592056-f131-481e-adc6-fb2dd8ba2c71)
 
