@@ -106,6 +106,11 @@ Stejně tak je třeba nadefinovat následující parametry:
 1. `Name = lastname importer, Attribute Name = urn:oid:2.5.4.4, Friendly name = sn`
 1. `Name =username importer, Mapper type = Username Template Importer, Template= ${ALIAS}.${NAMEID}, Target=BROKER_USERNAME`
 
+Tyto atributy se projevují ve všech přihlášených uživatelích přes federace a jdou vidět přímo v keycloaku: 
+
+![image](https://github.com/ceskaexpedice/kramerius/assets/675753/dd357653-c8f2-43d8-8fcb-a6f54de00497)
+
+Pro správnou propagaci do NKP logů je ještě nutné zajistit, že atributy se budou předávat společně s přístupovým JWT tokenem. To je zajištěno pomocí nastavení  
 
 
 
