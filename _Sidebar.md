@@ -15,9 +15,7 @@
 * [[Kramerius v knihovnách|Knihovny]]
 
 * [[Zápisy z porad|https://drive.google.com/open?id=0B3h-WdvT09AdRklmdDhpYkQxSnM]] 
-
 ***
-
 * [[K7|K7]]
 
   * [[Instalace a konfigurace, aktualizace|Instalace]]
@@ -55,7 +53,7 @@
   * [[Podpora PDF/ePUB|PDFePUB]]
 
   * [[Podpora DNNT|DNNT-‐-K7]]
-
+***
 * K5
   * [[Uživatelské rozhraní|UI]]
 
