@@ -1,6 +1,6 @@
 # Úvod 
 
-Článek popisuje zapojení digitální knihovny K7 ddo režimu DNNT. Popisovaná verze: 
+Článek popisuje zapojení digitální knihovny K7 ddo režimu DNNT. Popisovaná verze: **[7.0.32](https://github.com/ceskaexpedice/kramerius/releases/tag/v7.0.32)**
 
 ## Licence
 
