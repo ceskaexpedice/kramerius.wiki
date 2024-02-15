@@ -34,7 +34,7 @@ V rámci vývojových schůzek se dohodlo, že se pro všechny instance přistup
 Pro snadné překlopení příznaku na licence vznikl proces, který je popsán [zde](https://github.com/ceskaexpedice/kramerius/wiki/Proces-p%C5%99evodu-p%C5%99%C3%ADznaku-policy)
 
 
-# Práva
+## Práva
 
 Práva jsou definována obdobně jako v K5, jedná se o vazbu role akce dodatečné podmínky a licence.  Práva lze definovat na následující cestě:
 
@@ -46,7 +46,7 @@ a pro přistup k dnnto dokumentům by situace mohla vypadat následovně:
 
 Tedy uživatel s rolí **dnnt_user** bude schopen číst dokumenty, které budou mít licencí **dnnto**.  
 
-# Logování
+## Logování
 
 Logování pro NKP je dostupné na cestě: **Správa oprávnění** &#8658; **Statistiky** &#8658;  **Generování logů pro NK** &#8658;  **Generovat NKP logy**
 
@@ -66,7 +66,7 @@ nkp.logs.notification.text=Text mailu. Pro vložení nového řádku použijte e
 
 Struktura logů odpovídá původnímu formátu definovanému [zde](https://github.com/ceskaexpedice/kramerius/wiki/DNNT-%E2%80%90-K5#logov%C3%A1n%C3%AD)
 
-# Synchronizace s aplikací SDNNT
+## Synchronizace s aplikací SDNNT
 
 Synchronizase se seznamem je obdobná jako ve verzi K5. V aplikaci je dostupná na adrese **Repozitář** &#8658; **Hromadné úpravy** &#8658;  ** &#8658;  **Spustit proces kontroly SDNNT/Kramerius** 
 
