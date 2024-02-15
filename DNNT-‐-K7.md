@@ -110,8 +110,12 @@ Tyto atributy se projevují ve všech přihlášených uživatelích přes feder
 
 ![image](https://github.com/ceskaexpedice/kramerius/assets/675753/dd357653-c8f2-43d8-8fcb-a6f54de00497)
 
-Pro správnou propagaci do NKP logů je ještě nutné zajistit, že atributy se budou předávat společně s přístupovým JWT tokenem. To je zajištěno pomocí nastavení  
+Pro správnou propagaci do NKP logů je ještě nutné zajistit, aby se atributy přenášely společně s přístupovým JWT tokenem. To je zajištěno pomocí nastavení: 
 
+
+**Kramerius(realm)** &#8658; **Clients(krameriusClient)** &#8658;  **Mappers** 
+
+![image](https://github.com/ceskaexpedice/kramerius/assets/675753/dcca7cf8-e95a-4d06-8e87-b09a8adcbdef)
 
 
 
