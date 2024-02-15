@@ -17,6 +17,8 @@ Slouží k tomu aby si jednotlivé instituce mohly definovat vlastní licencea j
 
 Licence jsou vidět v administračním rozhrání na následující cestě: 
 
+**Správa oprávnění** > **Licence**
+
 ![image](https://github.com/ceskaexpedice/kramerius/assets/675753/55b6de45-19a4-4cf7-b181-50e1578ae59a)
 
 ### Příznak public private
