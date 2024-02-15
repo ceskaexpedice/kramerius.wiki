@@ -244,7 +244,7 @@ Po spuštění se vám zobrazí dialog, který obsahuje potřebné změny a ty j
 
 ## eduid.cz/Shibboleth
 
-Pro  poskytování děl v režimu DNNT je nutno mít instanci Krameria nakonfigurovanou jako [Shibboleth service provider](https://www.eduid.cz/cs/tech/sp) a zapojenou do federace. Po správném zapojení bude Kramerius přebírat následující atributy 
+Pro poskytování děl v režimu DNNT je nezbytné nakonfigurovat instanci Krameria jako [Shibboleth service provider](https://www.eduid.cz/cs/tech/sp) a začlenit ji do federace. Po úspěšném zapojení bude Kramerius získávat následující atributy.
  
 ### Atributy z federace: 
 
