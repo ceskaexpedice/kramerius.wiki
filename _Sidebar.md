@@ -54,7 +54,7 @@
 
   * [[Instalace a distribuce|Instalace-a-distribuce]]
 
-  * [[Podpora DNNT|Podpora DNNT]]
+  * [[Podpora DNNT|DNNT-‐-K7]]
 
 * K5
   * [[Uživatelské rozhraní|UI]]
