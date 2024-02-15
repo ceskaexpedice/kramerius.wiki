@@ -46,6 +46,28 @@ a pro přistup k dnnto dokumentům by situace mohla vypadat následovně:
 
 Tedy uživatel s rolí **dnnt_user** bude schopen číst dokumenty, které budou mít licencí **dnnto**.  
 
+# Logování
+
+Logování pro NKP je dostupné na cestě: **Správa oprávnění** &#8658; **Statistiky** &#8658;  **Generování logů pro NK** &#8658;  **Generovat NKP logy**
+
+![image](https://github.com/ceskaexpedice/kramerius/assets/675753/3e28722a-b3c6-45aa-8d75-595d500ce045)
+
+Tlačítkem se spustí proces, který vygeneruje logy a připraví zip soubor dostupný přímo z administračního rozhraní. Na proces je možno rovněž navázat emailovou notifikaci. Pro tuto notifikaci je nutno definovat : 
+
+- Musí být nakonigurované proměnné v souboru `mail.properties`:
+   - Proměnné pro nastavení přístupu na smtp server.  Definice je popsána zde - https://docs.oracle.com/javaee/7/api/javax/mail/package-summary.html#package.description
+- V souboru `configuration.properties` nasledující: 
+```
+nkp.logs.notification.from=emailová adresa odesílatele
+nkp.logs.notification.recipients=emailové adresy příjmeců oddělené čárkami
+nkp.logs.notification.subject=Předmět zprávy
+nkp.logs.notification.text=Text mailu. Pro vložení nového řádku použijte escape sekvenci \n. P Pokud chcete vložit čárku, je třeba ji escapovat pomocí \, .
+```        
+
+
+
+
+
 
 
  
