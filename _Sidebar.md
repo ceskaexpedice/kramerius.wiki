@@ -95,7 +95,7 @@
 
   * [[Statistiky Krameria|Statistiky]]
 
-  * [[Podpora DNNT|DNNT]]
+  * [[Podpora DNNT|DNNT-‐-K5]]
 
 
 * [[Mobilní aplikace|Mobilni aplikace]]
