@@ -7,7 +7,10 @@
 Ve verzi K7 se upustilo od názvosloví `dnnt značky` a nahradili ji `licence` v obecnějším slova smyslu. Veškeré přístupy na chráněná i nechráněná díla jsou řízeny licencí.  Na základě rozdhodnutí vývojového týmu se rozeznávají dva typy licencí: 
 
 #### Globální licence
-Globální licence mají působnost po celé ČR a měly by být definovány a interpretovány stejně.  Všechny globální licence jsou definovány [zde](https://github.com/ceskaexpedice/kramerius/wiki/Licence) a jsou přítomny ve standardní distribuci krameria.
+Globální licence mají působnost po celé ČR a měly by být definovány a interpretovány stejně.  Všechny globální licence jsou definovány [zde](https://github.com/ceskaexpedice/kramerius/wiki/Licence) a jsou přítomny ve standardní distribuci krameria. Mezi globální licence patří i licence 
+
+* [dnnto](https://github.com/ceskaexpedice/kramerius/wiki/DNNT-online-licence)
+* [dnntt](https://github.com/ceskaexpedice/kramerius/wiki/DNNT-termin%C3%A1lov%C3%A1-licence)
   
 #### Lokální licence
 Slouží k tomu aby si jednotlivé instituce mohly definovat vlastní licencea je vždy prefixovaná zkratkou knihovny.  Příklad: `knav_VIP` případně `mzk_public-muo`,`mzk_public-contract`.  
