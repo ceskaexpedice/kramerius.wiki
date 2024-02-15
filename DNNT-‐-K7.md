@@ -13,6 +13,7 @@ Globální licence mají působnost po celé ČR a měly by být definovány a i
 * [dnntt](https://github.com/ceskaexpedice/kramerius/wiki/DNNT-termin%C3%A1lov%C3%A1-licence)
   
 #### Lokální licence
+
 Slouží k tomu aby si jednotlivé instituce mohly definovat vlastní licencea je vždy prefixovaná zkratkou knihovny.  Příklad: `knav_VIP` případně `mzk_public-muo`,`mzk_public-contract`.  
 
 Licence jsou vidět v administračním rozhrání na následující cestě: 
@@ -21,5 +22,15 @@ Licence jsou vidět v administračním rozhrání na následující cestě:
 
 ![image](https://github.com/ceskaexpedice/kramerius/assets/675753/55b6de45-19a4-4cf7-b181-50e1578ae59a)
 
-### Příznak public private
+### Příznak policy - public / private
+
+V rámci vývojových schůzek se dohodlo, že se pro všechny instance přistupující do DNNT a ČDK opustí příznak policy:public/private a je nahradí je lícencí: 
+
+ * [public](https://github.com/ceskaexpedice/kramerius/wiki/Licence-pro-d%C3%ADla-ve%C5%99ejn%C3%A1-dle-autorsk%C3%A9ho-z%C3%A1kona)
+ * [onsite](https://github.com/ceskaexpedice/kramerius/wiki/Licence-pro-d%C3%ADla-dosutpn%C3%A1-pouze-v-prostor%C3%A1ch-knihovny)
+
+Pro snadné překlopení příznaku na licence vznikl proces, který je popsán [zde](https://github.com/ceskaexpedice/kramerius/wiki/Proces-p%C5%99evodu-p%C5%99%C3%ADznaku-policy)
+
+
+
 
