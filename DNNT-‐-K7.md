@@ -94,17 +94,17 @@ První atribut uvedu screenshotem, ostatní pouze výčtem:
 
 Stejně tak je třeba nadefinovat následující parametry: 
 
-1. Name = cn, Attribute Name = urn:oid:2.5.4.3, Friendly name = cn 
-1. Name = displayName, Attribute Name = urn:oid:2.16.840.1.113730.3.1.241, Friendly name = displayName 
-1. Name = schacHomeOrganization, Attribute Name = urn:oid:1.3.6.1.4.1.25178.1.2.9, Friendly name = schacHomeOrganization
-1. Name = eduPersonScopedAffiliation, Attribute Name = urn:oid:1.3.6.1.4.1.5923.1.1.1.9, Friendly name = eduPersonScopedAffiliation
-1. Name = eduPersonUniqueId, Attribute Name = urn:oid:1.3.6.1.4.1.5923.1.1.1.13, Friendly name = eduPersonUniqueId
-1. Name = email importer, Attribute Name = urn:oid:0.9.2342.19200300.100.1.3, Friendly name = mail
-1. Name = eduPersonPrincipalName, Attribute Name = urn:oid:1.3.6.1.4.1.5923.1.1.1.6, Friendly name = eduPersonPrincipalName
-1. Name = eduPersonEntitlement, Attribute Name = urn:oid:1.3.6.1.4.1.5923.1.1.1.7, Friendly name = eduPersonEntitlement
-1. Name = firstname importer, Attribute Name = urn:oid:2.5.4.42, Friendly name = givenName
-1. Name = lastname importer, Attribute Name = urn:oid:2.5.4.4, Friendly name = sn
-1. Name =username importer, Mapper type = Username Template Importer, Template= ${ALIAS}.${NAMEID}, Target=BROKER_USERNAME
+1. `Name = cn, Attribute Name = urn:oid:2.5.4.3, Friendly name = cn`
+1. `Name = displayName, Attribute Name = urn:oid:2.16.840.1.113730.3.1.241, Friendly name = displayName `
+1. `Name = schacHomeOrganization, Attribute Name = urn:oid:1.3.6.1.4.1.25178.1.2.9, Friendly name = schacHomeOrganization`
+1. `Name = eduPersonScopedAffiliation, Attribute Name = urn:oid:1.3.6.1.4.1.5923.1.1.1.9, Friendly name = eduPersonScopedAffiliation`
+1. `Name = eduPersonUniqueId, Attribute Name = urn:oid:1.3.6.1.4.1.5923.1.1.1.13, Friendly name = eduPersonUniqueId`
+1. `Name = email importer, Attribute Name = urn:oid:0.9.2342.19200300.100.1.3, Friendly name = mail`
+1. `Name = eduPersonPrincipalName, Attribute Name = urn:oid:1.3.6.1.4.1.5923.1.1.1.6, Friendly name = eduPersonPrincipalName`
+1. `Name = eduPersonEntitlement, Attribute Name = urn:oid:1.3.6.1.4.1.5923.1.1.1.7, Friendly name = eduPersonEntitlement`
+1. `Name = firstname importer, Attribute Name = urn:oid:2.5.4.42, Friendly name = givenName`
+1. `Name = lastname importer, Attribute Name = urn:oid:2.5.4.4, Friendly name = sn`
+1. `Name =username importer, Mapper type = Username Template Importer, Template= ${ALIAS}.${NAMEID}, Target=BROKER_USERNAME`
 
 
 
