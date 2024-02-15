@@ -77,6 +77,11 @@ Výsledekem je opět dialog rozdílů seznamu DNNT a konkrétní instance kramer
 
 ![image](https://github.com/ceskaexpedice/kramerius/assets/675753/240b2673-1bbb-4f06-82b6-0ef4453bdf03)
 
+## eduid.cz/Keycloak
+
+V digitální knihovně K7 je pro přihlašování implementován systém Keycloak, který je nezbytné začlenit do federace eduid.cz. Standardní distribuce Keycloaku tuto funkcionalitu nenabízí, a proto je používán upravený fork dostupný na adrese https://github.com/eosc-kc/keycloak. Plný popis instalace je vidět [zde](https://github.com/ceskaexpedice/kramerius/wiki/Keycloak-a-eduID).
+
+ 
 
 
  
