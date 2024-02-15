@@ -6,8 +6,6 @@
 
 * [[Plánovaný rozvoj|PlanovanyRozvoj]]
 
-* [[Podpora PDF/ePUB|PDFePUB]]
-
 * [[Provozování s DNNT|Provozování-DK-s-DNNT]]
 
 * [[Publicita|Publicita]]
@@ -52,7 +50,9 @@
 
   * [[API|API-v7]]
 
-  * [[Instalace a distribuce|Instalace-a-distribuce]]
+#  * [[Instalace a distribuce|Instalace-a-distribuce]]
+
+  * [[Podpora PDF/ePUB|PDFePUB]]
 
   * [[Podpora DNNT|DNNT-‐-K7]]
 
