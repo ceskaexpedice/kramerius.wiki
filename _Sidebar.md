@@ -56,8 +56,6 @@
 
   * [[Podpora DNNT|DNNT-‐-K7]]
 
-***
-
 * K5
   * [[Uživatelské rozhraní|UI]]
 
