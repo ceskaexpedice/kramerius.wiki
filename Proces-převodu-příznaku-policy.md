@@ -22,5 +22,11 @@ Implicitní hodnota je nastavena následovně: monograph, monographunit, periodi
 Spuštění procesu je možno spustit z administračního rozhraní pomocí **menu Repositář &rarr; sekce Hromadné úpravy &rarr; tlačítko Změnit příznak na licenci**. 
 
 
+![image](https://github.com/ceskaexpedice/kramerius/assets/675753/54b7f968-1f61-41eb-9b4c-f779a5bdee77)
+
+![image](https://github.com/ceskaexpedice/kramerius/assets/675753/99974986-dab5-4468-ba3b-891b039a0fb1)
+
+
+
 
 
