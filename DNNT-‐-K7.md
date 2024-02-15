@@ -64,6 +64,9 @@ nkp.logs.notification.subject=Předmět zprávy
 nkp.logs.notification.text=Text mailu. Pro vložení nového řádku použijte escape sekvenci \n. P Pokud chcete vložit čárku, je třeba ji escapovat pomocí \, .
 ```        
 
+Struktura logů odpovídá původnímu formátu definovanému [zde](https://github.com/ceskaexpedice/kramerius/wiki/DNNT-%E2%80%90-K5#logov%C3%A1n%C3%AD)
+
+# Logování
 
 
 
