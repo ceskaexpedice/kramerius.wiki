@@ -194,11 +194,6 @@ Viz obrázky:
 Při vypnutém checkboxu se jedná o standardní přidělování případně odebírání příznaku dnnt (`dnnt:true`, `dnnt:false`) .  Pokud je možnost zapnutá, jedná se o přidělování  značky dokumentu. V případě, že dokument není dnnt, bude mu automaticky nastaven. 
 
 
-## Úprava SOLR schématu
-
-Z důvodu podpory labels bylo upraveno schéma. Viz (https://github.com/ceskaexpedice/kramerius/blob/dnnt/installation/solr-6.x/kramerius/conf/managed-schema#L567). 
- 
-
 ## Procesy označování přes API z příkazové řádky
 
 Přidání a odebrání značky "label-1" pro konkrétní pid:
