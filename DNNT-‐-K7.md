@@ -66,10 +66,16 @@ nkp.logs.notification.text=Text mailu. Pro vložení nového řádku použijte e
 
 Struktura logů odpovídá původnímu formátu definovanému [zde](https://github.com/ceskaexpedice/kramerius/wiki/DNNT-%E2%80%90-K5#logov%C3%A1n%C3%AD)
 
-# Logování
+# Synchronizace s aplikací SDNNT
+
+Synchronizase se seznamem je obdobná jako ve verzi K5. V aplikaci je dostupná na adrese **Repozitář** &#8658; **Hromadné úpravy** &#8658;  ** &#8658;  **Spustit proces kontroly SDNNT/Kramerius** 
 
 
+![image](https://github.com/ceskaexpedice/kramerius/assets/675753/cab4f366-dda6-483a-a5e9-a3bc9d42fc7f)
 
+Výsledekem je opět dialog rozdílů seznamu DNNT a konkrétní instance krameria a diloag je dostupný pod tlačítkem **Zobrazit výsledek procesu**
+
+![image](https://github.com/ceskaexpedice/kramerius/assets/675753/240b2673-1bbb-4f06-82b6-0ef4453bdf03)
 
 
 
