@@ -244,7 +244,7 @@ Pro poskytování děl v režimu DNNT je nezbytné nakonfigurovat instanci Krame
 ### Atributy z federace: 
 
 1. [eduPersonUniqueId](https://www.eduid.cz/cs/tech/attributes/edupersonuniqueid) 
-1. [eduPersonAffiliation](https://www.eduid.cz/cs/tech/attributes/edupersonaffiliation)
+1. [eduPersonScopedAffiliation](https://www.eduid.cz/cs/tech/attributes/edupersonscopedaffiliation)
 1. [eduPersonEntitlement](https://[www.eduid.cz/cs/tech/attributes/edupersonentitlement)
 
 ### Atributy z IP 
