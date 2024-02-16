@@ -4,7 +4,7 @@
 
 ## Licence
 
-Ve verzi K7 se upustilo od názvosloví `dnnt značky` a nahradili ji `licence` v obecnějším slova smyslu. Veškeré přístupy na chráněná i nechráněná díla jsou řízeny licencí.  Na základě rozdhodnutí vývojového týmu se rozeznávají dva typy licencí: 
+Ve verzi K7 se upustilo od názvosloví `dnnt značky` a nahradili ji `licence` v obecnějším slova smyslu. Veškeré přístupy na chráněná i nechráněná díla jsou řízeny licencí.  Na základě rozhodnutí vývojového týmu se rozeznávají dva typy licencí: 
 
 ### Globální licence
 Globální licence mají působnost po celé ČR a měly by být definovány a interpretovány stejně.  Všechny globální licence jsou definovány [zde](https://github.com/ceskaexpedice/kramerius/wiki/Licence) a jsou přítomny ve standardní distribuci krameria. Mezi globální licence patří i licence 
@@ -12,7 +12,7 @@ Globální licence mají působnost po celé ČR a měly by být definovány a i
 * [dnnto](https://github.com/ceskaexpedice/kramerius/wiki/DNNT-online-licence)
 * [dnntt](https://github.com/ceskaexpedice/kramerius/wiki/DNNT-termin%C3%A1lov%C3%A1-licence)
 
-Poznámka: Od 1.1.2024 by měl 
+Poznámka: Od 1.1.2024 se od licence `dnntt` upustilo. 
 
 ### Lokální licence
 
@@ -36,7 +36,7 @@ Pro snadné překlopení příznaku na licence vznikl proces, který je popsán 
 
 ## Práva
 
-Práva jsou definována obdobně jako v K5, jedná se o vazbu role akce dodatečné podmínky a licence.  Práva lze definovat na následující cestě:
+Práva jsou definována obdobně jako v K5, jedná se o vazbu role, akce, dodatečné podmínky a licence.  Práva lze definovat na následující cestě:
 
 **Správa oprávnění** &#8658; **Akce**
 
@@ -44,7 +44,7 @@ a pro přistup k dnnto dokumentům by situace mohla vypadat následovně:
 
 ![image](https://github.com/ceskaexpedice/kramerius/assets/675753/e22ba7e1-cb38-4b36-8f84-28547bbfeb98)
 
-Tedy uživatel s rolí **dnnt_user** bude schopen číst dokumenty, které budou mít licencí **dnnto**.  
+Tedy uživatel s rolí **dnnt_users** bude schopen číst dokumenty, které budou mít licencí **dnnto**.  
 
 ## Logování
 
@@ -68,18 +68,19 @@ Struktura logů odpovídá původnímu formátu definovanému [zde](https://gith
 
 ## Synchronizace s aplikací SDNNT
 
-Synchronizase se seznamem je obdobná jako ve verzi K5. V aplikaci je dostupná na adrese **Repozitář** &#8658; **Hromadné úpravy** &#8658;  ** &#8658;  **Spustit proces kontroly SDNNT/Kramerius** 
+Synchronizace se seznamem je podobná jako v K5 verzi. V aplikaci je možné ji nalézt kliknutím na **Repozitář** &#8658; **Hromadné úpravy** &#8658;  ** &#8658;  **Spustit proces kontroly SDNNT/Kramerius** 
 
 
 ![image](https://github.com/ceskaexpedice/kramerius/assets/675753/cab4f366-dda6-483a-a5e9-a3bc9d42fc7f)
 
-Výsledekem je opět dialog rozdílů seznamu DNNT a konkrétní instance krameria a diloag je dostupný pod tlačítkem **Zobrazit výsledek procesu**
+Výsledkem je opětovný dialogový okno rozdílů mezi seznamem DNNT a konkrétní instancí Krameria. Tento dialog je dostupný pomocí tlačítka  **Zobrazit výsledek procesu**
 
 ![image](https://github.com/ceskaexpedice/kramerius/assets/675753/240b2673-1bbb-4f06-82b6-0ef4453bdf03)
 
 ## eduid.cz/Keycloak
 
-V digitální knihovně K7 je pro přihlašování implementován systém Keycloak, který je nezbytné začlenit do federace eduid.cz. Standardní distribuce Keycloaku tuto funkcionalitu nenabízí, a proto je používán upravený fork dostupný na adrese https://github.com/eosc-kc/keycloak. Plný popis instalace je vidět [zde](https://github.com/ceskaexpedice/kramerius/wiki/Keycloak-a-eduID).
+
+V digitální knihovně K7 se pro autentizaci používá systém Keycloak, který je nutné integrovat do federace eduid.cz. Standardní distribuce Keycloaku tuto funkcionalitu nenabízí, a proto je používán upravený fork dostupný na adrese https://github.com/eosc-kc/keycloak. Plný popis instalace je vidět [zde](https://github.com/ceskaexpedice/kramerius/wiki/Keycloak-a-eduID).
 
  
 ### Nastavení atributů pro keycloak
