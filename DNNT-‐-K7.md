@@ -112,7 +112,7 @@ Stejně tak je třeba nadefinovat následující parametry:
 key:eduPersonScopedAffiliation, value:member.*
 key:eduPersonEntitlement, value:urn:mace:dir:entitlement:common-lib-terms
 ```   
-1. `Name =DNNTUsersMapper_CUNI, Mapper type = Advanced Attribute to role, Syncmode=force`
+13. `Name =DNNTUsersMapper_CUNI, Mapper type = Advanced Attribute to role, Syncmode=force`
 ```
 key:eduPersonScopedAffiliation, value:library-walk-in.*
 key:eduPersonEntitlement, value:urn:mace:dir:entitlement:common-lib-terms
