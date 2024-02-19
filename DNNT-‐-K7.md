@@ -88,7 +88,8 @@ V digitální knihovně K7 se pro autentizaci používá systém Keycloak, kter�
 Atributy přebíráné z federace se definují přímo na federaci pomocí cesty:
 **Kramerius(realm)** &#8658; **SAML Federation** &#8658;   **eduid** ** &#8658;  **Mappers** 
 
-![image](https://github.com/ceskaexpedice/kramerius/assets/675753/405dc016-3181-4c39-856b-e418feb46ac5)
+![image](https://github.com/ceskaexpedice/kramerius/assets/675753/2f0d6311-383b-46d6-8e28-b4e800a61ef5)
+
 
 První atribut uvedu screenshotem, ostatní pouze výčtem: 
 ![image](https://github.com/ceskaexpedice/kramerius/assets/675753/df8a1248-daa5-4c30-b6c6-7bb19f24427f)
@@ -106,6 +107,17 @@ Stejně tak je třeba nadefinovat následující parametry:
 1. `Name = firstname importer, Attribute Name = urn:oid:2.5.4.42, Friendly name = givenName`
 1. `Name = lastname importer, Attribute Name = urn:oid:2.5.4.4, Friendly name = sn`
 1. `Name =username importer, Mapper type = Username Template Importer, Template= ${ALIAS}.${NAMEID}, Target=BROKER_USERNAME`
+1. `Name =DNNTUser mapper, Mapper type = Advanced Attribute to role, Syncmode=force`
+```
+key:eduPersonScopedAffiliation, value:member.*
+key:eduPersonEntitlement, value:urn:mace:dir:entitlement:common-lib-terms
+```   
+1. `Name =DNNTUsersMapper_CUNI, Mapper type = Advanced Attribute to role, Syncmode=force`
+```
+key:eduPersonScopedAffiliation, value:library-walk-in.*
+key:eduPersonEntitlement, value:urn:mace:dir:entitlement:common-lib-terms
+```   
+
 
 Tyto atributy se projevují ve všech přihlášených uživatelích přes federace a jdou vidět přímo v keycloaku: 
 
