@@ -46,6 +46,9 @@ a pro přistup k dnnto dokumentům by situace mohla vypadat následovně:
 
 Tedy uživatel s rolí **dnnt_users** bude schopen číst dokumenty, které budou mít licencí **dnnto**.  
 
+
+_Poznámka:Název role `dnnt_users` je pouze označením a může být ve skutečnosti pojmenována libovolně. Klíčové je, aby daná role byla správně propojena s licencí._
+
 ## Logování
 
 Logování pro NKP je dostupné na cestě: **Správa oprávnění** &#8658; **Statistiky** &#8658;  **Generování logů pro NK** &#8658;  **Generovat NKP logy**
