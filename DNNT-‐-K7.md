@@ -12,7 +12,7 @@ Globální licence mají působnost po celé ČR a měly by být definovány a i
 * [dnnto](https://github.com/ceskaexpedice/kramerius/wiki/DNNT-online-licence)
 * [dnntt](https://github.com/ceskaexpedice/kramerius/wiki/DNNT-termin%C3%A1lov%C3%A1-licence)
 
-Poznámka: Od 1.1.2024 se od licence `dnntt` upustilo. 
+Poznámka: Od 1.1.2024 se od licence `dnntt` upustilo. Seznam DNNT již tuto licenci novým dílům nepřiřazuje a starší díla se postupně převádí na licenci `dnnto` případně se jim licence ubírá. (Pokudy bylo dílo ze seznamu vyřazeno)
 
 ### Lokální licence
 
