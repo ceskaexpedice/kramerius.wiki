@@ -123,6 +123,12 @@ Tyto atributy se projevují ve všech přihlášených uživatelích přes feder
 
 ![image](https://github.com/ceskaexpedice/kramerius/assets/675753/dd357653-c8f2-43d8-8fcb-a6f54de00497)
 
+a pokud jsou správně nastavené mappery na role, je vidět u přihlášeného uživatele i role `dnnt_users`
+
+![image](https://github.com/ceskaexpedice/kramerius/assets/675753/e77f376e-2fc5-4152-938b-8a107e2323eb)
+
+
+
 Pro správnou propagaci do NKP logů je ještě nutné zajistit, aby se atributy přenášely společně s přístupovým JWT tokenem. To je zajištěno pomocí nastavení: 
 
 
