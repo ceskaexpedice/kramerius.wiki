@@ -2,6 +2,7 @@
 
 Článek popisuje zmněny v systému Kramerius, které byly provedeny pro potřeby poskytování děl nedostupných na trhu, zkráceně DNNT. 
 Popisovaná verze: **5.8.4.4**
+Minimální verze aprobovaná Národní knihovnou ČR pro zpřístupnění dokumentů v režimu DNNT: **5.8.4.4**
  
 ## DNNT značky, Úvod
 
