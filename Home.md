@@ -14,6 +14,8 @@ Aktuální verze systému Kramerius  se skládá z jádra systému a webového k
 
 ### Související moduly
 * [Kramerius Journals](https://github.com/ceskaexpedice/K5Journals) Prostředí pro správu a publikování vědeckých časopisů.
+* [ProArc](https://github.com/proarc/proarc/wiki) Prostředí pro výrobu a editaci digitálních objektů.
+* [Alto editor](bude doplněno) Prostředí pro editaci ALTO OCR textu
 * [Klient pro zvukové dokumenty](https://github.com/ceskaexpedice/kramerius-music-frontend) Univerzální přehrávací modul, který prostřednictvím API systému Kramerius.
 * [Mobilní klient pro iOS](https://github.com/ceskaexpedice/kramerius/wiki/Aplikace-pro-iOS) Klient pro mobilní zařízení s iOS, který zpřístupňuje obsah digitálních knihoven prostřednictvím portálu Digitalniknihovna.cz.
 * [Mobilní klient pro Android](https://github.com/ceskaexpedice/kramerius/wiki/Aplikace-pro-Android) Klient pro mobilní zařízení s OS Android, který zpřístupňuje obsah digitálních knihoven prostřednictvím portálu Digitalniknihovna.cz.
