@@ -52,6 +52,8 @@
 
   * [[Podpora PDF/ePUB|PDFePUB]]
 
+  * [[Seznam komponent/Komponenty]]
+
   * [[Podpora DNNT|DNNT-‐-K7]]
 ***
 * K5
