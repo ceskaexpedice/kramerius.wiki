@@ -1,4 +1,4 @@
-## Test diff
+## Typ strany
 
 Chyba ve streamu BIBLIO_MODS. Očekává se typ strany.
 
