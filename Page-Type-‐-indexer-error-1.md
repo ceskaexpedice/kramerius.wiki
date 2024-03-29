@@ -1,5 +1,7 @@
 ## Test diff
 
+Chyba ve streamu BIBLIO_MODS. Očekává se typ strany.
+
 ```diff
 <mods:modsCollection xmlns:mods="http://www.loc.gov/mods/v3">
    <mods:mods xmlns:foxml="info:fedora/fedora-system:def/foxml#" xmlns:xlink="http://www.w3.org/1999/xlink" version="3.6">
