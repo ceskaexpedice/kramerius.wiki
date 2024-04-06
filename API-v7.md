@@ -122,7 +122,10 @@ _/api/client/v7.0/search_
 ### Info
 _/api/client/v7.0/info_
 * GET /api/client/v7.0/info[?language={lang}]
-  * informace o verzi, textová zpráva o nedostupnosti, max. počtu stránek pro generování pdf, atd.
+  * informace o verzích jádra a Indexeru
+  * pdfMaxRange, neboli maximální počet stránek pro generování pdf
+  * text zprávy v případě nedostupnosti dokumentu
+  * případně další informace 
 
 ### Objekty v repozitáři
 _/api/client/v7.0/items_
