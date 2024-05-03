@@ -293,6 +293,7 @@ Pokud je při migraci dat problém, že v datech existují odkazy na starý IIP 
 
 Komponenta používá přepisovací pravidla podobná httpd serveru Apache. Zde je modelový příklad, jak by přepis ULR mohl vypadat: 
 
+```
 RewriteCond %{QUERY_STRING} ^(.*)FIF=/mnt/kramerius/iipimages/(.*)\.jp2&HEI=128&CVT=jpeg$
 RewriteRule ^/fcgi-bin/iipsrv.fcgi$ http://newimageserver.library.com/%2/thumb.jpg? [R,L]
 
@@ -310,6 +311,7 @@ RewriteRule ^/fcgi-bin/iipsrv.fcgi$ http://newimageserver.library.com/%2/ImagePr
 
 RewriteCond %{QUERY_STRING} ^(.*)Zoomify=/mnt/kramerius/iipimages/(.*)\.jp2(.*)$
 RewriteRule ^/fcgi-bin/iipsrv.fcgi$ http://newimageserver.library.com/%2%3 [R,L] 
+```
 
 
 
