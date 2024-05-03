@@ -15,7 +15,7 @@ Před instalací aplikace Kramerius je třeba nainstalovat následující systé
     * V případě provozování v Dockeru nebo Kubernetes doporučujeme využít již předpřipravené image z projektu [bintami](https://bitnami.com/stack/solr) nebo [solr operator](https://solr.apache.org/operator/).  
 * Autentizační server **Keycloak**
     * Server je možno stáhnout [zde](https://www.keycloak.org/downloads). Verze může být jakákoliv z volně dostupných. 
-    * **Důležitá poznámka: Pro rozchození Federace eduID je nutné řešit pomocí klonu keycloaku (adresa), který je zrovna testovaný v  MZK. Popis instalace/konfiurace bude přítomen zde** 
+    * **Důležitá poznámka: Pro rozchození Federace eduID je nutné řešit pomocí klonu keycloaku, popis instalace je přítomen zde [keyckloak-eduid](https://github.com/ceskaexpedice/kramerius/wiki/Keycloak-a-eduID)* 
 * Webový server **Apache httpd** nebo **Nginx**
     * Verze může být jakákoliv z volně dostupných. 
 
