@@ -52,7 +52,7 @@
 
   * [[Podpora PDF/ePUB|PDFePUB]]
 
-  * [[Seznam komponent/Komponenty]]
+  * [[Docker compose/Dockercompose]]
 
   * [[Podpora DNNT|DNNT-‐-K7]]
 ***
