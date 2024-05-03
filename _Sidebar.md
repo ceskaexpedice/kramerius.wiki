@@ -19,8 +19,12 @@
 * [[K7|K7]]
 
   * [[Instalace a konfigurace, aktualizace|Instalace]]
-     * [[Solr vs Solr cloud|SolrCloud]]
+
+     * [[Komponenty|https://github.com/ceskaexpedice/kramerius/wiki/Instalace#p%C5%99ed-instalac%C3%AD-aplikace-kramerius-je-t%C5%99eba-nainstalovat-n%C3%A1sleduj%C3%ADc%C3%AD-syst%C3%A9mov%C3%A9-komponenty]]
+
      * [[Migrace dat|https://github.com/ceskaexpedice/kramerius/wiki/Instalace#import-a--migrace-dat]]
+
+     * [[Solr vs Solr cloud|SolrCloud]]
 
   * [[Vyhledávací index a Indexer|Vyhledávací-index]]
 
