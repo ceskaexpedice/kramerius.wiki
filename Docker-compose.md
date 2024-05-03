@@ -1,1 +1,0 @@
-Pro snadnější instalaci vznikl projekt 
