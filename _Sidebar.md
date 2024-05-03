@@ -20,6 +20,7 @@
 
   * [[Instalace a konfigurace, aktualizace|Instalace]]
      * [[Solr vs Solr cloud|SolrCloud]]
+     * [[Migrace dat|https://github.com/ceskaexpedice/kramerius/wiki/Instalace#import-a--migrace-dat]]
 
   * [[Vyhledávací index a Indexer|Vyhledávací-index]]
 
