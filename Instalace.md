@@ -287,6 +287,32 @@ objectStore.pattern - struktura cílového adresáře akubra_fs pro objekty
 ```
 
 
+# Zachování existujících url odkazů při migraci
+
+Pokud je při migraci dat problém, že v datech existují odkazy na starý IIP server a my chceme aby data odkazovala na nový a zároveň není možnost odkazy v datech přímo měnit, je možnost využít [rewrite komponetu aplikačního serveru Tomcat](https://tomcat.apache.org/tomcat-9.0-doc/rewrite.html). 
+
+Komponenta používá přepisovací pravidla podobná httpd serveru Apache. Zde je modelový příklad, jak by přepis ULR mohl vypadat: 
+
+RewriteCond %{QUERY_STRING} ^(.*)FIF=/mnt/kramerius/iipimages/(.*)\.jp2&HEI=128&CVT=jpeg$
+RewriteRule ^/fcgi-bin/iipsrv.fcgi$ http://newimageserver.library.com/%2/thumb.jpg? [R,L]
+
+RewriteCond %{QUERY_STRING} ^(.*)FIF=/mnt/kramerius/iipimages/(.*)\.jp2&HEI=700&CVT=jpeg$
+RewriteRule ^/fcgi-bin/iipsrv.fcgi$ http://newimageserver.library.com/%2/preview.jpg? [R,L]
+
+RewriteCond %{QUERY_STRING} ^(.*)FIF=/mnt/kramerius/iipimages/(.*)\.jp2&WID=999999&CVT=jpeg$
+RewriteRule ^/fcgi-bin/iipsrv.fcgi$ http://newimageserver.library.com//%2/big.jpg? [R,L]
+
+RewriteCond %{QUERY_STRING} ^(.*)FIF=/mnt/kramerius/iipimages/(.*)\.jp2&CVT=jpeg$
+RewriteRule ^/fcgi-bin/iipsrv.fcgi$ http://newimageserver.library.com//%2/big.jpg? [R,L]
+
+RewriteCond %{QUERY_STRING} ^(.*)Zoomify=/mnt/kramerius/iipimages/(.*)\.jp2/ImageProperties.xml$
+RewriteRule ^/fcgi-bin/iipsrv.fcgi$ http://newimageserver.library.com/%2/ImageProperties.xml [R,L]
+
+RewriteCond %{QUERY_STRING} ^(.*)Zoomify=/mnt/kramerius/iipimages/(.*)\.jp2(.*)$
+RewriteRule ^/fcgi-bin/iipsrv.fcgi$ http://newimageserver.library.com/%2%3 [R,L] 
+
+
+
 # Rebuild processing indexu
 
 Kramerius 7 nahrazuje resource index fedory 3 novým jádrem indexu SOLR s identifikátorem `processing`. Pokud Kramerius 7 nasazujete na již existující úložiště ve formátu akubra nebo jste formát úložiště konvertovali utilitou `migration`, je potřeba processing index inicializovat pomocí administrátorského procesu `Rebuild processing indexu`, který můžete  spustit odpovídající položkou v administrátorském menu.  
