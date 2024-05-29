@@ -142,5 +142,13 @@ Pro správnou propagaci do NKP logů je ještě nutné zajistit, aby se atributy
 ![image](https://github.com/ceskaexpedice/kramerius/assets/675753/dcca7cf8-e95a-4d06-8e87-b09a8adcbdef)
 
 
+Jedná se pouze kopírování atributů uživatele: 
+
+![image](https://github.com/ceskaexpedice/kramerius/assets/675753/ae80a9ad-44ba-4ca0-bdf4-94de9f264f44)
+
+Do JWT tokenu => Všechny atributu co máme k uživateli aby se projevili i přístupovém JWT tokenu :
+
+![image](https://github.com/ceskaexpedice/kramerius/assets/675753/d5ee38a6-c97c-462b-bc11-95e36a0e66aa)
+
 
 
