@@ -79,6 +79,9 @@ _/api/admin/v7.0/items_
 * PUT /api/admin/v7.0/items/{pid}/children_order
   * změní pořadí přímých potomků objektu v RELS-EXT
   * v těle dotazu je seznam PIDů v novém pořadí
+* PUT /api/admin/v7.0/items/{pid}/akubra/updateManaged/{dsid}
+  * Změna jakéhokoliv managed streamu 
+  * V těle dotazu musí být obsah datastreamu 
 
 ### Práva
 _/admin/v7.0/rights_
