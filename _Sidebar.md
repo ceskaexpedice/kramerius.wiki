@@ -39,6 +39,7 @@
     * [[public|Licence pro díla veřejná dle autorského zákona]]
     
     * [[onsite|Licence pro díla dosutpná pouze v prostorách knihovny]]
+    * [[officialwork|Licence pro úřední díla]]
     * [[orphan|Osiřelá díla]]
 
     * [[Implementační poznámky|Implementační poznámky licencí]]
