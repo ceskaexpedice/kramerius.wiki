@@ -71,6 +71,7 @@ Odpověď může vypadat následovně:
     "accessibleLocks": []
 }
 ```
+Popis jednotlivých klíčů v odpovědi:
 
 | Klíč                 | Datový typ | Popis                                                                 |
 |----------------------|------------|-----------------------------------------------------------------------|
@@ -115,7 +116,77 @@ Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v p�
  GET  ~/search/api/client/v7.0/items/{pid}/info/structure
 ```
 
-Vrací informace o struktuře objektu tak jak je uložený v `akubře` a `processing indexu`
+Vrací informace o struktuře objektu tak, jak je uložený v `akubře` a `processing indexu`.
+
+<details>
+
+Příklad odpovědi:
+
+```json
+{
+  "children": {
+    "own": [
+      {
+        "pid": "uuid:e2de5fb1-2941-44a7-977a-748926b65600",
+        "relation": "hasItem"
+      },
+      {
+        "pid": "uuid:e5e6a777-1de9-4494-9369-6acedd6e7986",
+        "relation": "hasItem"
+      },
+      {
+        "pid": "uuid:e3cced1d-71f4-44fb-87f3-dd4d612fbfb3",
+        "relation": "hasItem"
+      },
+      {
+        "pid": "uuid:f378fe14-0286-4d82-9661-e54009944f72",
+        "relation": "hasItem"
+      },
+      {
+        "pid": "uuid:d1540f99-b628-4747-a842-d0b95c0b9972",
+        "relation": "hasItem"
+      },
+     ....
+    ],
+    "foster": []
+  },
+  "model": "periodicalvolume",
+  "parents": {
+    "own": {
+      "pid": "uuid:06011240-a943-4efe-9f89-6707453b5f3d",
+      "relation": "hasVolume"
+    },
+    "foster": [
+      {
+        "pid": "uuid:bcc986fc-7ec8-47eb-b585-121e48f7bd02",
+        "relation": "contains"
+      }
+    ]
+  }
+}
+```
+
+Popis jednotlivých klíčů v odpovědi:
+
+
+| Klíč                    | Datový typ | Popis                                                                 |
+|-------------------------|------------|-----------------------------------------------------------------------|
+| `children`              | Objekt     | Obsahuje informace o potomcích objektu.                               |
+| `children.own`          | Pole       | Seznam vlastních potomků objektu s jejich `pid` a `relation`.         |
+| `children.own[].pid`    | Řetězec    | Jedinečný identifikátor potomka (PID).                                |
+| `children.own[].relation`| Řetězec   | Typ vztahu k potomkovi, zde specifikovaný jako "hasItem".             |
+| `children.foster`       | Pole       | Pole nevlastních potomků.                                             |
+| `model`                 | Řetězec    | Typ modelu  "monograph", "periodical", atd..                 |
+| `parents`               | Objekt     | Obsahuje informace o rodičích objektu.                                |
+| `parents.own`           | Objekt     | Informace o vlastním rodiči objektu s jeho `pid` a `relation`.        |
+| `parents.own.pid`       | Řetězec    | Jedinečný identifikátor rodiče (PID).                                 |
+| `parents.own.relation`  | Řetězec    | Typ vztahu k rodiči.              |
+| `parents.foster`        | Pole       | Seznam nevlastních rodičů objektu s jejich `pid` a `relation`.  Sbírky,články, atd...     |
+| `parents.foster[].pid`  | Řetězec    | Jedinečný identifikátor nevlastního rodiče (PID).                    |
+| `parents.foster[].relation` | Řetězec| Typ relace .                                                        |
+
+
+</details>
 
 
 ### Existence metadat
