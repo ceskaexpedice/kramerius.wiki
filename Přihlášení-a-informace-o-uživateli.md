@@ -1,3 +1,69 @@
+
+## Přihlášení uživatele
+Umožnuje přihlásit klienta
+```
+ GET  ~/search/api/client/v7.0/user/auth/login
+```
+<details>
+
+Query parametry:
+
+| Parametr        | Význam                                                                                                               | Povinný
+|-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
+| `redirect_uri`  | Redirekt URI po úspěšném přihlášení                                                                                  |    ✅   |
+| `type`          | Typ přihlášení, nyní je podporované přihlášení přes federaci(**eduid**), formulář(**form**) nebo kombinované (**all**). Viz Issue [1066](https://github.com/ceskaexpedice/kramerius/issues/1066#issuecomment-2141323292)          | 
+
+Dotaz: 
+```bash
+curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user/auth/login' 
+```
+
+Status:
+</details>
+
+## Odhlášení uživatele
+
+Umožnuje odhlásit klienta z keycloaku i z jádra Krameria
+```
+ GET  ~/search/api/client/v7.0/user/auth/logout
+```
+<details>
+
+Parametry dotazu:
+
+| Parametr        | Význam                                                                                                               |
+|-----------------|----------------------------------------------------------------------------------------------------------------------|
+| `redirect_uri`  | Redirekt URI po úspěšném odhlášení                                                                                  | 
+
+
+Dotaz: 
+```bash
+curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user/auth/logout' 
+```
+
+
+Status:
+</details>
+
+## Získání tokenu
+
+Umožňuje získat access token. 
+
+```
+ GET  ~/search/api/client/v7.0/user/auth/token
+```
+
+<details>
+
+Query parametry:
+| Parametr        | Význam                                                                                                               | Povinný
+|-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
+| `code`          | Parametr pro získání tokenu                                                                                          |    ✅ 
+| `redirect_uri`  | Redirekt URI po úspěšném odhlášení                                                                                   | 
+
+Status:
+</details>
+
 ## Informace o uživateli
 Poskytne informaci o uživateli přihlášeném pomocí [JWT token](OAUTH2-API-v7) nebo nepřihlášeném.
 Umožňuje získat informace o: 
@@ -94,71 +160,6 @@ Klíče u výstupu mají následující význam:
 | `licenses`     | Array       | Pole obsahující licence připojené k uživateli |
 | `session`      | Object      | Objekt obsahující informace o sezení - atributy, expirace tokenu, čas autentizace, atd..   |
 | `roles`        | Array       | Pole obsahující role uživatele  |
-
-Status:
-</details>
-
-## Přihlášení uživatele
-Umožnuje přihlásit klienta
-```
- GET  ~/search/api/client/v7.0/user/auth/login
-```
-<details>
-
-Query parametry:
-
-| Parametr        | Význam                                                                                                               | Povinný
-|-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
-| `redirect_uri`  | Redirekt URI po úspěšném přihlášení                                                                                  |    ✅   |
-| `type`          | Typ přihlášení, nyní je podporované přihlášení přes federaci(**eduid**), formulář(**form**) nebo kombinované (**all**). Viz Issue [1066](https://github.com/ceskaexpedice/kramerius/issues/1066#issuecomment-2141323292)          | 
-
-Dotaz: 
-```bash
-curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user/auth/login' 
-```
-
-Status:
-</details>
-
-## Odhlášení uživatele
-
-Umožnuje odhlásit klienta z keycloaku i z jádra Krameria
-```
- GET  ~/search/api/client/v7.0/user/auth/logout
-```
-<details>
-
-Parametry dotazu:
-
-| Parametr        | Význam                                                                                                               |
-|-----------------|----------------------------------------------------------------------------------------------------------------------|
-| `redirect_uri`  | Redirekt URI po úspěšném odhlášení                                                                                  | 
-
-
-Dotaz: 
-```bash
-curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user/auth/logout' 
-```
-
-
-Status:
-</details>
-
-## Získání tokenu
-
-Umožňuje získat access token. 
-
-```
- GET  ~/search/api/client/v7.0/user/auth/token
-```
-
-<details>
-
-Query parametry:
-| Parametr        | Význam                                                                                                               | Povinný
-|-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
-| `code`          | Parametr pro získání tokenu                                                                                          |    ✅ 
-| `redirect_uri`  | Redirekt URI po úspěšném odhlášení                                                                                   | 
 
 Status:
 </details>
