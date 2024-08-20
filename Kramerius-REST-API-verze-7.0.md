@@ -6,19 +6,25 @@ Kramerius obsahuje Restové API, které umožňuje všechny operace nad systéme
 
 API je strukturováno do následujících kategorií
 
-1. `search/search/client/v7.0/<endpoints>`
+1. **Klientské API - ** `search/search/client/v7.0/<endpoints>`
 <details>
-Klientské API. Je primárně určeno pro získávání a zobrazování dat pro koncové klienty ([Web klient](https://github.com/ceskaexpedice/kramerius-web-client), (mobilní klient) [https://play.google.com/store/apps/details?id=cz.mzk.kramerius.app], atd..)
+Je primárně určeno pro získávání a zobrazování dat pro koncové klienty ([Web klient](https://github.com/ceskaexpedice/kramerius-web-client), (mobilní klient) [https://play.google.com/store/apps/details?id=cz.mzk.kramerius.app], atd..)
+
+Seznam zdrojů a endpointů: 
+<details>
+ - **Informace o uživateli** 
 </details>
 
-2. `search/search/admin/v7.0/<endpoints>` 
-<details>Administrační API. Je koncipované jako pomocné API pro administraci repozitáře, indexu, sbírek, titulů, licencí atd.. </details>
 
-3. `search/search/cdk/v7.0/<endpoints>`
-<details>API pro podporu ČDK. Umožňuje přístup k serveru ČDK. </details>
+</details>
 
-4. `search/search/harvest/v7.0/<endpoints>` 
+2. **Administrátorské API - ** `search/search/admin/v7.0/<endpoints>` 
+<details>Je koncipované jako pomocné API pro administraci repozitáře, indexu, sbírek, titulů, licencí atd... Využívá se přdevším v administrační aplikaci krameria. </details>
+
+3.**API poskytující podporu pro ČDK - ** `search/search/cdk/v7.0/<endpoints>`
+<details>API pro podporu ČDK. Umožňuje přístup k serveru ČDK, atd.. </details>
+
+4. **Harvest API - **`search/search/harvest/v7.0/<endpoints>` 
 <details>API pro obecnou podporu OAI a sklízení metadat.</details>
 
-
-Jednotlivé části API mohou podléhat autorizaci, počítá se s tím, že 
+Jednotlivé části API mohou podléhat autorizaci, ta je zařízena pomocí přdávání JWT tokenu v hlavčce dotazu. Pokud dotaz neobsahuje hlavičku, jádro krameria bere dotazujícího jako nepříhlášeného uživatele. 
