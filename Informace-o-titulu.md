@@ -1,6 +1,8 @@
 API umožňuje získávat potřebné informace o titulu důležité pro zobrazení.
 
-### Existence dokumentu
+### Dotazy obecné informace
+
+#### Existence dokumentu
 
 ```
  HEAD  ~/search/api/client/v7.0/items/{pid}
@@ -20,7 +22,7 @@ Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v p�
 </details>
 
 
-### Informace pidu pro zobrazení
+#### Informace pidu pro zobrazení
 
 ```
  GET  ~/search/api/client/v7.0/items/{pid}/info
@@ -111,7 +113,7 @@ Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v p�
 </details>
 
 
-### Informace o struktuře
+#### Informace o struktuře
 
 ```
  GET  ~/search/api/client/v7.0/items/{pid}/info/structure
@@ -189,8 +191,11 @@ Popis jednotlivých klíčů v odpovědi:
 
 </details>
 
+***
 
-### Existence metadat
+### Dotazy na metadata
+
+#### Existence metadat
 
 ```
  HEAD  ~/search/api/client/v7.0/items/{pid}/metadata/{format}
@@ -210,7 +215,7 @@ Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v p�
 </details>
 
 
-### Získání metadat 
+#### Získání metadat 
 
 ```
  GET  ~/search/api/client/v7.0/items/{pid}/metadata/{format}
@@ -234,7 +239,8 @@ Status: 200 - v případě správné odpovědi, 404 - v případě neexistence, 
 </details>
 
 
-### Existence OCR 
+
+#### Existence OCR 
 
 ```
  HEAD  ~/search/api/client/v7.0/items/{pid}/ocr/{type}
