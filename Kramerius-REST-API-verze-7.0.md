@@ -12,20 +12,20 @@ Primárně určeno pro získávání a zobrazování dat pro koncové klienty ([
 [[Autentizace a získání tokenu|Security-API-v7]]
 </details>
 
-2. **Administrační API -** `search/search/admin/v7.0/<endpoints>` 
->Je koncipované jako pomocné API pro administraci repozitáře, indexu, sbírek, titulů, licencí atd...
->Využívá se přdevším v [administrační aplikaci krameria](https://github.com/ceskaexpedice/kramerius-admin-client).
+## [[Administrační API|Admin-API-v7]]
+Je koncipované jako pomocné API pro administraci repozitáře, indexu, sbírek, titulů, licencí atd... Využívá se přdevším v [administrační aplikaci krameria](https://github.com/ceskaexpedice/kramerius-admin-client).
 <details>
 [[Odkaz na Administrační API|Admin-API-v7]]<br>
 [[Autentizace a získání tokenu|Security-API-v7]]
 </details>
 
 
-3. **API poskytující podporu pro ČDK -** `search/search/cdk/v7.0/<endpoints>`
->API pro podporu ČDK. Umožňuje přístup k serveru ČDK, atd.. 
+## [[API poskytující podporu pro ČDK|Admin-API-v7]] 
+API pro podporu ČDK. Umožňuje přístup k serveru ČDK, atd.. 
 
-4. **Harvest API -** - `search/search/harvest/v7.0/<endpoints>` 
->API pro obecnou podporu OAI a sklízení metadat.
+
+## [[Harvest API|Harvest-API-v7]]
+API pro obecnou podporu OAI a sklízení metadat.
 
 <details>
 [[Odkaz na Harvest API|Harvest-API-v7]]<br>
