@@ -37,4 +37,15 @@ Výsledek u nepřihlášeného uživatele bude vypadat následovně:
 }
 ```
 
+Klíče u výstupu mají následující význam: 
+| Klíč           | Typ         | Popis                                      |
+|----------------|-------------|--------------------------------------------|
+| `uid`          | String      | Identifikátor uživatele                    |
+| `authenticated`| Boolean     | Indikátor, zda je uživatel autentizován    |
+| `licenses`     | Array       | Pole obsahující licence připojené k uživateli |
+| `session`      | Object      | Objekt obsahující informace o sezení  |
+| `roles`        | Array       | Pole obsahující role uživatele  |
+
+
+
 
