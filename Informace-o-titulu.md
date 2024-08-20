@@ -96,10 +96,10 @@ Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v p�
 </details>
 
 
-### Existence metadat ve formátu BIBLIO_MODS
+### Existence metadat ve formátu DC nebo BIBLIO_MODS
 
 ```
- HEAD  ~/search/api/client/v7.0/items/{pid}/metadata/mods
+ HEAD  ~/search/api/client/v7.0/items/{pid}/metadata/{format}
 ```
 <details>
 
@@ -108,6 +108,7 @@ Parametry dotazu:
 | Parametr        | Význam                                                                                                               | Povinný
 |-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
 | `pid`           | PID dotazovaného objektu                                                                                             |    ✅  |
+| `format`        | Dotazovaný formát, možné hodnoty jsou `mods`, `dc`                                                                   |    ✅  |
 
 
 Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25) 
@@ -115,10 +116,10 @@ Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v p�
 </details>
 
 
-### Získání metadat ve formátu BIBLIO_MODS
+### Získání metadat 
 
 ```
- GET  ~/search/api/client/v7.0/items/{pid}/metadata/mods
+ GET  ~/search/api/client/v7.0/items/{pid}/metadata/{format}
 ```
 
 <details>
@@ -128,11 +129,12 @@ Parametry dotazu:
 | Parametr        | Význam                                                                                                               | Povinný
 |-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
 | `pid`           | PID dotazovaného objektu                                                                                             |    ✅  |
+| `format`        | Dotazovaný formát, možné hodnoty jsou `mods`, `dc`                                                                   |    ✅  |
 
 
-Vrací metadata ve formátu [BIBLIO_MODS](https://www.loc.gov/standards/mods/mods-guidance.html).
+Vrací metadata ve formátu [BIBLIO_MODS](https://www.loc.gov/standards/mods/mods-guidance.html), případně ve formátu [DC](https://www.dublincore.org/specifications/dublin-core/)
 
 
-Status: 200 - správné odpovědi, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25) 
+Status: 200 - v případě správné odpovědi, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25) 
 
 </details>
