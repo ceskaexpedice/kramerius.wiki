@@ -71,6 +71,26 @@ Odpověď může vypadat následovně:
 }
 ```
 
+| Klíč                 | Datový typ | Popis                                                                 |
+|----------------------|------------|-----------------------------------------------------------------------|
+| `image`              | Objekt     | Obsahuje informace o obrazu.                                          |
+| `image.type`         | Řetězec    | Typ obrázku. Možné hodnoty "tiles" | "image/jp2", "image/jpeg".      |
+| `providedByLicenses` | Pole       | Pole. Obsahuje seznam licencí, které dle kterých se dílo poskytuje pro právě přihlášeného uživatele. (Identifikováneho pomocí `Access tokenu`     |
+| `data`               | Objekt     | Informace o dostupnosti dat, obrázků, ocr, alta, audio souborů atd.. |
+| `data.image.preview` | Boolean    | Indikuje, zda je k dispozici střední náhled obrázku (`true`/`false`).          |
+| `data.image.thumb`   | Boolean    | Indikuje, zda je k dispozici miniatura obrázku (`true`/`false`).       |
+| `data.image.full`    | Boolean    | Indikuje, zda je k dispozici obrázek v plné velikosti (`true`/`false`).|
+| `data.metadata.mods` | Boolean    | Indikuje, zda jsou dostupná metadata ve formátu BIBLIO_MODS (`true`/`false`). |
+| `data.metadata.dc`   | Boolean    | Indikuje, zda jsou dostupná metadata ve formátu Dublin core (`true`/`false`).
+| `data.metadata.dc`   | Boolean    | Indikuje, zda jsou dostupná metadata ve formátu DC (`true`/`false`).   |
+| `data.audio.mp3`     | Boolean    | Indikuje, zda je k dispozici audio ve formátu MP3 (`true`/`false`).    |
+| `data.audio.wav`     | Boolean    | Indikuje, zda je k dispozici audio ve formátu WAV (`true`/`false`).    |
+| `data.audio.ogg`     | Boolean    | Indikuje, zda je k dispozici audio ve formátu OGG (`true`/`false`).    |
+| `data.ocr.text`      | Boolean    | Indikuje, zda je k dispozici OCR výstup ve formátu text (`true`/`false`).|
+| `data.ocr.alto`      | Boolean    | Indikuje, zda je k dispozici OCR výstup ve formátu ALTO (`true`/`false`).|
+| `accessibleLocks`    | Pole       | Pole indikuje dostupné zámky. Vyplňuje se v případě, že je objekt chráněn licencí a zámkem.  TODO: Odkaz na licence|
+
+
 Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25) 
 
 </details>
