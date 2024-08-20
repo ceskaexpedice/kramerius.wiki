@@ -11,6 +11,11 @@ Poskytuje přístup k datům pro koncové klienty. Je přítomné pod následuj�
 
 ## Informace o uživateli
 
+```
+ ~/search/api/client/v7.0/user*
+```
+
+
 Zdroj umožňuje získat informace: 
 * o uživateli
 * o rolích, které má přidělené, 
@@ -209,7 +214,17 @@ Parametry dotazu:
 
 ## Informace o titulu/pidu 
 
+```
+ ~/search/api/client/v7.0/items*
+```
 Umožňuje získat základní info o titulu potřebné pro zobrazení. 
+
+
+### Kontrola existence PIDu
+
+```
+HEAD  ~/search/api/client/v7.0/items/<pid>
+```
 
 
 
