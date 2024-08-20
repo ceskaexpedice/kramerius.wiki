@@ -34,7 +34,7 @@ Parametry dotazu:
 
 | Parametr        | Význam                                                                                                               | Povinný
 |-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
-| `pid`           | PID dotazovaného objektu                                                                                  |    ✅  |
+| `pid`           | PID dotazovaného objektu                                                                                             |    ✅  |
 
 
 
@@ -89,6 +89,25 @@ Odpověď může vypadat následovně:
 | `data.ocr.text`      | Boolean    | Indikuje, zda je k dispozici OCR výstup ve formátu text (`true`/`false`).|
 | `data.ocr.alto`      | Boolean    | Indikuje, zda je k dispozici OCR výstup ve formátu ALTO (`true`/`false`).|
 | `accessibleLocks`    | Pole       | Pole indikuje dostupné zámky. Vyplňuje se v případě, že je objekt chráněn licencí a zámkem.  TODO: Odkaz na licence|
+
+
+Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25) 
+
+</details>
+
+
+### Existence metadat ve formátu BIBLIO_MODS
+
+```
+ HEAD  ~/search/api/client/v7.0/items/{pid}/metadata/mods
+```
+<details>
+
+Parametry dotazu:
+
+| Parametr        | Význam                                                                                                               | Povinný
+|-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
+| `pid`           | PID dotazovaného objektu                                                                                             |    ✅  |
 
 
 Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25) 
