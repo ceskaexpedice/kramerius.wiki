@@ -11,6 +11,7 @@ API je strukturováno do následujících kategorií
 >Je primárně určeno pro získávání a zobrazování dat pro koncové klienty ([Web klient](https://github.com/ceskaexpedice/kramerius-web-client), [mobilní-klient](https://play.google.com/store/apps/details?id=cz.mzk.kramerius.app), atd..)
 <details>
 [[Odkaz na klientské API|Client-API-v7]]
+
 [[Autentizace a získání tokenu|Security-API-v7]]
 </details>
 
