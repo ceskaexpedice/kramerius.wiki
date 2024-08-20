@@ -2,11 +2,9 @@
 
 Článek popisuje použítí API pro systém kramerius. Popis je platný k verzi 7.0.35. 
 
-Kramerius obsahuje Restové API, které umožňuje všechny operace nad systémem. Standardně je dostupné na nainstalovaném serveru pod kontextem: 
+Kramerius obsahuje Restové API, které umožňuje všechny operace nad systémem. Standardně je dostupné na nainstalovaném serveru pod kontextem: `~/search/search/<cathegory>/v7.0/<endpoints>`.  
 
 ## Struktura
-
-`search/search/<cathegory>/v7.0/<endpoints>`.  
 
 API je strukturováno do následujících kategorií:
 
