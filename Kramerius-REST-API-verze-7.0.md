@@ -12,7 +12,7 @@ API je strukturováno do následujících kategorií
 
 2. **Administrátorské API -** `search/search/admin/v7.0/<endpoints>` 
 >Je koncipované jako pomocné API pro administraci repozitáře, indexu, sbírek, titulů, licencí atd...
->Využívá se přdevším v administrační aplikaci krameria.
+>Využívá se přdevším v [administrační aplikaci krameria](https://github.com/ceskaexpedice/kramerius-admin-client).
 
 3. **API poskytující podporu pro ČDK -** `search/search/cdk/v7.0/<endpoints>`
 >API pro podporu ČDK. Umožňuje přístup k serveru ČDK, atd.. 
