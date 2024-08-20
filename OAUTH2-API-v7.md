@@ -19,7 +19,7 @@ sequenceDiagram
     Klient->>Jádro: Požadavek na autentizaci
     JádroKrameria->>Keycloak: Přesměrování na Keycloak
     Uživatel->>Keycloak: Zadání přihlašovacích údajů
-    Keycloak-->>Uživatel: Přesměrování zpět na Klient s `code` parametrem
+    Keycloak-->>Uživatel: Přesměrování zpět na Klient s code parametrem
     Uživatel->>Klient: Předání code parametru
     Klient->>Jádro: Požadavek na token s code parametrem
     Jádro-->>Klient: Odpověď s tokenem
