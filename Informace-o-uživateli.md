@@ -1,4 +1,5 @@
 ## Informace o uživateli
+Poskytne informaci o uživateli přihlášeném pomocí [JWT token](OAUTH2-API-v7) nebo nepřihlášeném
 ```
  ~/search/api/client/v7.0/user*
 ```
