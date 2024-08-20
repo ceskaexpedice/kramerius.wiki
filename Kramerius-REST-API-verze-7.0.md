@@ -9,6 +9,10 @@ API je strukturováno do následujících kategorií
 1. **Klientské API -** `search/search/client/v7.0/<endpoints>`
 >
 >Je primárně určeno pro získávání a zobrazování dat pro koncové klienty ([Web klient](https://github.com/ceskaexpedice/kramerius-web-client), [mobilní-klient](https://play.google.com/store/apps/details?id=cz.mzk.kramerius.app), atd..)
+<details>
+[[Odkaz na klientské API|Client-API-v7]]
+[[Autentizace a získání tokenu|Security-API-v7]]
+</details>
 
 2. **Administrátorské API -** `search/search/admin/v7.0/<endpoints>` 
 >Je koncipované jako pomocné API pro administraci repozitáře, indexu, sbírek, titulů, licencí atd...
