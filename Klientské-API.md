@@ -5,5 +5,5 @@ Poskytuje přístup k datům pro koncové klienty. Je přítomné pod následuj�
 ```
 
 [[Přihlášení a informace o uživateli|Přihlášení-a-informace-o-uživateli]] <br>
-[[Informace o titulu|ItemsResourceV7]]
+[[Informace o titulu|Informace-o-titulu]]
 
