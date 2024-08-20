@@ -146,6 +146,8 @@ Status: 200 - v případě správné odpovědi, 404 - v případě neexistence, 
  HEAD  ~/search/api/client/v7.0/items/{pid}/ocr/{type}
 ```
 
+<details>
+
 Parametry dotazu:
 
 | Parametr        | Význam                                                                                                               | Povinný
@@ -156,11 +158,15 @@ Parametry dotazu:
 
 Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)  nebo 403 v případě, že uživatel nemá práva získat data
 
+</details>
+
 ### Získání OCR dat 
 
 ```
  GET  ~/search/api/client/v7.0/items/{pid}/ocr/{type}
 ```
+
+<details>
 
 | Parametr        | Význam                                                                                                               | Povinný
 |-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
@@ -174,11 +180,16 @@ Vrací TEXT OCR případně ALTO.
 
 Status: 200 - v případě správné odpovědi, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)  nebo 403 v případě, že uživatel nemá práva získat data
 
+</details>
+
 
 ### Existence plného obrázu, IMG_FULL
 
 ```
  HEAD  ~/search/api/client/v7.0/items/{pid}/image
 ```
+
+<details>
+</details>
 
 
