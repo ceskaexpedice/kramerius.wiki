@@ -103,5 +103,25 @@ Klíče u výstupu mají následující význam:
 | `roles`        | Array       | Pole obsahující role uživatele  |
 
 
+## Přihlášení uživatele
+
+Umožnuje klienta přesměrovat na aktivní keycloak přihlášení
+
+```
+ GET  ~/search/api/client/v7.0/user/auth/login
+```
+
+CURL verze 
+```bash
+curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user/auth/login' 
+```
+
+Parametry dotazu:
+| Parametr        | Význam                                                                                                               |
+|-----------------|----------------------------------------------------------------------------------------------------------------------|
+| `redirect_uri`  | Redirekt URI po úspěšném přihlášení                                                                                  | 
+| `type`          | Typ přihlášení, nyní je podporované přihlášení přes federaci(**eduid**), formulář(**form**) nebo kombinované (**all**). Viz Issue [1066](https://github.com/ceskaexpedice/kramerius/issues/1066#issuecomment-2141323292)          | 
+
+
 
 
