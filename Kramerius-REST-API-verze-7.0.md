@@ -5,7 +5,7 @@ Popis je platný k verzi 7.0.35 a vyšší.
 Kramerius obsahuje REST API, které umožňuje všechny operace nad systémem. Standardně je dostupné na nainstalovaném serveru pod kontextem: `~/search/api/*`.  
 
 
-## [[Klientské API|Client-API-v7]]
+## [[Klientské API|Klientské-API]]
 Primárně určeno pro získávání a zobrazování dat pro koncové klienty ([Web klient](https://github.com/ceskaexpedice/kramerius-web-client), [mobilní-klient](https://play.google.com/store/apps/details?id=cz.mzk.kramerius.app), atd..)
 
 ## [[Administrační API|Admin-API-v7]]
