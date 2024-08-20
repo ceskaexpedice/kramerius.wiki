@@ -104,7 +104,8 @@ Na jednotlivé části se lze dotazovat samostatně. Viz:
 ```
 
 
-Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25) 
+Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá 
+[regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25) 
 
 
 </details>
