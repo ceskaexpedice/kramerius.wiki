@@ -1,5 +1,6 @@
 API umožňuje získávat potřebné informace o titulu důležité pro zobrazení.
 
+### Existence dokumentu
 
 ```
  HEAD  ~/search/api/client/v7.0/items/{pid}
@@ -18,6 +19,8 @@ Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v p�
 
 </details>
 
+
+### Informace pidu pro zobrazení
 
 ```
  GET  ~/search/api/client/v7.0/items/{pid}/info
