@@ -20,7 +20,7 @@ API je strukturováno do následujících kategorií:
 >Je koncipované jako pomocné API pro administraci repozitáře, indexu, sbírek, titulů, licencí atd...
 >Využívá se přdevším v [administrační aplikaci krameria](https://github.com/ceskaexpedice/kramerius-admin-client).
 <details>
-[[Odkaz na Administra4n9 API|Admin-API-v7]]<br>
+[[Odkaz na Administrační API|Admin-API-v7]]<br>
 [[Autentizace a získání tokenu|Security-API-v7]]
 </details>
 
@@ -32,7 +32,7 @@ API je strukturováno do následujících kategorií:
 >API pro obecnou podporu OAI a sklízení metadat.
 
 <details>
-[[Odkaz na Administra4n9 API|Admin-API-v7]]<br>
+[[Odkaz na Harvest API|Harvest-API-v7]]<br>
 [[Autentizace a získání tokenu|Security-API-v7]]
 </details>
 
