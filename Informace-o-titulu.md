@@ -17,3 +17,10 @@ Dotaz na existenci pidu v interním repozitáři **akubra**.
 Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25) 
 
 </details>
+
+
+```
+ GET  ~/search/api/client/v7.0/items/{pid}/info
+```
+
+Vrací veškeré informace o dokumentu potřebné pro zobrazení.
