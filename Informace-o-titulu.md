@@ -96,7 +96,7 @@ Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v p�
 </details>
 
 
-### Existence metadat ve formátu DC nebo BIBLIO_MODS
+### Existence metadat
 
 ```
  HEAD  ~/search/api/client/v7.0/items/{pid}/metadata/{format}
