@@ -10,12 +10,6 @@ API je strukturováno do následujících kategorií
 <details>
 Je primárně určeno pro získávání a zobrazování dat pro koncové klienty ([Web klient](https://github.com/ceskaexpedice/kramerius-web-client), (mobilní klient) [https://play.google.com/store/apps/details?id=cz.mzk.kramerius.app], atd..)
 
-Seznam zdrojů a endpointů: 
-<details>
- - **Informace o uživateli** 
-</details>
-
-
 </details>
 
 2. **Administrátorské API - ** `search/search/admin/v7.0/<endpoints>` 
