@@ -201,3 +201,20 @@ Parametry dotazu:
 | `pid`           | Identifikátor objektu. V přípdadě nezadání parametru se automaticky počítá s pidem `uuid:1` - celý repozitář         |         |
 
 
+***
+
+## Informace o titulu/pidu 
+
+Umožňuje získat základní info o titulu potřebné pro zobrazení. 
+
+
+
+***
+
+
+
+## Vyhledávání a přístup do solru
+
+***
+
+## Info resource
