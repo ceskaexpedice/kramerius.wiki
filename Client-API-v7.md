@@ -27,9 +27,9 @@ curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user'
 ```
 
 Parametry dotazu:
-| Parametr             | Význam                                                                                          |
-|----------------------|-------------------------------------------------------------------------------------------------|
-| `sessionAttributes`  | true, false, missing - parametr určuje, zda má vracet informace o tokenu a atributech uživatele |
+| Parametr             | Význam                                                                                          | Povinný
+|----------------------|-------------------------------------------------------------------------------------------------|---------|
+| `sessionAttributes`  | true, false, missing - parametr určuje, zda má vracet informace o tokenu a atributech uživatele |         |
 
 
 
@@ -117,9 +117,9 @@ curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user/auth/login
 ```
 
 Parametry dotazu:
-| Parametr        | Význam                                                                                                               |
-|-----------------|----------------------------------------------------------------------------------------------------------------------|
-| `redirect_uri`  | Redirekt URI po úspěšném přihlášení                                                                                  | 
+| Parametr        | Význam                                                                                                               | Povinný
+|-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
+| `redirect_uri`  | Redirekt URI po úspěšném přihlášení                                                                                  |    ✅   |
 | `type`          | Typ přihlášení, nyní je podporované přihlášení přes federaci(**eduid**), formulář(**form**) nebo kombinované (**all**). Viz Issue [1066](https://github.com/ceskaexpedice/kramerius/issues/1066#issuecomment-2141323292)          | 
 
 
