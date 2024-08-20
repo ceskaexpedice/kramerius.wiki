@@ -2,6 +2,7 @@
 
 Autorizace a autenizace je realizována pomocí protokolu Oauth2. Klient/browser, který se chce autentizovat nejdříve pošle request na jádro krameria na endpoint `~/search/api/client/v7.0/user/login`. Ten ho přesměruje na aktuální keycloak, kde se uživatel autentizuje jedním s podporovaných typů přihlášení (formulář, shibboleth federace,  facebook, google, atd..), následně je přesměrován na konfigurovanou adresu s parametrem `code`. Pomocí parametru je klient/browser schopen získat Access token.  Poté access token používá ve všech voláních na jádro. 
 
+Diagram získání JWT tokenu:
 
 ```mermaid
 sequenceDiagram
@@ -12,7 +13,7 @@ sequenceDiagram
 
     Uživatel->>Klient: Požadavek na přihlášení
     Klient->>Jádro: Požadavek na autentizaci
-    JádroKrameria->>Keycloak: Přesměrování na Keycloak
+    Jádro->>Keycloak: Přesměrování na Keycloak
     Uživatel->>Keycloak: Zadání přihlašovacích údajů
     Keycloak-->>Uživatel: Přesměrování zpět na Klient s code parametrem
     Uživatel->>Klient: Předání code parametru
