@@ -2,7 +2,7 @@
 
 Popis je platný k verzi 7.0.35 a vyšší. 
 
-Kramerius obsahuje REST API, které umožňuje všechny operace nad systémem. Standardně je dostupné na nainstalovaném serveru pod kontextem: `~/search/<kategorie>/v7.0/*`.  
+Kramerius obsahuje REST API, které umožňuje všechny operace nad systémem. Standardně je dostupné na nainstalovaném serveru pod kontextem: `~/search/api/*`.  
 
 
 ## [[Klientské API|Client-API-v7]]
