@@ -10,13 +10,14 @@ API je strukturováno do následujících kategorií
 >
 >Je primárně určeno pro získávání a zobrazování dat pro koncové klienty ([Web klient](https://github.com/ceskaexpedice/kramerius-web-client), (mobilní >klient) [https://play.google.com/store/apps/details?id=cz.mzk.kramerius.app], atd..)
 
-2. **Administrátorské API - ** `search/search/admin/v7.0/<endpoints>` 
->Je koncipované jako pomocné API pro administraci repozitáře, indexu, sbírek, titulů, licencí atd... Využívá se přdevším v administrační aplikaci krameria.
+2. **Administrátorské API -** `search/search/admin/v7.0/<endpoints>` 
+>Je koncipované jako pomocné API pro administraci repozitáře, indexu, sbírek, titulů, licencí atd...
+>Využívá se přdevším v administrační aplikaci krameria.
 
-3.**API poskytující podporu pro ČDK - ** `search/search/cdk/v7.0/<endpoints>`
-<details>API pro podporu ČDK. Umožňuje přístup k serveru ČDK, atd.. </details>
+3.**API poskytující podporu pro ČDK -** `search/search/cdk/v7.0/<endpoints>`
+>API pro podporu ČDK. Umožňuje přístup k serveru ČDK, atd.. 
 
-4. **Harvest API - **`search/search/harvest/v7.0/<endpoints>` 
-<details>API pro obecnou podporu OAI a sklízení metadat.</details>
+4. **Harvest API - ** - `search/search/harvest/v7.0/<endpoints>` 
+>API pro obecnou podporu OAI a sklízení metadat.
 
 Jednotlivé části API mohou podléhat autorizaci, ta je zařízena pomocí přdávání JWT tokenu v hlavčce dotazu. Pokud dotaz neobsahuje hlavičku, jádro krameria bere dotazujícího jako nepříhlášeného uživatele. 
