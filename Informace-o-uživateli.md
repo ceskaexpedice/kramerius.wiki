@@ -6,12 +6,12 @@ Poskytne informaci o uživateli přihlášeném pomocí [JWT token](OAUTH2-API-v
 <details>
 
 
-Zdroj umožňuje získat informace: 
-* o uživateli
-* o rolích, které má přidělené, 
-* o licencích, které může využívat při získávání dokumentů
-* o chráněných atributech získaných z federace
-* o chráněných akcích, které může použít
+Umožňuje získat informace o: 
+* uživateli
+* rolích, které má přidělené, 
+* licencích, které může využívat při získávání dokumentů
+* chráněných atributech získaných z federace
+* chráněných akcích, které může použít
 
 ### Základní informace o uživateli
 
