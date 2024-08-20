@@ -8,7 +8,7 @@ Kramerius obsahuje Restové API, které umožňuje všechny operace nad systéme
 
 API je strukturováno do následujících kategorií:
 
-1. **Klientské API -** `search/search/client/v7.0/<endpoints>`
+1. [[Klientské API - `search/search/client/v7.0/<endpoints>`|Client-API-v7]]
 >
 >Je primárně určeno pro získávání a zobrazování dat pro koncové klienty ([Web klient](https://github.com/ceskaexpedice/kramerius-web-client), [mobilní-klient](https://play.google.com/store/apps/details?id=cz.mzk.kramerius.app), atd..)
 <details>
