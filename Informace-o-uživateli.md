@@ -150,12 +150,12 @@ Parametry dotazu:
 Umožňuje získat access token. 
 
 ```
- GET  ~/search/api/client/v7.0/user/auth/token?code=xxxx
+ GET  ~/search/api/client/v7.0/user/auth/token
 ```
 
 <details>
 
-Parametry dotazu:
+Query parametry:
 | Parametr        | Význam                                                                                                               | Povinný
 |-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
 | `code`          | Parametr pro získání tokenu                                                                                          |    ✅ 
@@ -168,7 +168,7 @@ Parametry dotazu:
 Umožňuje získat informace o [akcích](https://github.com/ceskaexpedice/kramerius/blob/master/shared/common/src/main/java/cz/incad/kramerius/security/SecuredActions.java) na které má uživatel právo. 
 
 ```
- GET  ~/search/api/client/v7.0/user/actions?pid=uuid:1
+ GET  ~/search/api/client/v7.0/user/actions
 ```
 <details>
 
@@ -202,7 +202,7 @@ Příklad výstupu:
     ]
 }
 ```
-Parametry dotazu:
+Query parametry:
 
 | Parametr        | Význam                                                                                                               | Povinný
 |-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
