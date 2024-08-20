@@ -4,6 +4,11 @@ Poskytuje přístup k datům pro koncové klienty. Je přítomné pod následuj�
  ~/search/api/client/v7.0/*
 ```
 
+[UsersResource API](#Informace o uživateli)
+[ItemsResource API](#Informace o titulu/pidu)
+[SearchResource API](#Vyhledávání a přístup do solru)
+
+
 ## Informace o uživateli
 
 Zdroj umožňuje získat informace: 
