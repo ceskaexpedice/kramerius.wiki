@@ -102,6 +102,7 @@ Klíče u výstupu mají následující význam:
 | `session`      | Object      | Objekt obsahující informace o sezení - atributy, expirace tokenu, čas autentizace, atd..   |
 | `roles`        | Array       | Pole obsahující role uživatele  |
 
+Status:
 </details>
 
 ## Přihlášení uživatele
@@ -122,6 +123,7 @@ Parametry dotazu:
 | `redirect_uri`  | Redirekt URI po úspěšném přihlášení                                                                                  |    ✅   |
 | `type`          | Typ přihlášení, nyní je podporované přihlášení přes federaci(**eduid**), formulář(**form**) nebo kombinované (**all**). Viz Issue [1066](https://github.com/ceskaexpedice/kramerius/issues/1066#issuecomment-2141323292)          | 
 
+Status:
 </details>
 
 ## Odhlášení uživatele
@@ -143,6 +145,7 @@ Parametry dotazu:
 |-----------------|----------------------------------------------------------------------------------------------------------------------|
 | `redirect_uri`  | Redirekt URI po úspěšném odhlášení                                                                                  | 
 
+Status:
 </details>
 
 ## Získání tokenu
@@ -161,6 +164,7 @@ Query parametry:
 | `code`          | Parametr pro získání tokenu                                                                                          |    ✅ 
 | `redirect_uri`  | Redirekt URI po úspěšném odhlášení                                                                                   | 
 
+Status:
 </details>
 
 ## Získání informací po povolených akcích
@@ -208,5 +212,5 @@ Příklad výstupu:
 }
 ```
 
-
+Status:
 </details>
