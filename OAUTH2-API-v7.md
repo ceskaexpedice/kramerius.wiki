@@ -15,6 +15,7 @@ sequenceDiagram
     Klient->>Jádro: Požadavek na autentizaci
     Jádro->>Klient: Přesměrování na Keycloak
     Klient->>Keycloak: Dotaz na Keycloak
+    Keycloak->>Klient: Odpověď z Keycloaku - formulář s možnostmi přihlášení
     Uživatel->>Keycloak: Zadání přihlašovacích údajů
     Keycloak-->>Uživatel: Přesměrování zpět na Klient s code parametrem
     Uživatel->>Klient: Předání code parametru
