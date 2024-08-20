@@ -11,15 +11,14 @@ API je strukturováno do následujících kategorií
 Klientské API. Je primárně určeno pro získávání a zobrazování dat pro koncové klienty ([Web klient](https://github.com/ceskaexpedice/kramerius-web-client), (mobilní klient) [https://play.google.com/store/apps/details?id=cz.mzk.kramerius.app], atd..)
 </details>
 
-2. `search/search/admin/v7.0/<endpoints>`- Administrační API. Je koncipované jako pomocné API pro administraci repozitáře, indexu, sbírek, titulů, licencí atd.. 
+2. `search/search/admin/v7.0/<endpoints>` 
+<details>Administrační API. Je koncipované jako pomocné API pro administraci repozitáře, indexu, sbírek, titulů, licencí atd.. </details>
 
-3. `search/search/cdk/v7.0/<endpoints>`- API pro podporu ČDK. Umožňuje přístup k serveru ČDK. 
+3. `search/search/cdk/v7.0/<endpoints>`
+<details>API pro podporu ČDK. Umožňuje přístup k serveru ČDK. </details>
 
-4. `search/search/harvest/v7.0/<endpoints>`- API pro obecnou podporu OAI a sklízení metadat.
-
-
-
-
+4. `search/search/harvest/v7.0/<endpoints>` 
+<details>API pro obecnou podporu OAI a sklízení metadat.</details>
 
 
-**Systém Kramerius poskytuje REST API, které je strukturováno do několika kategorií podle zamýšleného použití.**
+Jednotlivé části API mohou podléhat autorizaci, počítá se s tím, že 
