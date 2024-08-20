@@ -283,10 +283,11 @@ Status: 200 - v případě správné odpovědi, 404 - v případě neexistence, 
 
 </details>
 
+***
 
 ### Dotazy na obrazová data
 
-#### Existence plného obrázu, IMG_FULL
+#### Existence plného obrazu, IMG_FULL
 
 ```
  HEAD  ~/search/api/client/v7.0/items/{pid}/image
