@@ -1,3 +1,4 @@
+## Informace o uživateli
 ```
  ~/search/api/client/v7.0/user*
 ```
