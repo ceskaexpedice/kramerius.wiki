@@ -1,0 +1,1 @@
+API umožňuje získávat potřebné informace o titulu důležité pro zobrazení.
