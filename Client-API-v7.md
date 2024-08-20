@@ -22,9 +22,16 @@ Základní informace o uživateli je možno získat pomocí volání
 ```
 Dotaz pomocí curl příkazu:
 
-```
+```bash
 curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user' 
 ```
+
+Parametry dotazu:
+| Parametr             | Význam                                                                                          |
+|----------------------|-------------------------------------------------------------------------------------------------|
+| `sessionAttributes`  | true, false, missing - parametr určuje, zda má vracet informace o tokenu a atributech uživatele |
+
+
 
 Výsledek u nepřihlášeného uživatele bude vypadat následovně: 
 ```json
@@ -42,6 +49,49 @@ Výsledek u nepřihlášeného uživatele bude vypadat následovně:
 }
 ```
 
+Pokud se přihlásíme a získáme [JWT token](OAUTH2-API-v7), pak výstup může vypadat následovně: 
+ 
+```bash
+
+curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user' \
+--header 'Authorization: Bearer abcdefghijklmn....'
+```
+
+
+```json
+{
+    "uid": "1185@mzk.cz",
+    "authenticated": true,
+    "licenses": [
+        "mzk_public-muo",
+        "mzk_public-contract",
+        "public",
+        "dnnto"
+    ],
+    "session": {
+        "eduPersonEntitlement": "urn:mace:dir:entitlement:common-lib-terms",
+        "eduPersonScopedAffiliation": "[member@neco.cz]",
+        "token_id": "xxxxxxx",
+        "displayName": "Jan Jan",
+        "expiration_time": "1724159862",
+        "eduPersonPrincipalName": "xxx@neco.cz",
+        "eduPersonUniqueId": "xxxx@neco.cz",
+        "expires_in": "10801",
+        "preffered_user_name": "204f1520147d1ac0de3f78b0ac6c2f19bebcca65c6146548d7aa3216106051fb._6ad3c10d03e0fee55dc0f3c69414f0a3b342fd646d",
+        "email": "xxx@neco.cz",
+        "authentication_time": "1724149061"
+    },
+    "roles": [
+        "common_users",
+        "default-roles-kramerius",
+        "dnnt_users",
+        "offline_access",
+        "uma_authorization"
+    ],
+    "name": "Jan Jan",
+    "email": "xxx@neco.cz"
+}
+```
 
 Klíče u výstupu mají následující význam: 
 | Klíč           | Typ         | Popis                                      |
@@ -49,10 +99,9 @@ Klíče u výstupu mají následující význam:
 | `uid`          | String      | Identifikátor uživatele                    |
 | `authenticated`| Boolean     | Indikátor, zda je uživatel autentizován    |
 | `licenses`     | Array       | Pole obsahující licence připojené k uživateli |
-| `session`      | Object      | Objekt obsahující informace o sezení  |
+| `session`      | Object      | Objekt obsahující informace o sezení - atributy, expirace tokenu, čas autentizace, atd..   |
 | `roles`        | Array       | Pole obsahující role uživatele  |
 
 
-Pokud se přihlásíme, získáme JWT Token, mů
 
 
