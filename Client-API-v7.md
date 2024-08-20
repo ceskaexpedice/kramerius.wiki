@@ -1,0 +1,1 @@
+Inforamce o klientském API
