@@ -158,7 +158,7 @@ Parametry dotazu:
 
 ## Získání informací po povolených akcích
 
-Umožňuje získat informace o akcích na které má uživatel právo. 
+Umožňuje získat informace o [akcích](https://github.com/ceskaexpedice/kramerius/blob/master/shared/common/src/main/java/cz/incad/kramerius/security/SecuredActions.java) na které má uživatel právo. 
 
 ```
  GET  ~/search/api/client/v7.0/user/actions?pid=uuid:1
