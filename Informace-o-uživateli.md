@@ -1,39 +1,31 @@
 ## Informace o uživateli
-Poskytne informaci o uživateli přihlášeném pomocí [JWT token](OAUTH2-API-v7) nebo nepřihlášeném
-```
- GET ~/search/api/client/v7.0/user
-```
-<details>
-
-
+Poskytne informaci o uživateli přihlášeném pomocí [JWT token](OAUTH2-API-v7) nebo nepřihlášeném.
 Umožňuje získat informace o: 
+
 * uživateli
 * rolích, které má přidělené, 
 * licencích, které může využívat při získávání dokumentů
 * chráněných atributech získaných z federace
 * chráněných akcích, které může použít
 
-### Základní informace o uživateli
-
-Základní informace o uživateli je možno získat pomocí volání
-
 ```
- GET  ~/search/api/client/v7.0/user
+ GET ~/search/api/client/v7.0/user
 ```
-Dotaz pomocí curl příkazu:
+<details>
 
-```bash
-curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user' 
-```
 
 Query parametry:
 | Parametr             | Význam                                                                                          | Povinný
 |----------------------|-------------------------------------------------------------------------------------------------|---------|
 | `sessionAttributes`  | true, false, missing - parametr určuje, zda má vracet informace o tokenu a atributech uživatele |         |
 
+Dotaz pro nepřihlášeného uživatele:
 
+```bash
+curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user' 
+```
 
-Výsledek u nepřihlášeného uživatele bude vypadat následovně: 
+Odpověď: 
 ```json
 {
   "uid": "not_logged",
@@ -49,14 +41,15 @@ Výsledek u nepřihlášeného uživatele bude vypadat následovně:
 }
 ```
 
-Pokud se přihlásíme, pak výstup může vypadat následovně: 
- 
+
+Dotaz pro přihlášeného uživatele: 
 ```bash
 
 curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user?sessionAttributes=true' \
 --header 'Authorization: Bearer abcdefghijklmn....'
 ```
 
+Odpověď: 
 
 ```json
 {
