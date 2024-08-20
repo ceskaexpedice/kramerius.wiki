@@ -358,7 +358,7 @@ Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v p�
 
 </details>
 
-#### Získání audiostremu
+#### Získání audiostreamu
 
 ```
  GET ~/search/api/client/v7.0/items/{pid}/audio/{type}
@@ -378,5 +378,20 @@ U audio streamu lze získat  rozsah dat pomocí hlavičky `Range`, viz https://w
 ***
 
 ### Endpointy přítomné v případě specifického modelu
+
+#### Sbírky, získání výstřižků
+ 
+
+```
+ GET ~/search/api/client/v7.0/items/{pid}/collection/cuttings
+```
+<details>
+
+
+| Parametr        | Význam                                                                                                               | Povinný
+|-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
+| `pid`           | PID dotazovaného objektu/sbírky                                                                                      |    ✅  |
+
+</details>
 
 
