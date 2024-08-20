@@ -1,4 +1,4 @@
-Poskytuje přístup k datům pro koncové klienty. Je přítomné pod následujícím kontextetem: 
+Poskytuje přístup k datům pro koncové klienty. Je přítomné pod následujícím kontextem: 
 
 ```
  ~/search/api/client/v7.0/*
