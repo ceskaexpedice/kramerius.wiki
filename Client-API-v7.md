@@ -10,15 +10,31 @@ Zdroj umožňuje získat informace:
 * o uživateli
 * o rolích, které má přidělené, 
 * o licencích, které může využívat při získávání dokumentů
-* o chráněných akcích, které může použít
 * o chráněných atributech získaných z federace
+* o chráněných akcích, které může použít
 
-### Základní inforace o uživateli
+### Základní informace o uživateli
 
-Základní informace o uživateli je možno získat 
+Základní informace o uživateli je možno získat pomocí volání
 
 ```
  GET  ~/search/api/client/v7.0/user
+```
+
+Výsledek u nepřihlášeného uživatele bude vypadat následovně: 
+```json
+{
+  "uid": "not_logged",
+  "authenticated": false,
+  "licenses": [
+  ],
+  "session": {
+
+  },
+  "roles": [
+    "common_users"
+  ]
+}
 ```
 
 
