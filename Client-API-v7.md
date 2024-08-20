@@ -4,9 +4,9 @@ Poskytuje přístup k datům pro koncové klienty. Je přítomné pod následuj�
  ~/search/api/client/v7.0/*
 ```
 
-[UsersResource API](#informace-o-uzivateli)
-[ItemsResource API](#informace-o-titulupidu)
-
+- [UsersResource API](#informace-o-uzivateli)
+- [ItemsResource API](#informace-o-titulupidu)
+- [SearchResource API](#vyhledávání-a-přístup-do-solru)
 
 
 ## Informace o uživateli
@@ -206,7 +206,6 @@ Parametry dotazu:
 | `pid`           | Identifikátor objektu. V přípdadě nezadání parametru se automaticky počítá s pidem `uuid:1` - celý repozitář         |         |
 
 
-***
 
 ## Informace o titulu/pidu 
 
@@ -214,7 +213,6 @@ Umožňuje získat základní info o titulu potřebné pro zobrazení.
 
 
 
-***
 
 
 
