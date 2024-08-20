@@ -7,11 +7,6 @@ Kramerius obsahuje REST API, které umožňuje všechny operace nad systémem. S
 ## [[Klientské API|Client-API-v7]]
 Primárně určeno pro získávání a zobrazování dat pro koncové klienty ([Web klient](https://github.com/ceskaexpedice/kramerius-web-client), [mobilní-klient](https://play.google.com/store/apps/details?id=cz.mzk.kramerius.app), atd..)
 
-API je strukturováno do následujících kategorií:
-
-1. [[Klientské API|Client-API-v7]]
->
->Je primárně určeno pro získávání a zobrazování dat pro koncové klienty ([Web klient](https://github.com/ceskaexpedice/kramerius-web-client), [mobilní-klient](https://play.google.com/store/apps/details?id=cz.mzk.kramerius.app), atd..)
 <details>
 [[Odkaz na klientské API|Client-API-v7]]<br>
 [[Autentizace a získání tokenu|Security-API-v7]]
