@@ -295,17 +295,42 @@ Status: 200 - v případě správné odpovědi, 404 - v případě neexistence, 
 Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)  nebo 403 v případě, že uživatel nemá práva získat data
 </details>
 
-#### Získání plného obrázu, IMG_FULL
+#### Získání plného obrazu, IMG_FULL
 
 ```
  GET  ~/search/api/client/v7.0/items/{pid}/image
 ```
 <details>
 
+| Parametr        | Význam                                                                                                               | Povinný
+|-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
+| `pid`           | PID dotazovaného objektu                                                                                             |    ✅  |
+
+
 Získání plného obrazu z datového streamu `IMG_FULL`. V případě, že data jsou ve formátu [JPEG 2000](https://en.wikipedia.org/wiki/JPEG_2000) případně 
  [DJVU](https://en.wikipedia.org/wiki/DjVu) dochází ke konverzi na typ `image/jpeg` 
 
 Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)  nebo 403 v případě, že uživatel nemá práva získat data
+
+</details>
+
+#### Získání náhledů 
+
+```
+ GET  ~/search/api/client/v7.0/items/{pid}/image/{type}
+```
+
+<details>
+
+| Parametr        | Význam                                                                                                               | Povinný
+|-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
+| `pid`           | PID dotazovaného objektu                                                                                             |    ✅  |
+| `type`          | Typ náhledu. Možné hodnoty preview (pro stream IMG_PREVIEW) nebo thumb (pro stream IMG_THUMB)                        |    ✅  |
+
+
+Získání náhledu středního `IMG_PREVIEW` a malého `IMG_THUMB`. 
+
+Status: 200 - v případě správné odpovědi, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)  nebo 403 v případě, že uživatel nemá práva získat data. Poznámka: 403 je možno dostat pouze v případě středního náhledu, malý náhled je dostupný vždy
 
 </details>
 
