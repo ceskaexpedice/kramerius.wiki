@@ -156,4 +156,48 @@ Parametry dotazu:
 | `redirect_uri`  | Redirekt URI po úspěšném odhlášení                                                                                   | 
 
 
+## Získání informací po povolených akcích
+
+Umožňuje získat informace o akcích na které má uživatel právo. 
+
+```
+ GET  ~/search/api/client/v7.0/user/actions?pid=uuid:1
+```
+
+Příklad výstupu: 
+```json
+
+{
+    "actions": [
+        "a_read",
+        "a_pdf_read",
+        "a_delete",
+        "a_process_edit",
+        "a_process_read",
+        "a_owner_process_edit",
+        "a_index",
+        "a_rebuild_processing_index",
+        "a_import",
+        "a_set_accessibility",
+        "a_statistics",
+        "a_statistics_edit",
+        "a_export_replications",
+        "a_import_replications",
+        "a_rights_edit",
+        "a_criteria_read",
+        "a_collections_read",
+        "a_collections_edit",
+        "a_able_tobe_part_of_collections",
+        "a_generate_nkplogs",
+        "a_roles_edit",
+        "a_admin_read"
+    ]
+}
+```
+Parametry dotazu:
+
+| Parametr        | Význam                                                                                                               | Povinný
+|-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
+| `pid`           | Identifikátor objektu. V přípdadě nezadání parametru se automaticky počítá s pidem `uuid:1` - celý repozitář         |         |
+
 
