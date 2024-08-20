@@ -17,7 +17,7 @@ API je strukturováno do následujících kategorií
 3.**API poskytující podporu pro ČDK -** `search/search/cdk/v7.0/<endpoints>`
 >API pro podporu ČDK. Umožňuje přístup k serveru ČDK, atd.. 
 
-4. **Harvest API - ** - `search/search/harvest/v7.0/<endpoints>` 
+4. **Harvest API -** - `search/search/harvest/v7.0/<endpoints>` 
 >API pro obecnou podporu OAI a sklízení metadat.
 
 Jednotlivé části API mohou podléhat autorizaci, ta je zařízena pomocí přdávání JWT tokenu v hlavčce dotazu. Pokud dotaz neobsahuje hlavičku, jádro krameria bere dotazujícího jako nepříhlášeného uživatele. 
