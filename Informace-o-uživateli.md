@@ -163,7 +163,7 @@ Query parametry:
 Status:
 </details>
 
-## Získání informací po povolených akcích
+## Získání informací o povolených akcích
 
 Umožňuje získat informace o [akcích](https://github.com/ceskaexpedice/kramerius/blob/master/shared/common/src/main/java/cz/incad/kramerius/security/SecuredActions.java) na které má uživatel právo. 
 
