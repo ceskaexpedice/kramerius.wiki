@@ -374,3 +374,9 @@ U audio streamu lze získat  rozsah dat pomocí hlavičky `Range`, viz https://w
 
 </details>
 
+
+***
+
+### Endpointy přítomné v případě specifického modelu
+
+
