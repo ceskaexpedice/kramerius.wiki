@@ -123,5 +123,23 @@ Parametry dotazu:
 | `type`          | Typ přihlášení, nyní je podporované přihlášení přes federaci(**eduid**), formulář(**form**) nebo kombinované (**all**). Viz Issue [1066](https://github.com/ceskaexpedice/kramerius/issues/1066#issuecomment-2141323292)          | 
 
 
+## Odhlášení uživatele
+
+Umožnuje odhlásit klienta z keycloaku i z jádra krameria
+
+```
+ GET  ~/search/api/client/v7.0/user/auth/logout
+```
+
+CURL verze 
+```bash
+curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user/auth/logout' 
+```
+
+Parametry dotazu:
+| Parametr        | Význam                                                                                                               |
+|-----------------|----------------------------------------------------------------------------------------------------------------------|
+| `redirect_uri`  | Redirekt URI po úspěšném odhlášení                                                                                  | 
+
 
 
