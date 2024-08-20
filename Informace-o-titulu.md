@@ -75,7 +75,7 @@ Odpověď může vypadat následovně:
 |----------------------|------------|-----------------------------------------------------------------------|
 | `image`              | Objekt     | Obsahuje informace o obrazu.                                          |
 | `image.type`         | Řetězec    | Typ obrázku. Možné hodnoty `tiles`, `image/jp2`, `image/jpeg`.      |
-| `providedByLicenses` | Pole       | Pole. Obsahuje seznam licencí, které dle kterých se dílo poskytuje pro právě přihlášeného uživatele. (Identifikováneho pomocí `Access tokenu`     |
+| `providedByLicenses` | Pole       | Pole. Obsahuje seznam licencí, které dle kterých se dílo poskytuje pro právě přihlášeného uživatele. (Identifikováneho pomocí `Access tokenu`)    |
 | `data`               | Objekt     | Informace o dostupnosti dat, obrázků, ocr, alta, audio souborů atd.. |
 | `data.image.preview` | Boolean    | Indikuje, zda je k dispozici střední náhled obrázku (`true`/`false`).          |
 | `data.image.thumb`   | Boolean    | Indikuje, zda je k dispozici miniatura obrázku (`true`/`false`).       |
