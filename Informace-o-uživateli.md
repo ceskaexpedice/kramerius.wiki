@@ -171,6 +171,11 @@ Umožňuje získat informace o [akcích](https://github.com/ceskaexpedice/kramer
  GET  ~/search/api/client/v7.0/user/actions
 ```
 <details>
+Query parametry:
+
+| Parametr        | Význam                                                                                                               | Povinný
+|-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
+| `pid`           | Identifikátor objektu. V přípdadě nezadání parametru se automaticky počítá s pidem `uuid:1` - celý repozitář         |         |
 
 Příklad výstupu: 
 ```json
@@ -202,11 +207,6 @@ Příklad výstupu:
     ]
 }
 ```
-Query parametry:
-
-| Parametr        | Význam                                                                                                               | Povinný
-|-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
-| `pid`           | Identifikátor objektu. V přípdadě nezadání parametru se automaticky počítá s pidem `uuid:1` - celý repozitář         |         |
 
 
 </details>
