@@ -1,23 +1,31 @@
+# REST API v systému Kramerius
+
 Článek popisuje použítí API pro systém kramerius. Popis je platný k verzi 7.0.35. 
 
 Kramerius obsahuje Restové API, které umožňuje všechny operace nad systémem. Standardně je dostupné na nainstalovaném serveru pod kontextem: 
 
+## Struktura
+
 `search/search/<cathegory>/v7.0/<endpoints>`.  
 
-API je strukturováno do následujících kategorií
+API je strukturováno do následujících kategorií:
 
 1. **Klientské API -** `search/search/client/v7.0/<endpoints>`
 >
 >Je primárně určeno pro získávání a zobrazování dat pro koncové klienty ([Web klient](https://github.com/ceskaexpedice/kramerius-web-client), [mobilní-klient](https://play.google.com/store/apps/details?id=cz.mzk.kramerius.app), atd..)
 <details>
-[[Odkaz na klientské API|Client-API-v7]]
-
+[[Odkaz na klientské API|Client-API-v7]]<br>
 [[Autentizace a získání tokenu|Security-API-v7]]
 </details>
 
-2. **Administrátorské API -** `search/search/admin/v7.0/<endpoints>` 
+2. **Administra4n9 API -** `search/search/admin/v7.0/<endpoints>` 
 >Je koncipované jako pomocné API pro administraci repozitáře, indexu, sbírek, titulů, licencí atd...
 >Využívá se přdevším v [administrační aplikaci krameria](https://github.com/ceskaexpedice/kramerius-admin-client).
+<details>
+[[Odkaz na Administra4n9 API|Admin-API-v7]]<br>
+[[Autentizace a získání tokenu|Security-API-v7]]
+</details>
+
 
 3. **API poskytující podporu pro ČDK -** `search/search/cdk/v7.0/<endpoints>`
 >API pro podporu ČDK. Umožňuje přístup k serveru ČDK, atd.. 
@@ -25,7 +33,14 @@ API je strukturováno do následujících kategorií
 4. **Harvest API -** - `search/search/harvest/v7.0/<endpoints>` 
 >API pro obecnou podporu OAI a sklízení metadat.
 
+<details>
+[[Odkaz na Administra4n9 API|Admin-API-v7]]<br>
+[[Autentizace a získání tokenu|Security-API-v7]]
+</details>
+
 
 ***
+
+### Bezpečnost
 
 Jednotlivé části API mohou podléhat autorizaci, ta je zařízena pomocí přdávání JWT tokenu v hlavčce dotazu. Pokud dotaz neobsahuje hlavičku, jádro krameria bere dotazujícího jako nepříhlášeného uživatele. 
