@@ -142,4 +142,18 @@ Parametry dotazu:
 | `redirect_uri`  | Redirekt URI po úspěšném odhlášení                                                                                  | 
 
 
+## Získání tokenu
+
+Umožňuje získat access token. 
+
+```
+ GET  ~/search/api/client/v7.0/user/auth/token?code=xxxx
+```
+Parametry dotazu:
+| Parametr        | Význam                                                                                                               | Povinný
+|-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
+| `code`          | Parametr pro získání tokenu                                                                                          |    ✅ 
+| `redirect_uri`  | Redirekt URI po úspěšném odhlášení                                                                                   | 
+
+
 
