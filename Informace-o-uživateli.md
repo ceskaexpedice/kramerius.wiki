@@ -104,17 +104,16 @@ Umožnuje přihlásit klienta
  GET  ~/search/api/client/v7.0/user/auth/login
 ```
 <details>
-
-CURL verze 
-```bash
-curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user/auth/login' 
-```
-
-Parametry dotazu:
+Query parametry:
 | Parametr        | Význam                                                                                                               | Povinný
 |-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
 | `redirect_uri`  | Redirekt URI po úspěšném přihlášení                                                                                  |    ✅   |
 | `type`          | Typ přihlášení, nyní je podporované přihlášení přes federaci(**eduid**), formulář(**form**) nebo kombinované (**all**). Viz Issue [1066](https://github.com/ceskaexpedice/kramerius/issues/1066#issuecomment-2141323292)          | 
+
+Dotaz: 
+```bash
+curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user/auth/login' 
+```
 
 Status:
 </details>
@@ -122,21 +121,21 @@ Status:
 ## Odhlášení uživatele
 
 Umožnuje odhlásit klienta z keycloaku i z jádra Krameria
-
 ```
  GET  ~/search/api/client/v7.0/user/auth/logout
 ```
 <details>
-
-CURL verze 
-```bash
-curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user/auth/logout' 
-```
-
 Parametry dotazu:
 | Parametr        | Význam                                                                                                               |
 |-----------------|----------------------------------------------------------------------------------------------------------------------|
 | `redirect_uri`  | Redirekt URI po úspěšném odhlášení                                                                                  | 
+
+
+Dotaz: 
+```bash
+curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user/auth/logout' 
+```
+
 
 Status:
 </details>
