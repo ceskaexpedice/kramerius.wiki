@@ -138,3 +138,47 @@ Vrací metadata ve formátu [BIBLIO_MODS](https://www.loc.gov/standards/mods/mod
 Status: 200 - v případě správné odpovědi, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25) 
 
 </details>
+
+
+### Existence OCR 
+
+```
+ HEAD  ~/search/api/client/v7.0/items/{pid}/ocr/{type}
+```
+
+Parametry dotazu:
+
+| Parametr        | Význam                                                                                                               | Povinný
+|-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
+| `pid`           | PID dotazovaného objektu                                                                                             |    ✅  |
+| `type`          | Typ ocr. Možné hodnoty `text`, `alto`                                                                                |    ✅  |
+
+
+Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)  nebo 403 v případě, že uživatel nemá práva získat data
+
+### Získání OCR dat 
+
+```
+ GET  ~/search/api/client/v7.0/items/{pid}/ocr/{type}
+```
+
+| Parametr        | Význam                                                                                                               | Povinný
+|-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
+| `pid`           | PID dotazovaného objektu                                                                                             |    ✅  |
+| `type`          | Typ ocr. Možné hodnoty `text`, `alto`                                                                                |    ✅  |
+
+
+
+Vrací TEXT OCR případně ALTO. 
+
+
+Status: 200 - v případě správné odpovědi, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)  nebo 403 v případě, že uživatel nemá práva získat data
+
+
+### Existence plného obrázu, IMG_FULL
+
+```
+ HEAD  ~/search/api/client/v7.0/items/{pid}/image
+```
+
+
