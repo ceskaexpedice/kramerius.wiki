@@ -20,7 +20,7 @@ API pro obecnou podporu OAI a sklízení metadat.
 
 ***
 
-### Bezpečnost
+## Bezpečnost
 
 Jednotlivé části API mohou podléhat autorizaci, ta je zařízena pomocí přdávání JWT tokenu v hlavčce dotazu. Pokud dotaz neobsahuje hlavičku, jádro krameria bere dotazujícího jako nepříhlášeného uživatele. 
 
