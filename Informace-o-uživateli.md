@@ -26,7 +26,7 @@ Dotaz pomocí curl příkazu:
 curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user' 
 ```
 
-Parametry dotazu:
+Query parametry:
 | Parametr             | Význam                                                                                          | Povinný
 |----------------------|-------------------------------------------------------------------------------------------------|---------|
 | `sessionAttributes`  | true, false, missing - parametr určuje, zda má vracet informace o tokenu a atributech uživatele |         |
@@ -49,11 +49,11 @@ Výsledek u nepřihlášeného uživatele bude vypadat následovně:
 }
 ```
 
-Pokud se přihlásíme a získáme [JWT token](OAUTH2-API-v7), pak výstup může vypadat následovně: 
+Pokud se přihlásíme, pak výstup může vypadat následovně: 
  
 ```bash
 
-curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user' \
+curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user?sessionAttributes=true' \
 --header 'Authorization: Bearer abcdefghijklmn....'
 ```
 
