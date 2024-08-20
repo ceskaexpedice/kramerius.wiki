@@ -1,7 +1,7 @@
 ## Informace o uživateli
 Poskytne informaci o uživateli přihlášeném pomocí [JWT token](OAUTH2-API-v7) nebo nepřihlášeném
 ```
- ~/search/api/client/v7.0/user*
+ GET ~/search/api/client/v7.0/user*
 ```
 <details>
 
@@ -105,6 +105,7 @@ Klíče u výstupu mají následující význam:
 </details>
 
 ## Přihlášení uživatele
+Umožnuje přihlásit klienta
 ```
  GET  ~/search/api/client/v7.0/user/auth/login
 ```
@@ -125,7 +126,7 @@ Parametry dotazu:
 
 ## Odhlášení uživatele
 
-Umožnuje odhlásit klienta z keycloaku i z jádra krameria
+Umožnuje odhlásit klienta z keycloaku i z jádra Krameria
 
 ```
  GET  ~/search/api/client/v7.0/user/auth/logout
