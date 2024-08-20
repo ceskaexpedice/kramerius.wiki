@@ -104,7 +104,9 @@ Umožnuje přihlásit klienta
  GET  ~/search/api/client/v7.0/user/auth/login
 ```
 <details>
+
 Query parametry:
+
 | Parametr        | Význam                                                                                                               | Povinný
 |-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
 | `redirect_uri`  | Redirekt URI po úspěšném přihlášení                                                                                  |    ✅   |
@@ -125,7 +127,9 @@ Umožnuje odhlásit klienta z keycloaku i z jádra Krameria
  GET  ~/search/api/client/v7.0/user/auth/logout
 ```
 <details>
+
 Parametry dotazu:
+
 | Parametr        | Význam                                                                                                               |
 |-----------------|----------------------------------------------------------------------------------------------------------------------|
 | `redirect_uri`  | Redirekt URI po úspěšném odhlášení                                                                                  | 
