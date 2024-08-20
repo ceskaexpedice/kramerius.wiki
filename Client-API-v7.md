@@ -4,16 +4,12 @@ Poskytuje přístup k datům pro koncové klienty. Je přítomné pod následuj�
  ~/search/api/client/v7.0/*
 ```
 
-- [UsersResource API](#informace-o-uzivateli)
-- [ItemsResource API](#informace-o-titulupidu)
-- [SearchResource API](#vyhledávání-a-přístup-do-solru)
-
 
 ## Informace o uživateli
-
 ```
  ~/search/api/client/v7.0/user*
 ```
+<details>
 
 
 Zdroj umožňuje získat informace: 
@@ -112,14 +108,13 @@ Klíče u výstupu mají následující význam:
 | `session`      | Object      | Objekt obsahující informace o sezení - atributy, expirace tokenu, čas autentizace, atd..   |
 | `roles`        | Array       | Pole obsahující role uživatele  |
 
+</details>
 
 ## Přihlášení uživatele
-
-Umožnuje klienta přesměrovat na aktivní keycloak přihlášení
-
 ```
  GET  ~/search/api/client/v7.0/user/auth/login
 ```
+<details>
 
 CURL verze 
 ```bash
@@ -132,6 +127,7 @@ Parametry dotazu:
 | `redirect_uri`  | Redirekt URI po úspěšném přihlášení                                                                                  |    ✅   |
 | `type`          | Typ přihlášení, nyní je podporované přihlášení přes federaci(**eduid**), formulář(**form**) nebo kombinované (**all**). Viz Issue [1066](https://github.com/ceskaexpedice/kramerius/issues/1066#issuecomment-2141323292)          | 
 
+</details>
 
 ## Odhlášení uživatele
 
@@ -140,6 +136,7 @@ Umožnuje odhlásit klienta z keycloaku i z jádra krameria
 ```
  GET  ~/search/api/client/v7.0/user/auth/logout
 ```
+<details>
 
 CURL verze 
 ```bash
@@ -151,6 +148,7 @@ Parametry dotazu:
 |-----------------|----------------------------------------------------------------------------------------------------------------------|
 | `redirect_uri`  | Redirekt URI po úspěšném odhlášení                                                                                  | 
 
+</details>
 
 ## Získání tokenu
 
@@ -159,12 +157,16 @@ Umožňuje získat access token.
 ```
  GET  ~/search/api/client/v7.0/user/auth/token?code=xxxx
 ```
+
+<details>
+
 Parametry dotazu:
 | Parametr        | Význam                                                                                                               | Povinný
 |-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
 | `code`          | Parametr pro získání tokenu                                                                                          |    ✅ 
 | `redirect_uri`  | Redirekt URI po úspěšném odhlášení                                                                                   | 
 
+</details>
 
 ## Získání informací po povolených akcích
 
@@ -173,6 +175,7 @@ Umožňuje získat informace o [akcích](https://github.com/ceskaexpedice/kramer
 ```
  GET  ~/search/api/client/v7.0/user/actions?pid=uuid:1
 ```
+<details>
 
 Příklad výstupu: 
 ```json
@@ -211,6 +214,7 @@ Parametry dotazu:
 | `pid`           | Identifikátor objektu. V přípdadě nezadání parametru se automaticky počítá s pidem `uuid:1` - celý repozitář         |         |
 
 
+</details>
 
 ## Informace o titulu/pidu 
 
