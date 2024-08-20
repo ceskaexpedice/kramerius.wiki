@@ -20,6 +20,11 @@ Základní informace o uživateli je možno získat pomocí volání
 ```
  GET  ~/search/api/client/v7.0/user
 ```
+Dotaz pomocí curl příkazu:
+
+```
+curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user' 
+```
 
 Výsledek u nepřihlášeného uživatele bude vypadat následovně: 
 ```json
@@ -37,6 +42,7 @@ Výsledek u nepřihlášeného uživatele bude vypadat následovně:
 }
 ```
 
+
 Klíče u výstupu mají následující význam: 
 | Klíč           | Typ         | Popis                                      |
 |----------------|-------------|--------------------------------------------|
@@ -47,5 +53,6 @@ Klíče u výstupu mají následující význam:
 | `roles`        | Array       | Pole obsahující role uživatele  |
 
 
+Pokud se přihlásíme, získáme JWT Token, mů
 
 
