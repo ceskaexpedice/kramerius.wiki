@@ -16,7 +16,7 @@ API je strukturováno do následujících kategorií:
 [[Autentizace a získání tokenu|Security-API-v7]]
 </details>
 
-2. **Administra4n9 API -** `search/search/admin/v7.0/<endpoints>` 
+2. **Administrační API -** `search/search/admin/v7.0/<endpoints>` 
 >Je koncipované jako pomocné API pro administraci repozitáře, indexu, sbírek, titulů, licencí atd...
 >Využívá se přdevším v [administrační aplikaci krameria](https://github.com/ceskaexpedice/kramerius-admin-client).
 <details>
