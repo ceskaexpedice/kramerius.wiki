@@ -26,7 +26,8 @@ Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v p�
  GET  ~/search/api/client/v7.0/items/{pid}/info
 ```
 
-Vrací veškeré informace o dokumentu potřebné pro zobrazení.
+Vrací veškeré informace o dokumentu potřebné pro zobrazení. 
+
 
 <details>
 
@@ -91,9 +92,30 @@ Odpověď může vypadat následovně:
 | `accessibleLocks`    | Pole       | Pole indikuje dostupné zámky. Vyplňuje se v případě, že je objekt chráněn licencí a zámkem.  TODO: Odkaz na licence|
 
 
+Na jednotlivé části se lze dotazovat samostatně. Viz: 
+
+
+```
+ GET  ~/search/api/client/v7.0/items/{pid}/info/data
+ GET  ~/search/api/client/v7.0/items/{pid}/info/providedByLicenses
+ GET  ~/search/api/client/v7.0/items/{pid}/info/image
+
+```
+
+
 Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25) 
 
+
 </details>
+
+
+### Informace o struktuře
+
+```
+ GET  ~/search/api/client/v7.0/items/{pid}/info/structure
+```
+
+Vrací informace o struktuře objektu tak jak je uložený v `akubře` a `processing indexu`
 
 
 ### Existence metadat
