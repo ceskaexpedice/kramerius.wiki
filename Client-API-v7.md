@@ -5,6 +5,8 @@ Poskytuje přístup k datům pro koncové klienty. Je přítomné pod následuj�
 ```
 
 [UsersResource API](#informace-o-uzivateli)
+[ItemsResource API](#informace-o-titulupidu)
+
 
 
 ## Informace o uživateli
