@@ -1,6 +1,6 @@
 API umožňuje získávat potřebné informace o titulu důležité pro zobrazení.
 
-### Dotazy obecné informace
+### Dotazy na obecné informace
 
 #### Existence dokumentu
 
@@ -238,7 +238,8 @@ Status: 200 - v případě správné odpovědi, 404 - v případě neexistence, 
 
 </details>
 
-
+***
+### Dotazy na OCR data
 
 #### Existence OCR 
 
@@ -283,7 +284,9 @@ Status: 200 - v případě správné odpovědi, 404 - v případě neexistence, 
 </details>
 
 
-### Existence plného obrázu, IMG_FULL
+### Dotazy na obrazová data
+
+#### Existence plného obrázu, IMG_FULL
 
 ```
  HEAD  ~/search/api/client/v7.0/items/{pid}/image
@@ -292,7 +295,7 @@ Status: 200 - v případě správné odpovědi, 404 - v případě neexistence, 
 Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)  nebo 403 v případě, že uživatel nemá práva získat data
 </details>
 
-### Získání plného obrázu, IMG_FULL
+#### Získání plného obrázu, IMG_FULL
 
 ```
  GET  ~/search/api/client/v7.0/items/{pid}/image
@@ -305,3 +308,4 @@ Získání plného obrazu z datového streamu `IMG_FULL`. V případě, že data
 Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)  nebo 403 v případě, že uživatel nemá práva získat data
 
 </details>
+
