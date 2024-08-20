@@ -113,3 +113,26 @@ Parametry dotazu:
 Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25) 
 
 </details>
+
+
+### Získání metadat ve formátu BIBLIO_MODS
+
+```
+ GET  ~/search/api/client/v7.0/items/{pid}/metadata/mods
+```
+
+<details>
+
+Parametry dotazu:
+
+| Parametr        | Význam                                                                                                               | Povinný
+|-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
+| `pid`           | PID dotazovaného objektu                                                                                             |    ✅  |
+
+
+Vrací metadata ve formátu [BIBLIO_MODS](https://www.loc.gov/standards/mods/mods-guidance.html).
+
+
+Status: 200 - správné odpovědi, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25) 
+
+</details>
