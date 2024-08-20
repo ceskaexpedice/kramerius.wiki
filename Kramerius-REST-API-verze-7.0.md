@@ -20,9 +20,9 @@ API pro obecnou podporu OAI a sklízení metadat.
 
 ***
 
-## Bezpečnost
+## [[Bezpečnost|OAUTH2-API-v7]]
 
-Jednotlivé části API mohou podléhat autorizaci, ta je zařízena pomocí přdávání JWT tokenu v hlavčce dotazu. Pokud dotaz neobsahuje hlavičku, jádro krameria bere dotazujícího jako nepříhlášeného uživatele. 
+Jednotlivé části API mohou podléhat autorizaci, ta je zařízena pomocí protokolu OAUTH2 a předáváním JWT tokenu mezi klientem a jádrem krameria. Jádro je připojeno na server keycloak a je schopno token dekódovat, zjistit role a atributy a na základě nich pak získat oprávnění. 
 
 
 ```mermaid
