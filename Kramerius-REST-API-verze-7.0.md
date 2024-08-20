@@ -1,10 +1,11 @@
 # REST API v systému Kramerius
 
-Článek popisuje použítí API pro systém kramerius. Popis je platný k verzi 7.0.35. 
+Popis je platný k verzi 7.0.35 a vyšší. 
 
-Kramerius obsahuje Restové API, které umožňuje všechny operace nad systémem. Standardně je dostupné na nainstalovaném serveru pod kontextem: `~/search/search/<cathegory>/v7.0/<endpoints>`.  
+Kramerius obsahuje REST API, které umožňuje všechny operace nad systémem. Standardně je dostupné na nainstalovaném serveru pod kontextem: `~/search/<category>/v7.0/<endpoints>`.  
 
-## Struktura
+## [[Klientské API|Client-API-v7]]
+Primárně určeno pro získávání a zobrazování dat pro koncové klienty ([Web klient](https://github.com/ceskaexpedice/kramerius-web-client), [mobilní-klient](https://play.google.com/store/apps/details?id=cz.mzk.kramerius.app), atd..)
 
 API je strukturováno do následujících kategorií:
 
