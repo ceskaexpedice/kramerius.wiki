@@ -7,17 +7,8 @@ Kramerius obsahuje REST API, které umožňuje všechny operace nad systémem. S
 ## [[Klientské API|Client-API-v7]]
 Primárně určeno pro získávání a zobrazování dat pro koncové klienty ([Web klient](https://github.com/ceskaexpedice/kramerius-web-client), [mobilní-klient](https://play.google.com/store/apps/details?id=cz.mzk.kramerius.app), atd..)
 
-<details>
-[[Odkaz na klientské API|Client-API-v7]]<br>
-[[Autentizace a získání tokenu|Security-API-v7]]
-</details>
-
 ## [[Administrační API|Admin-API-v7]]
 Je koncipované jako pomocné API pro administraci repozitáře, indexu, sbírek, titulů, licencí atd... Využívá se přdevším v [administrační aplikaci krameria](https://github.com/ceskaexpedice/kramerius-admin-client).
-<details>
-[[Odkaz na Administrační API|Admin-API-v7]]<br>
-[[Autentizace a získání tokenu|Security-API-v7]]
-</details>
 
 
 ## [[API poskytující podporu pro ČDK|Admin-API-v7]] 
@@ -26,12 +17,6 @@ API pro podporu ČDK. Umožňuje přístup k serveru ČDK, atd..
 
 ## [[Harvest API|Harvest-API-v7]]
 API pro obecnou podporu OAI a sklízení metadat.
-
-<details>
-[[Odkaz na Harvest API|Harvest-API-v7]]<br>
-[[Autentizace a získání tokenu|Security-API-v7]]
-</details>
-
 
 ***
 
