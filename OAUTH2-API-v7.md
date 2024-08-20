@@ -4,3 +4,6 @@
 * EDuid federace 
 * DNNT 
 
+
+***
+Diagram získání jwt tokenu
