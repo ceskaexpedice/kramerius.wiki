@@ -6,5 +6,8 @@ Poskytuje přístup k datům pro koncové klienty. Je přítomné pod následuj�
 
 [[Přihlášení a informace o uživateli|Přihlášení-a-informace-o-uživateli]] <br>
 [[Informace o titulu|Informace-o-titulu]] <br>
+[[Informace o uživatelských seznamech|Informace-o-uzivatelskych-seznamech]] <br>
+[[Exlusivní zámky na dokumentech|Exkluzivni-zamky-na-dokumentech]] <br>
+
 [[Vyhledávání a přístup do SOLRu|vyhledavani-a-pristup-do-solru]]
 
