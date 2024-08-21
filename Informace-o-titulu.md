@@ -115,6 +115,47 @@ Na jednotlivé části se lze dotazovat samostatně. Viz:
 
 ```
 
+Pokud je dílo chráněno exkluzivním zámkem a přihlášený uživatel má možnost konzumovat takovou licenci, pak v odpovědi v klíči `accessibleLocks` objeví možnosti získat takový zámek. Příklad takové odpovědi: 
+
+```json
+{
+    "image": {
+        "type": "none"
+    },
+    "providedByLicenses": [],
+    "data": {
+        "image": {
+            "preview": false,
+            "thumb": false,
+            "full": false
+        },
+        "metadata": {
+            "mods": true,
+            "dc": true
+        },
+        "audio": {
+            "mp3": false,
+            "wav": false,
+            "ogg": false
+        },
+        "ocr": {
+            "text": false,
+            "alto": false
+        }
+    },
+    "accessibleLocks": [
+        {
+            "right": {
+                "license": "inovatika_licence_zamek",
+                "id": 50
+            },
+            "type": "RULE",
+            "hash": "c773508668f435cb8dec9f5448d0ea78"
+        }
+    ]
+}
+```
+
 
 Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá 
 [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25) 
