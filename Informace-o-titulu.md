@@ -429,6 +429,8 @@ Příklad odpovědi:
 ]
 ```
 
+Viz https://github.com/ceskaexpedice/kramerius-admin-client/wiki/Administrace-p%C5%99ehled#v%C3%BDst%C5%99i%C5%BEky
+
 Význam jednotlivých klíčů v odpovědi:
 
 | Klíč                    | Datový typ | Popis                                                                 |
