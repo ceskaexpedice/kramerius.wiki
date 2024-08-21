@@ -386,6 +386,9 @@ U audio streamu lze získat  rozsah dat pomocí hlavičky `Range`, viz https://w
 | `pid`           | PID dotazovaného objektu                                                                                             |    ✅  |
 | `type`          | Typ audiostreamu. Možné hodnoty  `mp3`,`ogg`, `wav`                                                                  |    ✅  |
 
+
+Status: 200 - v případě správné odpovědi, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)  nebo 403 v případě, že uživatel nemá práva získat data
+
 </details>
 
 
@@ -435,6 +438,8 @@ Význam jednotlivých klíčů v odpovědi:
 | `description`           | Řetězec    | Pppisek                                                               |
 | `url`                   | Řetězec    | Url k generovanému náhledu                                            |
 
+
+Status: 200 - v případě správné odpovědi, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)  nebo 403 v případě, že uživatel nemá práva získat data
 
 </details>
 
