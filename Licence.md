@@ -19,6 +19,19 @@ Lokální licence mají platnost jenom v rámce dané instituce a vyznačují se
 
 Upozornění: _V administračním rozhraní lze nyní zakládat pouze **lokální** licence a prefix je automaticky dodávan admin rozhraním._
  
-
-
     
+### Zámky u licencí
+
+Od verze [7.0.33](https://github.com/ceskaexpedice/kramerius/releases/tag/v7.0.33) je možnost mít licence, které zaručují exkluzivní přístup 
+jednoho nebo více čtenářů k danému dokumentu. Licence je obohacena zámkem, který čtenář při čtení získá. Webový klient periodicky zjišťuje aktivitu uživatele a pokud vyhodnotí, že uživatel čte, posílá informace na jádro krameria, že zámek je aktivně využíván.  Pokud není, zámek se uvolní pro další čtenáře. Zámek se uvolní i v případě, že čtenár dosáhl maximálního času čtení uvedeného ve vlastnostech licence. 
+
+Vlastnosti zámku u licence: 
+
+* Maximální doba čtení - doba po kterou jeden uživatel může držet jeden zámek, po uplynutí se zámek automaticky uvolní.
+* Refresh interval - doba po kterou by mělo dojít k volání funkce refresh ze strany klienta. (Vyhodnocení, že uživatel čte)
+* Počet souběžně čtoucích čtenářů - Kolik lidí může v jeden čas aktivně využívat daný zámek
+* Typ zámku, Instance - Rule - Definuje zda počitadlo soubežně čtoucích čtenářů se vztahuje k celé instanci krameria nebo zda každé pravidlo v právech má samostatné počitadlo.
+
+
+
+ 
