@@ -12,9 +12,6 @@ Primárně určeno pro získávání a zobrazování dat pro koncové klienty ([
 Je koncipované jako pomocné API pro administraci repozitáře, indexu, sbírek, titulů, licencí atd... Využívá se přdevším v [administrační aplikaci krameria](https://github.com/ceskaexpedice/kramerius-admin-client).
 
 
-## [[API poskytující podporu pro ČDK|Admin-API-v7]] 
-API pro podporu ČDK. Umožňuje přístup k serveru ČDK, atd.. 
-
 
 ## [[Harvest API|Harvest-API-v7]]
 API pro obecnou podporu OAI a sklízení metadat.
