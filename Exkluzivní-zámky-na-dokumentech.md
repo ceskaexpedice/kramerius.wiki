@@ -48,6 +48,19 @@ Příklad odpovědi:
     "username": "krameriusadmin"
 }
 ```
+Klíče z json odpovědi: 
+
+| Klíč             | Datový typ | Popis                                                                 |
+|------------------|------------|-----------------------------------------------------------------------|
+| `maxTime`        | Řetězec    | Datum a čas, do kdy je zámek platný, ve formátu ISO 8601.             |
+| `refreshedTime`  | Řetězec    | Datum a čas, kdy byl naposledy obnoven                    |
+| `tokenId`        | Řetězec    | Identifikátor                                       |
+| `refreshInterval`| Číslo      | Interval v sekundách, po kterém by měl být zámek obnoven.             |
+| `createdTime`    | Řetězec    | Datum a čas, kdy byl zámek vytvořen, ve formátu ISO 8601.             |
+| `username`       | Řetězec    | Uživatelské jméno, ke kterému zámek náleží.                           |
+
+
+
 </details>
 
 ## Uvolnění zámku
