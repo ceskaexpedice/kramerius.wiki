@@ -3,7 +3,7 @@
 Vrací informace o přiděleném zámku pro daného uživatele.
 
 ```
- GET  ~/client/v7.0/folders
+ GET  ~/client/v7.0/locks
 ```
 <details>
 
