@@ -1,5 +1,15 @@
 API umožňuje získávat potřebné informace o titulu důležité pro zobrazení.
 
+
+[Dotazy na obecné informace](#dotazy-na-obecné-informace)<br>
+[Dotazy na metadata](#dotazy-na-metadata)<br>
+[Dotazy na OCR data](#dotazy-na-ocr-data)<br>
+[Dotazy na obrazová data](#dotazy-na-obrazová-data)<br>
+[Dotazy na audio data](#dotazy-na-audio-data)<br>
+
+[Specifické pro sbírky - dotaz na seznam výstřižků](#endpointy-p%C5%99%C3%ADtomn%C3%A9-v-p%C5%99%C3%ADpad%C4%9B-specifick%C3%A9ho-modelu)
+
+
 ### Dotazy na obecné informace
 
 #### Existence dokumentu
