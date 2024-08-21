@@ -32,9 +32,9 @@ Význam jednotlivých klíčů:
 
 | **Klíč**          | **Popis**                                        | **Datový typ**  |
 |-------------------|--------------------------------------------------|-----------------|
-| `rightMsg`        | Objekt obsahuje zprávy o nedostupnosti - **Depreceted - V příštích verích nebude přítomno**                   | Objekt          |
-| `rightMsg.cs`     | Česká verze zprávy  - **Depreceted**                              | Řetězec         |
-| `rightMsg.en`     | Anglická verze zprávy  - **Depreceted**                           | Řetězec         |
+| `rightMsg`        | Objekt obsahuje zprávy o nedostupnosti - **Deprecated - V příštích verích nebude přítomno**                   | Objekt          |
+| `rightMsg.cs`     | Česká verze zprávy  - **Deprecated**                              | Řetězec         |
+| `rightMsg.en`     | Anglická verze zprávy  - **Deprecated**                           | Řetězec         |
 | `instance`        | Informace o instanci                              | Objekt          |
 | `instance.registr`| URL registru do registru kramériů                                     | Řetězec         |
 | `instance.acronym`| Zkratka digitální knihovny, musí korespondovat s registrem                           | Řetězec         |
