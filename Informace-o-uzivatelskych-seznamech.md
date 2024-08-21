@@ -157,3 +157,20 @@ Příklad odpovědi:
 Status:
 </details>
 
+
+## Smazání uživatelského seznamu
+
+```
+ DELETE  ~/search/api/client/v7.0/folders/{uuid}
+```
+
+<details>
+
+Path parametry:
+| Parametr        | Význam                                                                                                               | Povinný
+|-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
+| `uuid`          | Identifikátor uživatelského seznamu                                                                                  |    ✅ 
+
+</details>
+
+
