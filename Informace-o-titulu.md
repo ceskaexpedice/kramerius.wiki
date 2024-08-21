@@ -177,7 +177,7 @@ Popis jednotlivých klíčů v odpovědi:
 | `children`              | Objekt     | Obsahuje informace o potomcích objektu.                               |
 | `children.own`          | Pole       | Seznam vlastních potomků objektu s jejich `pid` a `relation`.         |
 | `children.own[].pid`    | Řetězec    | Jedinečný identifikátor potomka (PID).                                |
-| `children.own[].relation`| Řetězec   | Typ vztahu k potomkovi, zde specifikovaný jako "hasItem".             |
+| `children.own[].relation`| Řetězec   | Typ vztahu k potomkovi             |
 | `children.foster`       | Pole       | Pole nevlastních potomků.                                             |
 | `model`                 | Řetězec    | Typ modelu  "monograph", "periodical", atd..                 |
 | `parents`               | Objekt     | Obsahuje informace o rodičích objektu.                                |
@@ -391,6 +391,36 @@ U audio streamu lze získat  rozsah dat pomocí hlavičky `Range`, viz https://w
 | Parametr        | Význam                                                                                                               | Povinný
 |-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
 | `pid`           | PID dotazovaného objektu/sbírky                                                                                      |    ✅  |
+
+
+Příklad odpovědi: 
+
+```json
+[
+  {
+    "thumb": "IMG_0514EF172485DC7BFD7E975B02B7FC21",
+    "name": "Zar",
+    "description": "Zar",
+    "url": "https://k7.inovatika.dev/uuid/uuid:48f84987-3921-11ef-a7a7-001b63bd97ba?bb=659,179,2467,1143"
+  },
+  {
+    "thumb": "IMG_DC6159E55D315F81A3D9FF89C9B8A6A6",
+    "name": "Pardubice",
+    "description": "Pardubice",
+    "url": "https://k7.inovatika.dev/uuid/uuid:48f8709e-3921-11ef-a7a7-001b63bd97ba?bb=509,172,3050,2283"
+  }
+]
+```
+
+Význam jednotlivých klíčů v odpovědi:
+
+| Klíč                    | Datový typ | Popis                                                                 |
+|-------------------------|------------|-----------------------------------------------------------------------|
+| `thumb`                 | Řetězec    | Název datového streamu, kde je generovaný náhled                      |
+| `name`                  | Řetězec    | Název výstřižku                                                       |
+| `description`           | Řetězec    | Pppisek                                                               |
+| `url`                   | Řetězec    | Url k generovanému náhledu                                            |
+
 
 </details>
 
