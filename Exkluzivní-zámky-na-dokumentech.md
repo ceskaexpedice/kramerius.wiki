@@ -48,6 +48,7 @@ Příklad odpovědi:
     "username": "krameriusadmin"
 }
 ```
+</details>
 
 ## Uvolnění zámku
 Uvolnění používaného zámku
@@ -62,3 +63,4 @@ Uvolnění používaného zámku
 |-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
 | `hash`          | identifikátor zámku                                                                                                  |    ✅  |
 
+</details>
