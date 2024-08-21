@@ -8,7 +8,7 @@ Poskytuje přístup k datům pro koncové klienty. Je přítomné pod následuj�
 [[Informace o titulu|Informace-o-titulu]] <br>
 [[Informace o uživatelských seznamech|Informace-o-uzivatelskych-seznamech]] <br>
 [[Obecné informace o verzi, jádru atd..|Informace-o-verzi]] <br>
-[[Exkluzivní zámky na dokumentech|Exkluzivni-zamky-na-dokumentech]] <br>
+[[Exkluzivní zámky na dokumentech|Exkluzivní-zámky-na-dokumentech]] <br>
 
 [[Vyhledávání a přístup do SOLRu|vyhledavani-a-pristup-do-solru]]
 
