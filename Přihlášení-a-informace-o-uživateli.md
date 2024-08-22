@@ -42,7 +42,7 @@ curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user/auth/logou
 ```
 
 
-[[Stav:|Kramerius-REST-API-verze-7.0#statusCodes]] Status:
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200
 </details>
 
 ## Získání tokenu
@@ -61,7 +61,7 @@ Query parametry:
 | `code`          | Parametr pro získání tokenu                                                                                          |    ✅ 
 | `redirect_uri`  | Redirekt URI po úspěšném odhlášení                                                                                   | 
 
-Status:
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200
 </details>
 
 ## Informace o uživateli
@@ -161,7 +161,7 @@ Klíče u výstupu mají následující význam:
 | `session`      | Object      | Objekt obsahující informace o sezení - atributy, expirace tokenu, čas autentizace, atd..   |
 | `roles`        | Array       | Pole obsahující role uživatele  |
 
-Status:
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200
 </details>
 
 ## Informace o povolených akcích
@@ -209,5 +209,5 @@ Příklad výstupu:
 }
 ```
 
-Status:
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200
 </details>
