@@ -22,7 +22,7 @@ API pro obecnou podporu OAI a sklízení metadat.
 
 Jednotlivé části API mohou podléhat autorizaci, ta je zařízena pomocí protokolu OAUTH2 a předáváním JWT tokenu mezi klientem a jádrem krameria. Jádro je připojeno na server keycloak a je schopno token dekódovat, zjistit role a atributy a na základě nich pak získat oprávnění. 
 
-## [[Návratové kódy|statusCodes]]
+## Návratové kódy
 
 | Kód       | Význam                                                                                                               |
 |-----------------|----------------------------------------------------------------------------------------------------------------------|
