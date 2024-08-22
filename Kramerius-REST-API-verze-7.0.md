@@ -28,7 +28,7 @@ Jednotlivé části API mohou podléhat autorizaci, ta je zařízena pomocí pro
 |-----------------|----------------------------------------------------------------------------------------------------------------------|
 | 200  | OK                                                                                  | 
 | 201  | Objekt vytvořen                                                                                  | 
-| 400  | Chybný formát dotazu, pid neodpovídá [regulárnímu výrazu]                                                                                  | 
+| 400  | Chybný formát dotazu, pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)                                                                                 | 
 | 403  | Přístup není povolen                                                                                  | 
 | 404  | Objekt nenalezen                                                                                  | 
 | 406  | Neakceptovatelný požadavek                                                                                  | 
