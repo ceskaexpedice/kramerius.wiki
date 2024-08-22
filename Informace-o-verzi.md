@@ -44,7 +44,8 @@ Význam jednotlivých klíčů:
 | `hash`            | Hash posledního komitu ve verzi                        | Řetězec         |
 
 
-Status: 200
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200
+
 
 </details>
 
