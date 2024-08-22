@@ -14,8 +14,7 @@ Vrací informace o přiděleném [exkluzivním zámku](https://github.com/ceskae
 
 
 
-
-Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25) 
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200, 400, 404
 
 
 </details>
@@ -60,6 +59,7 @@ Klíče z json odpovědi:
 | `username`       | Řetězec    | Uživatelské jméno, ke kterému zámek náleží.                           |
 
 
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200
 
 </details>
 
@@ -69,6 +69,8 @@ Uvolnění používaného zámku
 ```
  DELETE  ~/client/v7.0/locks/{hash}
 ```
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200
+
 <details>
 
 
