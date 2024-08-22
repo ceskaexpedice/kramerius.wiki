@@ -18,7 +18,7 @@ Dotaz:
 curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user/auth/login' 
 ```
 
-[[Návratové kódy:|Kramerius-REST-API-verze-7.0#statusCodes]] 200
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200
 </details>
 
 ## Odhlášení uživatele
