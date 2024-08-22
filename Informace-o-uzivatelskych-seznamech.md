@@ -65,7 +65,7 @@ Význam jednotlivých klíčů:
 | `updatedAt`     | Datum a čas poslední aktualizace objektu   | Datum  a čas v ISO formátu.                 |                        |
 
 
-Status:
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200
 </details>
 
 ## Vytvoření nového seznamu
@@ -108,7 +108,8 @@ Vytvořený seznam má automaticky přiděleného vlastníka uživatele, který 
 
 
 
-Status:
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200
+
 </details>
 
 ## Změna vlastností uživatelského seznamu
@@ -154,7 +155,8 @@ Příklad odpovědi:
 
 
 
-Status:
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200
+
 </details>
 
 
@@ -170,6 +172,8 @@ Path parametry:
 | Parametr        | Význam                                                                                                               | Povinný
 |-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
 | `uuid`          | Identifikátor uživatelského seznamu                                                                                  |    ✅ 
+
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200
 
 </details>
 
