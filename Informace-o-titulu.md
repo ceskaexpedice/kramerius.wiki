@@ -26,8 +26,9 @@ Dotaz na existenci pidu v interním repozitáři **akubra**.
 |-----------------|----------------------------------------------------------------------------------------------------------------------|---------|
 | `pid`           | PID dotazovaného objektu                                                                                  |    ✅  |
 
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200, 400, 404
 
-Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25) 
+400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25) 
 
 </details>
 
@@ -156,8 +157,9 @@ Pokud je dílo chráněno [exkluzivním zámkem](https://github.com/ceskaexpedic
 }
 ```
 
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200, 400, 404
 
-Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá 
+400 - v případě, že pid neodpovídá 
 [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25) 
 
 
@@ -261,7 +263,8 @@ Parametry dotazu:
 | `format`        | Dotazovaný formát, možné hodnoty jsou `mods`, `dc`                                                                   |    ✅  |
 
 
-Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25) 
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200, 400, 404
+400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25) 
 
 </details>
 
@@ -308,7 +311,8 @@ Parametry dotazu:
 | `type`          | Typ ocr. Možné hodnoty `text`, `alto`                                                                                |    ✅  |
 
 
-Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)  nebo 403 v případě, že uživatel nemá práva získat data
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200, 400, 404
+400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)  nebo 403 v případě, že uživatel nemá práva získat data
 
 </details>
 
@@ -344,7 +348,8 @@ Status: 200 - v případě správné odpovědi, 404 - v případě neexistence, 
  HEAD  ~/search/api/client/v7.0/items/{pid}/image
 ```
 <details>
-Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá 
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200, 400, 404
+400 - v případě, že pid neodpovídá 
 [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)  nebo 403 v případě, že uživatel nemá práva získat data
 </details>
 
@@ -384,7 +389,8 @@ Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v p�
 
 Získání náhledu středního `IMG_PREVIEW` a malého `IMG_THUMB`. 
 
-Status: 200 - v případě správné odpovědi, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá 
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200, 400, 404
+400 - v případě, že pid neodpovídá 
 [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)  nebo 403 v případě, že uživatel nemá práva získat data. Poznámka: 403 je možno dostat pouze v případě středního náhledu, malý náhled je dostupný vždy
 
 </details>
@@ -407,8 +413,8 @@ Status: 200 - v případě správné odpovědi, 404 - v případě neexistence, 
 | `pid`           | PID dotazovaného objektu                                                                                             |    ✅  |
 | `type`          | Typ audiostreamu. Možné hodnoty  `mp3`,`ogg`, `wav`                                                                  |    ✅  |
 
-
-Status: 200 - v případě existence, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá 
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200, 400, 404
+400 - v případě, že pid neodpovídá 
 [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)  nebo 403 v případě, že uživatel nemá práva získat data. 
 
 </details>
@@ -428,7 +434,8 @@ U audio streamu lze získat  rozsah dat pomocí hlavičky `Range`, viz https://w
 | `type`          | Typ audiostreamu. Možné hodnoty  `mp3`,`ogg`, `wav`                                                                  |    ✅  |
 
 
-Status: 200 - v případě správné odpovědi, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)  nebo 403 v případě, že uživatel nemá práva získat data
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200, 400, 404
+400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)  nebo 403 v případě, že uživatel nemá práva získat data
 
 </details>
 
@@ -482,7 +489,8 @@ Význam jednotlivých klíčů v odpovědi:
 | `url`                   | Řetězec    | Url k generovanému náhledu                                            |
 
 
-Status: 200 - v případě správné odpovědi, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)  nebo 403 v případě, že uživatel nemá práva získat data
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200, 400, 404
+400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)  nebo 403 v případě, že uživatel nemá práva získat data
 
 </details>
 
