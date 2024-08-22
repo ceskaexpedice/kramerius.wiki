@@ -26,9 +26,9 @@ Jednotlivé části API mohou podléhat autorizaci, ta je zařízena pomocí pro
 
 | Kód       | Význam                                                                                                               |
 |-----------------|----------------------------------------------------------------------------------------------------------------------|
-| 200  |                                                                                   | 
-| 201  |                                                                                   | 
-| 400  |                                                                                   | 
-| 404  |                                                                                   | 
-| 406  |                                                                                   | 
+| 200  | OK                                                                                  | 
+| 201  | Objekt vytvořen                                                                                  | 
+| 400  | Chybný formát dotazu                                                                                  | 
+| 404  | Objekt nenalezen                                                                                  | 
+| 406  | Neakceptovatelný požadavek                                                                                  | 
 
