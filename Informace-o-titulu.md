@@ -236,6 +236,7 @@ Popis jednotlivých klíčů v odpovědi:
 | `parents.foster[].pid`  | Řetězec    | Jedinečný identifikátor nevlastního rodiče (PID).                    |
 | `parents.foster[].relation` | Řetězec| Typ relace .                                                        |
 
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200, 400, 403, 404
 
 </details>
 
@@ -327,7 +328,7 @@ Parametry dotazu:
 Vrací TEXT OCR případně ALTO. 
 
 
-Status: 200 - v případě správné odpovědi, 404 - v případě neexistence, 400 - v případě, že pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)  nebo 403 v případě, že uživatel nemá práva získat data
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200, 400, 403, 404
 
 </details>
 
