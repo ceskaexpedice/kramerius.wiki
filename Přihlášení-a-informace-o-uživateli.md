@@ -18,7 +18,7 @@ Dotaz:
 curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user/auth/login' 
 ```
 
-Status:
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#statusCodes]] 200
 </details>
 
 ## Odhlášení uživatele
@@ -42,7 +42,7 @@ curl --location 'https://k7.inovatika.dev/search/api/client/v7.0/user/auth/logou
 ```
 
 
-Status:
+[[Stav:|Kramerius-REST-API-verze-7.0#statusCodes]] Status:
 </details>
 
 ## Získání tokenu
