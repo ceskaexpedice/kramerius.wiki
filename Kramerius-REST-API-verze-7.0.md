@@ -28,7 +28,8 @@ Jednotlivé části API mohou podléhat autorizaci, ta je zařízena pomocí pro
 |-----------------|----------------------------------------------------------------------------------------------------------------------|
 | 200  | OK                                                                                  | 
 | 201  | Objekt vytvořen                                                                                  | 
-| 400  | Chybný formát dotazu                                                                                  | 
+| 400  | Chybný formát dotazu, pid neodpovídá [regulárnímu výrazu]                                                                                  | 
+| 403  | Přístup není povolen                                                                                  | 
 | 404  | Objekt nenalezen                                                                                  | 
 | 406  | Neakceptovatelný požadavek                                                                                  | 
 
