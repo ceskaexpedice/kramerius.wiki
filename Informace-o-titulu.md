@@ -20,6 +20,7 @@ GET ~/search/api/client/v7.0/search
 Využívá SOLR index pro vyhledání informací o titulech
 
 <details>
+
 Query parametry:
 
 Možné parametry jsou všechny, které akceptuje vyhledávací engine solr. Dokumentace je k nalezení [zde](https://solr.apache.org/guide/solr/latest/query-guide/query-syntax-and-parsers.html)
@@ -28,7 +29,7 @@ Popis jednotlivých indexovaných polí je k nalezení [zde](https://github.com/
 Příklad dotazu: 
 
 ```
-GET ~/search/api/client/v7.0/search??q=model:monograph&rows=1&fl=pid+pid_paths+root.model+model+titles.search
+GET ~/search/api/client/v7.0/search?q=model:monograph&rows=1&fl=pid+pid_paths+root.model+model+titles.search
 
 ```
 
