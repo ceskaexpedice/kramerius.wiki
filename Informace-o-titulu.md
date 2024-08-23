@@ -17,7 +17,7 @@ API umožňuje získávat potřebné informace o titulu důležité pro zobrazen
 ```
 GET ~/search/api/client/v7.0/search
 ```
-Využívá SOLR index pro vyhledání informací o titulech
+Vyhledávání je umožněno endpointem, který slouží jako proxy do vyhledávacího enginu SOLR. Přebírá všechny parametry, validuje je a následně posílá na vyhledávací server solr. Z odpovědi jsou filtrována data typu TEXT_OCR a je posílán zpět na klienta.
 
 <details>
 
