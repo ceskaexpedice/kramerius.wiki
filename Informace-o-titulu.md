@@ -1,6 +1,7 @@
 API umožňuje získávat potřebné informace o titulu důležité pro zobrazení.
 
 
+[Vyhledávání](#vyhledávání)<br>
 [Dotazy na obecné informace](#dotazy-na-obecné-informace)<br>
 [Dotazy na metadata](#dotazy-na-metadata)<br>
 [Dotazy na OCR data](#dotazy-na-ocr-data)<br>
@@ -8,6 +9,80 @@ API umožňuje získávat potřebné informace o titulu důležité pro zobrazen
 [Dotazy na audio data](#dotazy-na-audio-data)<br>
 
 [Specifické pro sbírky - dotaz na seznam výstřižků](#endpointy-p%C5%99%C3%ADtomn%C3%A9-v-p%C5%99%C3%ADpad%C4%9B-specifick%C3%A9ho-modelu)
+
+### Vyhledávání
+
+#### Vyhledávání pomocí SOLR
+
+```
+GET ~/search/api/client/v7.0/search
+```
+Využívá SOLR index pro vyhledání informací o titulech
+
+<details>
+Query parametry:
+
+Možné parametry jsou všechny, které akceptuje vyhledávací engine solr. Dokumentace je k nalezení [zde](https://solr.apache.org/guide/solr/latest/query-guide/query-syntax-and-parsers.html)
+Popis jednotlivých indexovaných polí je k nalezení [zde](https://github.com/ceskaexpedice/kramerius/blob/master/installation/solr-9.x/search/conf/managed-schema).
+
+Příklad dotazu: 
+
+```
+GET ~/search/api/client/v7.0/search??q=model:monograph&rows=1&fl=pid+pid_paths+root.model+model+titles.search
+
+```
+
+Příklad odpovědi: 
+```json
+{
+  "response": {
+    "docs": [
+      {
+        "titles.search": [
+          "Marná sláva: profesorské romanetto"
+        ],
+        "pid_paths": [
+          "uuid:33244df3-e448-4a2c-b69f-3a0fb96fc8c7"
+        ],
+        "root.model": "monograph",
+        "model": "monograph",
+        "pid": "uuid:33244df3-e448-4a2c-b69f-3a0fb96fc8c7"
+      }
+    ],
+    "numFound": 2,
+    "start": 0,
+    "numFoundExact": true
+  },
+  "responseHeader": {
+    "QTime": 0,
+    "params": {
+      "q": "model:monograph",
+      "fl": "pid pid_paths root.model model titles.search",
+      "hl.fragsize": "20",
+      "rows": "1",
+      "wt": "json"
+    },
+    "status": 0
+  }
+}
+```
+
+[[Návratové kódy:|Kramerius-REST-API-verze-7.0#Návratové kódy]] 200
+```mermaid
+sequenceDiagram
+    participant Uživatel
+    participant Search Endpoint
+    participant Solr Engine
+    
+    Uživatel->>Search Endpoint: 1. Poslání požadavku
+    Search Endpoint->>Search Endpoint: 2. Validace parametrů
+    Search Endpoint->>Solr Engine: 3. Poslání požadavku
+    Solr Engine-->>Search Endpoint: 4. Odpověď
+    Search Endpoint->>Search Endpoint: 5. Ořezání chráněných dat
+    Search Endpoint-->>Uživatel: 6. Odeslání odpovědi
+```
+
+</details>
 
 
 ### Dotazy na obecné informace
