@@ -4,7 +4,6 @@ Poskytuje přístup k datům pro koncové klienty. Je přítomné pod následuj�
  ~/search/api/client/v7.0/*
 ```
 [[Informace o titulu|Informace-o-titulu]] <br><br>
-
 [[Informace o uživatelských seznamech|Informace-o-uzivatelskych-seznamech]] <br>
 [[Obecné informace o verzi, jádru atd..|Informace-o-verzi]] <br>
 [[Exkluzivní zámky na dokumentech|Exkluzivní-zámky-na-dokumentech]] <br>
