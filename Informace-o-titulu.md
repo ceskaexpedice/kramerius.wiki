@@ -95,7 +95,7 @@ sequenceDiagram
  HEAD  ~/search/api/client/v7.0/items/{pid}
 ```
 
-Dotaz na existenci pidu v interním repozitáři **Akubra**. 
+Dotaz na existenci objektu v interním repozitáři **Akubra**. 
 
 <details>
 
@@ -108,13 +108,13 @@ Dotaz na existenci pidu v interním repozitáři **Akubra**.
 </details>
 
 
-#### Informace pidu pro zobrazení
+#### Informace o objektu pro zobrazení
 
 ```
  GET  ~/search/api/client/v7.0/items/{pid}/info
 ```
 
-Vrací veškeré informace o dokumentu potřebné pro zobrazení. 
+Vrací veškeré informace o objektu potřebné pro zobrazení. 
 
 
 <details>
