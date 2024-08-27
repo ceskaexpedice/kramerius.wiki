@@ -85,6 +85,7 @@ sequenceDiagram
 
 </details>
 
+***
 
 ### Dotazy na obecné informace
 
