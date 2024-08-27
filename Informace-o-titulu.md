@@ -95,7 +95,7 @@ sequenceDiagram
  HEAD  ~/search/api/client/v7.0/items/{pid}
 ```
 
-Dotaz na existenci pidu v interním repozitáři **akubra**. 
+Dotaz na existenci pidu v interním repozitáři **Akubra**. 
 
 <details>
 
@@ -244,7 +244,7 @@ Pokud je dílo chráněno [exkluzivním zámkem](https://github.com/ceskaexpedic
  GET  ~/search/api/client/v7.0/items/{pid}/info/structure
 ```
 
-Vrací informace o struktuře objektu tak, jak je uložený v `akubře` a `processing indexu`.
+Vrací informace o struktuře objektu tak, jak je uložený v `Akubra` a `processing indexu`.
 
 <details>
 
