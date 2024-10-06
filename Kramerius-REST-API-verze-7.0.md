@@ -1,35 +1,58 @@
-# REST API v systému Kramerius
 
-Popis je platný k verzi 7.0.35 a vyšší. 
+# Dokumentace Kramerius REST API
 
-Kramerius obsahuje REST API, které umožňuje všechny operace nad systémem. Standardně je dostupné na nainstalovaném serveru pod kontextem: `~/search/api/*`.  
+#### Popis platný k verzi 7.0.38 a vyšší.
 
+Kramerius je systém pro správu digitálních knihoven, který poskytuje komplexní řešení pro přístup, vyhledávání a správu digitálních dokumentů. Systém Kramerius je široce využíván na různých místech, kde umožňuje programatický přístup k digitalizovaným knihovním zdrojům pomocí REST API.
 
-## [[Klientské API|Klientské-API]]
-Primárně určeno pro získávání a zobrazování dat pro koncové klienty ([Web klient](https://github.com/ceskaexpedice/kramerius-web-client), [mobilní-klient](https://play.google.com/store/apps/details?id=cz.mzk.kramerius.app), atd..)
+Toto REST API je standardně dostupné na nainstalovaném serveru pod kontextem: `~/search/api/*` a je formálně rozděleno na dvě části:
 
-## [[Administrační API|Admin-API-v7]]
-Je koncipované jako pomocné API pro administraci repozitáře, indexu, sbírek, titulů, licencí atd... Využívá se přdevším v [administrační aplikaci krameria](https://github.com/ceskaexpedice/kramerius-admin-client).
+- **Klientská část**: Umožňuje uživatelům přistupovat k dostupným zdrojům knihovny.
+- **Administrační část**: Slouží pro správu a údržbu systému.
 
+API je rozděleno do modulů pro jednodušší integraci a údržbu. Klientské části API jsou zdokumentovány pomocí **OpenAPI** a je přístupná v každé instanci K7.
 
+**Živá dokumentace** je dostupná na serveru pod kontextem: `<server>/search/openapi/index.html`. Tato dokumentace využívá rozhraní **Swagger UI**, kde je možné jednotlivé dotazy přímo vyzkoušet a rovněž podporuje přihlášení pro práci s chráněnými API funkcemi. Obecně dostupná verze této živé dokumentace je k dispozici [zde](https://k7.inovatika.dev/search/openapi/).
 
-## [[Harvest API|Harvest-API-v7]]
-API pro obecnou podporu OAI a sklízení metadat.
+---
 
-***
+## 1. Úvod
 
-## [[Bezpečnost|OAUTH2-API-v7]]
+Kramerius REST API poskytuje programatický přístup k digitalizovaným zdrojům knihovny. Pomocí tohoto API mohou klientské aplikace provádět různé operace, jako je vyhledávání, přístup ke konkrétnímu obsahu a 
+správa sbírek, výstřížků, administrační část poskytuje pak plnou podporu pro plnou administraci. 
+
+---
+
+## 2. Pravidla pro všechny typy volání
+
+### 2.1 Formát požadavků a odpovědí
+
+- **Struktura žádostí**: Všechny žádosti by měly být odesílány ve formátu JSON s příslušnými HTTP metodami (např. GET, POST, PUT, DELETE). Je důležité používat odpovídající hlavičky HTTP (např. `Content-Type: application/json`).
+
+- **Odpovědi**: Standardně vrací Kramerius API odpovědi ve formátu JSON. Výjimky se vyskytují u případů, kdy jsou zdrojová data uložena v jiných formátech. Mezi tyto výjimky patří:
+  - **Metadata ve formátu XML**: Některé druhy metadat, jako **Dublin Core (DC)** nebo **Biblio MODS**, jsou vraceny ve formátu XML.
+  - **ALTO**: Odpovědi obsahující strukturovaná metadata o stránkách a jejich uspořádání jsou vraceny ve formátu XML.
+  - **OCR text**: Výsledky optického rozpoznávání znaků (OCR) jsou vraceny ve formátu **text/plain**.
+  - **Solr odpovědi**: Při použití parametru `wt=xml` v dotazech na Solr API jsou odpovědi vráceny ve formátu XML.
+
+V těchto případech je třeba zpracovat XML či textové odpovědi podle struktury odpovídající specifikacím konkrétních formátů.
+
+### 2.2 Zpracování chyb
+
+- Kramerius REST API používá standardní HTTP status kódy k indikaci úspěšnosti nebo selhání požadavku:
+  - **200 OK**: Požadavek byl úspěšně zpracován.
+  - **400 Bad Request**: Špatný formát požadavku nebo neplatné parametry.
+  - **401 Unauthorized**: Neoprávněný přístup k chráněným zdrojům.
+  - **403 Forbidden**: Přístup k požadovanému zdroji je zakázán.
+  - **404 Not Found**: Požadovaný zdroj nebyl nalezen.
+  - **500 Internal Server Error**: Interní chyba serveru.
+
+V případě chyby API vrací chybové odpovědi ve formátu JSON.
+
+ 
+ ### 2.3 [[Bezpečnost|OAUTH2-API-v7]]
 
 Jednotlivé části API mohou podléhat autorizaci, ta je zařízena pomocí protokolu OAUTH2 a předáváním JWT tokenu mezi klientem a jádrem krameria. Jádro je připojeno na server keycloak a je schopno token dekódovat, zjistit role a atributy a na základě nich pak získat oprávnění. 
 
-## Návratové kódy
 
-| Kód       | Význam                                                                                                               |
-|-----------------|----------------------------------------------------------------------------------------------------------------------|
-| 200  | OK                                                                                  | 
-| 201  | Objekt vytvořen                                                                                  | 
-| 400  | Chybný formát dotazu, pid neodpovídá [regulárnímu výrazu](https://github.com/ceskaexpedice/kramerius/blob/master/rest/src/main/java/cz/incad/kramerius/rest/apiNew/ApiResource.java#L25)                                                                                 | 
-| 403  | Přístup není povolen                                                                                  | 
-| 404  | Objekt nenalezen                                                                                  | 
-| 406  | Neakceptovatelný požadavek                                                                                  | 
 
