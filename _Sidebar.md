@@ -54,7 +54,7 @@
   
   * [[Keycloak a eduID|Keycloak-a-eduID]]
 
-  * [[API|API-v7]]
+  * [[API|Kramerius-REST-API-verze-7.0]]
 
   * [[Podpora PDF/ePUB|PDFePUB]]
 
