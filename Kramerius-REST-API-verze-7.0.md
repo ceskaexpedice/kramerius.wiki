@@ -52,8 +52,6 @@ V případě chyby API vrací chybové odpovědi ve formátu JSON.
  
  ### 2.3 Bezpečnost  - OAUTH2
 
-### 6. Bezpečnost a autentizace
-
 Každý požadavek na Kramerius API může obsahovat **JWT token** (JSON Web Token). Pokud požadavek token obsahuje, jádro Krameria předpokládá, že uživatel je přihlášen, a provádí autorizaci na základě uživatelské role, která je definována v tokenu. Jádro dokáže token dekódovat, zjistit role a atributy uživatele a na základě toho přiřadit práva k požadovaným akcím.
 
 Celý proces autentizace a autorizace je založen na protokolu **OAuth2**. Získání tokenu probíhá následujícím způsobem:
