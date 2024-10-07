@@ -3,7 +3,7 @@
 
 #### Popis platný k verzi 7.0.38 a vyšší.
 
-Kramerius je systém pro správu digitálních knihoven, který poskytuje komplexní řešení pro přístup, vyhledávání a správu digitálních dokumentů. Systém Kramerius je široce využíván na různých místech, kde umožňuje programatický přístup k digitalizovaným knihovním zdrojům pomocí REST API.
+Kramerius je systém pro správu digitálních knihoven, který poskytuje komplexní řešení pro přístup, vyhledávání a správu digitálních dokumentů. Systém Kramerius je široce využíván na různých místech, kde umožňuje přístup k digitalizovaným knihovním zdrojům pomocí REST API.
 
 Toto REST API je standardně dostupné na nainstalovaném serveru pod kontextem: `~/search/api/*` a je formálně rozděleno na dvě části:
 
@@ -22,7 +22,7 @@ API je rozděleno do modulů pro jednodušší integraci a údržbu. Klientské 
 
 ## 1. Úvod
 
-Kramerius REST API poskytuje programatický přístup k digitalizovaným zdrojům knihovny. Pomocí tohoto API mohou klientské aplikace provádět různé operace, jako je vyhledávání, přístup ke konkrétnímu obsahu a 
+Kramerius REST API poskytuje přístup k digitalizovaným zdrojům knihovny. Pomocí tohoto API mohou klientské aplikace provádět různé operace, jako je vyhledávání, přístup ke konkrétnímu obsahu a 
 správa sbírek, výstřížků, administrační část poskytuje pak plnou podporu pro plnou administraci. 
 
 ---
