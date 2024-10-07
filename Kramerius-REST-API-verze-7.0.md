@@ -86,6 +86,7 @@ sequenceDiagram
     Keycloak-->>Jádro: Odpověď s tokenem
     Jádro-->>Klient: Odpověď s tokenem
 ```
+---
 # 3. Kramerius REST API
 ### 3.1 Klientská část
 Swagger dokumentace dostupných endpointů je k dispozici [zde](https://k7.inovatika.dev/search/openapi/). 
