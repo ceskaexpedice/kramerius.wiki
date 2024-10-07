@@ -14,6 +14,10 @@ API je rozděleno do modulů pro jednodušší integraci a údržbu. Klientské 
 
 **Živá dokumentace** je dostupná na serveru pod kontextem: `<server>/search/openapi/index.html`. Tato dokumentace využívá rozhraní **Swagger UI**, kde je možné jednotlivé dotazy přímo vyzkoušet a rovněž podporuje přihlášení pro práci s chráněnými API funkcemi. Obecně dostupná verze této živé dokumentace je k dispozici [zde](https://k7.inovatika.dev/search/openapi/).
 
+[Úvod](#úvod)<br>
+[Pravidla pro všechny typy volání](#pravidla-pro-všechny-typy-volání)<br>
+[Kramerius REST API](#kramerius-rest-api)<br>
+
 ---
 
 ## 1. Úvod
