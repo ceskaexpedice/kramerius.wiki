@@ -171,8 +171,8 @@ Práva, která obsahují podmínku DNNT mají svoji vlastní prioritu a řadí s
  - Dodatečná PDFDNNTFlag je zařazena vždy na prvním místě
 
   
-# Příklady nastavení krameria
-V další části uvedu pár příkladů nastavení krameria. 
+# Příklady nastavení Krameria
+V další části uvedu pár příkladů nastavení Krameria. 
 
   
 ### Pohyblivá zeď
