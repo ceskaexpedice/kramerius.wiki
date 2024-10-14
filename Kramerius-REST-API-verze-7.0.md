@@ -92,7 +92,15 @@ sequenceDiagram
 ```
 ---
 # 3. Kramerius REST API
-### 3.1 Klientská část
-Swagger dokumentace dostupných endpointů je k dispozici [zde](https://k7.inovatika.dev/search/openapi/). 
 
+### 3.1 Klientská část
+Swagger dokumentace dostupných endpointů je k dispozici [zde](https://k7.inovatika.dev/search/openapi/client/v7.0/index.html). 
+
+
+### 3.2 Administrační část
+Swagger dokumentace dostupných endpointů je k dispozici [zde](https://k7.inovatika.dev/search/openapi/admin/v7.0/index.html). 
+
+
+### 3.3 Externí část
+Swagger dokumentace dostupných endpointů je k dispozici [zde](https://k7.inovatika.dev/search/openapi/exts/v7.0/index.html). 
 
