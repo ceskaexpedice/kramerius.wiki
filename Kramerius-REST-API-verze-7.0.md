@@ -5,14 +5,16 @@
 
 Kramerius je systém pro správu digitálních knihoven, který poskytuje komplexní řešení pro přístup, vyhledávání a správu digitálních dokumentů. Systém Kramerius je široce využíván na různých místech, kde umožňuje přístup k digitalizovaným knihovním zdrojům pomocí REST API.
 
-Toto REST API je standardně dostupné na nainstalovaném serveru pod kontextem: `~/search/api/*` a je formálně rozděleno na dvě části:
+Toto REST API je standardně dostupné na nainstalovaném serveru pod kontextem: `~/search/api/*` a je formálně rozděleno na tři části:
 
 - **Klientská část**: Umožňuje uživatelům přistupovat k dostupným zdrojům knihovny.
 - **Administrační část**: Slouží pro správu a údržbu systému.
+- **API pro externí aplikace**: Endpointy pro podporu externích aplikací 
+
 
 API je rozděleno do modulů pro jednodušší integraci a údržbu. Klientské části API jsou zdokumentovány pomocí **OpenAPI** a je přístupná v každé instanci K7.
 
-**Živá dokumentace** je dostupná na serveru pod kontextem: `<server>/search/openapi/index.html`. Tato dokumentace využívá rozhraní **Swagger UI**, kde je možné jednotlivé dotazy přímo vyzkoušet a rovněž podporuje přihlášení pro práci s chráněnými API funkcemi. Obecně dostupná verze této živé dokumentace je k dispozici [zde](https://k7.inovatika.dev/search/openapi/).
+**Živá dokumentace** je dostupná na serveru pod kontextem: `<server>/search/openapi/index.html`. Tato dokumentace využívá rozhraní **Swagger UI**, kde je možné jednotlivé dotazy přímo vyzkoušet a rovněž podporuje přihlášení pro práci s chráněnými API funkcemi.
 
 [Úvod](#1-úvod)<br>
 [Pravidla pro všechny typy volání](#2-pravidla-pro-všechny-typy-volání)<br>
