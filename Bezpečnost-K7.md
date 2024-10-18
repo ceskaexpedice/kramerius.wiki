@@ -1,5 +1,11 @@
+## Práva v systému K7
+
+Koncept práv v systému K7 
+
+
 ```mermaid
 classDiagram
+
     class RightCriterium {
         +evaluate(): EvaluatingResultState
     }
@@ -36,13 +42,13 @@ classDiagram
     }
 
     class License {
-        +licenseType: string
+        +license: string
         +parameters: string[]
         +evaluate(): EvaluatingResultState
     }
 
     class LicenseWithIPAddressFilter {
-        +licenseType: string
+        +license: string
         +parameters: string[]
         +evaluate(): EvaluatingResultState
     }
@@ -57,4 +63,5 @@ classDiagram
     Right --> Role : has
     Right --> Action : has
     Right --> RightCriterium : may have (0..1)
+
 ```
