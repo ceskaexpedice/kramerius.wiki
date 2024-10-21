@@ -69,34 +69,34 @@ classDiagram
 Právo reprezentováno vazbou mezi rolí a akcí, kterou se uživatel snaží vykonat. V tomto jednoduchém případě vždy platí, že uživatel má právo vykonat danou akci.  Vazba může být rozšířena o dodatečnou podmínky, ta pak dál specifikuje podmínky za kterých uživatel může danou akci vykonat. 
 
 
-##Chráněné akce
+## Chráněné akce
 
 * **A_READ**  
-  Má právo číst konkrétní objekt.
+  Má právo číst konkrétní objekt. Jedná se o klíčovou akci v systému, která rozhoduje, zda má uživatel povolení číst daný dokument nebo jeho jednotlivé stránky.
 
 * **A_PDF_READ**  
-  Má právo využívat PDF resource.
+  Akce uděluje uživateli právo přistupovat k PDF zdrojům. Pokud není povolena, přístup k PDF endpointům je zcela zakázán. I když je akce povolena, nemusí to znamenat, že uživatel získá přístup ke skutečným skenům dokumentu. Pokud nemá právo číst daný dokument, místo skenů se v PDF zobrazí hláška o nedostupnosti. Tato akce je standardně povolena pro všechny uživatele.
 
 * **A_DELETE**  
-  Právo smazat záznam.
+  Akce reprezentuje možnost mazat konkrétní objekt/pid.
 
 * **A_PROCESS_EDIT**  
-  Spravovat všechny procesy; mazat a prohlížet logy.
+  Akce reprezentuje možnost spravovovat všechny procesy. Mazat, prohlížet logy, atd..
 
 * **A_PROCESS_READ**  
-  Právo pro čtení procesů.
+  Akce reprezentuje možnost read operace nad procesy. Možnost prohlížet logy, prohlížet seznamy procesů, atd..
 
 * **A_OWNER_PROCESS_EDIT**  
-  Spravovat pouze vlastní procesy.
+  Akce umožňuje spravovat pouze vlastní procesy, tedy ty, u kterých je uživatel uveden jako vlastník. Toto je obzvláště důležité v případech, kdy jsou v systému Kramerius rozlišeni administrátoři a subadministrátoři. Subadministrátoři mohou spravovat pouze vlastní procesy a díla, zatímco plná správa ostatních procesů zůstává na administrátorech.
 
 * **A_INDEX**  
-  Spuštění indexeru na celý repozitář.
+  Akce umožňuje spustit indexační a reindexační procesy
 
 * **A_REBUILD_PROCESSING_INDEX**  
-  Proces rebuild indexu.
+  Akce umožňuje spouštet proces pro vybudování `processing indexu`
 
 * **A_IMPORT**  
-  Právo pro import.
+  Akce umožňuje spouštět FOXML a NDK Mets importy
 
 * **A_SET_ACCESSIBILITY**  
   Právo nastavovat příznak viditelnosti a licence.
