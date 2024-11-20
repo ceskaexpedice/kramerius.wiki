@@ -1,19 +1,26 @@
-# PODPORA SYSTÉMU K5
+# PODPORA SYSTÉMU KRAMERIUS
 
 Systém Kramerius je opensource řešení. 
+
 SW podporu poskytuje vývojový tým.
+
 Pro garantované termíny musí mít instituce uzavřenu samostatnou smlouvu o podpoře.
 
-## INSTALACE K5
-Instalační postup a konfigurace systému jsou popsány na Wiki.
-Realizované instalace s informací kdo je provedl : [[Knihovny]]
+##Instalace
+Instalační balík je k dispozici v sekci Releases na adrese https://github.com/ceskaexpedice/kramerius/releases/latest . 
 
-Službu instalace lze také objednat na [[http://www.unidata.cz/system-kramerius]] nebo domluvit s některou s institucí, které mají se systémem praktické zkušenosti.
+Kompletní dokumentace k aktuální verzi je v sekci [Wiki](https://github.com/ceskaexpedice/kramerius/wiki).
 
-Distribuovanou instalaci u společnosti Incad, která zajišťuje vývoj K5 [[http://www.incad.cz]].
+[Instalační postup a konfigurace systému](https://github.com/ceskaexpedice/kramerius/wiki/Instalace) jsou popsány na Wiki.
 
-# SPRÁVA SYSTÉMU K5
-Správa a dohled instalovaného systému může být zajištěna na základě individuální dohody [[http://www.incad.cz]].
+## Podpora systému Kramerius
+
+INSTALACE A SPRÁVA SYSTÉMU
+
+Instalace a správa instalovaného systému může být zajištěna na základě individuální dohody.
+Instalaci a správu systému mohou, vzhledem k licenci pod kterou je systém vyvíjen, zajišťovat i jiné subjekty.
+
+Technologickými partnery jsou společnosti [Galderon](mailto:kontakt@galderon.cz), [INOVATIKA](https://inovatika.cz/) a [Trinera](https://www.trinera.cz/)
 
 ## HLÁŠENÍ A OPRAVY CHYB
 Hlášení o chybách a požadavky na novou funkcionalitu zadávejte pomocí formuláře New Issue v sekci Issues. 
@@ -33,4 +40,3 @@ Položky Milestone a Assignees nevyplňujte
 V případě specifického požadavku, lze podmínky vývoje dohodnout individuálně. 
 
 Přejímání kódu třetí strany, podléhá schválení zařazení funkcinality realizační skupinou a revizi kódu programátory 
-[[http://www.incad.cz]].
