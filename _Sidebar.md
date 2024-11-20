@@ -4,6 +4,8 @@
 
 * [[Vývojový tým|Tym]] 
 
+* [[Podpora|Podpora]] 
+
 * [[Plánovaný rozvoj|PlanovanyRozvoj]]
 
 * [[Provozování s DNNT|Provozování-DK-s-DNNT]]
