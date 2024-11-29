@@ -9,7 +9,7 @@ Globální licence jsou následující:
 * [**dnnto** - Díla nedostupná na trhu – online](DNNT-online-licence)    
 * [**dnntt** -  Díla nedostupná na trhu – studovna](DNNT-terminálová-licence)    
 * [**public** -  Díla volně dostupná dle autorského zákona](Licence-pro-díla-veřejná-dle-autorského-zákona)
-* [**onsite** -  Díla dostupná v prostorách knihovny](Licence-pro-díla-dosutpná-pouze-v-prostorách-knihovny)
+* [**onsite** -  Díla dostupná v prostorách knihovny](Licence-pro-díla-dostupná-pouze-v-prostorách-knihovny)
 * [**onsite-sheetmusic** -  Hudebniny dostupné v prostorách knihovny  ](Licence-pro-díla-dosutpná-pouze-v-prostorách-knihovny-hudebniny)
 * [**officialworks** -  Úřední díla volně dostupná dle autorského zákona](Licence-pro-úřední-díla)
 
