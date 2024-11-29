@@ -55,6 +55,8 @@
   * [[Keycloak|Keycloak]]
   
   * [[Keycloak a eduID|Keycloak-a-eduID]]
+    * [[Servisní účty v keycloaku|KeycloakServiceAccount]]
+
 
   * [[API|Kramerius-REST-API-verze-7.0]]
 
