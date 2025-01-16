@@ -67,7 +67,18 @@ nkp.logs.notification.from=emailová adresa odesílatele
 nkp.logs.notification.recipients=emailové adresy příjmeců oddělené čárkami
 nkp.logs.notification.subject=Předmět zprávy
 nkp.logs.notification.text=Text mailu. Pro vložení nového řádku použijte escape sekvenci \n. P Pokud chcete vložit čárku, je třeba ji escapovat pomocí \, .
-```        
+```      
+
+### Zapojení do statistického modulu
+
+Pro zapojení do statistického modulu je potřeba udělat dva kroky. 
+
+1.  Vytvooření servisního účtu, kterým bude modul přistupovat. Postup je vidět [zde](https://github.com/ceskaexpedice/kramerius/wiki/Servisn%C3%AD-%C3%BA%C4%8Dty-v-keycloaku) 
+2.  Přiřadit roli servisnímu účtu. Například: **pristup_do_statistik**
+3.  V administračník rozhraní řiřadit akci  **Export statistik**
+  
+![image](https://github.com/user-attachments/assets/fc626f4f-7ad7-4659-9a96-0192045f3788)
+
 
 Struktura logů odpovídá původnímu formátu definovanému [zde](https://github.com/ceskaexpedice/kramerius/wiki/DNNT-%E2%80%90-K5#logov%C3%A1n%C3%AD)
 
