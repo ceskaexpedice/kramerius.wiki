@@ -73,7 +73,7 @@ nkp.logs.notification.text=Text mailu. Pro vložení nového řádku použijte e
 
 Pro zapojení do statistického modulu je potřeba udělat dva kroky. 
 
-1.  Vytvooření servisního účtu, kterým bude modul přistupovat. Postup je vidět [zde](https://github.com/ceskaexpedice/kramerius/wiki/Servisn%C3%AD-%C3%BA%C4%8Dty-v-keycloaku) 
+1.  Vytvoření servisního účtu, kterým bude modul přistupovat. Postup je vidět [zde](https://github.com/ceskaexpedice/kramerius/wiki/Servisn%C3%AD-%C3%BA%C4%8Dty-v-keycloaku) 
 2.  Přiřadit roli servisnímu účtu. Například: **pristup_do_statistik**
 3.  V administračník rozhraní řiřadit akci  **Export statistik**
   
