@@ -14,7 +14,7 @@ Přístup k dokumentu spadá do režimu děl nedostupných na trhu (DNNT), jež 
 
 **Co jsou díla nedostupná na trhu přístupná pouze na terminálu knihovny?**
 
-Jedná se o monografická díla nedostupná na trhu vydaná v rozmezí let 2003 - 2007, vedená v [Seznamu děl nedostupných na trhu](https://sdnnt.nkp.cz/) spravovaném Národní knihovnou.
+Jedná se o monografická díla nedostupná na trhu vydaná v rozmezí let 2005 - 2007, vedená v [Seznamu děl nedostupných na trhu](https://sdnnt.nkp.cz/) spravovaném Národní knihovnou.
 
 K dílům nedostupným na trhu - studovna je umožněn přístup na základě[ licenčních smluv](https://smlouvy.gov.cz/smlouva/11093632) Národní knihovny ČR s kolektivními správci [DILIA](https://www.dilia.cz/) a [OOA-S](https://ooas.cz/) a se souhlasem [Svazu českých knihkupců a nakladatelů](https://www.sckn.cz/). Více informací ke zpřístupňování děl nedostupných na trhu naleznete na[ této stránce](https://dnnt.cz/).
 
