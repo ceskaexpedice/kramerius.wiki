@@ -11,7 +11,7 @@ _Přístup k tomuto dokumentu spadá pod následující licence_
 
 **Co jsou díla nedostupná na trhu - online a jak k nim získat přístup?**
 
-Jedná se o slovesná díla vydaná na území ČR, která jsou ještě chráněna autorským zákonem, zároveň již nejsou dostupná na trhu a jsou vedena v [Seznamu děl nedostupných na trhu](https://sdnnt.nkp.cz/), spravovaném Národní knihovnou. Online lze po přihlášení do digitální knihovny zpřístupnit monografie s datem vydání do roku 2002 a periodika do roku vydání 2012.
+Jedná se o slovesná díla vydaná na území ČR, která jsou ještě chráněna autorským zákonem, zároveň již nejsou dostupná na trhu a jsou vedena v [Seznamu děl nedostupných na trhu](https://sdnnt.nkp.cz/), spravovaném Národní knihovnou. Online lze po přihlášení do digitální knihovny zpřístupnit monografie s datem vydání do roku 2004 a periodika do roku vydání 2014.
 
 **Pokud nemáte přihlašovací údaje, je nutné si vyřídit registraci v některé ze zapojených knihoven. Jejich seznam včetně informací o možnosti vzdálené registrace naleznete[ zde](https://ndk.cz/knihinst).**
 
