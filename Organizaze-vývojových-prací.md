@@ -31,21 +31,14 @@ Příklad:
 [Pull request](https://github.com/ceskaexpedice/kramerius/pulls) ma asociované tyto aktivity:
 * Je nastaven reviewer pro code review
 * Pomocí Github actions se automaticky provede build spolu se spuštěním JUnit testů. Lze nastavit i požadovaný [Code Coverage](https://github.com/marketplace/actions/code-coverage-summary). Další možnosti z [Github marketplace](https://github.com/marketplace?query=test)
+* Po úspěšném code review se provede merge do hlavní větve
 
 ## Status In Preview
+Stav nastaví programátor a tento stav je spojován s těmito aktivitami:
+* vytvoření build a nasazení na testovací prostředí Inovatika, kde může autor issue řešení otestovat
+* Build lze také nastavit na testovacím prostředí zákazníka
+* Pokud nelse ani jeden způsob testování provést, provede se testování po následujícím release. Pokud se objeví chyba, provede se reopen daného issue
 ## Status Done
-
-
-
-
-
-
-Issues jsou 
-* podle stavu ticketu se ridi dalsi cinnosti:
-* inProgress: vytvori se vetev se jmenou konvenci hotfix/[cdk]-93-[strucny nazev] / vytvarim vetev nad Krameriem ale iniciator je cdk
-  vytvoreni PR pro pozadovanou verzi
-  merge do verze
-  build pri pull req, merge pull req, dalsi build (denni)
-* inReview - 
+Nastaví autor issue po otestování a schválení
 
 
