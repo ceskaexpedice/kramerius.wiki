@@ -1,4 +1,13 @@
-* Evidence issues je u každé Github repository - Kramerius, Web klient, ČDK, atd
+# Úkoly (issues)
+* K evidenci úkolů využíváme prostředí Github
+* Jednotlivá issue evidujeme u příslušné Github repository:
+    * [Kramerius](https://github.com/ceskaexpedice/kramerius/issues)
+    * [ČDK](https://github.com/ceskaexpedice/ceska-digitalni-knihovna/issues)
+    * [Kramerius web klient](https://github.com/ceskaexpedice/kramerius-web-client/issues)
+    * etc
+
+Issues jsou 
+* Github Evidence issues je u každé Github repository - Kramerius, Web klient, ČDK, atd
 * Každý zákaznický projekt má vytvořen pro účely evidence prací pohled jako Github projekt, kde jsou evidována issues napříč různými Github repository - nyní jsou vytvořeny následující projekty - Kramerius NPO, [Interní řízení projektů (Kramerius, ČDK)](https://github.com/orgs/ceskaexpedice/projects/5).
 * jak vyuzit Interni projekty =- viz nove Kramerius 1112 - nema deadline a je mimo NPO financovani
 * podle stavu ticketu se ridi dalsi cinnosti:
