@@ -21,6 +21,7 @@ Tento stav získá issue po svém založení. Issue typicky eviduje uživatel ap
 ## Status In Progress
 ### Vytvoření branch podle jmenné konvence
 {bugfix|feature|hotfix}/[projekt]-cisloIssue-cdk[popis issue]
+
 Příklad: 
 * feature/1106
 * feature/cdk-1106
