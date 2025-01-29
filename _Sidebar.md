@@ -17,6 +17,7 @@
 * [[Kramerius v knihovnách|Knihovny]]
 
 * [[Zápisy z porad|https://drive.google.com/open?id=0B3h-WdvT09AdRklmdDhpYkQxSnM]] 
+* [Organizace vývoje](https://github.com/ceskaexpedice/kramerius/wiki/Organizaze-v%C3%BDvojov%C3%BDch-prac%C3%AD)
 ***
 * [[K7|K7]]
 
