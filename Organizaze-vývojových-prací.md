@@ -12,8 +12,9 @@ Projekty vytváříme, protože potřebojeme organizovat issues z různých pohl
 * Pohledy na issue v jednotlivých projektech lze obohatit o různé informace, které daný projekt potřebuje
 * Významnou informací u jednotlivých issue z hlediska plánování je odhadovaný čas na vyřešení, datum ETA a stav issue
 V současné době využíváme tyto projekty:
-* [Kramerius NPO](https://github.com/orgs/ceskaexpedice/projects/3/views/1)
-* [Interní řízení projektů (Kramerius, CDK)](https://github.com/orgs/ceskaexpedice/projects/5/views/1)
+* [Kramerius NPO](https://github.com/orgs/ceskaexpedice/projects/3/views/1) - úkoly NPO do konce roku pro potřeby projektového plánování
+* [Interní řízení projektů (Kramerius, CDK)](https://github.com/orgs/ceskaexpedice/projects/5/views/1) = typicky adHoc úkoly, které nemají pevný deadline. Jako příklad takového úkolu může být tento [CDK ticket ](https://github.com/orgs/ceskaexpedice/projects/5/views/1?pane=issue&itemId=94893980&issue=ceskaexpedice%7Cceska-digitalni-knihovna%7C92)
+  
 
 
 Issues jsou 
