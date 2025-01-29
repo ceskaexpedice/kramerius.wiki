@@ -19,6 +19,14 @@ Každé issue prochází těmito stavy (pole Status): Todo, In Progress, In Revi
 ## Status Todo 
 Tento stav získá issue po svém založení. Issue typicky eviduje uživatel aplikace u příslušné Github repository
 ## Status In Progress
+### Vytvoření branch podle jmenné konvence
+{bugfix|feature|hotfix}/[projekt]-cisloIssue-cdk[popis issue]
+Příklad: 
+* feature/1106
+* feature/cdk-1106
+* feature/cdk-1106-merge
+Údaj o projektu se využije například pokud vytváříme branch v projektu kramerius, ale inciciátorem je ticket vytvořený v repository CDK.
+
 ## Status In Preview
 ## Status Done
 
