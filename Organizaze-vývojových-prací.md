@@ -27,6 +27,10 @@ Příklad:
 * feature/cdk-1106
 * feature/cdk-1106-merge
 Údaj o projektu se využije například pokud vytváříme branch v projektu kramerius, ale inciciátorem je ticket vytvořený v repository CDK.
+### Pull request
+[Pull request](https://github.com/ceskaexpedice/kramerius/pulls) ma asociované tyto aktivity:
+* Je nastaven reviewer pro code review
+* Pomocí Github actions se automaticky provede build spolu se spuštěním JUnit testů. Lze nastavit i požadovaný [Code Coverage](https://github.com/marketplace/actions/code-coverage-summary). Další možnosti z [Github marketplace](https://github.com/marketplace?query=test)
 
 ## Status In Preview
 ## Status Done
