@@ -26,6 +26,7 @@ Příklad:
 * feature/1106
 * feature/cdk-1106
 * feature/cdk-1106-merge
+
 Údaj o projektu se využije například pokud vytváříme branch v projektu kramerius, ale inciciátorem je ticket vytvořený v repository CDK.
 ### Pull request
 [Pull request](https://github.com/ceskaexpedice/kramerius/pulls) ma asociované tyto aktivity:
