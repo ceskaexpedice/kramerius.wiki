@@ -1,3 +1,10 @@
 * Evidence issues je u každé Github repository - Kramerius, Web klient, ČDK, atd
 * Každý zákaznický projekt má vytvořen pro účely evidence prací pohled jako Github projekt, kde jsou evidována issues napříč různými Github repository - nyní jsou vytvořeny následující projekty - Kramerius NPO, [Interní řízení projektů (Kramerius, ČDK)](https://github.com/orgs/ceskaexpedice/projects/5).
+* jak vyuzit Interni projekty =- viz nove Kramerius 1112 - nema deadline a je mimo NPO financovani
+* podle stavu ticketu se ridi dalsi cinnosti:
+* inProgress: vytvori se vetev se jmenou konvenci hotfix/[cdk]-93-[strucny nazev] / vytvarim vetev nad Krameriem ale iniciator je cdk
+  vytvoreni PR pro pozadovanou verzi
+  merge do verze
+  build, pokud 
+
 
