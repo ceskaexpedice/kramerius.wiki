@@ -8,6 +8,13 @@
 * Pro dalsi pohledy na organizaci issues vytváříme Github projekty
 ## Projekty
 Projekty vytváříme, protože potřebojeme organizovat issues z různých pohledů. Zde jsou existující projekty: [Projekty](https://github.com/orgs/ceskaexpedice/projects?query=is%3Aopen)
+* Issues vznikaji v jednotlivých Github repositories a lze je následně přiřadit do jednoho nebo více projektů
+* Pohledy na issue v jednotlivých projektech lze obohatit o různé informace, které daný projekt potřebuje
+* Významnou informací u jednotlivých issue z hlediska plánování je odhadovaný čas na vyřešení, datum ETA a stav issue
+V současné době využíváme tyto projekty:
+* [Kramerius NPO](https://github.com/orgs/ceskaexpedice/projects/3/views/1)
+* [Interní řízení projektů (Kramerius, CDK)](https://github.com/orgs/ceskaexpedice/projects/5/views/1)
+
 
 Issues jsou 
 * Každý zákaznický projekt má vytvořen pro účely evidence prací pohled jako Github projekt, kde jsou evidována issues napříč různými Github repository - nyní jsou vytvořeny následující projekty - Kramerius NPO, [Interní řízení projektů (Kramerius, ČDK)](https://github.com/orgs/ceskaexpedice/projects/5).
