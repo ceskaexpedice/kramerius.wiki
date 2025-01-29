@@ -5,6 +5,7 @@
 * inProgress: vytvori se vetev se jmenou konvenci hotfix/[cdk]-93-[strucny nazev] / vytvarim vetev nad Krameriem ale iniciator je cdk
   vytvoreni PR pro pozadovanou verzi
   merge do verze
-  build, pokud 
+  build pri pull req, merge pull req, dalsi build (denni)
+* inReview - 
 
 
