@@ -20,7 +20,7 @@ Každé issue prochází těmito stavy (pole Status): Todo, In Progress, In Revi
 Tento stav získá issue po svém založení. Issue typicky eviduje uživatel aplikace u příslušné Github repository
 ## Status In Progress
 ### Vytvoření branch podle jmenné konvence
-{bugfix|feature|hotfix}/[projekt]-cisloIssue-cdk[popis issue]
+`{bugfix|feature|hotfix}/[projekt]-cisloIssue-cdk[popis issue]`
 
 Příklad: 
 * feature/1106
