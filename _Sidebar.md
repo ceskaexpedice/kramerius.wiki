@@ -44,6 +44,7 @@
     * [[onsite|Licence pro díla dostupná pouze v prostorách knihovny]]
     * [[officialwork|Licence pro úřední díla]]
     * [[orphan|Osiřelá díla]]
+    * [[specialneeds|Licence pro osoby se speciálními potřebami]]
 
     * [[Implementační poznámky|Implementační poznámky licencí]]
 
