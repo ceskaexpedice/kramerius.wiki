@@ -33,6 +33,8 @@
 
   * [[Sbírky|sbirky]]
 
+  * [[Práva a bezpečnost v K7|https://github.com/ceskaexpedice/kramerius/wiki/Pr%C3%A1va,-bezpe%C4%8Dnost-v-syst%C3%A9mu-K7]]
+
   * [[Licence|Licence]]
 
     * [[dnnto|DNNT online licence ]]
