@@ -106,3 +106,30 @@ Swagger dokumentace dostupných endpointů je k dispozici [zde](https://k7.inova
 ### 3.3 Externí část
 Swagger dokumentace dostupných endpointů je k dispozici [zde](https://k7.inovatika.dev/search/openapi/exts/v7.0/index.html). 
 
+---
+# 4. Monitoring pomalých dotazů
+
+Od verze 7.0.40 je možno monitorovat dotazy, u kterých je delší doba odpovědi než je definovaná hodnota threshold. Jednotlivé události jsou ukládány v solr jádře [monitor](https://github.com/ceskaexpedice/kramerius/tree/master/installation/solr-9.x/monitor).  Konfigurační parametry jsou:
+
+```properties
+# Threshold in milliseconds for monitoring events.
+# Events with duration above this value will be recorded.
+api.monitor.threshold = 1000
+
+# Endpoint for recording monitoring events.
+# 'monitor' is the Solr core where events are stored.
+api.monitor.point=http://localhost:8983/solr/monitor
+
+# Label to be included with each monitoring event.
+# This allows distinguishing between different instances of Kramerius 
+# (e.g., in a cloud or clustered environment where each node has a unique name).
+labels=Instance_name
+```
+
+V admin prostředí jsou tyto dotazy vidět na cestě `home/sledování API`. Viz screenshot: 
+
+![image](https://github.com/user-attachments/assets/0ede6808-8cfc-488b-8b5e-f54caa2f2704)
+
+
+
+
