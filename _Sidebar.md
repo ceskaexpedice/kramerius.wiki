@@ -66,7 +66,7 @@
 
   * [[Podpora PDF/ePUB|PDFePUB]]
 
-  * [[Docker compose/Dockercompose]]
+  * [[Docker compose]]
 
   * [[Podpora DNNT|DNNT-‐-K7]]
 ***
