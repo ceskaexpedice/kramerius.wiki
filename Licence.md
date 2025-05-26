@@ -13,7 +13,8 @@ Globální licence jsou následující:
 * [**onsite-sheetmusic** -  Hudebniny dostupné v prostorách knihovny  ](Licence-pro-díla-dosutpná-pouze-v-prostorách-knihovny-hudebniny)
 * [**officialworks** -  Úřední díla volně dostupná dle autorského zákona](Licence-pro-úřední-díla)
 * [**orphan** -  Osiřelá díla](Osiřelá-díla)
-* [**specialneeds** -  Licence pro osoby se speciálními potřebami](Licence-pro-osoby-se-speciálními-potřebami)
+* [**special-needs** -  Licence pro osoby se speciálními potřebami](Licence-pro-osoby-se-speciálními-potřebami)
+* [**cover-and-content** -  Licence pro zpřístupnění obálek a obsahů pro monografie](Licence-pro-zpřístupnění-obsahů-a-obálek)
 
 ### Lokální licence 
 
