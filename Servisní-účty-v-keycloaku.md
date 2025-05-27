@@ -44,11 +44,15 @@ Poté objekt uložit.
 ## Nastavení role pro servisní účet
 
 <details>
-<summary><h2>Keycloak 18 a starší</h2></summary>
+<summary><strong>Keycloak 18 a starší</strong></summary>
 
 V objektu client otevřít záložku s rolema pro servisní účet a servisnímu účtu přiřadit odpovídající roli.  Viz následující screenshot: 
 
 ![image](https://github.com/user-attachments/assets/5d67670c-c59a-4794-9dc4-263f1326262d)
+</details>
+
+<details>
+<summary><strong>Keycloak 22 a mladší</strong></summary>
 </details>
 
 
