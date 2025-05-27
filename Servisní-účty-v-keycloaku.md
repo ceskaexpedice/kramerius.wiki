@@ -2,7 +2,7 @@ Servisní účet je možno vytvořit v keycloaku následujícím způsobem:
 
 ## Vytvoření účtu
 
-V realmu kramerius vytvořte nový objekt typu klient: 
+V realmu kramerius vytvořte nový objekt typu **Client**: 
 
 1. Keycloak verze 18 a starší
 
@@ -13,6 +13,24 @@ V realmu kramerius vytvořte nový objekt typu klient:
 
 
 ![image](https://github.com/user-attachments/assets/8c50b39f-027e-475b-adfa-9fda9fa237b3)
+
+
+
+Poté v nastavení klienta zvolit následující: 
+
+
+![image](https://github.com/user-attachments/assets/26046896-919e-4add-a7a6-63dd812733e0)
+
+![image](https://github.com/user-attachments/assets/ab5e654b-42a6-4ae3-985a-083865ae8747)
+
+![image](https://github.com/user-attachments/assets/a72e93cd-44ea-4d9e-b002-5b8b6643469a)
+
+a v sekci Advanced settings:
+
+![image](https://github.com/user-attachments/assets/2f7a4883-4717-4e20-8991-58d675104b10)
+
+
+Poté objekt uložit.   
 
 </details>
 
