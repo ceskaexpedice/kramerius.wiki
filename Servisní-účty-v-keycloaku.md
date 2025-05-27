@@ -39,8 +39,10 @@ Poté objekt uložit.
 
 ![image](https://github.com/user-attachments/assets/2b9bd33d-91d9-4511-8ec1-394da5cab64f)
 
-![image](https://github.com/user-attachments/assets/e77e746b-8f7c-4371-82de-d27538b2da66)
 
+![image](https://github.com/user-attachments/assets/35dbdbfe-2813-4d2d-ae53-d76a43ef5b74)
+
+V nastavení zvolte volbu **Client authentication** a **Service roles** 
 </details>
 
 
