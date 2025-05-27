@@ -6,7 +6,7 @@ V realmu kramerius vytvořte nový objekt typu **Client**:
 
 
 <details>
-<summary><h2>Návoid pro Keycloak 18 a starší</h2></summary>
+<summary><h2>Keycloak 18 a starší</h2></summary>
 
 ![image](https://github.com/user-attachments/assets/63d5dbe3-8f68-477a-b0b8-d062573cd7e4)
 
@@ -35,7 +35,7 @@ Poté objekt uložit.
 </details>
 
 <details>
-<summary><h2>Návoid pro Keycloak 22 a mladší</h2></summary>
+<summary><h2>Keycloak 22 a mladší</h2></summary>
 </details>
 
 
@@ -43,10 +43,13 @@ Poté objekt uložit.
 
 ## Nastavení role pro servisní účet
 
+<details>
+<summary><h2>Keycloak 18 a starší</h2></summary>
 
 V objektu client otevřít záložku s rolema pro servisní účet a servisnímu účtu přiřadit odpovídající roli.  Viz následující screenshot: 
 
 ![image](https://github.com/user-attachments/assets/5d67670c-c59a-4794-9dc4-263f1326262d)
+</details>
 
 
 ## Použití - získání tokenu
