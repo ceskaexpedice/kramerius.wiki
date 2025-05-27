@@ -6,6 +6,15 @@ V realmu kramerius vytvořte nový objekt typu klient:
 
 1. Keycloak verze 18 a starší
 
+<details>
+<summary><strong>Keycloak 18</strong></summary>
+
+Návod pro Keycloak 18...
+
+</details>
+
+
+
 ![image](https://github.com/user-attachments/assets/63d5dbe3-8f68-477a-b0b8-d062573cd7e4)
 
 
