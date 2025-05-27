@@ -36,6 +36,11 @@ Poté objekt uložit.
 
 <details>
 <summary><strong>Keycloak 22 a mladší</strong></summary>
+
+![image](https://github.com/user-attachments/assets/2b9bd33d-91d9-4511-8ec1-394da5cab64f)
+
+![image](https://github.com/user-attachments/assets/e77e746b-8f7c-4371-82de-d27538b2da66)
+
 </details>
 
 
