@@ -6,7 +6,7 @@ V realmu kramerius vytvořte nový objekt typu **Client**:
 
 
 <details>
-<summary><h2>Keycloak 18 a starší</h2></summary>
+<summary><strong>Keycloak 18 a starší</strong></summary>
 
 ![image](https://github.com/user-attachments/assets/63d5dbe3-8f68-477a-b0b8-d062573cd7e4)
 
@@ -35,7 +35,7 @@ Poté objekt uložit.
 </details>
 
 <details>
-<summary><h2>Keycloak 22 a mladší</h2></summary>
+<summary><strong>Keycloak 22 a mladší</strong></summary>
 </details>
 
 
