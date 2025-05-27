@@ -46,6 +46,23 @@ V nastavení zvolte volbu **Client authentication** a **Service roles**
 
 ![image](https://github.com/user-attachments/assets/49b34001-2352-498e-b6c0-b1a321fe050b)
 
+Na další straně vyplnít **Valid redirect URIs**
+![image](https://github.com/user-attachments/assets/819d6fdc-2fa3-4f04-a1f4-a31eb90e9ea1)
+
+Pak objekt typu klient uložit.  Měl by se objevit v tabulce všech klientů
+
+![image](https://github.com/user-attachments/assets/8ebc1f78-c866-4215-ac29-5170fcdd2ffb)
+
+Poté je možno ještě změnit expiraci vydávaného tokenu pro klienta.  Viz následujíc nastavení.  
+
+Clients > service_account_a > Advanced > Advanced settings 
+![image](https://github.com/user-attachments/assets/b54970ec-3a47-491b-817a-35593875a224)
+
+![image](https://github.com/user-attachments/assets/6aed00dd-e045-4f07-8815-c10c3fd00b76)
+
+
+
+
 </details>
 
 
