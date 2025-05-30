@@ -87,14 +87,31 @@ V objektu client otevřít záložku s rolema pro servisní účet a servisnímu
 </details>
 
 
-## Použití - získání tokenu
+## Získání tokenu
 
-Pro komunikaci přes API je důležité zná **clientId** a **secret**.   ClientId jsme vytvářeli spolu s objektem a v našem případě to je `service_account_a`, secret lze získat z následující cesty:
+Pro komunikaci přes API je důležité zná **clientId** a **secret**.   ClientId jsme vytvářeli spolu s objektem a v našem případě to je `service_account_a`, secret lze získat z následovně:
+
+<details>
+<summary><strong>Keycloak 18 a starší</strong></summary>
 
 ![image](https://github.com/user-attachments/assets/c90df2c9-569b-491c-a12f-73ee6803f921)
 
+</details>
 
-Získání tokenu je možno vyzkoušet přes OpenAPI následujícím endpointem: 
+
+<details>
+<summary><strong>Keycloak 22 a mladší</strong></summary>
+
+![image](https://github.com/user-attachments/assets/2a0acdd3-02c2-464e-be54-eeafbc891a39)
+
+![image](https://github.com/user-attachments/assets/3397c195-10d9-4d86-9f44-9823b49617f8)
+
+</details>
+
+
+## Test tokenu
+
+Token je možno vyzkoušet přes OpenAPI následujícím endpointem: 
 
 `https://<k7_instance>/search/openapi/exts/v7.0/index.html#/Z%C3%ADsk%C3%A1n%C3%AD%20servisn%C3%ADho%20tokenu/get_tokens__clientid_`
 
