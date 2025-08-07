@@ -8,8 +8,6 @@
 
 * [[Plánovaný rozvoj|PlanovanyRozvoj]]
 
-`* [[Provozování s DNNT|Provozování-DK-s-DNNT]]`
-
 * [[Publicita|Publicita]]
 
 * [[Kontakty a emailová konference|Kontakty]]
