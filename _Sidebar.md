@@ -62,7 +62,7 @@
 
   * [[API|Kramerius-REST-API-verze-7.0]]
 
-  * [[OAI-PMH|(Podpora-OAI-PMH-protokolu]]
+  * [[OAI-PMH|Podpora-OAI-PMH-protokolu]]
 
   * [[Podpora PDF/ePUB|PDFePUB]]
 
