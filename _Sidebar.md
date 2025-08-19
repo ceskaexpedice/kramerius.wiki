@@ -62,6 +62,8 @@
 
   * [[API|Kramerius-REST-API-verze-7.0]]
 
+  * [[OAI-PMH|Kramerius-OAI]]
+
   * [[Podpora PDF/ePUB|PDFePUB]]
 
   * [[Docker compose]]
