@@ -42,8 +42,19 @@ Upravy existujících nebo nových setů je možno provádět pomocí administra
  
 <img  alt="image" src="https://github.com/user-attachments/assets/e32c2b2b-73d6-4a9d-a391-f3f893453ef9" />
 
-Jednotlivé sety jsou definovány jako dotazy do vyhledávacího enginu SOLR, každý set má uveden identifikátor, název, stručný popis, samotný dotaz do solru a nakonec počet dokumentů, které jsou v setu obsažené.  Set lze editovat, mazat případně vytvářet nový 
+Tady je upravená verze, která je přehlednější a lépe strukturovaná.
 
+Správa a definice setů
+Jednotlivé sady (sety) metadat můžete snadno upravovat nebo vytvářet pomocí **administračního klienta**. Nový set definujete jako dotaz do **vyhledávacího enginu SOLR**.
+
+Každý set obsahuje následující informace:
+
+* **Identifikátor** a **název**
+* **Stručný popis**
+* **Dotaz do Solru**
+* **Počet dokumentů** obsažených v setu
+
+Set můžete editovat, mazat nebo vytvářet nový.
 
 
 
