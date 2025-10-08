@@ -22,6 +22,13 @@ Lokální licence mají platnost jenom v rámce dané instituce a vyznačují se
 
 Upozornění: _V administračním rozhraní lze nyní zakládat pouze **lokální** licence a prefix je automaticky dodávan admin rozhraním._
  
+### Runtime licence
+
+Od verze [7.0.41](https://github.com/ceskaexpedice/kramerius/releases/tag/v7.0.41) je v jádře podpora runtime licencí, tedy těch licencí, které nejsou součástí dokumentu ale má resp. může ji mít každý dokument, který splňuje danou podmínku. V jádře jsou nyní dvě podmínky: 
+
+1. Celý repozitář - runtime licenci bude mít každý dokument. 
+2. Obálky knih - Licenci má pouze stránka, která má v metadatech BIBLIO_MODS specifikováno, že se jedná o obálku nebo o obsah.  
+
     
 ### Zámky u licencí
 
