@@ -23,6 +23,47 @@ Někdy může být součástí změny také aktualizace solr schématu. Změna j
 Vždy je ale potřeba aktualizovat jádro (search.war). Informace o aktuální verzi Indexeru je dostupná přes API jádra. 
 V kombinaci s informací o tom, v jaké verzi Indexeru byl objekt naposledy indexován (pole _indexer_version_), tak Admin rozhraní i klient Digitální knihovny poznají, který objekt je indexován zastarale.
 
+## Verze 21 ##
+ * přidáno pole _subtype_ 
+   * issue #1206 
+   * např. pro rozlišení novin od časopisů (oboje model:periodical); 
+   * získává se z pole `<mods:genre authority="kdccv">TADY</mods:genre>` 
+   * hodnota se propaguje až dolů do stránek (jen od vlastních rodičů) 
+ * přesnější určení souřadnic
+   * issue #1205
+   * indexují se 2 nové, přesnější formáty zápisu bounding boxu: 
+     * (W 25.4167° -- E 63.5000° / N 37.5333° -- S 34.8542°) 
+     * (-25.4167, -34.8542, 63.5000, 37.5333)
+     * Více v cz.kramerius.searchIndex.indexer.conversions.extraction.CoordinatesExtractor
+   * přidáno boolean pole _coords.is_point_ (true, pokud bounding box určuje bod na mapě)
+   * parser je tolerantnější na nepřesný zápis pro všechny formáty (extra mezery, špatná velikost písmen třeba u "v.d." 
+ * vylepšeno parsování datumů o další formáty
+   * issue #1204
+   * YYYY..YYYY
+   * YYYY (YYYY)
+   * tolerovány různé pomlčky, posuvníky, mínusy a podobné znaky namísto "-" pro znázornění rozsahu datumů/let/...
+   * nově se parsují zápisy jako '[18--]-1891', '[18--]-[189-]', '[18uu]-[189x]'
+ * propagace klíčových slov až do stránek
+   * issue #1203
+   * pokud objekt nemá vlastní klíčová slova, použijí se klíčová slova vlastního rodiče. Případně i nevlastního, pokud to ale není sbírka.
+ * nová pole pro předměty
+   * issue #1202
+   * `subject_names_personal.search` a `subject_names_personal.facet` pro data z `mods/subject/name[@type='personal']/namePart[not(@type)]`
+   * `subject_names_corporate.search` a `subject_names_corporate.facet` pro data z `mods/subject/name[@type='corporate']/namePart[not(@type)]` 
+   * `subject_temporals.search` a `subject_subject_temporals.facet` pro data z `mods/subject/temporal`
+ * nová pole pro počty potomků podle vazeb
+   * issue #1150
+   * existující `count_page` a `count_track` doplněny o několik dalších
+   * _count_page_ - počet vazeb `hasPage` a `isOnPage`
+   * _count_track_ - počet vazeb `hasTrack` a `containsTrack`
+   * _count_monograph_unit_ - počet vazeb `hasUnit`, k rozlišení vícesvazků
+   * _count_sound_unit_ - počet vazeb `hasSoundUnit`
+   * _count_issue_ - počet vazeb `hasItem`
+   * _count_volume_ - počet vazeb `hasVolume`
+   * _count_internal_part_ - počet vazeb `hasIntCompPart`
+
+## Verze 20 ##
+
 ## Verze 19 ##
  * oprava schématu kvůli bugu u indexace dokumentů obsahujících geografické souřadnice
  * **vyžaduje aktualizaci schématu!**
