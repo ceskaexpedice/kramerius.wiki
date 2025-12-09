@@ -1,6 +1,6 @@
 # Díla nedostupná na trhu 
 
-**Podpora pro zapojování nových knihoven do DNNT u verze Kramerius 5 byla ze strany NK ukončena. Před podáním požadavku na zapojení prosím přejděte na Kramerius verze 7. **
+**Podpora pro zapojování nových knihoven do DNNT u verze Kramerius 5 byla ze strany NK ukončena. Před podáním požadavku na zapojení prosím přejděte na Kramerius verze 7.**
 
 
 
