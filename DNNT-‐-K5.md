@@ -1,6 +1,10 @@
 # Díla nedostupná na trhu 
 
-Článek popisuje zmněny v systému Kramerius, které byly provedeny pro potřeby poskytování děl nedostupných na trhu, zkráceně DNNT.  
+**Podpora pro zapojování nových knihoven do DNNT u verze Kramerius 5 byla ze strany NK ukončena. Před podáním požadavku na zapojení prosím přejděte na Kramerius verze 7. **
+
+
+
+Článek popisuje změny v systému Kramerius, které byly provedeny pro potřeby poskytování děl nedostupných na trhu, zkráceně DNNT.  
 Popisovaná verze: **5.8.4.4**  
 Minimální verze aprobovaná Národní knihovnou ČR pro zpřístupnění dokumentů v režimu DNNT: **5.8.4.4**
  
