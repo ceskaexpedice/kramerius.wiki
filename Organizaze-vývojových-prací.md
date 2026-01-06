@@ -16,7 +16,7 @@ V současné době využíváme tyto projekty:
 * [Interní řízení projektů (Kramerius, CDK)](https://github.com/orgs/ceskaexpedice/projects/5/views/1) = typicky adHoc úkoly, které nemají pevný deadline. Jako příklad takového úkolu může být tento [CDK ticket ](https://github.com/orgs/ceskaexpedice/projects/5/views/1?pane=issue&itemId=94893980&issue=ceskaexpedice%7Cceska-digitalni-knihovna%7C92)
 # Stavy issue (Status)
 Každé issue prochází těmito stavy (pole Status): Todo, In Progress, In Review, Done
-## Status Todo 
+## Status ToDo 
 Tento stav získá issue po svém založení. Issue typicky eviduje uživatel aplikace u příslušné Github repository
 ## Status In Progress
 ### Vytvoření branch podle jmenné konvence
