@@ -101,9 +101,9 @@ Pro komunikaci přes API je důležité zná **clientId** a **secret**.   Client
 <details>
 <summary><strong>Keycloak 22 a mladší</strong></summary>
 
-![image](https://github.com/user-attachments/assets/2a0acdd3-02c2-464e-be54-eeafbc891a39)
+<img width="1217" height="364" alt="image" src="https://github.com/user-attachments/assets/8bac516f-c758-4b00-98fa-bc29b38414fb" />
 
-![image](https://github.com/user-attachments/assets/3397c195-10d9-4d86-9f44-9823b49617f8)
+<img width="835" height="567" alt="image" src="https://github.com/user-attachments/assets/f7a66744-4f83-4a7f-998e-18e6fe65464c" />
 
 </details>
 
