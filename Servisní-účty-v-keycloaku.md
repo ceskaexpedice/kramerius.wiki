@@ -81,7 +81,7 @@ V objektu client otevřít záložku s rolema pro servisní účet a servisnímu
 <summary><strong>Keycloak 22 a mladší</strong></summary>
 V objektu client otevřít záložku s rolema pro servisní účet a servisnímu účtu přiřadit odpovídající roli. Viz následující screenshotz:
 
-![image](https://github.com/user-attachments/assets/f065f2fc-e595-4248-a25a-524c9d64e878)
+<img width="1208" height="438" alt="image" src="https://github.com/user-attachments/assets/cf2d248f-5ce3-4954-8980-b79763db7d02" />
 
 </details>
 
