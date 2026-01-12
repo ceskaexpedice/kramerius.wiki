@@ -51,7 +51,7 @@ Na další straně vyplnít **Valid redirect URIs**
 
 Pak objekt typu klient uložit.  Měl by se objevit v tabulce všech klientů
 
-![image](https://github.com/user-attachments/assets/8ebc1f78-c866-4215-ac29-5170fcdd2ffb)
+<img width="980" height="675" alt="image" src="https://github.com/user-attachments/assets/55364bf3-2640-4c8f-b78d-4a3d0af29422" />
 
 Poté je možno ještě změnit expiraci vydávaného tokenu pro klienta.  Viz následujíc nastavení.  
 
