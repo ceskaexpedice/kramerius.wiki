@@ -115,7 +115,7 @@ Token je možno vyzkoušet přes OpenAPI následujícím endpointem:
 `https://<k7_instance>/search/openapi/exts/v7.0/index.html#/Z%C3%ADsk%C3%A1n%C3%AD%20servisn%C3%ADho%20tokenu/get_tokens__clientid_`
 
 
-![image](https://github.com/user-attachments/assets/f5a3ada8-d4bf-4e39-907a-803772c18214)
+<img width="919" height="492" alt="image" src="https://github.com/user-attachments/assets/f6061f40-3e94-428f-9433-f37c6d0a43c6" />
 
 
 a pak ve výsledku je vidět token: 
