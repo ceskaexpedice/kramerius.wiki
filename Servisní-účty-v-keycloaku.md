@@ -55,7 +55,7 @@ Pak objekt typu klient uložit.  Měl by se objevit v tabulce všech klientů
 
 Poté je možno ještě změnit expiraci vydávaného tokenu pro klienta.  Viz následujíc nastavení.  
 
-Clients > service_account_a > Advanced > Advanced settings 
+Clients > krameriusStatisticExport > Advanced > Advanced settings 
 ![image](https://github.com/user-attachments/assets/b54970ec-3a47-491b-817a-35593875a224)
 
 <img width="1065" height="728" alt="image" src="https://github.com/user-attachments/assets/f674705a-837b-4646-9d9e-e3a29d508f27" />
@@ -88,7 +88,7 @@ V objektu client otevřít záložku s rolema pro servisní účet a servisnímu
 
 ## Získání tokenu
 
-Pro komunikaci přes API je důležité zná **clientId** a **secret**.   ClientId jsme vytvářeli spolu s objektem a v našem případě to je `service_account_a`, secret lze získat z následovně:
+Pro komunikaci přes API je důležité zná **clientId** a **secret**.   ClientId jsme vytvářeli spolu s objektem a v našem případě to je `krameriusStatisticExport`, secret lze získat z následovně:
 
 <details>
 <summary><strong>Keycloak 18 a starší</strong></summary>
