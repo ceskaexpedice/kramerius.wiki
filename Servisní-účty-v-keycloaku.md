@@ -27,7 +27,7 @@ Poté v nastavení klienta zvolit následující:
 
 a v sekci Advanced settings:
 
-![image](https://github.com/user-attachments/assets/2f7a4883-4717-4e20-8991-58d675104b10)
+<img width="1065" height="728" alt="image" src="https://github.com/user-attachments/assets/5f45cc39-c3ae-4a2d-a716-7d4001fb69bc" />
 
 
 Poté objekt uložit.   
