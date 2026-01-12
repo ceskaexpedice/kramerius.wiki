@@ -58,8 +58,7 @@ Poté je možno ještě změnit expiraci vydávaného tokenu pro klienta.  Viz n
 Clients > service_account_a > Advanced > Advanced settings 
 ![image](https://github.com/user-attachments/assets/b54970ec-3a47-491b-817a-35593875a224)
 
-![image](https://github.com/user-attachments/assets/6aed00dd-e045-4f07-8815-c10c3fd00b76)
-
+<img width="1065" height="728" alt="image" src="https://github.com/user-attachments/assets/f674705a-837b-4646-9d9e-e3a29d508f27" />
 
 
 
