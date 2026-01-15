@@ -71,7 +71,7 @@ set JAVA_OPTS="-Djava.security.auth.login.config=<path_to_jaas>\jaas.conf"
 ```
 
 #Instalace databáze postgres
-Instalace databáze je stejná jako u standardní verze. Z vytvářených databází je nutné vytvouřit pouze databázi `kramerius4`. Pro ni je nutno vytvořit uživatele (standardně `fedoraAdmin`) a [nastavit datasource](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#konfigurace-datasource). 
+Instalace databáze je stejná jako u standardní verze. Z vytvářených databází je nutné vytvouřit pouze databázi `kramerius4`. Pro ni je nutno vytvořit uživatele (standardně `fedoraAdmin`) a [nastavit datasource](https://github.com/ceskaexpedice/kramerius/wiki/K7_Instalace#konfigurace-datasource). 
 
 
 #Testování a testovací monografie 

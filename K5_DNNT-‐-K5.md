@@ -259,10 +259,10 @@ Pro poskytování děl v režimu DNNT je nezbytné nakonfigurovat instanci Krame
 1. [Shib-Session-ID](https://shibboleth.atlassian.net/wiki/spaces/SP3/pages/2065335257/AttributeAccess) 
 1. [Shib-Identity-Provider](https://shibboleth.atlassian.net/wiki/spaces/SP3/pages/2065335257/AttributeAccess)
 
-Tyto atributy jsou předávány do instance Krameria ve formě HTTP hlaviček. Na straně Krameria jsou tyto atributy čteny a na základě pravidel definovaných v mapovacím souboru [shibrules.txt](https://github.com/ceskaexpedice/kramerius/wiki/Shibboleth#mapuj%C3%ADc%C3%AD-soubor) jsou přicházejícím uživatelům přidělovány role. **Současně jsou atributy propisovány do logů pro Národní knihovnu pro každý přístup na chráněné dílo.**
+Tyto atributy jsou předávány do instance Krameria ve formě HTTP hlaviček. Na straně Krameria jsou tyto atributy čteny a na základě pravidel definovaných v mapovacím souboru [shibrules.txt](https://github.com/ceskaexpedice/kramerius/wiki/K5_Shibboleth#mapuj%C3%ADc%C3%AD-soubor) jsou přicházejícím uživatelům přidělovány role. **Současně jsou atributy propisovány do logů pro Národní knihovnu pro každý přístup na chráněné dílo.**
 
 
-Bližší popis nastavení naleznete [zde](https://github.com/ceskaexpedice/kramerius/wiki/Shibboleth).
+Bližší popis nastavení naleznete [zde](https://github.com/ceskaexpedice/kramerius/wiki/K5_Shibboleth).
   
 
  

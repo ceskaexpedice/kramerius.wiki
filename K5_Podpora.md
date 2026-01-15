@@ -11,7 +11,7 @@ Instalační balík je k dispozici v sekci Releases na adrese https://github.com
 
 Kompletní dokumentace k aktuální verzi je v sekci [Wiki](https://github.com/ceskaexpedice/kramerius/wiki).
 
-[Instalační postup a konfigurace systému](https://github.com/ceskaexpedice/kramerius/wiki/Instalace) jsou popsány na Wiki.
+[Instalační postup a konfigurace systému](https://github.com/ceskaexpedice/kramerius/wiki/K7_Instalace) jsou popsány na Wiki.
 
 ## Podpora systému Kramerius
 

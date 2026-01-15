@@ -65,7 +65,7 @@ Query parametry:
 </details>
 
 ## Informace o uživateli
-Poskytne informaci o uživateli přihlášeném pomocí [JWT token](OAUTH2-API-v7) nebo nepřihlášeném.
+Poskytne informaci o uživateli přihlášeném pomocí [JWT token](K7_OAUTH2-API-v7) nebo nepřihlášeném.
 Umožňuje získat informace o: 
 
 * uživateli

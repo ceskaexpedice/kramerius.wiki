@@ -67,13 +67,13 @@ set JAVA_OPTS="-Djava.security.auth.login.config=<path_to_jaas>\jaas.conf"
 _Poznámka: V Tomcatu verze 9 se tato property nastavuje v souboru setenv.sh do systémové proměnné CATALINA_OPTS._
 
 ## Nastavení single sign-on 
-Postupujte podle návodu [zde](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#autentizace-a-single-sign-on)
+Postupujte podle návodu [zde](https://github.com/ceskaexpedice/kramerius/wiki/K7_Instalace#autentizace-a-single-sign-on)
 
 ## Instalace editoru uživatelů 
 Soubor `kramerius-7.0.0-beta1.zip/rightseditor.war` zkopírujte do adresáře `<catalina_home>/webapps`.
 
 # Instalace databáze postgres
-Instalace databáze je stejná jako u standardní verze. Z vytvářených databází je nutné vytvouřit pouze databázi `kramerius4`. Pro ni je nutno vytvořit uživatele (standardně `fedoraAdmin`) a [nastavit datasource](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#konfigurace-datasource). 
+Instalace databáze je stejná jako u standardní verze. Z vytvářených databází je nutné vytvouřit pouze databázi `kramerius4`. Pro ni je nutno vytvořit uživatele (standardně `fedoraAdmin`) a [nastavit datasource](https://github.com/ceskaexpedice/kramerius/wiki/K7_Instalace#konfigurace-datasource). 
 
 
 # Import a  migrace dat
@@ -214,7 +214,7 @@ Kramerius 7 nahrazuje resource index fedory 3 novým jádrem indexu SOLR s ident
 
 # Migrace vyhledávacího indexu
 
-Pokud na Kramerius 7 přecházíte z verze starší než 5.3.5, která ještě používá integrovaný index SOLR verze 4, je nutno přejít na samostatný SOLR verze 6 nebo vyšší. Popis instalace a migrace indexu je uveden na stránce [Přechod na novou verzi SOLR](Přechod-na-novou-verzi-SOLR)
+Pokud na Kramerius 7 přecházíte z verze starší než 5.3.5, která ještě používá integrovaný index SOLR verze 4, je nutno přejít na samostatný SOLR verze 6 nebo vyšší. Popis instalace a migrace indexu je uveden na stránce [Přechod na novou verzi SOLR](K7_Přechod-na-novou-verzi-SOLR)
 
 # OAI4SOLR
 

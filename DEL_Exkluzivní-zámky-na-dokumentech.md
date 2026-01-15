@@ -1,6 +1,6 @@
 ## Získání informace o aktivním zámku
 
-Vrací informace o přiděleném [exkluzivním zámku](https://github.com/ceskaexpedice/kramerius/wiki/Licence#z%C3%A1mky-u-licenc%C3%AD) pro daného uživatele. 
+Vrací informace o přiděleném [exkluzivním zámku](https://github.com/ceskaexpedice/kramerius/wiki/K7_Licence#z%C3%A1mky-u-licenc%C3%AD) pro daného uživatele. 
 
 ```
  GET  ~/client/v7.0/locks/{hash}

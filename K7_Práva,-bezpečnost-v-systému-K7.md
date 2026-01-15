@@ -1,6 +1,6 @@
 ## Práva v systému K7
 
-Koncept práv v systému K7 vychází z práv v [K5](https://github.com/ceskaexpedice/kramerius/wiki/PravaK5), rozšířen je pouze o objekt licence.  Všechny informace o právech, licencích, dodatečných podmínkách jsou ukládány v servisní databázi Postgres SQL a situaci nejlépe vystihuje následující diagram:
+Koncept práv v systému K7 vychází z práv v [K5](https://github.com/ceskaexpedice/kramerius/wiki/K5_PravaK5), rozšířen je pouze o objekt licence.  Všechny informace o právech, licencích, dodatečných podmínkách jsou ukládány v servisní databázi Postgres SQL a situaci nejlépe vystihuje následující diagram:
 
 
 ```mermaid

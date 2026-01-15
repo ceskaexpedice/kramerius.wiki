@@ -260,7 +260,7 @@ Poznámka: Výstupem je pole objektů. Každý z nich obsahuje klíč `path`, ta
 
 
 ### Získání dat
-Data jsou uložena v datových streamech. Viz datový [model](https://github.com/ceskaexpedice/kramerius/wiki/Data). Seznam datových streamů lze získat následujícím:
+Data jsou uložena v datových streamech. Viz datový [model](https://github.com/ceskaexpedice/kramerius/wiki/K5_Data). Seznam datových streamů lze získat následujícím:
 
 `GET http://localhost:8080/search/api/v5.0/item/<pid>/streams`
   

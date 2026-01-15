@@ -15,7 +15,7 @@ Před instalací aplikace Kramerius je třeba nainstalovat následující systé
     * V případě provozování v Dockeru nebo Kubernetes doporučujeme využít již předpřipravené image z projektu [bintami](https://bitnami.com/stack/solr) nebo [solr operator](https://solr.apache.org/operator/).  
 * Autentizační server **Keycloak**
     * Server je možno stáhnout [zde](https://www.keycloak.org/downloads). Verze může být jakákoliv z volně dostupných. 
-    * **Důležitá poznámka: Pro rozchození Federace eduID je nutné řešit pomocí klonu keycloaku, popis instalace je přítomen zde [keyckloak-eduid](https://github.com/ceskaexpedice/kramerius/wiki/Keycloak-a-eduID)** 
+    * **Důležitá poznámka: Pro rozchození Federace eduID je nutné řešit pomocí klonu keycloaku, popis instalace je přítomen zde [keyckloak-eduid](https://github.com/ceskaexpedice/kramerius/wiki/K7_Keycloak-a-eduID)** 
 * Webový server **Apache httpd** nebo **Nginx**
     * Verze může být jakákoliv z volně dostupných. 
 
@@ -46,7 +46,7 @@ V následujících odstavcích jsou uvedeny požadavky aplikace Kramerius na spe
 
 # PostgreSQL
 
-* Vytvořit uživatele `fedoraAdmin` a pro něj databázi `kramerius4` a [nastavit datasource](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#konfigurace-datasource). 
+* Vytvořit uživatele `fedoraAdmin` a pro něj databázi `kramerius4` a [nastavit datasource](https://github.com/ceskaexpedice/kramerius/wiki/K7_Instalace#konfigurace-datasource). 
 
 
 ## Konfigurace úložiště Akubra
@@ -403,7 +403,7 @@ Postup instalace je závislý na konkrétním aplikačním serveru. Pro server T
 * do adresáře `tomcat/webapps` nakopírujte nové verze souborů `search.war` a `rightseditor.war`, do adresáře `tomcat/lib` soubor `security-core.jar`   
 * restartujte Tomcat
 
-Pokud se liší nasazené a nové schéma solr jádra `search` (soubor `managed-schema`), proveďte aktualizaci schématu na vyšší verzi, jako je to popsáno  [zde](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#aktualizace-sch%C3%A9matu-j%C3%A1dro-search) nebo [zde](https://github.com/ceskaexpedice/kramerius/wiki/Vyhled%C3%A1vac%C3%AD-index#nav%C3%BD%C5%A1en%C3%AD-verze-indexeru).
+Pokud se liší nasazené a nové schéma solr jádra `search` (soubor `managed-schema`), proveďte aktualizaci schématu na vyšší verzi, jako je to popsáno  [zde](https://github.com/ceskaexpedice/kramerius/wiki/K7_Instalace#aktualizace-sch%C3%A9matu-j%C3%A1dro-search) nebo [zde](https://github.com/ceskaexpedice/kramerius/wiki/Vyhled%C3%A1vac%C3%AD-index#nav%C3%BD%C5%A1en%C3%AD-verze-indexeru).
 
 # Doporučení pro instalaci 
 
@@ -428,8 +428,8 @@ Pro přechod ze starěí verze systému K5 je nutné provést následující kro
 Pokud jsou data uložena ve Fedoře ve formátu AKUBRA: 
 
 1. Doinstalovat příslušené komponenty případně nainstalovat v novější verzi (Keycloak, Solr, Postgresql).
-2. Vytvořit nové jádra v systému [solr (search, processing, logs)](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#instalace-indexu-solr)
-3. Zprovoznit autentizaci přes [Keycloak](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#autentizace)
+2. Vytvořit nové jádra v systému [solr (search, processing, logs)](https://github.com/ceskaexpedice/kramerius/wiki/K7_Instalace#instalace-indexu-solr)
+3. Zprovoznit autentizaci přes [Keycloak](https://github.com/ceskaexpedice/kramerius/wiki/K7_Instalace#autentizace)
 4. Nastavit konfigurační proměnnout tak, aby ukazovala na data uložené v adresáři pro akubru.
   Jedná se o proměnné: 
 ```
@@ -441,4 +441,4 @@ datastreamStore.path=<path_to_fedora>/data/datastreamStore
   *  Reindexovat data - Záložka **Indexace** podzáložka **Model** a tlačítko **Indexovat** 
 
 Pokud jsou data uložena ve Fedoře ve formátu LegacyFS pak je nutno ještě data konvertovat do formátu Akubra pomocí utility MigrationUtils. 
-Návod je [zde](https://github.com/ceskaexpedice/kramerius/wiki/Instalace#konverze-legacy-fs---akubra).  
+Návod je [zde](https://github.com/ceskaexpedice/kramerius/wiki/K7_Instalace#konverze-legacy-fs---akubra).  

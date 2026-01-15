@@ -86,7 +86,7 @@ Od verze 5.3.5 je podporováno přidávání práv na úrovni virtuálních sbí
 
 ![Sbírky](rights/collections-path.png)
 
-Popis administrace virtuálních sbírek [zde](https://github.com/ceskaexpedice/kramerius/wiki/PravaGUI#administrace-pr%C3%A1v-pro-virtu%C3%A1ln%C3%AD-sb%C3%ADrky)
+Popis administrace virtuálních sbírek [zde](https://github.com/ceskaexpedice/kramerius/wiki/K5_PravaGUI#administrace-pr%C3%A1v-pro-virtu%C3%A1ln%C3%AD-sb%C3%ADrky)
 
 # Dodatečná podmínka a parametry podmínky
 

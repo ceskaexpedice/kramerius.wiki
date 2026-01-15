@@ -7,7 +7,7 @@ Jak rozjet:
 2. Rozjet Keycloak příkazem `kc.sh --verbose start`. Další přidatné konfigurace Keycloaku jsou popsány [zde](https://www.keycloak.org/server/configuration). Keycloak běží na výchozím portu 8080.
 
 Jak nakonfigurovat s eduID:
-1. Udělat potřebné kroky 3 a 4 dle návodu popsány na této [stránce](https://github.com/ceskaexpedice/kramerius/wiki/Keycloak).
+1. Udělat potřebné kroky 3 a 4 dle návodu popsány na této [stránce](https://github.com/ceskaexpedice/kramerius/wiki/K7_Keycloak).
 2. Přidat v realmu `kramerius` `cs` a `en` locale v `Realm settings` -> `Themes` -> `Supported Locales`
 3. Povolit v realmu `kramerius` duplikátní maily uživatelů `Realm settings` -> `Login` -> `Duplicate emails`
 4. V Keycloak konzoli v realmu `kramerius` přidat novou federaci v modulu `SAML federation` -> `Add federation` -> `SAML v2.0 federation`

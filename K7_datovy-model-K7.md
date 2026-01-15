@@ -8,7 +8,7 @@ Popis tohoto formátu je zde: https://wiki.duraspace.org/display/FCR30/Introduct
 ### !!! Následující text vyžaduje revizi a aktualizaci
 
 # Identifikátor digitálních objektů
-Každý digitální objekt systému K7 má jednoznačný identifikátor UUID, generovaný stejným algoritmem, který byl použit v předchozí verzi systému Kramerius (tedy UUID verze 1-4, viz [[https://datatracker.ietf.org/doc/html/rfc4122]]), doplněný prefixem uuid:, například uuid:0eaa6730-9068-11dd-97de-000d606f5dc6
+Každý digitální objekt systému K7 má jednoznačný identifikátor UUID, generovaný stejným algoritmem, který byl použit v předchozí verzi systému Kramerius (tedy UUID verze 1-4, viz https://datatracker.ietf.org/doc/html/rfc4122 ), doplněný prefixem uuid:, například uuid:0eaa6730-9068-11dd-97de-000d606f5dc6
  
 
 # Datové streamy

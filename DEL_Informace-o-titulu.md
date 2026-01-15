@@ -191,7 +191,7 @@ Na jednotlivé části se lze dotazovat samostatně. Viz:
 
 ```
 
-Pokud je dílo chráněno [exkluzivním zámkem](https://github.com/ceskaexpedice/kramerius/wiki/Licence#z%C3%A1mky-u-licenc%C3%AD) a přihlášený uživatel má možnost konzumovat takovou licenci, pak v odpovědi v klíči `accessibleLocks` objeví možnosti získat takový zámek. Příklad takové odpovědi: 
+Pokud je dílo chráněno [exkluzivním zámkem](https://github.com/ceskaexpedice/kramerius/wiki/K7_Licence#z%C3%A1mky-u-licenc%C3%AD) a přihlášený uživatel má možnost konzumovat takovou licenci, pak v odpovědi v klíči `accessibleLocks` objeví možnosti získat takový zámek. Příklad takové odpovědi: 
 
 ```json
 {

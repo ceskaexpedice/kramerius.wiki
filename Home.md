@@ -1,26 +1,52 @@
-###  
+# Kramerius – Domovská stránka
 
-###  
+## Co je Kramerius
+Kramerius je modulární platforma pro digitální knihovny.  
+Umožňuje spravovat a zpřístupňovat naskenované knihy a dokumenty, které jsou ukládány v **Akubra repository** ve formátu **Fedora**.  
+Jádro Krameria běží jako **Java aplikace v Tomcatu** a poskytuje **REST API**.  
+Pro uživatele jsou k dispozici dva hlavní klienti:
+- **Čtenářský UI** – pro prohlížení a čtení dokumentů
+- **Admin UI** – pro správu obsahu a uživatelů
 
-# Kramerius
-Kramerius je open source sw řešení pro zpřístupnění digitálních dokumentů. 
-Primárně je určen pro digitalizované knihovní sbírky, monografie a periodika. Využit může být ke zpřístupnění dalších typů dokumentů např. map, hudebnin a starých tisků, kronik, případně částí dokumentů jako jsou články a kapitoly. 
-Systém je vhodný také pro digital born dokumenty, tedy dokumenty, které vznikly v elektronické podobě. Kramerius je průběžně upravován tak, aby struktura metadat odpovídala standardům vyhlašovaným Národní knihovnou České republiky. 
-Systém poskytuje rozhraní pro přístup koncových uživatelů, zajišťující vyhledávání v metadatech a v plných textech, generování vícestránkových PDF dokumentů z vybraných stran, vytváření virtuálních sbírek a další operace nad uloženou sbírkou digitálních dokumentů.
+Platforma využívá i externí komponenty, například **Solr** pro indexaci dokumentů a **procesní framework** pro plánování úloh (např. import, hromadné operace).
 
-Další informace o systému Kramerius najdete na webových stránkách: [https://system-kramerius.cz/](https://system-kramerius.cz/).
+---
 
-Aktuální verze systému Kramerius  se skládá z jádra systému a webového klienta.  Při vývoji jsou využívány další volně dostupné technologie třetích stran - Apache, Apache Tomcat, Apache Solr, Postgres SQL. Systém je založen na technologii Java a lze ho provozovat jako samostatnou webovou aplikaci v libovolném J2EE kontejneru.
+## Jak Kramerius funguje
+![Diagram architektury Krameria](architektura.png)
+*(Jednoduchý diagram zobrazující Core, UI klienty, Akubra, Solr a procesní framework)*
 
-### Související moduly
-* [Kramerius Journals](https://github.com/ceskaexpedice/K5Journals) Prostředí pro správu a publikování vědeckých časopisů.
-* [Web klient](https://github.com/ceskaexpedice/kramerius-web-client/wiki) Webový klient Krameria.
-* [Admin klient](https://github.com/ceskaexpedice/kramerius-admin-client/wiki) Admin prostředí Krameria.
-* [ProArc](https://github.com/proarc/proarc/wiki) Prostředí pro výrobu a editaci digitálních objektů.
-* [Alto editor] Prostředí pro editaci ALTO OCR textu
-* [Klient pro zvukové dokumenty](https://github.com/ceskaexpedice/kramerius-music-frontend) Univerzální přehrávací modul, který prostřednictvím API systému Kramerius.
-* [Mobilní klient pro iOS](https://github.com/ceskaexpedice/kramerius/wiki/Aplikace-pro-iOS) Klient pro mobilní zařízení s iOS, který zpřístupňuje obsah digitálních knihoven prostřednictvím portálu Digitalniknihovna.cz.
-* [Mobilní klient pro Android](https://github.com/ceskaexpedice/kramerius/wiki/Aplikace-pro-Android) Klient pro mobilní zařízení s OS Android, který zpřístupňuje obsah digitálních knihoven prostřednictvím portálu Digitalniknihovna.cz.
- 
+---
 
-Aktuální verze Kramerius 7 je určena pro produkční nasazení.
+## Vyber si svoji roli
+Kramerius slouží různým typům uživatelů. Vyber si, kdo jsi, a začni správnou cestou:
+
+- **Knihovník / Kurátor**  
+  Spravuj digitální sbírky a metadata.  
+  [Getting Started – Kurátor](Getting_Started_Curator.md)
+
+- **Administrátor**  
+  Instaluj, konfiguruj a provozuj Kramerius.  
+  [Getting Started – Administrátor](Getting_Started_Admin.md)
+
+- **Vývojář**  
+  Napoj se na API, vyvíjej moduly a integrace.  
+  [Getting Started – Vývojář](Getting_Started_Developer.md)
+
+---
+
+## Prozkoumej platformu dále
+Pokud chceš jít hlouběji nebo nezáleží ti na roli, můžeš pokračovat přímo do těchto sekcí:
+
+- [Core Concepts](Core_Concepts.md) – základní pojmy a principy
+- [Architecture](Architecture.md) – jak je systém postaven a jak spolu komponenty komunikují
+- [Modules](Modules.md) – přehled modulů a jejich účel
+- [Guides](Guides.md) – scénáře a návody pro provoz a integraci
+- [Reference](Reference.md) – technické detaily a API
+
+---
+
+## Další informace
+- [Projekt a Governance](Project.md) – informace o financování, verzích a správě projektu
+- [Contributing](Contributing.md) – jak přispívat do dokumentace a kódu
+
