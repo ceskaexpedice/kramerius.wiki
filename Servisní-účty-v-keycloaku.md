@@ -122,15 +122,15 @@ a pak ve výsledku je vidět token:
 
 ![image](https://github.com/user-attachments/assets/a183ad4c-be03-482d-92e5-5e8d2069c630)
 
-**Pokud neni k dispozici openapi, lze otestovat nasledovne:**
+**Pokud neni k dispozici openapi, lze otestovat nasledovne**
 
+Zadame do terminalu tento prikaz, zmenime <k7_instance> a <secret_dane_instance>:
 `curl -X 'GET' 'https://<k7_instance>/search/api/exts/v7.0/tokens/krameriusStatisticExport?secrets=<secret_dane_instance>' -H 'accept: application/json'`
 
 Tento prikaz by mel vratit access_token v json odpovedi, viz priklad nize:
 <img width="547" height="85" alt="image" src="https://github.com/user-attachments/assets/866a9f01-c9c9-4c57-ae77-980554ecaf3e" />
 
-Nasledne muzeme otestovat:
-
+Nasledne muzeme otestovat timto prikazem:
 `curl -H "Authorization: Bearer <access_token_ktery_vratil_json>" https://<k7_instance>/search/api/client/v7.0/user`
 
 
