@@ -1,2 +1,0 @@
-* [[Vývojový tým|Tym]] 
-* V případě, že bude mít některá organizace zájem o rozšíření Krameria (ProArcu - https://github.com/proarc/proarc) a začlenění nové funkcionality do hlavní vývojové větve systému,  musí se specifikací zadání souhlasit vývojový tým Krameria (ProArcu).  

@@ -1,6 +1,0 @@
-# Rest API
-
-
-[[RemoteAPI]]
-
-
