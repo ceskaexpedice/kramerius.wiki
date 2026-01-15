@@ -56,7 +56,7 @@ Pak objekt typu klient uložit.  Měl by se objevit v tabulce všech klientů
 Poté je možno ještě změnit expiraci vydávaného tokenu pro klienta.  Viz následujíc nastavení.  
 
 Clients > krameriusStatisticExport > Advanced > Advanced settings 
-![image](https://github.com/user-attachments/assets/b54970ec-3a47-491b-817a-35593875a224)
+<img width="1059" height="200" alt="image" src="https://github.com/user-attachments/assets/8f64c883-fb17-4f82-8837-926b5ba9be02" />
 
 <img width="1065" height="728" alt="image" src="https://github.com/user-attachments/assets/f674705a-837b-4646-9d9e-e3a29d508f27" />
 
