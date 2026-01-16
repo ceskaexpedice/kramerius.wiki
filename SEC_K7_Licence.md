@@ -6,14 +6,14 @@ Od verze [7.0.26](https://github.com/ceskaexpedice/kramerius/releases/tag/v7.0.2
 
 Globální licence jsou následující:
 
-* [**dnnto** - Díla nedostupná na trhu – online](K7_DNNT-online-licence)    
-* [**dnntt** -  Díla nedostupná na trhu – studovna](K7_DNNT-terminálová-licence)    
-* [**public** -  Díla volně dostupná dle autorského zákona](K7_Licence-pro-díla-veřejná-dle-autorského-zákona)
-* [**onsite** -  Díla dostupná v prostorách knihovny](K7_Licence-pro-díla-dostupná-pouze-v-prostorách-knihovny)
+* [**dnnto** - Díla nedostupná na trhu – online](SEC_K7_DNNT-online-licence)    
+* [**dnntt** -  Díla nedostupná na trhu – studovna](SEC_K7_DNNT-terminálová-licence)    
+* [**public** -  Díla volně dostupná dle autorského zákona](SEC_K7_Licence-pro-díla-veřejná-dle-autorského-zákona)
+* [**onsite** -  Díla dostupná v prostorách knihovny](SEC_K7_Licence-pro-díla-dostupná-pouze-v-prostorách-knihovny)
 * [**onsite-sheetmusic** -  Hudebniny dostupné v prostorách knihovny  ](Licence-pro-díla-dosutpná-pouze-v-prostorách-knihovny-hudebniny)
-* [**officialworks** -  Úřední díla volně dostupná dle autorského zákona](K7_Licence-pro-úřední-díla)
-* [**orphan** -  Osiřelá díla](K7_Osiřelá-díla)
-* [**special-needs** -  Licence pro osoby se speciálními potřebami](K7_Licence-pro-osoby-se-speciálními-potřebami)
+* [**officialworks** -  Úřední díla volně dostupná dle autorského zákona](SEC_K7_Licence-pro-úřední-díla)
+* [**orphan** -  Osiřelá díla](SEC_K7_Osiřelá-díla)
+* [**special-needs** -  Licence pro osoby se speciálními potřebami](SEC_K7_Licence-pro-osoby-se-speciálními-potřebami)
 * [**cover-and-content** -  Licence pro zpřístupnění obálek a obsahů pro monografie](Licence-pro-zpřístupnění-obsahů-a-obálek)
 
 ### Lokální licence 

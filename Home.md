@@ -1,52 +1,87 @@
-# Kramerius – Domovská stránka
+# Kramerius – Dokumentace
+
+Vítejte v dokumentaci systému **Kramerius** – otevřené platformy pro správu a zpřístupnění digitálních knihovních sbírek.
+
+Tato dokumentace je určena pro různé role: knihovníky, systémové administrátory i vývojáře.  
+Je strukturována tak, aby bylo možné **rychle se zorientovat** a následně jít do hloubky podle potřeby.
+
+---
+
+## Začínáme (Getting Started)
+
+Nevíte, kde začít?  
+Zvolte si svou roli a pokračujte přes příslušný rozcestník:
+
+👉 **[Getting Started](Getting_Started.md)** – výběr role (Kurátor / Administrátor / Vývojář)
+
+---
 
 ## Co je Kramerius
-Kramerius je modulární platforma pro digitální knihovny.  
-Umožňuje spravovat a zpřístupňovat naskenované knihy a dokumenty, které jsou ukládány v **Akubra repository** ve formátu **Fedora**.  
-Jádro Krameria běží jako **Java aplikace v Tomcatu** a poskytuje **REST API**.  
-Pro uživatele jsou k dispozici dva hlavní klienti:
-- **Čtenářský UI** – pro prohlížení a čtení dokumentů
-- **Admin UI** – pro správu obsahu a uživatelů
 
-Platforma využívá i externí komponenty, například **Solr** pro indexaci dokumentů a **procesní framework** pro plánování úloh (např. import, hromadné operace).
+Kramerius je modulární systém pro:
+- správu digitálních dokumentů a metadat
+- dlouhodobé ukládání digitálních objektů
+- indexaci a vyhledávání
+- řízení importních a hromadných procesů
+- řízení přístupových práv a bezpečnosti
 
----
-
-## Jak Kramerius funguje
-![Diagram architektury Krameria](architektura.png)
-*(Jednoduchý diagram zobrazující Core, UI klienty, Akubra, Solr a procesní framework)*
+Systém je navržen tak, aby byl:
+- rozšiřitelný pomocí pluginů a procesů
+- integrovatelný přes REST API
+- provozovatelný v různých prostředích (Docker, Kubernetes, on-premise)
 
 ---
 
-## Vyber si svoji roli
-Kramerius slouží různým typům uživatelů. Vyber si, kdo jsi, a začni správnou cestou:
+## Základní přehled
 
-- **Knihovník / Kurátor**  
-  Spravuj digitální sbírky a metadata.  
-  [Getting Started – Kurátor](Getting_Started_Curator.md)
+Pokud chcete nejprve pochopit systém jako celek, doporučujeme:
 
-- **Administrátor**  
-  Instaluj, konfiguruj a provozuj Kramerius.  
-  [Getting Started – Administrátor](Getting_Started_Admin.md)
-
-- **Vývojář**  
-  Napoj se na API, vyvíjej moduly a integrace.  
-  [Getting Started – Vývojář](Getting_Started_Developer.md)
+- **[Architecture](Architecture.md)** – komponenty systému a jejich vztahy
+- **[Core Concepts](Core_Concepts.md)** – klíčové pojmy (repository, procesy, pluginy, profily)
+- **[Security Model](Core_Concepts_Security.md)** – role, oprávnění a principy zabezpečení
 
 ---
 
-## Prozkoumej platformu dále
-Pokud chceš jít hlouběji nebo nezáleží ti na roli, můžeš pokračovat přímo do těchto sekcí:
+## Návody a reference
 
-- [Core Concepts](Core_Concepts.md) – základní pojmy a principy
-- [Architecture](Architecture.md) – jak je systém postaven a jak spolu komponenty komunikují
-- [Modules](Modules.md) – přehled modulů a jejich účel
-- [Guides](Guides.md) – scénáře a návody pro provoz a integraci
-- [Reference](Reference.md) – technické detaily a API
+Dokumentace je rozdělena do dvou hlavních typů obsahu:
+
+### Guides
+Praktické návody a scénáře:
+- instalace a deployment
+- práce s Admin klientem
+- provozní a bezpečnostní postupy
+- vývoj a integrace
+
+👉 viz sekce **Guides**
+
+### Reference
+Detailní technická dokumentace:
+- REST API
+- konfigurační parametry
+- bezpečnostní detaily
+- formáty a struktury dat
+
+👉 viz sekce **Reference**
 
 ---
 
-## Další informace
-- [Projekt a Governance](Project.md) – informace o financování, verzích a správě projektu
-- [Contributing](Contributing.md) – jak přispívat do dokumentace a kódu
+## Jak dokumentaci používat
 
+- **Začátečníci**: začněte přes *Getting Started*
+- **Provoz a architektura**: pokračujte přes *Architecture* a *Core Concepts*
+- **Konkrétní úkol**: jděte rovnou do *Guides*
+- **Integrace a detaily**: použijte *Reference*
+
+---
+
+## Přispívání a změny
+Dokumentace se vyvíjí spolu se systémem Kramerius.  
+Struktura i obsah se mohou postupně zpřesňovat a rozšiřovat.
+
+## Scénáře a typické situace
+Reálné návody napříč celým systémem:
+
+- Zapojení knihovny do DNNT
+- Nasazení nové produkční instance
+- Migrace starých dat
