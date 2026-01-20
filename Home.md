@@ -1,87 +1,105 @@
 # Kramerius – Dokumentace
 
-Vítejte v dokumentaci systému **Kramerius** – otevřené platformy pro správu a zpřístupnění digitálních knihovních sbírek.
+Vítejte v dokumentaci systému **Kramerius** – modulární platformy pro správu a zpřístupnění digitálních knihovních sbírek.
 
-Tato dokumentace je určena pro různé role: knihovníky, systémové administrátory i vývojáře.  
-Je strukturována tak, aby bylo možné **rychle se zorientovat** a následně jít do hloubky podle potřeby.
+Tato dokumentace popisuje **celý ekosystém Kramerius**: jeho základní principy, provoz, integrace i typické reálné scénáře nasazení v knihovnách.
 
 ---
 
 ## Začínáme (Getting Started)
 
 Nevíte, kde začít?  
-Zvolte si svou roli a pokračujte přes příslušný rozcestník:
+Zvolte si svou roli a projděte základní orientaci v systému:
 
-👉 **[Getting Started](Getting_Started.md)** – výběr role (Kurátor / Administrátor / Vývojář)
+👉 **[Getting Started](Getting_Started.md)**  
+*(Kurátor / Administrátor / Vývojář)*
+
+Getting Started vám pomůže:
+- pochopit, jakou část dokumentace potřebujete
+- vybrat správnou cestu podle vaší role
+- neztratit se v technických detailech
 
 ---
 
 ## Co je Kramerius
 
-Kramerius je modulární systém pro:
+Kramerius je systém pro:
 - správu digitálních dokumentů a metadat
-- dlouhodobé ukládání digitálních objektů
-- indexaci a vyhledávání
+- dlouhodobé ukládání digitálních objektů (Akubra / Fedora)
+- indexaci a vyhledávání (Solr)
 - řízení importních a hromadných procesů
-- řízení přístupových práv a bezpečnosti
+- správu přístupových práv a bezpečnosti
 
-Systém je navržen tak, aby byl:
-- rozšiřitelný pomocí pluginů a procesů
-- integrovatelný přes REST API
-- provozovatelný v různých prostředích (Docker, Kubernetes, on-premise)
+Jádro systému běží jako **Java aplikace v Tomcatu** a poskytuje **REST API**.  
+Nad jádrem existují samostatné klientské aplikace (Čtenářský a Admin klient) a navazující moduly.
 
 ---
 
-## Základní přehled
+## Jak je dokumentace strukturována
 
-Pokud chcete nejprve pochopit systém jako celek, doporučujeme:
+Dokumentace je rozdělena do čtyř hlavních částí. Každá odpovídá na jiný typ otázek:
 
-- **[Architecture](Architecture.md)** – komponenty systému a jejich vztahy
-- **[Core Concepts](Core_Concepts.md)** – klíčové pojmy (repository, procesy, pluginy, profily)
-- **[Security Model](Core_Concepts_Security.md)** – role, oprávnění a principy zabezpečení
+### 🧠 Core Concepts
+Základní pojmy a principy systému.
+
+Použijte, pokud chcete:
+- pochopit, jak Kramerius funguje
+- porozumět architektuře, bezpečnosti a procesům
+- vytvořit si správný mentální model systému
+
+👉 **[Core Concepts](Core_Concepts.md)**
 
 ---
 
-## Návody a reference
+### 🛠 Guides
+Praktické návody „jak něco udělat“.
 
-Dokumentace je rozdělena do dvou hlavních typů obsahu:
+Použijte, pokud:
+- instalujete nebo provozujete Kramerius
+- pracujete s Admin klientem
+- vyvíjíte nebo integrujete moduly
 
-### Guides
-Praktické návody a scénáře:
-- instalace a deployment
-- práce s Admin klientem
-- provozní a bezpečnostní postupy
-- vývoj a integrace
+👉 **Guides** *(instalace, provoz, vývoj, bezpečnost)*
 
-👉 viz sekce **Guides**
+---
 
-### Reference
-Detailní technická dokumentace:
+### 🔀 Scenarios
+Ucelené průřezové návody pro reálné situace.
+
+Použijte, pokud řešíte:
+- zapojení knihovny do DNNT
+- nasazení nové instance
+- migraci dat
+- kombinaci bezpečnosti, procesů a konfigurace
+
+👉 **Scenarios** *(reálné situace napříč systémem)*
+
+---
+
+### 📚 Reference
+Detailní technická dokumentace.
+
+Použijte, pokud hledáte:
 - REST API
 - konfigurační parametry
+- formáty dat
 - bezpečnostní detaily
-- formáty a struktury dat
 
-👉 viz sekce **Reference**
+👉 **Reference**
 
 ---
 
 ## Jak dokumentaci používat
 
-- **Začátečníci**: začněte přes *Getting Started*
-- **Provoz a architektura**: pokračujte přes *Architecture* a *Core Concepts*
-- **Konkrétní úkol**: jděte rovnou do *Guides*
-- **Integrace a detaily**: použijte *Reference*
+- **Noví uživatelé** → Getting Started
+- **Porozumění systému** → Core Concepts
+- **Konkrétní úkol** → Guides
+- **Reálný problém** → Scenarios
+- **Technické detaily** → Reference
 
 ---
 
-## Přispívání a změny
+## Přispívání a vývoj dokumentace
+
 Dokumentace se vyvíjí spolu se systémem Kramerius.  
-Struktura i obsah se mohou postupně zpřesňovat a rozšiřovat.
-
-## Scénáře a typické situace
-Reálné návody napříč celým systémem:
-
-- Zapojení knihovny do DNNT
-- Nasazení nové produkční instance
-- Migrace starých dat
+Jednotlivé části se mohou zpřesňovat, ale základní struktura zůstává stabilní.

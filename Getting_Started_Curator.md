@@ -1,11 +1,11 @@
 # Getting Started – Kurátor / Knihovník
 
-Tato stránka slouží jako **úvodní rozcestník pro kurátory a odborné pracovníky knihoven**, kteří pracují se systémem Kramerius z hlediska správy obsahu a procesů.
+Tato stránka slouží jako **vstupní rozcestník pro kurátory a odborné pracovníky knihoven**, kteří pracují se systémem Kramerius z pohledu **správy obsahu a procesů**.
 
-Nejde o detailní návody, ale o **orientační přehled** toho:
+Nejde o návody krok za krokem, ale o **orientační přehled**:
 - jakou má kurátor v systému roli
 - s jakými částmi Krameria pracuje
-- kam pokračovat pro detailní informace
+- kde v dokumentaci pokračovat dál
 
 ---
 
@@ -14,8 +14,8 @@ Nejde o detailní návody, ale o **orientační přehled** toho:
 Určeno pro **kurátory / knihovníky**, kteří:
 - pracují s digitálním obsahem v Krameriovi
 - spravují sbírky, strukturu a metadata
-- nastavují přístupová práva
-- spouštějí a plánují procesy
+- nastavují přístupová práva k obsahu
+- spouštějí a sledují procesy
 
 Kurátor:
 - **není administrátor infrastruktury**
@@ -26,21 +26,21 @@ Kurátor:
 
 ## Role kurátora v Kramerius
 
-Kurátor v Krameriovi typicky řeší:
+Kurátor v Krameriovi typicky zodpovídá za:
 
 - správu digitálních dokumentů a jejich struktury
-- vytváření a údržbu **sbírek** (logických skupin dokumentů)
+- vytváření a údržbu **sbírek** (logických celků obsahu)
 - kontrolu a úpravy metadat
 - nastavování **přístupových práv** k obsahu
 - spouštění a dohled nad procesy (např. importy, hromadné operace)
 
-> Tato stránka slouží jako checklist a rozcestník, nikoli jako krokový návod.
+> Tato stránka slouží jako rozcestník a checklist, nikoli jako detailní návod.
 
 ---
 
 ## S jakými částmi systému kurátor pracuje
 
-Z pohledu kurátora se Kramerius skládá především z těchto částí:
+Z pohledu kurátora se Kramerius skládá především z následujících částí:
 
 ### Admin Client
 Hlavní pracovní nástroj kurátora:
@@ -48,21 +48,22 @@ Hlavní pracovní nástroj kurátora:
 - práce s procesy
 - správa přístupových práv
 
-➡️ Detailní popis viz dokumentace **Admin Clienta**.
+➡️ Viz **Reference – Admin Client**.
 
 ---
 
 ### Repository (Akubra / Fedora)
 - fyzické uložení digitálních objektů
-- struktura dokumentů a jejich vztahů
+- struktura dokumentů a jejich vzájemné vztahy
 
-Kurátor s repozitářem běžně nepracuje přímo, ale je důležité rozumět základním principům jeho fungování.
+Kurátor s repozitářem běžně nepracuje přímo, ale měl by rozumět základním principům jeho fungování.
 
-➡️ Viz dokumentace **Akubra Repository**.
+➡️ Viz **Core Concepts – Repository** a **Reference – Akubra Repository**.
 
 ---
 
 ### Procesní framework
+Zajišťuje:
 - importy dokumentů
 - hromadné operace
 - plánované a dlouhotrvající úlohy
@@ -72,7 +73,7 @@ Kurátor:
 - sleduje jejich stav
 - vyhodnocuje výsledky
 
-➡️ Viz dokumentace **Process Frameworku**.
+➡️ Viz **Guides – Procesy** a **Reference – Process Framework**.
 
 ---
 
@@ -83,29 +84,36 @@ Kramerius používá **role-based bezpečnostní model**.
 Kurátor:
 - pracuje v rámci přidělených rolí
 - spravuje přístupová práva k obsahu
-- musí rozumět základním principům ochrany dokumentů
+- musí rozumět základním principům ochrany digitálních dokumentů
 
 ➡️ Doporučeno prostudovat:  
-[Security Model](Core_Concepts_Security.md)
+**Core Concepts – Security Model**
 
 ---
 
 ## Jak pokračovat dál
 
-Pro detailní informace pokračujte do následujících částí dokumentace:
+Pro detailnější informace pokračujte do těchto částí dokumentace:
 
-- [Guides – Kurátor](Guides_Curator.md) – praktické scénáře a postupy
-- [Core Concepts](Core_Concepts.md) – základní pojmy a principy platformy
-- Dokumentace **Admin Clienta** – práce s uživatelským rozhraním
-- Dokumentace **Process Frameworku** – práce s procesy
+- **Guides – Kurátor**  
+  Praktické scénáře a postupy běžné práce
+
+- **Core Concepts**  
+  Základní pojmy a principy platformy Kramerius
+
+- **Reference – Admin Client**  
+  Detailní popis uživatelského rozhraní
+
+- **Reference – Process Framework**  
+  Technický popis procesů a jejich chování
 
 ---
 
 ## Co tato stránka nepokrývá
 
 Tato stránka:
-- neobsahuje detailní návody „krok za krokem“
+- neobsahuje návody krok za krokem
 - neřeší instalaci ani technický provoz systému
-- nenahrazuje dokumentaci jednotlivých komponent
+- nenahrazuje detailní dokumentaci jednotlivých komponent
 
 Slouží jako **vstupní bod do dokumentace pro roli kurátora**.

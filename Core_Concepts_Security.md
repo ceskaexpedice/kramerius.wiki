@@ -1,50 +1,54 @@
-# Security Model – Kramerius
+# Core Concepts – Security
 
-## Pro koho je tato stránka
-Tato stránka je určena pro všechny, kdo chtějí pochopit **bezpečnostní principy Krameria**.  
-Získáte přehled o tom, **jak systém zajišťuje autentizaci a autorizaci**, aniž byste museli znát detaily implementace.
+Tato stránka popisuje základní principy **aplikační bezpečnosti** v Krameriovi, se zaměřením na **uživatele, role a autentizaci**. Neřeší bezpečnost infrastruktury ani operačního systému.
 
 ---
 
-## Základní principy
+## Uživatelská identita
 
-1. **Autentizace**
-    - Kramerius používá centrální autentizační službu (např. Keycloak)
-    - Každý uživatel se musí přihlásit před přístupem k systému
-    - Podporována je víceúrovňová autentizace dle nasazení
+- **Uživatel** je člověk, který se přihlašuje do systému Kramerius.
+- Uživatelé mohou být **interní** (spravovaní přímo Keycloakem v dané knihovně) nebo **federovaní** přes SAML z jiné knihovny.
+- Přihlášení probíhá přes **Keycloak** (IdP), který ověřuje identitu a vygeneruje autentizační token (např. JWT).
 
-2. **Autorizace**
-    - Přístup k funkcím a datům je řízen **rolemi a oprávněními**
-    - Role jsou definovány na úrovni systému, modulů a procesů
-    - Každý uživatel má přiřazenou jednu nebo více rolí
+### Login flow – přehled
+1. Uživatel si vybere knihovnu / instanci Krameria.
+2. Zadá přihlašovací údaje (interní nebo přes SAML federaci).
+3. Keycloak ověří identitu.
+4. Vygeneruje token, který obsahuje seznam rolí uživatele.
+5. Token se používá pro autorizaci volání Kramerius Core a dalších komponent.
 
-3. **Role v systému**
-    - **Čtenář** – prohlížení dokumentů, vlastní sbírky
-    - **Kurátor / Knihovník** – správa sbírek, metadata
-    - **Administrátor** – instalace, konfigurace, provoz
-    - **Projektový manažer** – monitoring, plánování procesů
-    - **Vývojář / Integrátor** – napojení modulů, API
 
-4. **Principy bezpečnosti**
-    - Minimální oprávnění: každý uživatel má jen potřebná práva
-    - Separace rolí: administrativní a uživatelské funkce odděleny
-    - Audit: systém loguje klíčové operace pro kontrolu a troubleshooting
+> **Místo pro diagram login flow a federace mezi knihovnami**  
+> *(vložit obrázek zde, např. `login_flow.png`)*
+> 
 
 ---
 
-## Jak se bezpečnost implementuje
-- Všechny role se autentizují přes centrální IdP
-- Autorizace probíhá na úrovni API, UI klientů a procesního frameworku
-- Role definují, kdo má přístup k jednotlivým funkcím a datům
+## Role
 
-> Detailní návody a konkrétní konfigurace naleznete v:
-> - [Guides – Security](Guides_Admin_Security.md)
-> - [Reference – Security](Reference_Security.md)
+- Role v Kramerius **neodpovídají rolím z dokumentace typu „kurátor / admin / vývojář“**, které slouží pro orientaci v Guides a Getting Started.
+- Role jsou **technické Keycloak role**, např.:
+   - `common-users` – anonymní / nepřihlášený uživatel
+   - `krameriusAdmin` – administrátor platformy
+   - další role definované v Keycloak
+- Kramerius Core si **eviduje role z tokenu** a používá je k vyhodnocení oprávnění k obsahu, procesům a funkcím.
 
 ---
 
-## Kde pokračovat dál
-- [Guides – Security](Guides_Admin_Security.md) – praktické scénáře a nastavení
-- [Reference – Security](Reference_Security.md) – úplný seznam proměnných, tokenů a oprávnění
-- [Getting Started – Administrátor](Getting_Started_Admin.md) – návrat na startovní stránku role
+## Vyhodnocení oprávnění (overview)
 
+1. Klient posílá token při každém volání API nebo při použití Admin Clienta.
+2. Core ověří platnost tokenu a načte seznam rolí.
+3. Na základě rolí Core určí, ke kterým funkcím, datům a procesům má uživatel přístup.
+4. Role jsou technický základ pro **RBAC** (role-based access control).
+
+> Další detaily o tom, jak se role mapují na tabulky oprávnění a jak probíhá vyhodnocení, budou doplněny postupně.
+
+---
+
+## Další kroky
+
+Pro pochopení **jak jsou oprávnění vyhodnocována** podle role, licence a dalších kritérií viz:
+
+- [Práva a vyhodnocování akcí](Core_Concepts_Permissions.md)
+- [Guides – Administrátor](Guides_Admin_Security.md)

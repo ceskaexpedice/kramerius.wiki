@@ -1,23 +1,25 @@
 # Getting Started – Administrátor
 
-Tato stránka slouží jako **úvodní rozcestník pro systémové administrátory a IT pracovníky**, kteří zajišťují instalaci, konfiguraci a provoz platformy Kramerius.
+Tato stránka je určena jako **vstupní rozcestník pro systémové administrátory a IT pracovníky**, kteří zajišťují instalaci, konfiguraci a provoz platformy Kramerius.
 
-Nejde o detailní návody, ale o **orientační přehled** toho:
-- za co administrátor v Krameriovi odpovídá
-- jaké komponenty musí znát
-- kam pokračovat pro detailní informace
+Nejde o detailní návody krok za krokem.  
+Cílem je pomoci vám:
+- pochopit roli administrátora v ekosystému Kramerius
+- zorientovat se v hlavních komponentách systému
+- najít správné části dokumentace, kde pokračovat dál
 
 ---
 
 ## Pro koho je tato stránka
 
-Určeno pro **administrátory systému Kramerius**, kteří:
+Určeno pro **administrátory Krameria**, kteří:
 - instalují a nasazují systém
 - konfigurují jednotlivé komponenty
 - zajišťují provoz, monitoring a aktualizace
-- odpovídají za bezpečnost a integrace
+- odpovídají za bezpečnost a technické integrace
 
-Pokud pracujete primárně s obsahem (sbírky, metadata, procesy), použijte **Getting Started – Kurátor**.
+Pokud pracujete primárně s obsahem (sbírky, metadata, procesy), použijte  
+👉 **[Getting Started – Kurátor](Getting_Started_Curator.md)**
 
 ---
 
@@ -25,108 +27,87 @@ Pokud pracujete primárně s obsahem (sbírky, metadata, procesy), použijte **G
 
 Administrátor v Krameriovi typicky řeší:
 
-- instalaci a nasazení systému
-- konfiguraci jednotlivých komponent
-- provoz a dohled nad systémem
-- aktualizace, zálohování a obnovu
-- nastavení bezpečnosti a integrací
+- technickou instalaci a nasazení systému
+- konfiguraci Core a navazujících komponent
+- provozní dohled, monitoring a logování
+- aktualizace, zálohování a obnovu dat
+- nastavení bezpečnosti a integrací s externími systémy
 
-> Tato stránka slouží jako mentální checklist, nikoli jako návod krok za krokem.
-
----
-
-## S jakými částmi systému administrátor pracuje
-
-Z pohledu administrátora se Kramerius skládá z těchto klíčových komponent:
-
-### Kramerius Core
-- centrální Java aplikace běžící v **Tomcatu**
-- poskytuje **REST API** a integrační rozhraní
+> Tato stránka slouží jako **mentální checklist**, nikoli jako provozní manuál.
 
 ---
 
-### UI klienti
-- **UI klient pro čtenáře**
-- **Admin Client** pro správu systému a obsahu
+## Přehled systému z pohledu administrátora
 
-Administrátor zajišťuje jejich:
-- nasazení
-- konfiguraci
-- propojení s backendem
+Administrátor by měl mít základní přehled o těchto částech systému:
 
----
+- **Kramerius Core**  
+  Centrální Java aplikace běžící v Tomcatu, poskytující REST API.
 
-### Repository (Akubra / Fedora)
-- úložiště digitálních objektů
-- struktura a fyzické uložení dat
+- **UI klienti**  
+  Čtenářský klient a Admin Client napojené na Core.
 
-Administrátor řeší:
-- konfiguraci
-- kapacitu
-- zálohování
+- **Repository (Akubra / Fedora)**  
+  Fyzické uložení digitálních objektů, struktura dat a zálohování.
 
----
+- **Solr**  
+  Indexace a vyhledávání nad digitálním obsahem.
 
-### Solr
-- indexace a vyhledávání
-- výkon a dostupnost vyhledávání
+- **Procesní framework**  
+  Technický běh importních a dávkových procesů.
 
----
+- **Autentizace a autorizace**  
+  Integrace s IdP (např. Keycloak) a řízení rolí a oprávnění.
 
-### Procesní framework
-- plánování a běh dávkových procesů
-- technický provoz procesů (ne jejich obsah)
+Detailní vysvětlení těchto pojmů najdete v části  
+👉 **[Core Concepts](Core_Concepts.md)**
 
 ---
 
-### Autentizace a autorizace
-- centrální autentizace (např. **Keycloak** nebo jiný IdP)
-- autorizační model založený na rolích
+## Způsoby nasazení
 
----
-
-## Podporované způsoby nasazení
-
-Kramerius lze provozovat různými způsoby podle prostředí:
+Kramerius lze provozovat v různých typech prostředí:
 
 - **Docker Compose**  
-  Doporučený způsob pro lokální běh, testování a menší instalace.
+  Doporučený start pro testování a menší instalace.
 
 - **Kubernetes**  
-  Produkční prostředí s vysokou dostupností a škálovatelností.
+  Produkční provoz s důrazem na škálování a dostupnost.
 
 - **On-premise instalace**  
   Tradiční instalace bez kontejnerizace (legacy scénáře).
 
-➡️ Detailní postupy najdete v sekci **Guides → Instalace a deployment**.
+Praktické postupy najdete v části  
+👉 **Guides – Instalace a deployment**
 
 ---
 
-## Bezpečnost a přístupová práva
+## Bezpečnost
 
-Kramerius používá **centrální autentizaci** a **jemnozrnný autorizační model**.
+Bezpečnost je průřezové téma, které se týká více částí systému.
 
 Administrátor by měl rozumět:
-- základním bezpečnostním principům platformy
-- vazbě mezi rolemi, uživateli a obsahem
-- integraci s externím IdP
+- základním bezpečnostním principům Krameria
+- vazbě mezi uživateli, rolemi a obsahem
+- integraci s externím poskytovatelem identity
 
 Doporučené čtení:
-- [Security Model](Core_Concepts_Security.md) – koncepty a role
-- [Nastavení bezpečnosti](Guides_Admin_Security.md) – praktické scénáře
+- **[Core Concepts – Security](Core_Concepts_Security.md)** – principy a role
+- **Guides – Bezpečnost (Admin)** – praktické scénáře a nastavení
 
-> Detailní proměnné, endpointy a konfigurační klíče patří do **Reference → Security**.
+Detailní technické informace patří do  
+👉 **Reference – Security**
 
 ---
 
 ## Jak pokračovat dál
 
-Po seznámení se s touto stránkou doporučujeme pokračovat:
+Po přečtení této stránky doporučujeme následující cestu:
 
-1. [Instalace Krameria](Guides_Installation.md) – první spuštění a základní konfigurace
-2. [Architektura systému](Architecture.md) – detailní pohled na komponenty a jejich komunikaci
-3. [Bezpečnostní model](Core_Concepts_Security.md) – role a oprávnění
-4. [Admin Client Guide](Guides_Admin_UI.md) – správa systému a obsahu
+1. **Core Concepts** – vytvoření správného mentálního modelu systému
+2. **Guides** – instalace, konfigurace a provoz
+3. **Scenarios** – reálné situace (např. nasazení nové instance, integrace knihovny)
+4. **Reference** – detailní technické informace a konfigurace
 
 ---
 
@@ -137,4 +118,4 @@ Tato stránka:
 - neřeší správu obsahu a sbírek
 - nenahrazuje detailní dokumentaci jednotlivých komponent
 
-Slouží jako **vstupní bod do dokumentace pro roli administrátora**.
+Slouží jako **stabilní vstupní bod do dokumentace pro roli administrátora**.

@@ -1,23 +1,24 @@
 # Getting Started – Vývojář / Integrátor
 
-Tato stránka slouží jako **úvodní rozcestník pro vývojáře a integrátory**, kteří pracují s platformou Kramerius z hlediska rozšiřování, integrace a vývoje vlastních řešení.
+Tato stránka slouží jako **vstupní rozcestník pro vývojáře a integrátory**, kteří pracují s platformou Kramerius z pohledu **integrace, rozšiřování a vývoje vlastních řešení**.
 
-Nejde o detailní technický manuál, ale o **orientační přehled** toho:
+Nejde o detailní technický manuál, ale o **orientační přehled**:
 - s jakými částmi systému vývojář pracuje
-- jaké rozhraní Kramerius poskytuje
-- kam pokračovat pro detailní informace
+- jaká rozhraní Kramerius poskytuje
+- kde v dokumentaci pokračovat dál
 
 ---
 
 ## Pro koho je tato stránka
 
 Určeno pro **vývojáře a integrátory**, kteří:
-- integrují Kramerius s dalšími systémy
+- integrují Kramerius s externími systémy
 - využívají nebo rozšiřují REST API
-- vyvíjejí vlastní moduly nebo nástroje
-- automatizují práci pomocí procesů
+- vyvíjejí vlastní moduly, nástroje nebo procesy
+- automatizují práci nad obsahem
 
-Pokud řešíte instalaci, provoz nebo konfiguraci infrastruktury, použijte **Getting Started – Administrátor**.
+Pokud řešíte instalaci, provoz nebo konfiguraci infrastruktury, pokračujte na  
+**Getting Started – Administrátor**.
 
 ---
 
@@ -25,13 +26,13 @@ Pokud řešíte instalaci, provoz nebo konfiguraci infrastruktury, použijte **G
 
 Vývojář v Krameriovi typicky řeší:
 
-- využití a rozšíření **REST API**
-- integraci s externími systémy
+- práci s **REST API** Krameria
+- integraci s externími systémy a službami
 - vývoj doplňkových modulů a nástrojů
 - napojení na **procesní framework**
 - testování a ladění integračních scénářů
 
-> Tato stránka slouží jako checklist, nikoli jako krokový návod.
+> Tato stránka slouží jako rozcestník a checklist, nikoli jako krokový návod.
 
 ---
 
@@ -40,30 +41,40 @@ Vývojář v Krameriovi typicky řeší:
 Z pohledu vývojáře se Kramerius skládá z následujících částí:
 
 ### Kramerius Core (REST API)
-- hlavní integrační rozhraní systému
-- práce s digitálními objekty, metadaty a procesy
+Hlavní integrační rozhraní systému:
+- práce s digitálními objekty a metadaty
+- správa procesů
+- vyhledávání a přístup k obsahu
 
 ➡️ Viz **Reference – REST API**.
 
 ---
 
 ### UI klienti
-- čtenářský UI a Admin Client
-- možnost napojení nebo rozšíření chování na straně klienta
+- čtenářské UI
+- Admin Client
+
+Vývojář:
+- typicky UI nerozvíjí přímo
+- ale musí rozumět jeho chování a vazbě na API
 
 ---
 
 ### Repository (Akubra / Fedora)
-- ukládání digitálních objektů
+- fyzické uložení digitálních objektů
 - struktura a vztahy mezi objekty
 
-Vývojář obvykle pracuje nepřímo prostřednictvím API.
+Vývojář s repozitářem obvykle pracuje **nepřímo prostřednictvím API**, ale měl by znát základní principy.
+
+➡️ Viz **Core Concepts – Repository**.
 
 ---
 
 ### Solr
-- indexace a vyhledávání
-- práce s vyhledávacími dotazy a výsledky
+- indexace a vyhledávání obsahu
+- práce s dotazy, filtry a výsledky
+
+➡️ Viz **Core Concepts – Search** a **Reference – Solr**.
 
 ---
 
@@ -72,36 +83,34 @@ Vývojář obvykle pracuje nepřímo prostřednictvím API.
 - automatizace a dávkové operace
 - možnost vývoje vlastních procesů
 
+➡️ Viz **Guides – Procesy** a **Reference – Process Framework**.
+
 ---
 
 ### Bezpečnost a autentizace
 - práce s autentizací (tokeny, role)
 - respektování autorizačního modelu systému
+- zabezpečení API volání
 
----
-
-## Bezpečnost
-
-Vývojář by měl rozumět:
-- principům bezpečnostního modelu
-- vazbě mezi uživatelem, rolí a oprávněními
-- způsobu, jakým jsou zabezpečena API
-
-Doporučené čtení:
-- [Security Model](Core_Concepts_Security.md) – základní principy
-
-> Detailní popis tokenů, claimů a endpointů patří do **Reference → Security**.
+➡️ Viz **Core Concepts – Security Model**.
 
 ---
 
 ## Jak pokračovat dál
 
-Pro detailní informace pokračujte do následujících částí:
+Pro detailní informace pokračujte do těchto částí dokumentace:
 
-- [Reference – REST API](Reference_API.md) – kompletní popis rozhraní
-- [Guides – Vývoj](Guides_Developer.md) – praktické scénáře a příklady
-- [Core Concepts](Core_Concepts.md) – základní pojmy a architektura
-- Dokumentace **Process Frameworku** – vývoj a běh procesů
+- **Guides – Vývojář / Integrátor**  
+  Praktické scénáře integrace a vývoje
+
+- **Reference – REST API**  
+  Kompletní popis endpointů a datových struktur
+
+- **Core Concepts**  
+  Základní pojmy a architektura platformy
+
+- **Reference – Process Framework**  
+  Technický popis procesů a jejich běhu
 
 ---
 
@@ -109,7 +118,7 @@ Pro detailní informace pokračujte do následujících částí:
 
 Tato stránka:
 - neřeší instalaci ani provoz systému
-- nepopisuje detailně interní implementaci jádra
+- nepopisuje interní implementaci jádra
 - nenahrazuje referenční dokumentaci API
 
 Slouží jako **vstupní bod do dokumentace pro roli vývojáře / integrátora**.
