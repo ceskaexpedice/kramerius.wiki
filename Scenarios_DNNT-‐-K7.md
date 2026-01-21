@@ -9,9 +9,9 @@ Minimální verze aprobovaná Národní knihovnou ČR pro zpřístupnění dokum
 Ve verzi K7 se upustilo od názvosloví `dnnt značky` a nahradili ji `licence` v obecnějším slova smyslu. Veškeré přístupy na chráněná i nechráněná díla jsou řízeny licencí.  Na základě rozhodnutí vývojového týmu se rozeznávají dva typy licencí: 
 
 ### Globální licence
-Globální licence mají působnost po celé ČR a měly by být definovány a interpretovány stejně.  Všechny globální licence jsou definovány [zde](https://github.com/ceskaexpedice/kramerius/wiki/SEC_K7_Licence) a jsou přítomny ve standardní distribuci krameria. Mezi globální licence patří i licence 
+Globální licence mají působnost po celé ČR a měly by být definovány a interpretovány stejně.  Všechny globální licence jsou definovány [zde](https://github.com/ceskaexpedice/kramerius/wiki/Core_Concepts_security_Licence) a jsou přítomny ve standardní distribuci krameria. Mezi globální licence patří i licence 
 
-* [dnnto](https://github.com/ceskaexpedice/kramerius/wiki/SEC_K7_DNNT-online-licence)
+* [dnnto](https://github.com/ceskaexpedice/kramerius/wiki/Core_Concepts_Security_DNNT-online-licence)
 * [dnntt](https://github.com/ceskaexpedice/kramerius/wiki/DNNT-termin%C3%A1lov%C3%A1-licence)
 
 Poznámka: Od 1.1.2024 se od licence `dnntt` upustilo. Seznam DNNT již tuto licenci novým dílům nepřiřazuje a starší díla se postupně převádí na licenci `dnnto` případně se jim licence ubírá. (Pokudy bylo dílo ze seznamu vyřazeno)
@@ -96,7 +96,7 @@ Výsledkem je opětovný dialogový okno rozdílů mezi seznamem DNNT a konkrét
 ## eduid.cz/Keycloak
 
 
-V digitální knihovně K7 se pro autentizaci používá systém Keycloak, který je nutné integrovat do federace eduid.cz. Standardní distribuce Keycloaku tuto funkcionalitu nenabízí, a proto je používán upravený fork dostupný na adrese https://github.com/eosc-kc/keycloak. Plný popis instalace je vidět [zde](https://github.com/ceskaexpedice/kramerius/wiki/SEC_K7_Keycloak-a-eduID).
+V digitální knihovně K7 se pro autentizaci používá systém Keycloak, který je nutné integrovat do federace eduid.cz. Standardní distribuce Keycloaku tuto funkcionalitu nenabízí, a proto je používán upravený fork dostupný na adrese https://github.com/eosc-kc/keycloak. Plný popis instalace je vidět [zde](https://github.com/ceskaexpedice/kramerius/wiki/Guides_Security_Keycloak-a-eduID).
 
  
 ### Nastavení atributů pro keycloak

@@ -35,6 +35,52 @@ Tato stránka popisuje základní principy **aplikační bezpečnosti** v Kramer
 
 ---
 
+## Licence
+
+👉 **[SEC_K7_Licence](Core_Concepts_security_Licence)**
+
+---
+
+##  Authentication model
+
+Authentication model
+
+Autentizace v Krameriovi je řešena pomocí standardů OAuth 2.0 a OpenID Connect. Kramerius sám uživatele neautentizuje, ale deleguje autentizaci na externí identity provider.
+
+Nejčastěji používaným identity providerem je Keycloak.
+
+Role Keycloaku a Krameria
+
+Keycloak
+
+ověřuje identitu uživatele
+
+vydává access tokeny
+
+spravuje uživatele, role a identity providery
+
+Kramerius
+
+přijímá access tokeny
+
+ověřuje jejich platnost
+
+vyhodnocuje oprávnění vůči interním pravidlům (role, licence, akce)
+
+Tok autentizace
+
+Klient (UI nebo jiný systém) získá access token od identity providera.
+
+Token je přiložen ke každému volání Kramerius API.
+
+Kramerius ověří token a vyhodnotí oprávnění.
+
+Token proxy endpoint
+
+Pro zjednodušení komunikace poskytuje Kramerius vlastní API endpoint, který funguje jako proxy k token endpointu identity providera.
+
+Tento mechanismus zjednodušuje klientskou integraci, ale nenahrazuje standardní OAuth2 tok.---
+
 ## Vyhodnocení oprávnění (overview)
 
 1. Klient posílá token při každém volání API nebo při použití Admin Clienta.
@@ -51,4 +97,4 @@ Tato stránka popisuje základní principy **aplikační bezpečnosti** v Kramer
 Pro pochopení **jak jsou oprávnění vyhodnocována** podle role, licence a dalších kritérií viz:
 
 - [Práva a vyhodnocování akcí](Core_Concepts_Permissions.md)
-- [Guides – Administrátor](Guides_Admin_Security.md)
+- [Guides – Administrátor](Guides_Security)

@@ -4,7 +4,7 @@
 Tato stránka je určena pro **administrátory a vývojáře**, kteří potřebují znát **konkrétní technické detaily bezpečnosti Krameria**.  
 Pokud hledáte pouze principy a scénáře, vraťte se na:
 - [Core Concepts – Security Model](Core_Concepts_Security.md)
-- [Guides – Security](Guides_Admin_Security.md)
+- [Guides – Security](Guides_Security)
 
 ---
 
@@ -20,6 +20,48 @@ Pro správné nasazení Krameria s bezpečností je nutné nastavit tyto proměn
 | `KRAMERIUS_ROLE_MAPPING` | Mapování rolí Krameria na IdP | JSON soubor nebo proměnná |
 
 > Další proměnné závisí na deploymentu (Docker Compose, Kubernetes).
+
+---
+
+## 2. TODO Config Keycloak
+Token endpoint
+Klíč	Popis	Výchozí hodnota
+keycloak.tokenurl	URL token endpointu identity providera	odpovídá defaultnímu realmu
+OAuth klient
+Klíč	Popis	Poznámka
+keycloak.clientId	Identifikátor OAuth klienta	musí odpovídat konfiguraci realmu
+keycloak.secret	Client secret	používá se pouze při zapnuté client authentication
+Konfigurační soubor keycloak.json
+
+Soubor keycloak.json definuje propojení Krameria s identity providerem a je uložen v pracovním adresáři Krameria.
+
+```
+{
+  "realm": "kramerius",
+  "auth-server-url": "http://localhost:8083/auth/",
+  "ssl-required": "external",
+  "resource": "krameriusClient",
+  "verify-token-audience": false,
+  "confidential-port": 0,
+  "policy-enforcer": {}
+}
+```
+
+V produkčním prostředí je tedy třeba příslušně upravit hodnoty `secret`  a  `auth-server-url`
+
+Obsahuje zejména:
+
+název realmu
+
+URL autentizačního serveru
+
+identifikaci klienta
+
+V produkčním prostředí je nutné upravit zejména:
+
+auth-server-url
+
+secret pokud je použit
 
 ---
 
@@ -63,7 +105,7 @@ Pro správné nasazení Krameria s bezpečností je nutné nastavit tyto proměn
 ---
 
 ## 6. Kde pokračovat dál
-- [Guides – Security](Guides_Admin_Security.md) – praktické scénáře
+- [Guides – Security](Guides_Security) – praktické scénáře
 - [Core Concepts – Security Model](Core_Concepts_Security.md) – principy a koncepty
 - [Getting Started – Administrátor](Getting_Started_Admin.md) – návrat na startovní stránku role  
 

@@ -85,4 +85,4 @@ Při vyhodnocování oprávnění Kramerius postupuje **hierarchicky** podle str
 
 - [Core Concepts – Security](Core_Concepts_Security.md) – uživatelé, role, autentizace
 - [Licence](Licence.md) – detailní popis typů licencí
-- [Guides – Administrátor](Guides_Admin_Security.md) – praktické scénáře
+- [Guides – Administrátor](Guides_Security) – praktické scénáře

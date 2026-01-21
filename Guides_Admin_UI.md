@@ -28,7 +28,7 @@ Pokud hledáte pouze koncepty, vraťte se na [Getting Started – Administrátor
 - Přiřazení role (čtenář, kurátor, administrátor)
 - Kontrola oprávnění a audit aktivit
 
-> Viz také [Security Model](Core_Concepts_Security.md) a [Guides – Security](Guides_Admin_Security.md)
+> Viz také [Security Model](Core_Concepts_Security.md) a [Guides – Security](Guides_Security)
 
 ---
 
