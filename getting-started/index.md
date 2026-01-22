@@ -19,7 +19,7 @@ Pro uživatele, kteří:
 - spouštějí a kontrolují procesy (importy, hromadné operace)
 - pracují s Admin UI klientem
 
-👉 **[Getting Started – Kurátor](Getting_Started_Curator.md)**
+👉 **[Getting Started – Kurátor](curator)**
 
 ---
 
@@ -29,7 +29,7 @@ Pro IT a systémové správce, kteří:
 - konfigurují jednotlivé komponenty (Core, UI klienti, Akubra, Solr)
 - řeší bezpečnost, monitoring, aktualizace a zálohování
 
-👉 **[Getting Started – Administrátor](Getting_Started_Admin.md)**
+👉 **[Getting Started – Administrátor](admin)**
 
 ---
 
@@ -39,7 +39,7 @@ Pro vývojáře, kteří:
 - vyvíjejí moduly, pluginy nebo procesy
 - napojují Kramerius na externí systémy
 
-👉 **[Getting Started – Vývojář](Getting_Started_Developer.md)**
+👉 **[Getting Started – Vývojář](developer)**
 
 ---
 
@@ -49,7 +49,7 @@ Po přečtení Getting Started pro vaši roli obvykle pokračujete do těchto č
 
 - **Core Concepts**  
   Základní pojmy a principy systému (repository, procesy, bezpečnost).  
-  👉 [Core Concepts](Core_Concepts.md)
+  👉 [Core Concepts](core-concepts/index)
 
 - **Guides**  
   Praktické návody zaměřené na konkrétní úkoly a oblasti.  
@@ -69,5 +69,5 @@ Po přečtení Getting Started pro vaši roli obvykle pokračujete do těchto č
 
 Pokud si nejste jisti, jaká role je pro vás vhodná, doporučujeme začít zde:
 
-👉 **[Core Concepts](Core_Concepts.md)**  
+👉 **[Core Concepts](core-concepts/index)**  
 Získáte základní přehled o tom, jak Kramerius funguje a z jakých částí se skládá.

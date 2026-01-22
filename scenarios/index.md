@@ -60,7 +60,7 @@ Následující scénáře budou postupně rozpracovány:
 * konfigurace přístupů a oprávnění
 * typické provozní scénáře
 
-👉 **[DNNT zapojeni](Scenarios_DNNT_Integration.md)**
+👉 **[DNNT zapojeni](DNNT_Integration)**
 
 ---
 

@@ -37,7 +37,7 @@ Tato stránka popisuje základní principy **aplikační bezpečnosti** v Kramer
 
 ## Licence
 
-👉 **[SEC_K7_Licence](Core_Concepts_security_Licence)**
+👉 **[SEC_K7_Licence](security_Licence)**
 
 ---
 
@@ -96,5 +96,5 @@ Tento mechanismus zjednodušuje klientskou integraci, ale nenahrazuje standardn�
 
 Pro pochopení **jak jsou oprávnění vyhodnocována** podle role, licence a dalších kritérií viz:
 
-- [Práva a vyhodnocování akcí](Core_Concepts_Permissions.md)
+- [Práva a vyhodnocování akcí](Permissions)
 - [Guides – Administrátor](Guides_Security)

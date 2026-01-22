@@ -2,7 +2,7 @@
 
 ## Pro koho je tato stránka
 Tato stránka je určena pro **vývojáře a integrátory**, kteří chtějí napojit Kramerius na jiné systémy nebo vyvíjet moduly.  
-Pokud hledáte pouze koncepty, vraťte se na [Getting Started – Vývojář](Getting_Started_Developer.md).
+Pokud hledáte pouze koncepty, vraťte se na [Getting Started – Vývojář](../getting-started/developer).
 
 ---
 
@@ -26,7 +26,7 @@ Pokud hledáte pouze koncepty, vraťte se na [Getting Started – Vývojář](Ge
 - Ověření tokenů a oprávnění
 - Sledování logů a chybových kódů
 
-> Detailní parametry, endpointy a request/response payloady viz [Reference – REST API](Reference_API.md)
+> Detailní parametry, endpointy a request/response payloady viz [Reference – REST API](../reference/API)
 
 ---
 
@@ -38,5 +38,5 @@ Pokud hledáte pouze koncepty, vraťte se na [Getting Started – Vývojář](Ge
 ---
 
 ## 5. Kde pokračovat dál
-- [Reference – REST API](Reference_API.md) – kompletní seznam endpointů a parametrů
-- [Getting Started – Vývojář](Getting_Started_Developer.md) – návrat na startovní stránku
+- [Reference – REST API](../reference/API) – kompletní seznam endpointů a parametrů
+- [Getting Started – Vývojář](../getting-started/developer) – návrat na startovní stránku

@@ -214,7 +214,7 @@ Kramerius 7 nahrazuje resource index fedory 3 novým jádrem indexu SOLR s ident
 
 # Migrace vyhledávacího indexu
 
-Pokud na Kramerius 7 přecházíte z verze starší než 5.3.5, která ještě používá integrovaný index SOLR verze 4, je nutno přejít na samostatný SOLR verze 6 nebo vyšší. Popis instalace a migrace indexu je uveden na stránce [Přechod na novou verzi SOLR](Guides_Přechod-na-novou-verzi-SOLR)
+Pokud na Kramerius 7 přecházíte z verze starší než 5.3.5, která ještě používá integrovaný index SOLR verze 4, je nutno přejít na samostatný SOLR verze 6 nebo vyšší. Popis instalace a migrace indexu je uveden na stránce [Přechod na novou verzi SOLR](Přechod-na-novou-verzi-SOLR)
 
 # OAI4SOLR
 

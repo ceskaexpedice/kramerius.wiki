@@ -40,4 +40,4 @@ Administrátoři a DevOps, kteří potřebují **detailní technické parametry*
 
 ## 5. Kde pokračovat dál
 - [Guides – Instalace](Guides_Installation.md) – praktický návod
-- [Getting Started – Administrátor](Getting_Started_Admin.md) – návrat na startovní stránku
+- [Getting Started – Administrátor](../getting-started/admin) – návrat na startovní stránku

@@ -7,7 +7,7 @@
 - Stáhnuté soubory umístěte do adresáře `<solr_home>/server/solr/kramerius`. 
 - Otevřte administrační prostředí `http://localhost:8983/`. 
 - V administračním prostředí vytvořte nové jádro `kramerius`. (`name` uveďte kramerius, `instanceDir` rovnež. Ostatní může zůstat jak je implicitně předdefinováno.) Viz obrázek:
-![Solr core](index/addcore.png)
+![Solr core](../index/addcore.png)
 - Pokud máte čerstvě naistalovaného krameria bez importovaných a indexovaných dat, stačí jen v souboru 
  `~/.kramerius4/configuration.properties` nastavit proměnnou `solrHost` následovně: 
 ```

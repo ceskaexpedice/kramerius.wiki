@@ -2,7 +2,7 @@
 
 Tato stránka popisuje **jak Kramerius vyhodnocuje oprávnění k jednotlivým akcím** (např. READ, WRITE, EXPORT).
 
-Je to doplněk k [Core Concepts – Security](Core_Concepts_Security.md), kde jsou popsáni uživatelé a role.
+Je to doplněk k [Core Concepts – Security](Security), kde jsou popsáni uživatelé a role.
 
 ---
 
@@ -83,6 +83,6 @@ Při vyhodnocování oprávnění Kramerius postupuje **hierarchicky** podle str
 
 ## Další zdroje
 
-- [Core Concepts – Security](Core_Concepts_Security.md) – uživatelé, role, autentizace
+- [Core Concepts – Security](Security) – uživatelé, role, autentizace
 - [Licence](Licence.md) – detailní popis typů licencí
 - [Guides – Administrátor](Guides_Security) – praktické scénáře

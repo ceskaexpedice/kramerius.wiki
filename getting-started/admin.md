@@ -19,7 +19,7 @@ Určeno pro **administrátory Krameria**, kteří:
 - odpovídají za bezpečnost a technické integrace
 
 Pokud pracujete primárně s obsahem (sbírky, metadata, procesy), použijte  
-👉 **[Getting Started – Kurátor](Getting_Started_Curator.md)**
+👉 **[Getting Started – Kurátor](curator)**
 
 ---
 
@@ -60,7 +60,7 @@ Administrátor by měl mít základní přehled o těchto částech systému:
   Integrace s IdP (např. Keycloak) a řízení rolí a oprávnění.
 
 Detailní vysvětlení těchto pojmů najdete v části  
-👉 **[Core Concepts](Core_Concepts.md)**
+👉 **[Core Concepts](core-concepts/index)**
 
 ---
 
@@ -92,7 +92,7 @@ Administrátor by měl rozumět:
 - integraci s externím poskytovatelem identity
 
 Doporučené čtení:
-- **[Core Concepts – Security](Core_Concepts_Security.md)** – principy a role
+- **[Core Concepts – Security](core-concepts/Security)** – principy a role
 - **Guides – Bezpečnost (Admin)** – praktické scénáře a nastavení
 
 Detailní technické informace patří do  

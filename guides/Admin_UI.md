@@ -2,7 +2,7 @@
 
 ## Pro koho je tato stránka
 Tato stránka je určena pro **administrátory**, kteří chtějí spravovat digitální knihovnu přes **Admin UI klienta**.  
-Pokud hledáte pouze koncepty, vraťte se na [Getting Started – Administrátor](Getting_Started_Admin.md).
+Pokud hledáte pouze koncepty, vraťte se na [Getting Started – Administrátor](../getting-started/admin).
 
 ---
 
@@ -19,7 +19,7 @@ Pokud hledáte pouze koncepty, vraťte se na [Getting Started – Administrátor
 - Hromadné operace (delete, update metadat)
 - Kontrola stavu importů a procesů
 
-> Detailní parametry a proměnné → [Reference – Admin Client](Reference_Admin_UI.md)
+> Detailní parametry a proměnné → [Reference – Admin Client](../reference/Admin_UI.md)
 
 ---
 
@@ -28,7 +28,7 @@ Pokud hledáte pouze koncepty, vraťte se na [Getting Started – Administrátor
 - Přiřazení role (čtenář, kurátor, administrátor)
 - Kontrola oprávnění a audit aktivit
 
-> Viz také [Security Model](Core_Concepts_Security.md) a [Guides – Security](Guides_Security)
+> Viz také [Security Model](core-concepts/Security) a [Guides – Security](Security)
 
 ---
 
@@ -39,5 +39,5 @@ Pokud hledáte pouze koncepty, vraťte se na [Getting Started – Administrátor
 ---
 
 ## 5. Kde pokračovat dál
-- [Reference – Admin Client](Reference_Admin_UI.md) – detailní parametry a nastavení
-- [Getting Started – Administrátor](Getting_Started_Admin.md) – návrat na startovní stránku  
+- [Reference – Admin Client](../reference/Admin_UI) – detailní parametry a nastavení
+- [Getting Started – Administrátor](../getting-started/admin) – návrat na startovní stránku  

@@ -2,7 +2,7 @@
 
 ## Pro koho je tato stránka
 Tato stránka je určena pro **administrátory**, kteří chtějí správně nastavit bezpečnost Krameria.  
-Pokud nejste administrátor, vraťte se na [Getting Started – Administrátor](Getting_Started_Admin.md).
+Pokud nejste administrátor, vraťte se na [Getting Started – Administrátor](../getting-started/admin).
 
 ---
 
@@ -12,7 +12,7 @@ Pokud nejste administrátor, vraťte se na [Getting Started – Administrátor](
 - Přiřazování rolí uživatelům
 - Testování přihlášení do UI klientů
 
-> Další detaily v [Reference – Security](Reference_Security.md)
+> Další detaily v [Reference – Security](../reference/Security)
 
 ---
 
@@ -82,7 +82,7 @@ URL: search/api/auth/token
 metoda: POST
 
 V těle požadavku jsou předány přihlašovací údaje uživatele.
-> Další detaily v [Reference – Security](Reference_Security.md)
+> Další detaily v [Reference – Security](../reference/Security)
 
 ---
 
@@ -92,7 +92,7 @@ V těle požadavku jsou předány přihlašovací údaje uživatele.
 - Jak přiřadit práva k modulům a procesům
 - Nastavení minimálních oprávnění (princip least privilege)
 
-> Diagram rolí a přístupů naleznete v [Core Concepts – Security Model](Core_Concepts_Security.md)
+> Diagram rolí a přístupů naleznete v [Core Concepts – Security Model](core-concepts/Security)
 
 ---
 
@@ -115,7 +115,7 @@ V těle požadavku jsou předány přihlašovací údaje uživatele.
 ---
 
 ## 5. Kde pokračovat dál
-- [Reference – Security](Reference_Security.md) – kompletní seznam proměnných, tokenů a oprávnění
-- [Core Concepts – Security Model](Core_Concepts_Security.md) – koncepty a principy
-- [Getting Started – Administrátor](Getting_Started_Admin.md) – návrat na startovní stránku role  
+- [Reference – Security](../reference/Security) – kompletní seznam proměnných, tokenů a oprávnění
+- [Core Concepts – Security Model](core-concepts/Security) – koncepty a principy
+- [Getting Started – Administrátor](../getting-started/admin) – návrat na startovní stránku role  
 

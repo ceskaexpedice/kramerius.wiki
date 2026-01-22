@@ -92,7 +92,7 @@ secret pokud je použit
 - Některé endpointy jsou **omezené na administrátory**
 - Všechny požadavky musí být přes HTTPS
 
-> Konkrétní seznam endpointů a potřebných rolí viz [Reference – REST API](Reference_API.md)
+> Konkrétní seznam endpointů a potřebných rolí viz [Reference – REST API](API)
 
 ---
 
@@ -106,6 +106,6 @@ secret pokud je použit
 
 ## 6. Kde pokračovat dál
 - [Guides – Security](Guides_Security) – praktické scénáře
-- [Core Concepts – Security Model](Core_Concepts_Security.md) – principy a koncepty
-- [Getting Started – Administrátor](Getting_Started_Admin.md) – návrat na startovní stránku role  
+- [Core Concepts – Security Model](core-concepts/Security) – principy a koncepty
+- [Getting Started – Administrátor](../getting-started/admin) – návrat na startovní stránku role  
 

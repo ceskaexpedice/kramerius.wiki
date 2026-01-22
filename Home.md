@@ -11,7 +11,7 @@ Tato dokumentace popisuje **celý ekosystém Kramerius**: jeho základní princi
 Nevíte, kde začít?  
 Zvolte si svou roli a projděte základní orientaci v systému:
 
-👉 **[Getting Started](Getting_Started.md)**  
+👉 **[Getting Started](getting-started/index)**  
 *(Kurátor / Administrátor / Vývojář)*
 
 Getting Started vám pomůže:
@@ -53,14 +53,14 @@ Použijte, pokud chcete:
 - porozumět architektuře, bezpečnosti a procesům
 - vytvořit si správný mentální model systému
 
-👉 **[Core Concepts](Core_Concepts.md)**
+👉 **[Core Concepts](core-concepts/index.md)**
 
 ---
 
 ### 🛠 Deployment
 Praktické návody „jak nasadit“.
 
-👉 **[Deployment](Deployment.md)**
+👉 **[Deployment](deployment.md)**
 
 ### 🛠 Guides
 Praktické návody „jak něco udělat“.
@@ -70,7 +70,7 @@ Použijte, pokud:
 - pracujete s Admin klientem
 - vyvíjíte nebo integrujete moduly
 
-👉 **[Guides](Guides.md)**
+👉 **[Guides](guides/index.md)**
 
 ---
 
@@ -83,7 +83,7 @@ Použijte, pokud řešíte:
 - migraci dat
 - kombinaci bezpečnosti, procesů a konfigurace
 
-👉 **[Scenarios](Scenarios.md)**
+👉 **[Scenarios](scenarios/index.md)**
 
 ---
 
@@ -96,7 +96,7 @@ Použijte, pokud hledáte:
 - formáty dat
 - bezpečnostní detaily
 
-👉 **[Reference](Reference.md)**
+👉 **[Reference](reference/index.md)**
 
 ---
 
