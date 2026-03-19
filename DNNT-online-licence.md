@@ -11,7 +11,7 @@ _Přístup k tomuto dokumentu spadá pod následující licence_
 
 **Co jsou díla nedostupná na trhu - online a jak k nim získat přístup?**
 
-Jedná se o slovesná díla vydaná na území ČR, která jsou ještě chráněna autorským zákonem, zároveň již nejsou dostupná na trhu a jsou vedena v [Seznamu děl nedostupných na trhu](https://sdnnt.nkp.cz/), spravovaném Národní knihovnou. Online lze po přihlášení do digitální knihovny zpřístupnit monografie s datem vydání do roku 2004 a periodika do roku vydání 2014.
+Jedná se o slovesná díla vydaná na území ČR, která jsou ještě chráněna autorským zákonem, zároveň již nejsou dostupná na trhu a jsou vedena v [Seznamu děl nedostupných na trhu](https://sdnnt.nkp.cz/), spravovaném Národní knihovnou. Online lze po přihlášení do digitální knihovny zpřístupnit monografie s datem vydané před více než 20 lety a periodika vydaná před více než 10 lety.
 
 **Pokud nemáte přihlašovací údaje, je nutné si vyřídit registraci v některé ze zapojených knihoven. Jejich seznam včetně informací o možnosti vzdálené registrace naleznete[ zde](https://ndk.cz/knihinst).**
 
@@ -29,7 +29,7 @@ To access Out of Commerce Works you need to[ sign-in](https://ndk.cz/podminky-zp
 
 **What are out-of-commerce works (DNNT) and how can I access the document?**
 
-Out of Commerce Works (DNNT) are works that are still protected by copyright law, but they are not available commercially on the market anymore. As such, they are included in the[ List of out-of-commerce works](https://dnnt.nkp.cz/seznam.html#CoJeSeznam) kept by the National Library of the Czech Republic. Under the DNNT-licence, registered users may access, from a site in the Czech Republic, monographs published up to 2002 and periodicals published until 2012.
+Out of Commerce Works (DNNT) are works that are still protected by copyright law, but they are not available commercially on the market anymore. As such, they are included in the[ List of out-of-commerce works](https://dnnt.nkp.cz/seznam.html#CoJeSeznam) kept by the National Library of the Czech Republic. Under the DNNT-licence, registered users may access, from a site in the Czech Republic, monographs published more than 20 years ago and periodicals published more than 10 years ago.
 
 **If you do not have login details, you can register for the service at one of the participating institutions. The list of such institutions can be seen[ here](https://ndk.cz/knihinst).**
 
