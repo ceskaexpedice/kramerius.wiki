@@ -7,12 +7,14 @@ Reference **není návod** – neposkytuje postupy krok za krokem.
 Pro instalační a provozní scénáře viz sekci *Guides*.
 
 ---
-
+## Deployment Reference
+- [Docker compose](Security/Users.md)
+- 
 ## Security Reference
 
 Formální popis bezpečnostního modelu Kramerius 7.
 
-- [Users](Security/Users.md)
+- [Users](Security/Users.md) - (jwt claims)
 - [Roles](Security/Roles.md)
 - [Licenses](Security/Licenses.md)
 - [Security Actions](Security/Actions.md)

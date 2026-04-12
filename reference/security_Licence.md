@@ -6,14 +6,14 @@ Od verze [7.0.26](https://github.com/ceskaexpedice/kramerius/releases/tag/v7.0.2
 
 Globální licence jsou následující:
 
-* [**dnnto** - Díla nedostupná na trhu – online](Security_DNNT-online-licence)    
-* [**dnntt** -  Díla nedostupná na trhu – studovna](Security_DNNT-terminálová-licence)    
-* [**public** -  Díla volně dostupná dle autorského zákona](Security_Licence-pro-díla-veřejná-dle-autorského-zákona)
-* [**onsite** -  Díla dostupná v prostorách knihovny](Security_Licence-pro-díla-dostupná-pouze-v-prostorách-knihovny)
+* [**dnnto** - Díla nedostupná na trhu – online](Security_DNNT-online-licence.md)    
+* [**dnntt** -  Díla nedostupná na trhu – studovna](Security_DNNT-terminálová-licence.md)    
+* [**public** -  Díla volně dostupná dle autorského zákona](Security_Licence-pro-díla-veřejná-dle-autorského-zákona.md)
+* [**onsite** -  Díla dostupná v prostorách knihovny](Security_Licence-pro-díla-dostupná-pouze-v-prostorách-knihovny.md)
 * [**onsite-sheetmusic** -  Hudebniny dostupné v prostorách knihovny  ](SEC_K7_Licence-pro-díla-dosutpná-pouze-v-prostorách-knihovny-hudebniny.md)
-* [**officialworks** -  Úřední díla volně dostupná dle autorského zákona](Security_Licence-pro-úřední-díla)
+* [**officialworks** -  Úřední díla volně dostupná dle autorského zákona](Security_Licence-pro-úřední-díla.md)
 * [**orphan** -  Osiřelá díla](Security_Osiřelá-díla)
-* [**special-needs** -  Licence pro osoby se speciálními potřebami](Security_Licence-pro-osoby-se-speciálními-potřebami)
+* [**special-needs** -  Licence pro osoby se speciálními potřebami](Security_Licence-pro-osoby-se-speciálními-potřebami.md)
 * [**cover-and-content** -  Licence pro zpřístupnění obálek a obsahů pro monografie](Licence-pro-zpřístupnění-obsahů-a-obálek.md)
 
 ### Lokální licence 
