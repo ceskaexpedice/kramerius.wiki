@@ -93,6 +93,20 @@ Výsledkem je opětovný dialogový okno rozdílů mezi seznamem DNNT a konkrét
 
 ![image](https://github.com/ceskaexpedice/kramerius/assets/675753/240b2673-1bbb-4f06-82b6-0ef4453bdf03)
 
+## Automatické spouštění procesů synchronizace
+
+Pro automatické spouštění procesů je možné využít skripty, které jsou k dispozici zde: 
+
+ - [sdnnt_sync.sh](https://github.com/ceskaexpedice/kramerius-docker-compose/blob/main/scripts/sdnnt_sync.sh)
+ - [sdnnt_apply.sh](https://github.com/ceskaexpedice/kramerius-docker-compose/blob/main/scripts/sdnnt_apply.sh)
+
+Prvn slouží k připojení na seznam a stažení všech dostupných změn, druhý změny aplikuje. 
+
+Skripty je možno spouštět přes crontab.  Pro povolení na API je potřeba povolit v právech následující: 
+
+<img width="838" height="211" alt="image" src="https://github.com/user-attachments/assets/805b902c-37c9-41ed-9aa7-775025a03638" />
+
+
 ## eduid.cz/Keycloak
 
 
