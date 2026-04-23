@@ -30,7 +30,7 @@ Od verze [7.0.41](https://github.com/ceskaexpedice/kramerius/releases/tag/v7.0.4
 2. Obálky knih - Licenci má pouze stránka, která má v metadatech BIBLIO_MODS specifikováno, že se jedná o obálku nebo o obsah.  
 
     
-### Zámky u licencí
+### Zámky u licencí - čtení / omezení počtu čtenářů
 
 Od verze [7.0.33](https://github.com/ceskaexpedice/kramerius/releases/tag/v7.0.33) je možnost mít licence, které zaručují exkluzivní přístup 
 jednoho nebo více čtenářů k danému dokumentu. Licence je obohacena zámkem, který čtenář při čtení získá. Webový klient periodicky zjišťuje aktivitu uživatele a pokud vyhodnotí, že uživatel čte, posílá informace na jádro krameria, že zámek je aktivně využíván.  Pokud není, zámek se uvolní pro další čtenáře. Zámek se uvolní i v případě, že čtenár dosáhl maximálního času čtení uvedeného ve vlastnostech licence. 
@@ -43,5 +43,9 @@ Vlastnosti zámku u licence:
 * Typ zámku, Instance - Rule - Definuje zda počitadlo soubežně čtoucích čtenářů se vztahuje k celé instanci krameria nebo zda každé pravidlo v právech má samostatné počitadlo.
 
 
+
+### Zámek pro licence - generování pdf/ omezení počtu generování případně stažení dokumentů za den
+
+V rámci projektu SpecialNeeds bylo nutno obohatit licenci o možnost hlídání maximálního počtu dokumetů za den.  Nyní je implementováno na úrovni licence SpecialNeeds ve verzi `7.2.0`.  V budoucnu bude součástí konfigurace nové licence
 
  
