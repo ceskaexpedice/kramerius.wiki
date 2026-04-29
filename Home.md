@@ -60,7 +60,7 @@ Použijte, pokud chcete:
 ### 🛠 Deployment
 Praktické návody „jak nasadit“.
 
-👉 **[Deployment](deployment.md)**
+👉 **[Deployment](reference/deployment/index)**
 
 ### 🛠 Guides
 Praktické návody „jak něco udělat“.
