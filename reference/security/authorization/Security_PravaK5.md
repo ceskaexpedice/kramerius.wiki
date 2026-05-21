@@ -7,7 +7,7 @@ Práva systému Kramerius 5  jsou na rozdíl od bibliografických dat ukládána
 databázi postgres, ve stejném tabulkovém prostoru jako například tabulky pro správu
 procesů. Datový model zobrazený formou UML diagramu tříd vypadá následovně:
 
-![Datový model](../rights/prava-wiki-secversion.png)
+![Datový model](assets/rights/prava-wiki-secversion.png)
 
 Právo je v databázi vyjádřeno jako  vazba mezi rolí, akcí a
 chráněným objektem. Vazba může být dál “obohacena” o dodatečnou podmínku a parametry dodatečné podmínky.
@@ -75,7 +75,7 @@ Jednotlivé objekty jsou spolu spojeny vazbami a vytváří strom. Systém práv
 
 Příklad hierarchie:
 
-![Hierarchie](../rights/fedora-obj-tree.png)
+![Hierarchie](assets/rights/fedora-obj-tree.png)
 
 
 Tedy pro příklad, pokud má systém zkoumat zda má uživatel právo na čtení dat pro určitou stránku periodika, nejdřív zkoumá zda není právo nadefinováno přímo na stránce, pokud není (nebo je ale nemohlo rozhodnout), pak se přejde o úroveň výš a to opakuje dokud systém nerozhodne nebo neskončí na nejvyšším objektu.
@@ -84,7 +84,7 @@ Tedy pro příklad, pokud má systém zkoumat zda má uživatel právo na čten�
 Od verze 5.3.5 je podporováno přidávání práv na úrovni virtuálních sbírek. V případě, že titul patří do virtuální sbírky (případně do více sbírek) je jeho strom obohacen o  patřičnou virtuální sbírku (či sbírky). Strom pak může vypdat následovně.
 
 
-![Sbírky](../rights/collections-path.png)
+![Sbírky](assets/rights/collections-path.png)
 
 Popis administrace virtuálních sbírek [zde](https://github.com/ceskaexpedice/kramerius/wiki/K5_PravaGUI#administrace-pr%C3%A1v-pro-virtu%C3%A1ln%C3%AD-sb%C3%ADrky)
 
@@ -101,7 +101,7 @@ definované.
 
 ## Modelový příklad
 
-![Příklad](../rights/prava-scenardefault.png)
+![Příklad](assets/rights/prava-scenardefault.png)
 
 
 Obrázek je pořízen z administrátorského rozhraní krameria. Jsou na něm vidět nadefinovaná práva
@@ -178,7 +178,7 @@ V další části uvedu pár příkladů nastavení Krameria.
 ### Pohyblivá zeď
 Rohoduje na základě data vydaní a počtu let, po které má být dílo chráněno.  Datum vydání je přístupné v metadatech objektu (konkrétně BIBLIO_MODS), počet let je parametrem dodatečné podmínky.  Zde je zobrazaná tabulka práv pro periodikum Dějiny a současnost.
 
-![Moving wall](../rights/prava-scenarmw.png)
+![Moving wall](assets/rights/prava-scenarmw.png)
 
 Z obrázku je patrno, že je podmínka pohyblivé zdi nastavena na dvou úrovních. Na celém repositáři, kde je nastaven počet let  70 a na samotném titulu,  kde je pak podmínka předefinována na hodnotu 110.
 
@@ -229,13 +229,13 @@ Pokud datum vydání není v metadatech uvedeno, rozhodne stavem NOT_APPLICABLE
 Podmínku předplatitelů určitého ročníku periodika lze vyjádřit jako vazbu speciálně definované skupiny uživatelů (PREDPLATITELE_1996) a
 ročníku, kterého se toto právo dotýká. Zde není potřeba žádné dodatečné podmínky.
 
-![Předplatitelé](../rights/prava-scenarpredplatitele.png)
+![Předplatitelé](assets/rights/prava-scenarpredplatitele.png)
 
 ### Exkluzivní přistup dle IP address (administrátorské akce)
 Poslední příklad ukazuje způsob jak omezit přístup (např. k administátorským akcím) tím, že je umožníme spouštět jenom
 ze nám známého rozsahu adres.
 
-![IP adresy](../rights/prava-scenarexcluisveips.png)
+![IP adresy](assets/rights/prava-scenarexcluisveips.png)
 
 [[Díla nedostupná na trhu|DNNT]]
 

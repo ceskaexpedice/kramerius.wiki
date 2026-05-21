@@ -37,7 +37,7 @@ Tato stránka popisuje základní principy **aplikační bezpečnosti** v Kramer
 
 ## Licence
 
-👉 **[SEC_K7_Licence](../reference/security/license/index)**
+👉 **[SEC_K7_Licence](../reference/security/authorization/license/index)**
 
 ---
 

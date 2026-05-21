@@ -79,7 +79,7 @@ Bezpečnost je klíčový prvek systému:
 - **Administrátor** – nastavuje bezpečnostní politiku a propojení s IdP
 - **Vývojář** – respektuje autorizaci při volání API a integracích
 
-➡️ Detailní principy viz [Security Model](Security)
+➡️ Detailní principy viz [Security Model](../reference/security/Security.md)
 
 ---
 
