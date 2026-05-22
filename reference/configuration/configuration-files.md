@@ -4,11 +4,9 @@ Po prvním spuštění aplikačního serveru s nainstalovanou aplikací Krameriu
 
 - `configuration.properties`
 - `search.properties`
-- `client.properties`
-- `indexer.properties`
 - `migration.properties`
 
-Konfigurační soubory K5 využívají rozšířenou syntaxi properties podporovanou knihovnou Apache Commons-Configuration. Soubory jsou uspořádány ve dvoustupňové hierarchii: základní sdílené properties jsou v souboru `configuration.properties`, jednotlivé plugin moduly externích procesů je pak rozšiřují ve svých konfiguračních souborech (např. `migration.properties`, `indexer.properties`). Konfigurační properties specifické pro GUI K5 jsou v souboru `search.properties`.
+Konfigurační soubory využívají rozšířenou syntaxi properties podporovanou knihovnou Apache Commons-Configuration. Soubory jsou uspořádány ve dvoustupňové hierarchii: základní sdílené properties jsou v souboru `configuration.properties`, jednotlivé plugin moduly externích procesů je pak rozšiřují ve svých konfiguračních souborech (např. `migration.properties`). Konfigurační properties specifické pro GUI jsou v souboru `search.properties`.
 
 Defaultní hodnoty properties jsou definovány uvnitř aplikačního archivu `search.war`. Hodnoty je možné předefinovat jejich uvedením ve stejně pojmenovaném souboru umístěném v adresáři `$USER_HOME/.kramerius4`. Tyto konfigurační soubory (prázdné) jsou vytvořeny automaticky při prvním spuštění K7, resp. příslušného externího procesu.
 
@@ -16,11 +14,8 @@ Defaultní hodnoty properties jsou definovány uvnitř aplikačního archivu `se
 
 - [configuration.properties](https://github.com/ceskaexpedice/kramerius/blob/master/shared/common/src/main/java/res/configuration.properties)
 - [search.properties](https://github.com/ceskaexpedice/kramerius/blob/master/search/src/java/res/configuration.properties)
-- [indexer.properties](https://github.com/ceskaexpedice/kramerius/blob/master/processes/indexer/src/res/configuration.properties)
 - [migration.properties (konverze z K3)](https://github.com/ceskaexpedice/kramerius/blob/master/processes/import-cmdtool/src/main/resources/res/configuration.properties)
 - [migration.properties (konverze z METS-NDK)](https://github.com/ceskaexpedice/kramerius/blob/master/processes/import-mets/src/main/resources/res/configuration.properties)
-- [static_export.properties](https://github.com/ceskaexpedice/kramerius/blob/master/processes/static-export/src/main/java/res/configuration.properties)
-- [client.properties](https://github.com/ceskaexpedice/kramerius/blob/master/client/src/main/resources/res/configuration.properties)
 
 ## Lokalizace textů
 
