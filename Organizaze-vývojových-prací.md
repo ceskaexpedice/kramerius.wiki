@@ -19,8 +19,16 @@ Každé issue prochází těmito stavy (pole Status): Todo, In Progress, In Revi
 ## Status ToDo 
 Tento stav získá issue po svém založení. Issue typicky eviduje uživatel aplikace u příslušné Github repository
 ## Status In Progress
+### Hotfix 
+Issue může být zařazeno do hlavní vývojové branch master a v tom případě se ztéto branch vyvoří issue branch podle níže uvedených pravidel. Pokud je rozhodnuto, že se jedná o hotfix, branch se vytvoří z odpovídající hotfix větve hotfix/[verze.x]. 
+Příklad:
+hotfix/7.2.1.x
+Po release verze 7.2.1 se pro případné hotfixy této verze vytvoří z tagu 7.2.1 paralelní branch 7.2.1.x a v ní poběží kontinuální vývoj a podle potřeby v ní budou vznikat hotfix verze 7.21.1, 7.2.1.2, atd.
+
+Pozor! Pokud řešíme issue jako hotfix, nesmíme zapomenout vytvořit na konci 2 pull requesty, jeden pro merge do hotfix branch a druhý do master branch.
+
 ### Vytvoření branch podle jmenné konvence
-`{bugfix|feature|hotfix}/[projekt]-cisloIssue-[popis issue]`
+`{bugfix|feature}/[projekt]-cisloIssue-[popis issue]`
 
 Příklad: 
 * feature/1106
