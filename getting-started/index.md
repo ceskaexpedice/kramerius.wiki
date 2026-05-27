@@ -69,5 +69,5 @@ Po přečtení Getting Started pro vaši roli obvykle pokračujete do těchto č
 
 Pokud si nejste jisti, jaká role je pro vás vhodná, doporučujeme začít zde:
 
-👉 **[Core Concepts](core-concepts/index)**  
+👉 **[Core Concepts](../core-concepts/index.md)**  
 Získáte základní přehled o tom, jak Kramerius funguje a z jakých částí se skládá.
