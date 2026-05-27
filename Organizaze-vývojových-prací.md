@@ -27,7 +27,7 @@ Po release verze 7.2.1 se pro případné hotfixy této verze vytvoří z tagu 7
 
 Pozor! Pokud řešíme issue jako hotfix, nesmíme zapomenout vytvořit na konci 2 pull requesty, jeden pro merge do hotfix branch a druhý do master branch.
 
-### Vytvoření branch podle jmenné konvence
+### Vytvoření issue branch podle jmenné konvence
 `{bugfix|feature}/[projekt]-cisloIssue-[popis issue]`
 
 Příklad: 
