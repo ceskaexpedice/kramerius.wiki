@@ -1,8 +1,29 @@
-# Kramerius – Dokumentace
+# Kramerius jádro – Dokumentace
 
-Vítejte v dokumentaci systému **Kramerius** – modulární platformy pro správu a zpřístupnění digitálních knihovních sbírek.
+Vítejte v dokumentaci systému **Kramerius jádro** – modulární platformy pro správu a zpřístupnění digitálních knihovních sbírek.
 
-Tato dokumentace popisuje **celý ekosystém Kramerius**: jeho základní principy, provoz, integrace i typické reálné scénáře nasazení v knihovnách.
+Tato dokumentace popisuje **celý ekosystém Kramerius jádro**: jeho základní principy, provoz, integrace i typické reálné scénáře nasazení v knihovnách.
+
+---
+
+## Co je Kramerius
+
+Kramerius je systém pro:
+- správu digitálních dokumentů a metadat
+- dlouhodobé ukládání digitálních objektů (Akubra / Fedora)
+- indexaci a vyhledávání (Solr)
+- řízení importních a hromadných procesů
+- správu přístupových práv a bezpečnosti
+
+Jádro systému běží jako **Java aplikace v Tomcatu** a poskytuje **REST API**.  
+Nad jádrem existují samostatné klientské aplikace (Čtenářský a Admin klient) a navazující moduly.
+
+Kramerius je open source sw řešení pro zpřístupnění digitálních dokumentů. Primárně je určen pro digitalizované knihovní sbírky, monografie a periodika.
+Využit může být ke zpřístupnění dalších typů dokumentů např. map, hudebnin a starých tisků, kronik, případně částí dokumentů jako jsou články a kapitoly.
+Systém je vhodný také pro digital born dokumenty, tedy dokumenty, které vznikly v elektronické podobě. Kramerius je průběžně upravován tak, aby struktura metadat odpovídala standardům vyhlašovaným Národní knihovnou České republiky.
+Systém poskytuje rozhraní pro přístup koncových uživatelů, zajišťující vyhledávání v metadatech a v plných textech, generování vícestránkových PDF dokumentů z vybraných stran,
+vytváření virtuálních sbírek a další operace nad uloženou sbírkou digitálních dokumentů.
+Využívá úložiště Akubra a nové schéma indexu vyhledávacího systému SOLR. Klientské prostředí zahrnuje uživatelského klienta a administrátorského určeného na správu systému.
 
 ---
 
@@ -21,39 +42,40 @@ Getting Started vám pomůže:
 
 ---
 
-## Co je Kramerius
+## Jak je dokumentace strukturována
 
-Kramerius je systém pro:
-- správu digitálních dokumentů a metadat
-- dlouhodobé ukládání digitálních objektů (Akubra / Fedora)
-- indexaci a vyhledávání (Solr)
-- řízení importních a hromadných procesů
-- správu přístupových práv a bezpečnosti
+Dokumentace je rozdělena do hlavních částí. Každá odpovídá na jiný typ otázek:
 
-Jádro systému běží jako **Java aplikace v Tomcatu** a poskytuje **REST API**.  
-Nad jádrem existují samostatné klientské aplikace (Čtenářský a Admin klient) a navazující moduly.
+### 🧠 Základní pojmy
+Pokud jste v Krameriu noví, doporučujeme začít se základními koncepty systému:
 
-Kramerius 7 je aktuální verzí publikačního systému pro digitální knihovny Kramerius.
-Kramerius je open source sw řešení pro zpřístupnění digitálních dokumentů. Primárně je určen pro digitalizované knihovní sbírky, monografie a periodika. Využit může být ke zpřístupnění dalších typů dokumentů např. map, hudebnin a starých tisků, kronik, případně částí dokumentů jako jsou články a kapitoly. Systém je vhodný také pro digital born dokumenty, tedy dokumenty, které vznikly v elektronické podobě. Kramerius je průběžně upravován tak, aby struktura metadat odpovídala standardům vyhlašovaným Národní knihovnou České republiky. Systém poskytuje rozhraní pro přístup koncových uživatelů, zajišťující vyhledávání v metadatech a v plných textech, generování vícestránkových PDF dokumentů z vybraných stran, vytváření virtuálních sbírek a další operace nad uloženou sbírkou digitálních dokumentů.
-Verze 7 využívá plně úložiště Akubra a nového schéma indexu vyhledávacího systému SOLR. Klientské prostředí zahrnuje uživatelského klienta a administrátorského určeného na správu systému. Nově vyvinutá funkcionalita : administrace, virtuální sbírky, podpora PDF/ePUB, licencování a další. Pro migrace z předchozí verze jsou připraveny pomocné utility.
-Po úvodním testování na datech Moravské zemské knihovny byla verze Kramerius 7 uvolněna veřejně k produkčnímu nasazení.
-Vytvoření software Kramerius 7 bylo podpořeno z programu MK ČR NAKI II při realizaci projektu „RightLib - elektronické zpřístupnění chráněných publikací“ (DG18P02OVV002)
+- digitální objekty a jejich modely
+- PID identifikátory
+- datastreamy a repository
+- kolekce a virtuální kolekce
+- licence a přístupová práva
+- indexace a vyhledávání
+
+👉 **[Základní pojmy](core-concepts/index)**
 
 ---
 
-## Jak je dokumentace strukturována
+### 🧠 Architektura
+Jak jsou části systému organizované a jak spolu spolupracují
 
-Dokumentace je rozdělena do čtyř hlavních částí. Každá odpovídá na jiný typ otázek:
+Architektura odpovídá na otázky:
 
-### 🧠 Core Concepts
-Základní pojmy a principy systému.
+- jaké komponenty systém má
+- jak spolu komunikují
+- jak tečou data
+- kde se rozhoduje
+- co je oddělená služba
+- co je synchronní vs asynchronní
+- co je runtime dependency
+- co je persistentní
+- co je externí infrastruktura
 
-Použijte, pokud chcete:
-- pochopit, jak Kramerius funguje
-- porozumět architektuře, bezpečnosti a procesům
-- vytvořit si správný mentální model systému
-
-👉 **[Core Concepts](core-concepts/index.md)**
+👉 **[Architektura](architecture/index)**
 
 ---
 
@@ -62,7 +84,9 @@ Praktické návody „jak nasadit“.
 
 👉 **[Deployment](reference/deployment/index)**
 
-### 🛠 Guides
+---
+
+### 🛠 Návody
 Praktické návody „jak něco udělat“.
 
 Použijte, pokud:
@@ -70,20 +94,20 @@ Použijte, pokud:
 - pracujete s Admin klientem
 - vyvíjíte nebo integrujete moduly
 
-👉 **[Guides](guides/index.md)**
+👉 **[Návody](guides/index)**
 
 ---
 
-### 🔀 Scenarios
+### 🔀 Scénáře
 Ucelené průřezové návody pro reálné situace.
 
-Použijte, pokud řešíte:
+Použijte, pokud řešíte např.:
 - zapojení knihovny do DNNT
-- nasazení nové instance
+- nasazení nové instance do ČDK
 - migraci dat
 - kombinaci bezpečnosti, procesů a konfigurace
 
-👉 **[Scenarios](scenarios/index.md)**
+👉 **[Scénáře](scenarios/index)**
 
 ---
 
@@ -96,7 +120,7 @@ Použijte, pokud hledáte:
 - formáty dat
 - bezpečnostní detaily
 
-👉 **[Reference](reference/index.md)**
+👉 **[Reference](reference/index)**
 
 ---
 

@@ -47,21 +47,25 @@ Pro vývojáře, kteří:
 
 Po přečtení Getting Started pro vaši roli obvykle pokračujete do těchto částí dokumentace:
 
-- **Core Concepts**  
+- **Základní pojmy**  
   Základní pojmy a principy systému (repository, procesy, bezpečnost).  
-  👉 [Core Concepts](core-concepts/index)
+  👉 [Základní pojmy](../core-concepts/index)
 
-- **Guides**  
-  Praktické návody zaměřené na konkrétní úkoly a oblasti.  
-  *(instalace, provoz, práce s UI, vývoj)*
+- **Architektura**  
+  Jak jsou části systému organizované a jak spolu spolupracují  
+  👉 [Architektura](../architecture/index)
 
-- **Scenarios**  
-  Ucelené návody pro reálné situace napříč celým systémem.  
-  *(např. zapojení knihovny do DNNT, nasazení nové instance)*
+- **Návody**  
+  Praktické návody zaměřené na konkrétní úkoly a oblasti.
+  👉 [Návody](../guides/index)
+
+- **Scénáře**  
+  Ucelené návody pro reálné situace napříč celým systémem.
+  👉 [Scénáře](../scenarios/index)
 
 - **Reference**  
-  Detailní technická dokumentace a přesné specifikace.  
-  *(API, konfigurace, bezpečnostní detaily)*
+  Detailní technická dokumentace a přesné specifikace.
+  👉 [Reference](../reference/index)
 
 ---
 
@@ -69,5 +73,5 @@ Po přečtení Getting Started pro vaši roli obvykle pokračujete do těchto č
 
 Pokud si nejste jisti, jaká role je pro vás vhodná, doporučujeme začít zde:
 
-👉 **[Core Concepts](../core-concepts/index.md)**  
+👉 **[Základní pojmy](../core-concepts/index.md)**  
 Získáte základní přehled o tom, jak Kramerius funguje a z jakých částí se skládá.
