@@ -60,7 +60,7 @@ Administrátor by měl mít základní přehled o těchto částech systému:
   Integrace s IdP (např. Keycloak) a řízení rolí a oprávnění.
 
 Detailní vysvětlení těchto pojmů najdete v části  
-👉 **[Core Concepts](core-concepts/index)**
+👉 **[Základní pojmy](../core-concepts/index)**
 
 ---
 
@@ -77,8 +77,8 @@ Kramerius lze provozovat v různých typech prostředí:
 - **On-premise instalace**  
   Tradiční instalace bez kontejnerizace (legacy scénáře).
 
-Praktické postupy najdete v části  
-👉 **Guides – Instalace a deployment**
+Popis najdete v části  
+👉 **[Deployment](../reference/deployment/index)**
 
 ---
 
@@ -91,12 +91,8 @@ Administrátor by měl rozumět:
 - vazbě mezi uživateli, rolemi a obsahem
 - integraci s externím poskytovatelem identity
 
-Doporučené čtení:
-- **[Core Concepts – Security](core-concepts/Security)** – principy a role
-- **Guides – Bezpečnost (Admin)** – praktické scénáře a nastavení
-
 Detailní technické informace patří do  
-👉 **Reference – Security**
+👉 **[Bezpečnost](../reference/security/index)**
 
 ---
 
@@ -104,10 +100,10 @@ Detailní technické informace patří do
 
 Po přečtení této stránky doporučujeme následující cestu:
 
-1. **Core Concepts** – vytvoření správného mentálního modelu systému
-2. **Guides** – instalace, konfigurace a provoz
-3. **Scenarios** – reálné situace (např. nasazení nové instance, integrace knihovny)
-4. **Reference** – detailní technické informace a konfigurace
+1. **[Základní pojmy](../core-concepts/index)** – vytvoření správného mentálního modelu systému
+2. **[Návody](../guides/admin/index)** – instalace, konfigurace a provoz
+3. **[Scénáře](../scenarios/index)** – reálné situace (např. nasazení nové instance, integrace knihovny)
+4. **[Reference](../reference/index)** – detailní technické informace a konfigurace
 
 ---
 

@@ -48,7 +48,7 @@ Hlavní pracovní nástroj kurátora:
 - práce s procesy
 - správa přístupových práv
 
-➡️ Viz **Reference – Admin Client**.
+➡️ Viz **[Admin klient](../reference/admin-client/index)**.
 
 ---
 
@@ -58,7 +58,7 @@ Hlavní pracovní nástroj kurátora:
 
 Kurátor s repozitářem běžně nepracuje přímo, ale měl by rozumět základním principům jeho fungování.
 
-➡️ Viz **Core Concepts – Repository** a **Reference – Akubra Repository**.
+➡️ Viz **[Akubra](../reference/akubra/index)**.
 
 ---
 
@@ -73,7 +73,7 @@ Kurátor:
 - sleduje jejich stav
 - vyhodnocuje výsledky
 
-➡️ Viz **Guides – Procesy** a **Reference – Process Framework**.
+➡️ Viz **[Procesy](../reference/process-platform/index)**.
 
 ---
 
@@ -87,7 +87,7 @@ Kurátor:
 - musí rozumět základním principům ochrany digitálních dokumentů
 
 ➡️ Doporučeno prostudovat:  
-**Core Concepts – Security Model**
+**[Bezpecnost](../reference/security/index)**
 
 ---
 
@@ -95,17 +95,10 @@ Kurátor:
 
 Pro detailnější informace pokračujte do těchto částí dokumentace:
 
-- **Guides – Kurátor**  
-  Praktické scénáře a postupy běžné práce
-
-- **Core Concepts**  
-  Základní pojmy a principy platformy Kramerius
-
-- **Reference – Admin Client**  
-  Detailní popis uživatelského rozhraní
-
-- **Reference – Process Framework**  
-  Technický popis procesů a jejich chování
+1. **[Základní pojmy](../core-concepts/index)** – vytvoření správného mentálního modelu systému
+2. **[Návody](../guides/curator/index)** – instalace, konfigurace a provoz
+3. **[Scénáře](../scenarios/index)** – reálné situace (např. nasazení nové instance, integrace knihovny)
+4. **[Reference](../reference/index)** – detailní technické informace a konfigurace
 
 ---
 

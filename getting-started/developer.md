@@ -18,7 +18,7 @@ Určeno pro **vývojáře a integrátory**, kteří:
 - automatizují práci nad obsahem
 
 Pokud řešíte instalaci, provoz nebo konfiguraci infrastruktury, pokračujte na  
-**Getting Started – Administrátor**.
+**[Getting Started - Admin](admin)**.
 
 ---
 
@@ -46,7 +46,7 @@ Hlavní integrační rozhraní systému:
 - správa procesů
 - vyhledávání a přístup k obsahu
 
-➡️ Viz **Reference – REST API**.
+➡️ Viz **[REST API](../reference/api/index)**.
 
 ---
 
@@ -58,6 +58,8 @@ Vývojář:
 - typicky UI nerozvíjí přímo
 - ale musí rozumět jeho chování a vazbě na API
 
+➡️ Viz **[Admin klient](../reference/admin-client/index)**.
+
 ---
 
 ### Repository (Akubra / Fedora)
@@ -66,15 +68,15 @@ Vývojář:
 
 Vývojář s repozitářem obvykle pracuje **nepřímo prostřednictvím API**, ale měl by znát základní principy.
 
-➡️ Viz **Core Concepts – Repository**.
+➡️ Viz **[Akubra](../reference/akubra/index)**.
 
 ---
 
-### Solr
+### Search
 - indexace a vyhledávání obsahu
 - práce s dotazy, filtry a výsledky
 
-➡️ Viz **Core Concepts – Search** a **Reference – Solr**.
+➡️ Viz **[Search](../reference/search/index)**.
 
 ---
 
@@ -83,7 +85,7 @@ Vývojář s repozitářem obvykle pracuje **nepřímo prostřednictvím API**, 
 - automatizace a dávkové operace
 - možnost vývoje vlastních procesů
 
-➡️ Viz **Guides – Procesy** a **Reference – Process Framework**.
+➡️ Viz **[Procesy](../reference/process-platform/index)**.
 
 ---
 
@@ -92,7 +94,7 @@ Vývojář s repozitářem obvykle pracuje **nepřímo prostřednictvím API**, 
 - respektování autorizačního modelu systému
 - zabezpečení API volání
 
-➡️ Viz **Core Concepts – Security Model**.
+➡️ Viz **[Bezpecnost](../reference/security/index)**.
 
 ---
 
@@ -100,17 +102,10 @@ Vývojář s repozitářem obvykle pracuje **nepřímo prostřednictvím API**, 
 
 Pro detailní informace pokračujte do těchto částí dokumentace:
 
-- **Guides – Vývojář / Integrátor**  
-  Praktické scénáře integrace a vývoje
-
-- **Reference – REST API**  
-  Kompletní popis endpointů a datových struktur
-
-- **Core Concepts**  
-  Základní pojmy a architektura platformy
-
-- **Reference – Process Framework**  
-  Technický popis procesů a jejich běhu
+1. **[Základní pojmy](../core-concepts/index)** – vytvoření správného mentálního modelu systému
+2. **[Návody](../guides/developer/index)** – instalace, konfigurace a provoz
+3. **[Scénáře](../scenarios/index)** – reálné situace (např. nasazení nové instance, integrace knihovny)
+4. **[Reference](../reference/index)** – detailní technické informace a konfigurace
 
 ---
 

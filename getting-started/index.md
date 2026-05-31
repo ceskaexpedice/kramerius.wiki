@@ -52,19 +52,19 @@ Po přečtení Getting Started pro vaši roli obvykle pokračujete do těchto č
   👉 [Základní pojmy](../core-concepts/index)
 
 - **Architektura**  
-  Jak jsou části systému organizované a jak spolu spolupracují  
+  Jak jsou části systému organizované a jak spolu spolupracují.  
   👉 [Architektura](../architecture/index)
 
 - **Návody**  
-  Praktické návody zaměřené na konkrétní úkoly a oblasti.
+  Praktické návody zaměřené na konkrétní úkoly a oblasti.  
   👉 [Návody](../guides/index)
 
 - **Scénáře**  
-  Ucelené návody pro reálné situace napříč celým systémem.
+  Ucelené návody pro reálné situace napříč celým systémem.  
   👉 [Scénáře](../scenarios/index)
 
 - **Reference**  
-  Detailní technická dokumentace a přesné specifikace.
+  Detailní technická dokumentace a přesné specifikace.  
   👉 [Reference](../reference/index)
 
 ---
@@ -73,5 +73,5 @@ Po přečtení Getting Started pro vaši roli obvykle pokračujete do těchto č
 
 Pokud si nejste jisti, jaká role je pro vás vhodná, doporučujeme začít zde:
 
-👉 **[Základní pojmy](../core-concepts/index.md)**  
+👉 **[Základní pojmy](../core-concepts/index)**  
 Získáte základní přehled o tom, jak Kramerius funguje a z jakých částí se skládá.
