@@ -82,7 +82,14 @@ Architektura odpovídá na otázky:
 ### 🛠 Deployment
 Praktické návody „jak nasadit“.
 
-👉 **[Deployment](reference/deployment/index)**
+👉 **[Deployment](deployment/index)**
+
+---
+
+### 🛠 Konfigurace
+Jak nastavit.
+
+👉 **[Konfigurace](configuration/index)**
 
 ---
 

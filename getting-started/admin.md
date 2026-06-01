@@ -78,7 +78,7 @@ Kramerius lze provozovat v různých typech prostředí:
   Tradiční instalace bez kontejnerizace (legacy scénáře).
 
 Popis najdete v části  
-👉 **[Deployment](../reference/deployment/index)**
+👉 **[Deployment](../deployment/index)**
 
 ---
 

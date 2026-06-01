@@ -48,7 +48,7 @@ Hlavní pracovní nástroj kurátora:
 - práce s procesy
 - správa přístupových práv
 
-➡️ Viz **[Admin klient](../reference/admin-client/index)**.
+➡️ Viz **[Admin klient](../reference/client-admin/index)**.
 
 ---
 

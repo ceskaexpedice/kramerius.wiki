@@ -1,65 +1,46 @@
 # Reference
 
-Tato část dokumentace slouží jako **kompletní referenční popis systému Kramerius 7**.
-Obsahuje přesné definice pojmů, rozhraní a konfiguračních možností systému.
-
-Reference **není návod** – neposkytuje postupy krok za krokem.
-Pro instalační a provozní scénáře viz sekci *Guides*.
-
----
-## Deployment Reference
-- [Docker compose](Security/Users.md)
-- 
-## Security Reference
-
-Formální popis bezpečnostního modelu Kramerius 7.
-
-- [Users](Security/Users.md) - (jwt claims)
-- [Roles](Security/Roles.md)
-- [Licenses](Security/Licenses.md)
-- [Security Actions](Security/Actions.md)
-- [Authorization Model](Security/Authorization.md)
+Tato kapitola obsahuje technickou referenci jednotlivých částí systému. Každá podkapitola popisuje konkrétní modul, jeho rozhraní, konfiguraci a způsob použití.
 
 ---
 
-## Configuration Reference
+## Obsah
 
-Kompletní přehled všech konfiguračních parametrů systému.
+### [Akubra](akubra/index)
+Modul pro práci s digitálním obsahem a správu repozitářů. Obsahuje pravidla pro ukládání, verzování a manipulaci s daty.
 
-- [Core configuration](Configuration/Core.md)
-- [Search configuration](Configuration/Search.md)
-- [Indexer configuration](Configuration/Indexer.md)
-- [Storage & Akubra configuration](Configuration/Storage.md)
-- [Hazelcast configuration](Configuration/Hazelcast.md)
+### [API](api/index)
+Dokumentace veřejného i interního API. Popisuje dostupné endpointy, formáty požadavků a odpovědí a autentizační mechanismy.
 
----
+### [CDK](cdk/index)
+Infrastructure-as-code vrstva pro definici a správu cloudových zdrojů. Zahrnuje deploymenty a konfigurace prostředí.
 
-## Index & Search
+### [Client](client/index)
+Referenční popis klientské aplikace pro koncové uživatele. Obsahuje architekturu, integrace a základní chování UI.
 
-Detailní popis vyhledávací infrastruktury.
+### [Client Admin](client-admin/index)
+Administrátorské rozhraní klientské aplikace. Slouží ke správě uživatelů, oprávnění a systémových nastavení.
 
-- [Solr core](Search/SolrCore.md)
-- [Solr cloud](Search/SolrCloud.md)
-- [Shard strategy](Search/Sharding.md)
+### [DevOps](devops/index)
+Procesy a nástroje pro CI/CD, nasazování, monitoring buildů a správu provozního prostředí.
 
----
+### [Distributed Locks](distributed-locks/index)
+Mechanismy pro distribuované zamykání v rámci clusteru. Popis implementace a použití pro synchronizaci procesů.
 
-## Storage & Repository
+### [Image Server](image-server/index)
+Služba pro ukládání, zpracování a poskytování obrázků. Obsahuje API pro transformace a optimalizaci.
 
-- [Akubra repository](Storage/Akubra.md)
-- [Filesystem layout](Storage/Filesystem.md)
+### [Monitoring](monitoring/index)
+Systém pro sledování stavu aplikací a infrastruktury. Metriky, logy, alerty a dashboardy.
 
----
+### [Process Platform](process-platform/index)
+Jádro systému pro správu a vykonávání procesů. Popis workflow, plánování a komunikace mezi komponentami.
 
-## Plugin & Process Model
+### [Search](search/index)
+Vyhledávací modul. Indexace dat, dotazovací API a konfigurace fulltextového vyhledávání.
 
-- [Plugins](Plugins/Plugins.md)
-- [Profiles](Plugins/Profiles.md)
-- [Processes](Plugins/Processes.md)
+### [Security](security/index)
+Bezpečnostní model systému. Autentizace, autorizace, správa tokenů a bezpečnostní politiky.
 
----
-
-## External Interfaces
-
-- [REST API](Interfaces/REST.md)
-- [OAI-PMH](Interfaces/OAI.md)
+### [Statistics](statistics/index)
+Modul pro sběr a vyhodnocování statistik. Reporty, agregace dat a analytické výstupy.

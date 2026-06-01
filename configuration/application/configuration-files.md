@@ -21,8 +21,7 @@ Defaultní hodnoty properties jsou definovány uvnitř aplikačního archivu `se
 
 Texty jednotlivých součástí GUI Krameria jsou lokalizovány pomocí standardního mechanismu **ResourceBundle** jazyka Java, např. [Java ResourceBundle](http://docs.oracle.com/javase/6/docs/api/java/util/ResourceBundle.html). Výchozí obsah lokalizačního souboru `labels.properties` je k dispozici zde:
 
-- [labels_cs.properties pro K5](https://github.com/ceskaexpedice/kramerius/blob/master/search/src/java/labels_cs.properties)
-- [labels_cs.properties pro editor uživatelů](https://github.com/ceskaexpedice/rightseditor/blob/master/src/main/resources/labels_cs.properties)
+- [labels_cs.properties](https://github.com/ceskaexpedice/kramerius/blob/master/search/src/java/labels_cs.properties)
 
 Požadované změny je možné provádět přepsáním hodnoty příslušného klíče v souboru:
 

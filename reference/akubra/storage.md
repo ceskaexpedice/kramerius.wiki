@@ -1,82 +1,25 @@
-# Storage concepts
+# Akubra
 
-Tato kapitola popisuje základní koncepty ukládání dat v systému **Kramerius**. Nejedná se o instalační ani konfigurační návod, ale o vysvětlení *co jednotlivé komponenty jsou* a *proč existují*.
-
-## Přehled
-
-Kramerius pracuje s několika typy úložišť:
-
-* **Objektové úložiště digitálních objektů** (Akubra / LegacyFS)
-* **Indexy v Solr** (vyhledávací, processing, logy)
-* **Databázové úložiště** (metadata, stavové informace)
-
-Každý z těchto prvků má odlišnou roli a životní cyklus.
+Tato sekce obsahuje referenci k modulu **Akubra**, který slouží pro práci s digitálním obsahem a správu repozitářů v rámci systému.
 
 ---
 
-## Akubra repository
+## Hlavní dokumentace
 
-**Akubra** je moderní úložiště digitálních objektů používané v Kramerius 7. Slouží k ukládání binárních dat (obrazy, PDF, ALTO, OCR výstupy atd.).
+Veškerá detailní technická dokumentace k modulu Akubra je dostupná přímo v jeho oficiální GitHub Wiki:
 
-Základní vlastnosti:
+:contentReference[oaicite:1]{index=1}
 
-* ukládání objektů do filesystemu
-* možnost rozdělení objektů do adresářové struktury pomocí *patternu*
-* nezávislost na konkrétní aplikační instanci
+Wiki je primárním zdrojem informací a obsahuje zejména:
 
-Akubra nahrazuje starší přístup **LegacyFS**, který byl používán v Kramerius 5.
-
----
-
-## LegacyFS
-
-**LegacyFS** představuje původní způsob ukládání dat v Kramerius 5. Struktura adresářů i způsob adresace objektů je odlišný od Akubra.
-
-LegacyFS je v Kramerius 7 podporován především z důvodu:
-
-* migrace starších instalací
-* zachování kompatibility se stávajícími daty
-
-V nových instalacích je doporučeno používat Akubra.
+- architekturu a návrh systému
+- konfiguraci úložiště a provozní nastavení
+- popis API a integračních rozhraní
+- správu dat a jejich ukládání
+- doporučené postupy pro nasazení a provoz
 
 ---
 
-## Pattern ukládání objektů
+## Poznámka
 
-Pattern určuje, jakým způsobem jsou objekty fyzicky rozloženy do adresářů na filesystemu.
-
-Cílem patternu je:
-
-* zabránit velkému počtu souborů v jednom adresáři
-* zlepšit výkon filesystemu
-* umožnit škálování úložiště
-
-Konkrétní syntaxe patternu a její konfigurace je popsána v části **References**.
-
----
-
-## Solr indexy
-
-Kramerius používá více Solr jader, z nichž každé má specifickou roli:
-
-* **Search index** – index pro koncové vyhledávání
-* **Processing index** – index používaný při zpracování dat (importy, generování derivátů)
-* **Logs index** – provozní a aplikační logy
-
-Oddělení indexů umožňuje:
-
-* lepší výkon
-* nezávislé rebuildy
-* jednodušší správu
-
----
-
-## Vazba mezi úložišti
-
-Digitální objekt v Kramerius je reprezentován:
-
-* binárními daty v Akubra / LegacyFS
-* popisnými metadaty v databázi
-* indexovanými daty v Solr
-
-Tyto části dohromady tvoří jeden logický celek, přestože jsou fyzicky uloženy odděleně.
+Tato stránka slouží pouze jako vstupní bod do dokumentace. Veškeré aktuální a detailní informace jsou udržovány výhradně ve výše uvedené Wiki.

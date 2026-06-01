@@ -1,99 +1,234 @@
 # Core Concepts
 
-Tato sekce vysvětluje **základní pojmy a principy** platformy Kramerius.  
-Core Concepts jsou stavebním kamenem pro Guides, Reference a Scenarios.
+## Přehled
+
+Kramerius je platforma pro správu, dlouhodobé uchovávání a zpřístupňování digitalizovaných dokumentů.
+
+Systém umožňuje:
+
+- ukládání digitálních objektů a jejich metadat
+- správu digitalizovaného obsahu
+- indexaci a vyhledávání
+- řízení přístupových práv
+- zpřístupnění obsahu prostřednictvím REST API
+- automatizované zpracování pomocí asynchronních procesů
+
+Tato část dokumentace vysvětluje základní koncepty a pojmy používané napříč celým systémem.
 
 ---
 
-## Co je Kramerius
+## Jak číst dokumentaci
 
-Kramerius je modulární systém pro digitální knihovny:
+Dokumentace Krameria je rozdělena do několika částí:
 
-- správa a zpřístupnění digitálních dokumentů
-- dlouhodobé ukládání objektů v **Akubra/Fedora repository**
-- indexace a vyhledávání dokumentů přes **Solr**
-- plánování a spouštění procesů přes **Procesní framework**
-- řízení přístupu a bezpečnosti uživatelů
+| Sekce | Zaměření |
+|---------|---------|
+| Core Concepts | základní pojmy a doménový model |
+| Architecture | vztahy mezi komponentami a datové toky |
+| Reference | technická reference jednotlivých subsystémů |
+| Configuration | konfigurace systému |
+| Deployment | nasazení a provoz |
+| Guides | návody a pracovní postupy |
 
----
-
-## Architektura
-
-Kramerius je dodáván jako **WAR soubor**, který běží v aplikačním serveru **Tomcat**. Aplikace využívá několik externích a interních modulů pro správu dat, vyhledávání, autentizaci a orchestrace procesů.
-
-```mermaid
-flowchart TB
-  subgraph Tomcat
-    KrameriusWAR["Kramerius WAR (Tomcat)"]
-  end
-
-  KrameriusWAR -->|využívá| PostgreSQL["PostgreSQL\n(metadata + access rights)"]
-  KrameriusWAR -->|vyhledávání| Solr["Solr (search, processing, logs)"]
-  KrameriusWAR -->|spouští procesy| ProcFramework["Procesní framework"]
-  ProcFramework -->|používá| Akubra["Akubra Storage\n(object & datastream)"]
-  KrameriusWAR -->|používá| Akubra
-  Akubra -->|využívá| Hazelcast["Hazelcast Server\n(distributed locking)"]
-  KrameriusWAR --> IIIF["IIIF Image Server"]
-  KrameriusWAR --> Keycloak["Keycloak\n(authentication)"]
-```
+Core Concepts představují společný slovník používaný ve všech ostatních částech dokumentace.
 
 ---
 
-## Klíčové role
+## Digitální objekt
 
-Platforma rozlišuje role podle typu práce:
+Základní jednotkou systému je digitální objekt.
 
-- **Kurátor / Knihovník** – správa obsahu, sbírek a metadat
-- **Administrátor** – instalace, konfigurace, provoz, bezpečnost a monitoring
-- **Vývojář / Integrátor** – napojení na API, vývoj modulů, integrace systémů
+Digitální objekt může představovat například:
 
-> Každá role má svou sekci **Getting Started**, odkud vede do vhodných Guides a Reference.
+- knihu
+- periodikum
+- číslo periodika
+- stránku
+- obrázek
+- zvukový dokument
+- jiný digitalizovaný materiál
 
----
-
-## Procesy v Krameriovi
-
-Procesy slouží pro dávkové úlohy a automatizaci:
-
-- Spouštění procesů probíhá **z Admin UI → sekce Procesy**
-- Ve skutečnosti Admin UI **volá REST API Manageru procesního frameworku**
-- Manager pak procesy plánuje, spouští a monitoruje
-- Procesy zahrnují například:
-    - import nových dokumentů
-    - hromadné úpravy obsahu
-    - dlouhotrvající dávkové operace
-
-➡️ Detailní popis procesů najdete v dokumentaci **Process Framework**.
+Objekty jsou organizovány do hierarchických struktur a tvoří logický model dokumentu.
 
 ---
 
-## Security v Krameriovi
+## PID
 
-Bezpečnost je klíčový prvek systému:
+Každý digitální objekt má jednoznačný identifikátor označovaný jako PID (Persistent Identifier).
 
-- **Role-based access control (RBAC)** – oprávnění se váží k rolím uživatelů
-- **Uživatelé a skupiny** – správa v centrálním IdP (např. Keycloak)
-- **Autentizace** – tokeny a přihlášení přes IdP
-- **Autorizace** – řízení přístupu k obsahu a funkcím podle rolí
-- **Kurátor** – spravuje přístup k digitálním sbírkám a metadatům
-- **Administrátor** – nastavuje bezpečnostní politiku a propojení s IdP
-- **Vývojář** – respektuje autorizaci při volání API a integracích
+PID slouží jako:
 
-➡️ Detailní principy viz [Security Model](../reference/security/Security.md)
+- primární identifikátor objektu
+- identifikátor používaný v REST API
+- identifikátor používaný při indexaci
+- identifikátor používaný v procesních úlohách
 
----
-
-## Další klíčové pojmy
-
-- **Repository** – úložiště digitálních objektů (Akubra/Fedora)
-- **UI klienti** – Admin Client, Čtenářský klient
-- **Plugins / Moduly** – rozšiřitelné funkce Krameria
-- **Profiles** – konfigurace spouštěných procesů
+PID představuje základní identitu objektu v celém systému.
 
 ---
 
-## Jak používat Core Concepts
+## Metadata
 
-- Slouží jako **výchozí bod pro nové uživatele**
-- Guides a Scenarios často odkazují na pojmy z Core Concepts
-- Reference poskytuje přesné detaily, které jsou zde jen konceptuálně zmíněny
+Každý objekt obsahuje metadata popisující jeho obsah.
+
+Metadata mohou obsahovat například:
+
+- název
+- autora
+- datum vydání
+- jazyk
+- typ dokumentu
+- licenční informace
+
+Metadata jsou ukládána v repository a současně indexována pro účely vyhledávání.
+
+---
+
+## Datastreamy
+
+Kromě metadat obsahují objekty také datastreamy.
+
+Datastream představuje konkrétní uložená data připojená k objektu.
+
+Typickými příklady jsou:
+
+- bibliografická metadata
+- technická metadata
+- OCR text
+- obrazová data
+- zvukové soubory
+
+---
+
+## Repository
+
+Digitální objekty jsou ukládány v repository vrstvě.
+
+Repository zajišťuje:
+
+- ukládání objektů
+- správu datastreamů
+- verzování dat
+- přístup k digitálnímu obsahu
+
+Implementace repository je založena na Fedora repository a modulu Akubra.
+
+---
+
+## Vyhledávání
+
+Pro vyhledávání dokumentů používá Kramerius indexační vrstvu založenou na Apache Solr.
+
+Vyhledávání je založeno na:
+
+- indexovaných metadatech
+- OCR textech
+- facetech
+- filtrování výsledků
+
+Reader klient využívá search index jako hlavní zdroj pro vyhledávání dokumentů.
+
+---
+
+## Přístupová práva
+
+Kramerius rozlišuje autentizaci a autorizaci.
+
+Autentizace ověřuje identitu uživatele.
+
+Autorizace rozhoduje:
+
+- které objekty může uživatel zobrazit
+- jaké operace může provádět
+- jaká omezení vyplývají z licencí a rolí
+
+---
+
+## Procesy
+
+Některé operace v systému probíhají asynchronně.
+
+Typicky:
+
+- importy dokumentů
+- exporty
+- indexace
+- dávkové operace
+- administrativní úlohy
+
+Tyto operace jsou vykonávány prostřednictvím Process Frameworku.
+
+---
+
+## Process Framework
+
+Process Framework je samostatná komponenta zajišťující plánování a vykonávání procesů.
+
+Procesy jsou:
+
+- vytvářeny administrátory
+- spravovány Process Managerem
+- vykonávány worker službami
+
+Administrace procesů probíhá prostřednictvím Admin klienta.
+
+---
+
+## REST API
+
+Hlavní způsob komunikace s Krameriem představuje REST API.
+
+API poskytuje přístup k:
+
+- digitálním objektům
+- metadatům
+- stránkám dokumentů
+- vyhledávání
+- správě procesů
+- administrativním operacím
+
+REST API je využíváno klientskými aplikacemi i integračními systémy.
+
+---
+
+## Klientské aplikace
+
+Kramerius typicky využívá dva hlavní klienty.
+
+### Reader
+
+Aplikace určená pro koncové uživatele.
+
+Poskytuje:
+
+- prohlížení dokumentů
+- vyhledávání
+- práci s digitálními sbírkami
+
+### Admin
+
+Administrativní aplikace určená správcům systému.
+
+Poskytuje:
+
+- správu dokumentů
+- správu procesů
+- správu konfigurace
+- kurátorské operace
+
+---
+
+## Další kapitoly
+
+Doporučené pokračování:
+
+- Digital Objects
+- PID
+- Metadata
+- Datastreams
+- Collections
+- Licenses
+- Search Index
+- Process Framework
+
+Tyto kapitoly rozvíjejí jednotlivé koncepty podrobněji.

@@ -58,7 +58,7 @@ Vývojář:
 - typicky UI nerozvíjí přímo
 - ale musí rozumět jeho chování a vazbě na API
 
-➡️ Viz **[Admin klient](../reference/admin-client/index)**.
+➡️ Viz **[Admin klient](../reference/client-admin/index)**.
 
 ---
 
