@@ -21,6 +21,8 @@ Globální licence jsou následující:
 Lokální licence mají platnost jenom v rámce dané instituce a vyznačují se tím, že mají prefix organizace. Například u knihovny akademie věd by taková licence byla `knav_pracovisteAV`.  Zkratka instituce by měla korespondovat s [registrem kramériů](https://registr.digitalniknihovna.cz/).  Zkratku je nutno nastavit v konfigurační proměnné `acronym=<zkrakta instituce>` v souboru `configuration.properties`.
 
 Upozornění: _V administračním rozhraní lze nyní zakládat pouze **lokální** licence a prefix je automaticky dodávan admin rozhraním._
+
+**Přehled používaných lokálních licencí je k dispozici [zde](Přehled-lokálních-licencí)**
  
 ### Runtime licence
 
