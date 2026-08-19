@@ -1,8 +1,8 @@
-# Dokumentace se presunula!
+# Dokumentace se přesunula!
 
 > **Pozor:** Tato dokumentace již není aktualizována. Nová verze se nacházi na nových stránkách.
 >
-> ### [Prejit na novou dokumentaci (kliknete zde)](https://ceskaexpedice.github.io/kramerius-docs)
+> ### [Přejít na novou dokumentaci (klikněte zde)](https://ceskaexpedice.github.io/kramerius-docs)
 
 
 
